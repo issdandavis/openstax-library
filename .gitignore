@@ -8,3 +8,4 @@ sizes.json
 summary.txt
 logs/
 download.py
+release_stage/
