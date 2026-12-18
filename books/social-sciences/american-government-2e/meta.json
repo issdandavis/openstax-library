@@ -1,0 +1,798 @@
+{
+  "title": "American Government 2e",
+  "slug": "american-government-2e",
+  "openstax_id": 300,
+  "language": "en",
+  "authors": [
+    "Joel Webb",
+    "Shawn Williams",
+    "Rhonda Wrzenski",
+    "Tonya Neaves",
+    "Adam Newmark",
+    "Brooks D. Simpson",
+    "Glen Krutz (Content Lead)",
+    "Sylvie Waskiewicz, PhD (Lead Editor)",
+    "Prosper Bernard, Jr.",
+    "Ann Kordas",
+    "Jennifer Danley-Scott",
+    "Christopher Lawrence"
+  ],
+  "subjects": [
+    "Social Sciences"
+  ],
+  "primary_subject": "Social Sciences",
+  "k12_subjects": [],
+  "cte_pathways": [],
+  "book_state": "retired",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_from_pdf": "CC BY 4.0",
+  "isbn_digital": "978-1-947172-66-1",
+  "isbn_print": "978-1-947172-65-4",
+  "official_web_url": "https://openstax.org/details/books/american-government-2e",
+  "online_reader_url": "https://openstax.org/books/american-government-2e/pages/1-introduction",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/american-government-2e-6.11.pdf",
+  "pdf_filename": "american-government-2e.pdf",
+  "pdf_bytes": 151136113,
+  "page_count": 781,
+  "word_count": 352327,
+  "text_paths": [
+    "books/social-sciences/american-government-2e/text.txt"
+  ],
+  "markdown_paths": [
+    "books/social-sciences/american-government-2e/book.md"
+  ],
+  "chapters": [
+    "Chapter 1. American Government and Civic Engagement",
+    "Chapter 2. The Constitution and Its Origins",
+    "Chapter 3. American Federalism",
+    "Chapter 4. Civil Liberties",
+    "Chapter 5. Civil Rights",
+    "Chapter 6. The Politics of Public Opinion",
+    "Chapter 7. Voting and Elections",
+    "Chapter 8. The Media",
+    "Chapter 9. Political Parties",
+    "Chapter 10. Interest Groups and Lobbying",
+    "Chapter 11. Congress",
+    "Chapter 12. The Presidency",
+    "Chapter 13. The Courts",
+    "Chapter 14. State and Local Government",
+    "Chapter 15. The Bureaucracy",
+    "Chapter 16. Domestic Policy",
+    "Chapter 17. Foreign Policy"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 11
+    },
+    {
+      "level": 1,
+      "title": "1. About OpenStax",
+      "page": 11
+    },
+    {
+      "level": 1,
+      "title": "2. About OpenStax's resources",
+      "page": 11
+    },
+    {
+      "level": 1,
+      "title": "3. About American Government 2e",
+      "page": 11
+    },
+    {
+      "level": 1,
+      "title": "4. Additional resources",
+      "page": 15
+    },
+    {
+      "level": 1,
+      "title": "5. About the authors",
+      "page": 15
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1. American Government and Civic Engagement",
+      "page": 19
+    },
+    {
+      "level": 1,
+      "title": "1.1. What is Government?*",
+      "page": 20
+    },
+    {
+      "level": 1,
+      "title": "1.2. Who Governs? Elitism, Pluralism, and Tradeoffs*",
+      "page": 27
+    },
+    {
+      "level": 1,
+      "title": "1.3. Engagement in a Democracy*",
+      "page": 31
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 42
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2. The Constitution and Its Origins",
+      "page": 47
+    },
+    {
+      "level": 1,
+      "title": "2.1. The Pre-Revolutionary Period and the Roots of the American Political Tradition*",
+      "page": 48
+    },
+    {
+      "level": 1,
+      "title": "2.2. The Articles of Confederation*",
+      "page": 53
+    },
+    {
+      "level": 1,
+      "title": "2.3. The Development of the Constitution*",
+      "page": 57
+    },
+    {
+      "level": 1,
+      "title": "2.4. The Ratification of the Constitution*",
+      "page": 65
+    },
+    {
+      "level": 1,
+      "title": "2.5. Constitutional Change*",
+      "page": 72
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 75
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3. American Federalism",
+      "page": 81
+    },
+    {
+      "level": 1,
+      "title": "3.1. The Division of Powers*",
+      "page": 82
+    },
+    {
+      "level": 1,
+      "title": "3.2. The Evolution of American Federalism*",
+      "page": 92
+    },
+    {
+      "level": 1,
+      "title": "3.3. Intergovernmental Relationships*",
+      "page": 100
+    },
+    {
+      "level": 1,
+      "title": "3.4. Competitive Federalism Today*",
+      "page": 104
+    },
+    {
+      "level": 1,
+      "title": "3.5. Advantages and Disadvantages of Federalism*",
+      "page": 109
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 113
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4. Civil Liberties",
+      "page": 119
+    },
+    {
+      "level": 1,
+      "title": "4.1. What Are Civil Liberties?*",
+      "page": 120
+    },
+    {
+      "level": 1,
+      "title": "4.2. Securing Basic Freedoms*",
+      "page": 126
+    },
+    {
+      "level": 1,
+      "title": "4.3. The Rights of Suspects*",
+      "page": 143
+    },
+    {
+      "level": 1,
+      "title": "4.4. Interpreting the Bill of Rights*",
+      "page": 151
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 159
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5. Civil Rights",
+      "page": 165
+    },
+    {
+      "level": 1,
+      "title": "5.1. What Are Civil Rights and How Do We Identify Them?*",
+      "page": 166
+    },
+    {
+      "level": 1,
+      "title": "5.2. The African American Struggle for Equality*",
+      "page": 170
+    },
+    {
+      "level": 1,
+      "title": "5.3. The Fight for Women’s Rights*",
+      "page": 182
+    },
+    {
+      "level": 1,
+      "title": "5.4. Civil Rights for Indigenous Groups: Native Americans, Alaskans, and Hawaiians*",
+      "page": 188
+    },
+    {
+      "level": 1,
+      "title": "5.5. Equal Protection for Other Groups*",
+      "page": 194
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 205
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6. The Politics of Public Opinion",
+      "page": 211
+    },
+    {
+      "level": 1,
+      "title": "6.1. The Nature of Public Opinion*",
+      "page": 212
+    },
+    {
+      "level": 1,
+      "title": "6.2. How Is Public Opinion Measured?*",
+      "page": 221
+    },
+    {
+      "level": 1,
+      "title": "6.3. What Does the Public Think?*",
+      "page": 229
+    },
+    {
+      "level": 1,
+      "title": "6.4. The Effects of Public Opinion*",
+      "page": 239
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 247
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7. Voting and Elections",
+      "page": 253
+    },
+    {
+      "level": 1,
+      "title": "7.1. Voter Registration*",
+      "page": 254
+    },
+    {
+      "level": 1,
+      "title": "7.2. Voter Turnout*",
+      "page": 259
+    },
+    {
+      "level": 1,
+      "title": "7.3. Elections*",
+      "page": 267
+    },
+    {
+      "level": 1,
+      "title": "7.4. Campaigns and Voting*",
+      "page": 278
+    },
+    {
+      "level": 1,
+      "title": "7.5. Direct Democracy*",
+      "page": 286
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 291
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8. The Media",
+      "page": 297
+    },
+    {
+      "level": 1,
+      "title": "8.1. What Is the Media?*",
+      "page": 298
+    },
+    {
+      "level": 1,
+      "title": "8.2. The Evolution of the Media*",
+      "page": 305
+    },
+    {
+      "level": 1,
+      "title": "8.3. Regulating the Media*",
+      "page": 315
+    },
+    {
+      "level": 1,
+      "title": "8.4. The Impact of the Media*",
+      "page": 323
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 331
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9. Political Parties",
+      "page": 337
+    },
+    {
+      "level": 1,
+      "title": "9.1. What Are Parties and How Did They Form?*",
+      "page": 338
+    },
+    {
+      "level": 1,
+      "title": "9.2. The Two-Party System*",
+      "page": 345
+    },
+    {
+      "level": 1,
+      "title": "9.3. The Shape of Modern Political Parties*",
+      "page": 352
+    },
+    {
+      "level": 1,
+      "title": "9.4. Divided Government and Partisan Polarization*",
+      "page": 362
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 372
+    },
+    {
+      "level": 0,
+      "title": "Chapter 10. Interest Groups and Lobbying",
+      "page": 377
+    },
+    {
+      "level": 1,
+      "title": "10.1. Interest Groups Defined*",
+      "page": 378
+    },
+    {
+      "level": 1,
+      "title": "10.2. Collective Action and Interest Group Formation*",
+      "page": 384
+    },
+    {
+      "level": 1,
+      "title": "10.3. Interest Groups as Political Participation*",
+      "page": 389
+    },
+    {
+      "level": 1,
+      "title": "10.4. Pathways of Interest Group Influence*",
+      "page": 398
+    },
+    {
+      "level": 1,
+      "title": "10.5. Free Speech and the Regulation of Interest Groups*",
+      "page": 402
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 406
+    },
+    {
+      "level": 0,
+      "title": "Chapter 11. Congress",
+      "page": 413
+    },
+    {
+      "level": 1,
+      "title": "11.1. The Institutional Design of Congress*",
+      "page": 414
+    },
+    {
+      "level": 1,
+      "title": "11.2. Congressional Elections*",
+      "page": 424
+    },
+    {
+      "level": 1,
+      "title": "11.3. Congressional Representation*",
+      "page": 431
+    },
+    {
+      "level": 1,
+      "title": "11.4. House and Senate Organizations*",
+      "page": 438
+    },
+    {
+      "level": 1,
+      "title": "11.5. The Legislative Process*",
+      "page": 444
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 449
+    },
+    {
+      "level": 0,
+      "title": "Chapter 12. The Presidency",
+      "page": 455
+    },
+    {
+      "level": 1,
+      "title": "12.1. The Design and Evolution of the Presidency*",
+      "page": 456
+    },
+    {
+      "level": 1,
+      "title": "12.2. The Presidential Election Process*",
+      "page": 464
+    },
+    {
+      "level": 1,
+      "title": "12.3. Organizing to Govern*",
+      "page": 469
+    },
+    {
+      "level": 1,
+      "title": "12.4. The Public Presidency*",
+      "page": 475
+    },
+    {
+      "level": 1,
+      "title": "12.5. Presidential Governance: Direct Presidential Action*",
+      "page": 481
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 490
+    },
+    {
+      "level": 0,
+      "title": "Chapter 13. The Courts",
+      "page": 495
+    },
+    {
+      "level": 1,
+      "title": "13.1. Guardians of the Constitution and Individual Rights*",
+      "page": 496
+    },
+    {
+      "level": 1,
+      "title": "13.2. The Dual Court System*",
+      "page": 502
+    },
+    {
+      "level": 1,
+      "title": "13.3. The Federal Court System*",
+      "page": 508
+    },
+    {
+      "level": 1,
+      "title": "13.4. The Supreme Court*",
+      "page": 513
+    },
+    {
+      "level": 1,
+      "title": "13.5. Judicial Decision-Making and Implementation by the Supreme Court*",
+      "page": 518
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 524
+    },
+    {
+      "level": 0,
+      "title": "Chapter 14. State and Local Government",
+      "page": 531
+    },
+    {
+      "level": 1,
+      "title": "14.1. State Power and Delegation*",
+      "page": 532
+    },
+    {
+      "level": 1,
+      "title": "14.2. State Political Culture*",
+      "page": 539
+    },
+    {
+      "level": 1,
+      "title": "14.3. Governors and State Legislatures*",
+      "page": 544
+    },
+    {
+      "level": 1,
+      "title": "14.4. State Legislative Term Limits*",
+      "page": 556
+    },
+    {
+      "level": 1,
+      "title": "14.5. County and City Government*",
+      "page": 559
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 562
+    },
+    {
+      "level": 0,
+      "title": "Chapter 15. The Bureaucracy",
+      "page": 567
+    },
+    {
+      "level": 1,
+      "title": "15.1. Bureaucracy and the Evolution of Public Administration*",
+      "page": 568
+    },
+    {
+      "level": 1,
+      "title": "15.2. Toward a Merit-Based Civil Service*",
+      "page": 575
+    },
+    {
+      "level": 1,
+      "title": "15.3. Understanding Bureaucracies and their Types*",
+      "page": 580
+    },
+    {
+      "level": 1,
+      "title": "15.4. Controlling the Bureaucracy*",
+      "page": 587
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 595
+    },
+    {
+      "level": 0,
+      "title": "Chapter 16. Domestic Policy",
+      "page": 599
+    },
+    {
+      "level": 1,
+      "title": "16.1. What Is Public Policy?*",
+      "page": 600
+    },
+    {
+      "level": 1,
+      "title": "16.2. Categorizing Public Policy*",
+      "page": 604
+    },
+    {
+      "level": 1,
+      "title": "16.3. Policy Arenas*",
+      "page": 610
+    },
+    {
+      "level": 1,
+      "title": "16.4. Policymakers*",
+      "page": 615
+    },
+    {
+      "level": 1,
+      "title": "16.5. Budgeting and Tax Policy*",
+      "page": 621
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 631
+    },
+    {
+      "level": 0,
+      "title": "Chapter 17. Foreign Policy",
+      "page": 637
+    },
+    {
+      "level": 1,
+      "title": "17.1. Defining Foreign Policy*",
+      "page": 638
+    },
+    {
+      "level": 1,
+      "title": "17.2. Foreign Policy Instruments*",
+      "page": 646
+    },
+    {
+      "level": 1,
+      "title": "17.3. Institutional Relations in Foreign Policy*",
+      "page": 653
+    },
+    {
+      "level": 1,
+      "title": "17.4. Approaches to Foreign Policy*",
+      "page": 660
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 665
+    },
+    {
+      "level": 0,
+      "title": "Appendix A. Declaration of Independence*",
+      "page": 669
+    },
+    {
+      "level": 0,
+      "title": "Appendix B. The Constitution of the United States*",
+      "page": 675
+    },
+    {
+      "level": 1,
+      "title": "B.1. Constitutional Amendments",
+      "page": 683
+    },
+    {
+      "level": 0,
+      "title": "Appendix C. Federalist Papers #10 and #51*",
+      "page": 691
+    },
+    {
+      "level": 1,
+      "title": "C.1. Federalist Paper #10: The Union as a Safeguard Against Domestic Faction and Insurrection",
+      "page": 691
+    },
+    {
+      "level": 1,
+      "title": "C.2. Federalist Paper #51: The Structure of the Government Must Furnish the Proper Checks and Balances Between the Different Departments",
+      "page": 694
+    },
+    {
+      "level": 0,
+      "title": "Appendix D. Electoral College Votes by State, 2012–2020*",
+      "page": 699
+    },
+    {
+      "level": 0,
+      "title": "Appendix E. Selected Supreme Court Cases*",
+      "page": 701
+    },
+    {
+      "level": 0,
+      "title": "Solutions",
+      "page": 705
+    },
+    {
+      "level": 1,
+      "title": "Chapter 1",
+      "page": 705
+    },
+    {
+      "level": 1,
+      "title": "Chapter 2",
+      "page": 705
+    },
+    {
+      "level": 1,
+      "title": "Chapter 3",
+      "page": 705
+    },
+    {
+      "level": 1,
+      "title": "Chapter 4",
+      "page": 705
+    },
+    {
+      "level": 1,
+      "title": "Chapter 5",
+      "page": 705
+    },
+    {
+      "level": 1,
+      "title": "Chapter 6",
+      "page": 705
+    },
+    {
+      "level": 1,
+      "title": "Chapter 7",
+      "page": 706
+    },
+    {
+      "level": 1,
+      "title": "Chapter 8",
+      "page": 706
+    },
+    {
+      "level": 1,
+      "title": "Chapter 9",
+      "page": 706
+    },
+    {
+      "level": 1,
+      "title": "Chapter 10",
+      "page": 706
+    },
+    {
+      "level": 1,
+      "title": "Chapter 11",
+      "page": 706
+    },
+    {
+      "level": 1,
+      "title": "Chapter 12",
+      "page": 706
+    },
+    {
+      "level": 1,
+      "title": "Chapter 13",
+      "page": 707
+    },
+    {
+      "level": 1,
+      "title": "Chapter 14",
+      "page": 707
+    },
+    {
+      "level": 1,
+      "title": "Chapter 15",
+      "page": 707
+    },
+    {
+      "level": 1,
+      "title": "Chapter 16",
+      "page": 707
+    },
+    {
+      "level": 1,
+      "title": "Chapter 17",
+      "page": 707
+    },
+    {
+      "level": 0,
+      "title": "References",
+      "page": 709
+    },
+    {
+      "level": 1,
+      "title": "Index",
+      "page": 769
+    },
+    {
+      "level": 0,
+      "title": "Blank Page",
+      "page": 2
+    }
+  ],
+  "description": "American Government 2e is designed to meet the scope and sequence requirements of the single-semester American Government course. This title includes innovative features designed to enhance student learning, including Insider Perspective features and a Get Connected module that shows students how they can get engaged in the political process. The book provides an important opportunity for students to learn the core concepts of American Government and understand how those concepts apply to their lives and the world around them.Changes made in American Government 2e are described in the preface to help instructors transition to the second edition. The first edition of American Government by OpenStax is available in web view here.",
+  "toc_source": "pdf_outline"
+}

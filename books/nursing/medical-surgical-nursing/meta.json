@@ -1,0 +1,2488 @@
+{
+  "title": "Medical-Surgical Nursing",
+  "slug": "medical-surgical-nursing",
+  "openstax_id": 820,
+  "language": "en",
+  "authors": [
+    "Christy Bowen",
+    "Bridget Carey",
+    "Jessica Palozie",
+    "Maren Reinholdt"
+  ],
+  "subjects": [
+    "Nursing"
+  ],
+  "primary_subject": "Nursing",
+  "k12_subjects": [
+    {
+      "category": "Career and Technical Education",
+      "name": "Health Science"
+    }
+  ],
+  "cte_pathways": [
+    "Health Science"
+  ],
+  "book_state": "live",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY-NC-SA 4.0",
+  "isbn_digital": "978-1-961584-40-2",
+  "isbn_print": "978-1-711472-89-8",
+  "official_web_url": "https://openstax.org/details/books/medical-surgical-nursing",
+  "online_reader_url": "https://openstax.org/books/medical-surgical-nursing/pages/1-introduction",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/Medical-Surgical_Nursing-WEB.pdf",
+  "pdf_filename": "medical-surgical-nursing.pdf",
+  "pdf_bytes": 72785345,
+  "page_count": 1557,
+  "word_count": 704890,
+  "text_paths": [
+    "books/nursing/medical-surgical-nursing/text.txt"
+  ],
+  "markdown_paths": [
+    "books/nursing/medical-surgical-nursing/book.md"
+  ],
+  "chapters": [
+    "Chapter 1 Professional Medical-Surgical Nursing",
+    "Chapter 2 Culturally Competent Care",
+    "Chapter 3 Health Promotion and Patient Education",
+    "Chapter 4 Clinical Judgment in the Nursing Process",
+    "Chapter 5 Ethical Decision Making",
+    "Chapter 6 Comprehensive Health Assessment and Physical Examination",
+    "Chapter 7 Pain Assessment and Management",
+    "Chapter 8 Stress and Stress-Related Disorders",
+    "Chapter 9 Management of Chronic Illness",
+    "Chapter 10 Fluid, Electrolyte, and Acid-Base Imbalances",
+    "Chapter 11 Gas Exchange, Airway Management, and Respiratory System Disorders",
+    "Chapter 12 Cardiovascular System",
+    "Chapter 13 Musculoskeletal System",
+    "Chapter 14 Integumentary System",
+    "Chapter 15 Cerebrovascular System",
+    "Chapter 16 Hematopoietic Disorders and Regulation",
+    "Chapter 17 Nervous System and Chronic Diseases of the Nervous System",
+    "Chapter 18 Sensory Organs",
+    "Chapter 19 Gastrointestinal System and Disorders",
+    "Chapter 20 Genitourinary and Reproductive Systems",
+    "Chapter 21 Endocrine System and Endocrine System Disorders",
+    "Chapter 22 Infection and Infectious Diseases",
+    "Chapter 23 Shock and Sepsis",
+    "Chapter 24 Management of Patients with Allergic Disorders",
+    "Chapter 25 Preoperative Care",
+    "Chapter 26 Intraoperative Care",
+    "Chapter 27 Postoperative Care",
+    "Chapter 28 Inflammation and Healing",
+    "Chapter 29 Immunological Function",
+    "Chapter 30 Genetics",
+    "Chapter 31 Cancer",
+    "Chapter 32 Palliative Care",
+    "Chapter 33 Emergency Care",
+    "Chapter 34 Disaster and Recovery",
+    "Chapter 35 Nursing Care of the Critically Ill Patient",
+    "Chapter 36 Home Health Nursing and Rehabilitation",
+    "Chapter 37 Trends in Health-Care Technology",
+    "Chapter 38 Unfolding Case Study and NCLEX Preparation"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contents",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 19
+    },
+    {
+      "level": 1,
+      "title": "About OpenStax",
+      "page": 19
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1 Professional Medical-Surgical Nursing",
+      "page": 27
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 27
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 27
+    },
+    {
+      "level": 1,
+      "title": "1.1 Professional Nursing Practice",
+      "page": 28
+    },
+    {
+      "level": 1,
+      "title": "1.2 Intercollaborative Care",
+      "page": 31
+    },
+    {
+      "level": 1,
+      "title": "1.3 Health Policy and Ethical Considerations",
+      "page": 35
+    },
+    {
+      "level": 1,
+      "title": "1.4 Evidence-Based Practice",
+      "page": 38
+    },
+    {
+      "level": 1,
+      "title": "1.5 Health-Care Delivery Systems",
+      "page": 48
+    },
+    {
+      "level": 1,
+      "title": "1.6 Systems-Based Practice",
+      "page": 52
+    },
+    {
+      "level": 1,
+      "title": "1.7 Technology and Informatics",
+      "page": 54
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 57
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 60
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 61
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 65
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2 Culturally Competent Care",
+      "page": 69
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 69
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 69
+    },
+    {
+      "level": 1,
+      "title": "2.1 Concepts in Culture",
+      "page": 69
+    },
+    {
+      "level": 1,
+      "title": "2.2 Cultural Assessment",
+      "page": 74
+    },
+    {
+      "level": 1,
+      "title": "2.3 Health Equity and Disparities",
+      "page": 80
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 85
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 86
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 86
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 88
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3 Health Promotion and Patient Education",
+      "page": 91
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 91
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 91
+    },
+    {
+      "level": 1,
+      "title": "3.1 Health Promotion and Wellness",
+      "page": 91
+    },
+    {
+      "level": 1,
+      "title": "3.2 Strategies for Improving Healthy Habits",
+      "page": 98
+    },
+    {
+      "level": 1,
+      "title": "3.3 Challenges Throughout the Lifespan",
+      "page": 104
+    },
+    {
+      "level": 1,
+      "title": "3.4 Purpose of Health Education and Patient Teaching",
+      "page": 108
+    },
+    {
+      "level": 1,
+      "title": "3.5 Strategies for Optimal Patient Education",
+      "page": 111
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 114
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 115
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 116
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 121
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4 Clinical Judgment in the Nursing Process",
+      "page": 125
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 125
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 125
+    },
+    {
+      "level": 1,
+      "title": "4.1 Critical Thinking and the Nursing Process",
+      "page": 126
+    },
+    {
+      "level": 1,
+      "title": "4.2 Clinical Judgment Measurement Model Overview",
+      "page": 128
+    },
+    {
+      "level": 1,
+      "title": "4.3 Recognizing and Analyzing Cues",
+      "page": 132
+    },
+    {
+      "level": 1,
+      "title": "4.4 Prioritizing Hypotheses, Generating Solutions, and Taking Action",
+      "page": 136
+    },
+    {
+      "level": 1,
+      "title": "4.5 Evaluating Outcomes",
+      "page": 140
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 143
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 143
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 144
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 148
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5 Ethical Decision Making",
+      "page": 151
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 151
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 151
+    },
+    {
+      "level": 1,
+      "title": "5.1 Clinical Judgment and Ethical Dilemmas",
+      "page": 152
+    },
+    {
+      "level": 1,
+      "title": "5.2 Patient Care and Safety",
+      "page": 156
+    },
+    {
+      "level": 1,
+      "title": "5.3 Ethical Patient Education",
+      "page": 159
+    },
+    {
+      "level": 1,
+      "title": "5.4 Ethical Challenges in Scope of Practice",
+      "page": 161
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 165
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 166
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 166
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 169
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6 Comprehensive Health Assessment and Physical Examination",
+      "page": 171
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 171
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 171
+    },
+    {
+      "level": 1,
+      "title": "6.1 Critical Thinking in Assessment",
+      "page": 172
+    },
+    {
+      "level": 1,
+      "title": "6.2 Effective Communication in the Nurse-Patient Relationship",
+      "page": 176
+    },
+    {
+      "level": 1,
+      "title": "6.3 Health History",
+      "page": 183
+    },
+    {
+      "level": 1,
+      "title": "6.4 Bedside Physical Assessment in Medical-Surgical Nursing",
+      "page": 188
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 194
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 194
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 195
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 198
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7 Pain Assessment and Management",
+      "page": 201
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 201
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 201
+    },
+    {
+      "level": 1,
+      "title": "7.1 Concepts and Causes of Pain",
+      "page": 201
+    },
+    {
+      "level": 1,
+      "title": "7.2 Pain Assessment",
+      "page": 206
+    },
+    {
+      "level": 1,
+      "title": "7.3 Pharmacological Pain Management",
+      "page": 214
+    },
+    {
+      "level": 1,
+      "title": "7.4 Nonpharmacological Pain Management",
+      "page": 219
+    },
+    {
+      "level": 1,
+      "title": "7.5 Substance Use Disorder",
+      "page": 224
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 229
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 230
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 231
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 234
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8 Stress and Stress-Related Disorders",
+      "page": 237
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 237
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 237
+    },
+    {
+      "level": 1,
+      "title": "8.1 Homeostasis, Stress, and Adaptation",
+      "page": 238
+    },
+    {
+      "level": 1,
+      "title": "8.2 Causes and Types of Stress",
+      "page": 241
+    },
+    {
+      "level": 1,
+      "title": "8.3 Stress and Disease",
+      "page": 244
+    },
+    {
+      "level": 1,
+      "title": "8.4 Physiological Response",
+      "page": 245
+    },
+    {
+      "level": 1,
+      "title": "8.5 Psychological Response",
+      "page": 250
+    },
+    {
+      "level": 1,
+      "title": "8.6 Inflammation: Cellular Response to Stress",
+      "page": 254
+    },
+    {
+      "level": 1,
+      "title": "8.7 Role of Stress in Family Health",
+      "page": 261
+    },
+    {
+      "level": 1,
+      "title": "8.8 Pharmacotherapy and Complementary and Alternative Medicine",
+      "page": 263
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 270
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 271
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 272
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 277
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9 Management of Chronic Illness",
+      "page": 279
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 279
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 279
+    },
+    {
+      "level": 1,
+      "title": "9.1 Chronic Disease and Illness (Prevalence and Etiology)",
+      "page": 280
+    },
+    {
+      "level": 1,
+      "title": "9.2 Comorbid Chronic Diseases",
+      "page": 281
+    },
+    {
+      "level": 1,
+      "title": "9.3 Chronic Illness and Disability",
+      "page": 283
+    },
+    {
+      "level": 1,
+      "title": "9.4 Access and Barriers to Health Care",
+      "page": 288
+    },
+    {
+      "level": 1,
+      "title": "9.5 Prevention of Chronic Disease",
+      "page": 291
+    },
+    {
+      "level": 1,
+      "title": "9.6 The Chronic Care Model",
+      "page": 294
+    },
+    {
+      "level": 1,
+      "title": "9.7 Care of the Chronically Ill Patient",
+      "page": 295
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 299
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 300
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 300
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 303
+    },
+    {
+      "level": 0,
+      "title": "Chapter 10 Fluid, Electrolyte, and Acid-Base Imbalances",
+      "page": 307
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 307
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 307
+    },
+    {
+      "level": 1,
+      "title": "10.1 Maintaining Homeostasis",
+      "page": 307
+    },
+    {
+      "level": 1,
+      "title": "10.2 Fluid Disturbances and Replacement",
+      "page": 314
+    },
+    {
+      "level": 1,
+      "title": "10.3 Electrolyte Imbalance",
+      "page": 323
+    },
+    {
+      "level": 1,
+      "title": "10.4 Acid-Base Imbalance",
+      "page": 338
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 344
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 345
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 346
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 349
+    },
+    {
+      "level": 0,
+      "title": "Chapter 11 Gas Exchange, Airway Management, and Respiratory System Disorders",
+      "page": 351
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 351
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 351
+    },
+    {
+      "level": 1,
+      "title": "11.1 Concepts of Oxygenation and Perfusion",
+      "page": 352
+    },
+    {
+      "level": 1,
+      "title": "11.2 Upper and Lower Respiratory Assessment",
+      "page": 359
+    },
+    {
+      "level": 1,
+      "title": "11.3 Disorders of the Upper Respiratory System: Bronchiectasis",
+      "page": 372
+    },
+    {
+      "level": 1,
+      "title": "11.4 Disorders of the Lower Respiratory System: Asthma",
+      "page": 375
+    },
+    {
+      "level": 1,
+      "title": "11.5 Disorders of the Lower Respiratory System: Chronic Obstructive Pulmonary Disease",
+      "page": 384
+    },
+    {
+      "level": 1,
+      "title": "11.6 Disorders of the Lower Respiratory System: Pneumothorax",
+      "page": 389
+    },
+    {
+      "level": 1,
+      "title": "11.7 Disorders of the Lower Respiratory System: Pneumonia and Aspiration",
+      "page": 397
+    },
+    {
+      "level": 1,
+      "title": "11.8 Disorders of the Lower Respiratory System: Tuberculosis",
+      "page": 405
+    },
+    {
+      "level": 1,
+      "title": "11.9 Disorders of the Lower Respiratory System: Cystic Fibrosis",
+      "page": 408
+    },
+    {
+      "level": 1,
+      "title": "11.10 Effects of Smoking, Vaping, and Environmental Triggers of the Respiratory System",
+      "page": 411
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 418
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 421
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 423
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 429
+    },
+    {
+      "level": 0,
+      "title": "Chapter 12 Cardiovascular System",
+      "page": 433
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 433
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 433
+    },
+    {
+      "level": 1,
+      "title": "12.1 Cardiovascular Overview",
+      "page": 434
+    },
+    {
+      "level": 1,
+      "title": "12.2 Dysrhythmia",
+      "page": 436
+    },
+    {
+      "level": 1,
+      "title": "12.3 Heart Failure",
+      "page": 447
+    },
+    {
+      "level": 1,
+      "title": "12.4 Hypertension",
+      "page": 453
+    },
+    {
+      "level": 1,
+      "title": "12.5 Myocardial Infarction",
+      "page": 457
+    },
+    {
+      "level": 1,
+      "title": "12.6 Vascular Disorders",
+      "page": 467
+    },
+    {
+      "level": 1,
+      "title": "12.7 Peripheral Vascular Disease",
+      "page": 472
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 480
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 481
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 483
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 488
+    },
+    {
+      "level": 0,
+      "title": "Chapter 13 Musculoskeletal System",
+      "page": 491
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 491
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 491
+    },
+    {
+      "level": 1,
+      "title": "13.1 Osteoporosis and Osteopenia",
+      "page": 492
+    },
+    {
+      "level": 1,
+      "title": "13.2 Osteoarthritis",
+      "page": 497
+    },
+    {
+      "level": 1,
+      "title": "13.3 Bone Fractures",
+      "page": 501
+    },
+    {
+      "level": 1,
+      "title": "13.4 Muscular Dystrophy",
+      "page": 509
+    },
+    {
+      "level": 1,
+      "title": "13.5 Connective Tissue Disease",
+      "page": 513
+    },
+    {
+      "level": 1,
+      "title": "13.6 Soft Tissue Injuries",
+      "page": 518
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 521
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 522
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 523
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 527
+    },
+    {
+      "level": 0,
+      "title": "Chapter 14 Integumentary System",
+      "page": 529
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 529
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 529
+    },
+    {
+      "level": 1,
+      "title": "14.1 Integumentary Disorders",
+      "page": 530
+    },
+    {
+      "level": 1,
+      "title": "14.2 Burns",
+      "page": 538
+    },
+    {
+      "level": 1,
+      "title": "14.3 Dermatologic Conditions",
+      "page": 551
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 567
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 568
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 569
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 572
+    },
+    {
+      "level": 0,
+      "title": "Chapter 15 Cerebrovascular System",
+      "page": 577
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 577
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 577
+    },
+    {
+      "level": 1,
+      "title": "15.1 The Cerebrovascular System and Cerebral Vascular Accidents",
+      "page": 578
+    },
+    {
+      "level": 1,
+      "title": "15.2 Ischemic Stroke",
+      "page": 590
+    },
+    {
+      "level": 1,
+      "title": "15.3 Hemorrhagic Stroke",
+      "page": 596
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 604
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 604
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 605
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 608
+    },
+    {
+      "level": 0,
+      "title": "Chapter 16 Hematopoietic Disorders and Regulation",
+      "page": 611
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 611
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 611
+    },
+    {
+      "level": 1,
+      "title": "16.1 Anemias",
+      "page": 612
+    },
+    {
+      "level": 1,
+      "title": "16.2 Hereditary Disorders",
+      "page": 617
+    },
+    {
+      "level": 1,
+      "title": "16.3 Polycythemia",
+      "page": 623
+    },
+    {
+      "level": 1,
+      "title": "16.4 Thrombocytopenia",
+      "page": 626
+    },
+    {
+      "level": 1,
+      "title": "16.5 Neutropenia",
+      "page": 631
+    },
+    {
+      "level": 1,
+      "title": "16.6 Thrombotic Disorder",
+      "page": 634
+    },
+    {
+      "level": 1,
+      "title": "16.7 Blood Products and Transfusion Principles",
+      "page": 640
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 647
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 649
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 651
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 655
+    },
+    {
+      "level": 0,
+      "title": "Chapter 17 Nervous System and Chronic Diseases of the Nervous System",
+      "page": 659
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 659
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 659
+    },
+    {
+      "level": 1,
+      "title": "17.1 Intracranial Pressure Changes",
+      "page": 660
+    },
+    {
+      "level": 1,
+      "title": "17.2 Acute Disorders of the Nervous System",
+      "page": 667
+    },
+    {
+      "level": 1,
+      "title": "17.3 Chronic Disorders of the Nervous System",
+      "page": 679
+    },
+    {
+      "level": 1,
+      "title": "17.4 Major Neurocognitive Disorder and Neurodegenerative Diseases",
+      "page": 688
+    },
+    {
+      "level": 1,
+      "title": "17.5 Seizures",
+      "page": 700
+    },
+    {
+      "level": 1,
+      "title": "17.6 Polyneuropathy",
+      "page": 704
+    },
+    {
+      "level": 1,
+      "title": "17.7 Chronic Pain Disorders",
+      "page": 708
+    },
+    {
+      "level": 1,
+      "title": "17.8 Spinal Disorders",
+      "page": 714
+    },
+    {
+      "level": 1,
+      "title": "17.9 Neurological Injuries",
+      "page": 722
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 726
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 730
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 734
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 738
+    },
+    {
+      "level": 0,
+      "title": "Chapter 18 Sensory Organs",
+      "page": 743
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 743
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 743
+    },
+    {
+      "level": 1,
+      "title": "18.1 Disorders of the Eye",
+      "page": 743
+    },
+    {
+      "level": 1,
+      "title": "18.2 Disorders of the Ear",
+      "page": 760
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 773
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 773
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 774
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 776
+    },
+    {
+      "level": 0,
+      "title": "Chapter 19 Gastrointestinal System and Disorders",
+      "page": 779
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 779
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 779
+    },
+    {
+      "level": 1,
+      "title": "19.1 Nutritional Disorders",
+      "page": 780
+    },
+    {
+      "level": 1,
+      "title": "19.2 Disorders of the Oral Cavity",
+      "page": 789
+    },
+    {
+      "level": 1,
+      "title": "19.3 Parenteral and Enteral Nutrition",
+      "page": 795
+    },
+    {
+      "level": 1,
+      "title": "19.4 Disorders of the Upper GI System",
+      "page": 799
+    },
+    {
+      "level": 1,
+      "title": "19.5 Disorders of the Lower GI System",
+      "page": 804
+    },
+    {
+      "level": 1,
+      "title": "19.6 Hepatic and Biliary Disorders",
+      "page": 817
+    },
+    {
+      "level": 1,
+      "title": "19.7 Ostomy Care",
+      "page": 832
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 837
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 839
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 841
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 846
+    },
+    {
+      "level": 0,
+      "title": "Chapter 20 Genitourinary and Reproductive Systems",
+      "page": 851
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 851
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 851
+    },
+    {
+      "level": 1,
+      "title": "20.1 Brief Review of Genitourinary and Reproductive Anatomy and Physiology",
+      "page": 852
+    },
+    {
+      "level": 1,
+      "title": "20.2 Sexually Transmitted Infections",
+      "page": 856
+    },
+    {
+      "level": 1,
+      "title": "20.3 Male-Specific Disorders of the Reproductive Tract",
+      "page": 862
+    },
+    {
+      "level": 1,
+      "title": "20.4 Disorders of the Prostate",
+      "page": 867
+    },
+    {
+      "level": 1,
+      "title": "20.5 Female-Specific Disorders of the Reproductive Tract",
+      "page": 873
+    },
+    {
+      "level": 1,
+      "title": "20.6 Disorders of the Breast",
+      "page": 877
+    },
+    {
+      "level": 1,
+      "title": "20.7 Renal Function and Chronic Kidney Disease",
+      "page": 883
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 890
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 891
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 892
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 897
+    },
+    {
+      "level": 0,
+      "title": "Chapter 21 Endocrine System and Endocrine System Disorders",
+      "page": 901
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 901
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 901
+    },
+    {
+      "level": 1,
+      "title": "21.1 Review of Endocrine Anatomy and Physiology",
+      "page": 902
+    },
+    {
+      "level": 1,
+      "title": "21.2 Diabetes Mellitus",
+      "page": 911
+    },
+    {
+      "level": 1,
+      "title": "21.3 Thyroid and Parathyroid Disorders",
+      "page": 920
+    },
+    {
+      "level": 1,
+      "title": "21.4 Pituitary Disorders",
+      "page": 927
+    },
+    {
+      "level": 1,
+      "title": "21.5 Adrenal Disorders",
+      "page": 932
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 939
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 941
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 943
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 945
+    },
+    {
+      "level": 0,
+      "title": "Chapter 22 Infection and Infectious Diseases",
+      "page": 949
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 949
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 949
+    },
+    {
+      "level": 1,
+      "title": "22.1 Infectious Process",
+      "page": 949
+    },
+    {
+      "level": 1,
+      "title": "22.2 Viral and Fungal Infections",
+      "page": 956
+    },
+    {
+      "level": 1,
+      "title": "22.3 Antibiotic Resistance",
+      "page": 973
+    },
+    {
+      "level": 1,
+      "title": "22.4 Preventing Secondary Infections",
+      "page": 976
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 979
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 980
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 982
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 986
+    },
+    {
+      "level": 0,
+      "title": "Chapter 23 Shock and Sepsis",
+      "page": 989
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 989
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 989
+    },
+    {
+      "level": 1,
+      "title": "23.1 Shock Overview",
+      "page": 990
+    },
+    {
+      "level": 1,
+      "title": "23.2 Hypovolemic Shock",
+      "page": 996
+    },
+    {
+      "level": 1,
+      "title": "23.3 Septic Shock",
+      "page": 1004
+    },
+    {
+      "level": 1,
+      "title": "23.4 Neurogenic Shock",
+      "page": 1013
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 1020
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1021
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 1022
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 1026
+    },
+    {
+      "level": 0,
+      "title": "Chapter 24 Management of Patients with Allergic Disorders",
+      "page": 1029
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1029
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 1029
+    },
+    {
+      "level": 1,
+      "title": "24.1 Allergic Response",
+      "page": 1030
+    },
+    {
+      "level": 1,
+      "title": "24.2 Allergic Rhinitis",
+      "page": 1038
+    },
+    {
+      "level": 1,
+      "title": "24.3 Types of Dermatitis",
+      "page": 1042
+    },
+    {
+      "level": 1,
+      "title": "24.4 Urticaria and Angioneurotic Edema",
+      "page": 1047
+    },
+    {
+      "level": 1,
+      "title": "24.5 Allergy to Food",
+      "page": 1052
+    },
+    {
+      "level": 1,
+      "title": "24.6 Allergy to Latex",
+      "page": 1054
+    },
+    {
+      "level": 1,
+      "title": "24.7 Anaphylaxis",
+      "page": 1058
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 1061
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1063
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 1064
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 1067
+    },
+    {
+      "level": 0,
+      "title": "Chapter 25 Preoperative Care",
+      "page": 1069
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1069
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 1069
+    },
+    {
+      "level": 1,
+      "title": "25.1 Preadmission Assessment and Education",
+      "page": 1070
+    },
+    {
+      "level": 1,
+      "title": "25.2 Preoperative Nursing Priorities",
+      "page": 1073
+    },
+    {
+      "level": 1,
+      "title": "25.3 Preoperative Nursing Care Plan",
+      "page": 1084
+    },
+    {
+      "level": 1,
+      "title": "25.4 Special Preoperative Considerations",
+      "page": 1091
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 1095
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1096
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 1096
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 1098
+    },
+    {
+      "level": 0,
+      "title": "Chapter 26 Intraoperative Care",
+      "page": 1101
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1101
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 1101
+    },
+    {
+      "level": 1,
+      "title": "26.1 Overview of the Surgical Experience",
+      "page": 1102
+    },
+    {
+      "level": 1,
+      "title": "26.2 Intraoperative Considerations",
+      "page": 1106
+    },
+    {
+      "level": 1,
+      "title": "26.3 Intraoperative Nursing Management",
+      "page": 1118
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 1129
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1130
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 1130
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 1134
+    },
+    {
+      "level": 0,
+      "title": "Chapter 27 Postoperative Care",
+      "page": 1137
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1137
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 1137
+    },
+    {
+      "level": 1,
+      "title": "27.1 Postanesthesia Recovery and Care",
+      "page": 1137
+    },
+    {
+      "level": 1,
+      "title": "27.2 Postoperative Pain Management",
+      "page": 1147
+    },
+    {
+      "level": 1,
+      "title": "27.3 Hospitalized Postoperative Patient",
+      "page": 1151
+    },
+    {
+      "level": 1,
+      "title": "27.4 Postoperative Nursing Care Plan",
+      "page": 1156
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 1163
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1163
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 1164
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 1167
+    },
+    {
+      "level": 0,
+      "title": "Chapter 28 Inflammation and Healing",
+      "page": 1169
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1169
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 1169
+    },
+    {
+      "level": 1,
+      "title": "28.1 Cellular Response and Adaptation in Wound Healing",
+      "page": 1170
+    },
+    {
+      "level": 1,
+      "title": "28.2 Wound Healing Process",
+      "page": 1174
+    },
+    {
+      "level": 1,
+      "title": "28.3 Pressure Injury",
+      "page": 1178
+    },
+    {
+      "level": 1,
+      "title": "28.4 Debridement",
+      "page": 1184
+    },
+    {
+      "level": 1,
+      "title": "28.5 Wound Care and Dressing",
+      "page": 1187
+    },
+    {
+      "level": 1,
+      "title": "28.6 Medical Management",
+      "page": 1194
+    },
+    {
+      "level": 1,
+      "title": "28.7 Nursing Management and Care Plan",
+      "page": 1196
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 1202
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1203
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 1204
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 1208
+    },
+    {
+      "level": 0,
+      "title": "Chapter 29 Immunological Function",
+      "page": 1211
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1211
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 1211
+    },
+    {
+      "level": 1,
+      "title": "29.1 Immune Response",
+      "page": 1211
+    },
+    {
+      "level": 1,
+      "title": "29.2 Autoimmunity",
+      "page": 1222
+    },
+    {
+      "level": 1,
+      "title": "29.3 Immunodeficiency",
+      "page": 1225
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 1231
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1232
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 1232
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 1235
+    },
+    {
+      "level": 0,
+      "title": "Chapter 30 Genetics",
+      "page": 1239
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1239
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 1239
+    },
+    {
+      "level": 1,
+      "title": "30.1 Genetic Disorders",
+      "page": 1240
+    },
+    {
+      "level": 1,
+      "title": "30.2 Patterns of Inheritance and Mutations",
+      "page": 1243
+    },
+    {
+      "level": 1,
+      "title": "30.3 Testing and Detection",
+      "page": 1252
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 1257
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1258
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 1259
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 1262
+    },
+    {
+      "level": 0,
+      "title": "Chapter 31 Cancer",
+      "page": 1265
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1265
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 1265
+    },
+    {
+      "level": 1,
+      "title": "31.1 Oncological Disorders",
+      "page": 1265
+    },
+    {
+      "level": 1,
+      "title": "31.2 Detection and Prevention of Cancer",
+      "page": 1276
+    },
+    {
+      "level": 1,
+      "title": "31.3 Care of the Patient with Cancer",
+      "page": 1282
+    },
+    {
+      "level": 1,
+      "title": "31.4 Survivorship",
+      "page": 1298
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 1302
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1303
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 1304
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 1306
+    },
+    {
+      "level": 0,
+      "title": "Chapter 32 Palliative Care",
+      "page": 1309
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1309
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 1309
+    },
+    {
+      "level": 1,
+      "title": "32.1 Palliation",
+      "page": 1310
+    },
+    {
+      "level": 1,
+      "title": "32.2 End-of-Life Care",
+      "page": 1317
+    },
+    {
+      "level": 1,
+      "title": "32.3 Assessment",
+      "page": 1323
+    },
+    {
+      "level": 1,
+      "title": "32.4 Psychosocial Support",
+      "page": 1326
+    },
+    {
+      "level": 1,
+      "title": "32.5 Special Considerations",
+      "page": 1332
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 1335
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1336
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 1337
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 1340
+    },
+    {
+      "level": 0,
+      "title": "Chapter 33 Emergency Care",
+      "page": 1341
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1341
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 1341
+    },
+    {
+      "level": 1,
+      "title": "33.1 Triage and Assessment",
+      "page": 1342
+    },
+    {
+      "level": 1,
+      "title": "33.2 Types of Emergency Care",
+      "page": 1346
+    },
+    {
+      "level": 1,
+      "title": "33.3 Managing Risk Exposure",
+      "page": 1354
+    },
+    {
+      "level": 1,
+      "title": "33.4 Forensic Nursing",
+      "page": 1356
+    },
+    {
+      "level": 1,
+      "title": "33.5 Transferring from the Emergency Department",
+      "page": 1358
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 1361
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1362
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 1363
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 1367
+    },
+    {
+      "level": 0,
+      "title": "Chapter 34 Disaster and Recovery",
+      "page": 1373
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1373
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 1373
+    },
+    {
+      "level": 1,
+      "title": "34.1 Environmental Disasters",
+      "page": 1374
+    },
+    {
+      "level": 1,
+      "title": "34.2 Biological and Technological Disasters",
+      "page": 1377
+    },
+    {
+      "level": 1,
+      "title": "34.3 Epidemics and Pandemics",
+      "page": 1381
+    },
+    {
+      "level": 1,
+      "title": "34.4 Community Response to Disaster",
+      "page": 1384
+    },
+    {
+      "level": 1,
+      "title": "34.5 Hospital Preparedness for Disasters",
+      "page": 1387
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 1391
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1392
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 1393
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 1395
+    },
+    {
+      "level": 0,
+      "title": "Chapter 35 Nursing Care of the Critically Ill Patient",
+      "page": 1399
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1399
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 1399
+    },
+    {
+      "level": 1,
+      "title": "35.1 Assessment and Management of the Critically Ill Patient",
+      "page": 1400
+    },
+    {
+      "level": 1,
+      "title": "35.2 Cardiovascular Concerns",
+      "page": 1405
+    },
+    {
+      "level": 1,
+      "title": "35.3 Respiratory Concerns",
+      "page": 1416
+    },
+    {
+      "level": 1,
+      "title": "35.4 Neurological Concerns",
+      "page": 1422
+    },
+    {
+      "level": 1,
+      "title": "35.5 Gastrointestinal Concerns",
+      "page": 1425
+    },
+    {
+      "level": 1,
+      "title": "35.6 Renal Concerns",
+      "page": 1427
+    },
+    {
+      "level": 1,
+      "title": "35.7 Integumentary Concerns",
+      "page": 1430
+    },
+    {
+      "level": 1,
+      "title": "35.8 Musculoskeletal Concerns",
+      "page": 1432
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 1435
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1436
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 1437
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 1441
+    },
+    {
+      "level": 0,
+      "title": "Chapter 36 Home Health Nursing and Rehabilitation",
+      "page": 1443
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1443
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 1443
+    },
+    {
+      "level": 1,
+      "title": "36.1 Home Health Care",
+      "page": 1443
+    },
+    {
+      "level": 1,
+      "title": "36.2 Rehabilitative Care",
+      "page": 1451
+    },
+    {
+      "level": 1,
+      "title": "36.3 Additional Care Settings in the Community",
+      "page": 1460
+    },
+    {
+      "level": 1,
+      "title": "36.4 Transition and Continuity of Care",
+      "page": 1464
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 1467
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1467
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 1468
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 1469
+    },
+    {
+      "level": 0,
+      "title": "Chapter 37 Trends in Health-Care Technology",
+      "page": 1471
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1471
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 1471
+    },
+    {
+      "level": 1,
+      "title": "37.1 Telemedicine and Artificial Intelligence",
+      "page": 1472
+    },
+    {
+      "level": 1,
+      "title": "37.2 Health Informatics",
+      "page": 1482
+    },
+    {
+      "level": 1,
+      "title": "37.3 Influences on Delivery of Health Care",
+      "page": 1490
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 1501
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1502
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 1503
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 1506
+    },
+    {
+      "level": 0,
+      "title": "Chapter 38 Unfolding Case Study and NCLEX Preparation",
+      "page": 1509
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1509
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 1509
+    },
+    {
+      "level": 1,
+      "title": "38.1 Unfolding Case Study Dissection",
+      "page": 1510
+    },
+    {
+      "level": 1,
+      "title": "38.2 NCLEX Preparation",
+      "page": 1515
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 1518
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 1518
+    },
+    {
+      "level": 0,
+      "title": "Appendix A Diagnostic Studies and Interpretation",
+      "page": 1521
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 1525
+    },
+    {
+      "level": 0,
+      "title": "Appendix B Major Fluid and Electrolyte Imbalances",
+      "page": 1527
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 1529
+    },
+    {
+      "level": 0,
+      "title": "Answer Key",
+      "page": 1531
+    },
+    {
+      "level": 1,
+      "title": "Chapter 6",
+      "page": 1531
+    },
+    {
+      "level": 1,
+      "title": "Chapter 7",
+      "page": 1531
+    },
+    {
+      "level": 1,
+      "title": "Chapter 8",
+      "page": 1531
+    },
+    {
+      "level": 1,
+      "title": "Chapter 11",
+      "page": 1532
+    },
+    {
+      "level": 1,
+      "title": "Chapter 12",
+      "page": 1532
+    },
+    {
+      "level": 1,
+      "title": "Chapter 13",
+      "page": 1533
+    },
+    {
+      "level": 1,
+      "title": "Chapter 19",
+      "page": 1533
+    },
+    {
+      "level": 1,
+      "title": "Chapter 20",
+      "page": 1534
+    },
+    {
+      "level": 1,
+      "title": "Chapter 23",
+      "page": 1534
+    },
+    {
+      "level": 1,
+      "title": "Chapter 25",
+      "page": 1534
+    },
+    {
+      "level": 1,
+      "title": "Chapter 26",
+      "page": 1535
+    },
+    {
+      "level": 1,
+      "title": "Chapter 27",
+      "page": 1536
+    },
+    {
+      "level": 1,
+      "title": "Chapter 33",
+      "page": 1537
+    },
+    {
+      "level": 1,
+      "title": "Chapter 35",
+      "page": 1537
+    },
+    {
+      "level": 0,
+      "title": "Index",
+      "page": 1539
+    }
+  ],
+  "description": "Medical-Surgical Nursing is a comprehensive and engaging resource for nursing students, equipping them with the essential knowledge and skills required to provide high-quality care. Building on the foundational knowledge and skills acquired in previous nursing courses, this textbook expands students’ learning with concepts in medical-surgical nursing. The offering provides the background to ensure that nursing students are well-versed in both the science and art of nursing, capable of critical thinking, clinical judgment, and compassionate care.Medical-Surgical Nursing encompasses a broad range of patient-care situations, from managing chronic conditions to providing postoperative care. The material includes concise explanations to facilitate understanding, as well as rich reviews of pathophysiology, ensuring students grasp essential concepts without becoming overwhelmed. Beyond theoretical knowledge, the text emphasizes the development of practical skills and competencies, and incorpo",
+  "toc_source": "pdf_outline"
+}

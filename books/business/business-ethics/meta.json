@@ -1,0 +1,836 @@
+{
+  "title": "Business Ethics",
+  "slug": "business-ethics",
+  "openstax_id": 261,
+  "language": "en",
+  "authors": [
+    "Stephen M. Byars",
+    "David Shapiro",
+    "Kurt Stanberry",
+    "Barbara Boerner",
+    "Robert Brancatelli",
+    "Wade Chumney",
+    "Laura Dendinger",
+    "Bill Nantz",
+    "Mark Poepsel"
+  ],
+  "subjects": [
+    "Business"
+  ],
+  "primary_subject": "Business",
+  "k12_subjects": [
+    {
+      "category": "Career and Technical Education",
+      "name": "Business"
+    },
+    {
+      "category": "Career and Technical Education",
+      "name": "Career & Technical Education"
+    }
+  ],
+  "cte_pathways": [
+    "Business",
+    "Career & Technical Education"
+  ],
+  "book_state": "live",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY-NC-SA 4.0",
+  "isbn_digital": "978-1-947172-57-9",
+  "isbn_print": "978-1-947172-56-2",
+  "official_web_url": "https://openstax.org/details/books/business-ethics",
+  "online_reader_url": "https://openstax.org/books/business-ethics/pages/1-introduction",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/business-ethics_-_WEB.pdf",
+  "pdf_filename": "business-ethics.pdf",
+  "pdf_bytes": 51368382,
+  "page_count": 355,
+  "word_count": 173818,
+  "text_paths": [
+    "books/business/business-ethics/text.txt"
+  ],
+  "markdown_paths": [
+    "books/business/business-ethics/book.md"
+  ],
+  "chapters": [
+    "Chapter 1 Why Ethics Matter",
+    "Chapter 2 Ethics from Antiquity to the Present",
+    "Chapter 3 Defining and Prioritizing Stakeholders",
+    "Chapter 4 Three Special Stakeholders: Society, the Environment, and Government",
+    "Chapter 5 The Impact of Culture and Time on Business Ethics",
+    "Chapter 6 What Employers Owe Employees",
+    "Chapter 7 What Employees Owe Employers",
+    "Chapter 8 Recognizing and Respecting the Rights of All",
+    "Chapter 9 Professions under the Microscope",
+    "Chapter 10 Changing Work Environments and Future Trends",
+    "Chapter 11 Epilogue: Why Ethics Still Matter"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contents",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 11
+    },
+    {
+      "level": 1,
+      "title": "About OpenStax",
+      "page": 11
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1 Why Ethics Matter",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "1.1 Being a Professional of Integrity",
+      "page": 18
+    },
+    {
+      "level": 1,
+      "title": "1.2 Ethics and Profitability",
+      "page": 22
+    },
+    {
+      "level": 1,
+      "title": "1.3 Multiple versus Single Ethical Standards",
+      "page": 28
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 30
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 31
+    },
+    {
+      "level": 1,
+      "title": "Assessment Questions",
+      "page": 31
+    },
+    {
+      "level": 1,
+      "title": "Endnotes",
+      "page": 32
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2 Ethics from Antiquity to the Present",
+      "page": 33
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 33
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 33
+    },
+    {
+      "level": 1,
+      "title": "2.1 The Concept of Ethical Business in Ancient Athens",
+      "page": 34
+    },
+    {
+      "level": 1,
+      "title": "2.2 Ethical Advice for Nobles and Civil Servants in Ancient China",
+      "page": 40
+    },
+    {
+      "level": 1,
+      "title": "2.3 Comparing the Virtue Ethics of East and West",
+      "page": 45
+    },
+    {
+      "level": 1,
+      "title": "2.4 Utilitarianism: The Greatest Good for the Greatest Number",
+      "page": 48
+    },
+    {
+      "level": 1,
+      "title": "2.5 Deontology: Ethics as Duty",
+      "page": 53
+    },
+    {
+      "level": 1,
+      "title": "2.6 A Theory of Justice",
+      "page": 57
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 61
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 62
+    },
+    {
+      "level": 1,
+      "title": "Assessment Questions",
+      "page": 63
+    },
+    {
+      "level": 1,
+      "title": "Endnotes",
+      "page": 65
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3 Defining and Prioritizing Stakeholders",
+      "page": 69
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 69
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 69
+    },
+    {
+      "level": 1,
+      "title": "3.1 Adopting a Stakeholder Orientation",
+      "page": 70
+    },
+    {
+      "level": 1,
+      "title": "3.2 Weighing Stakeholder Claims",
+      "page": 74
+    },
+    {
+      "level": 1,
+      "title": "3.3 Ethical Decision-Making and Prioritizing Stakeholders",
+      "page": 79
+    },
+    {
+      "level": 1,
+      "title": "3.4 Corporate Social Responsibility (CSR)",
+      "page": 83
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 88
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 89
+    },
+    {
+      "level": 1,
+      "title": "Assessment Questions",
+      "page": 89
+    },
+    {
+      "level": 1,
+      "title": "Endnotes",
+      "page": 90
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4 Three Special Stakeholders: Society, the Environment, and Government",
+      "page": 93
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 93
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 93
+    },
+    {
+      "level": 1,
+      "title": "4.1 Corporate Law and Corporate Responsibility",
+      "page": 94
+    },
+    {
+      "level": 1,
+      "title": "4.2 Sustainability: Business and the Environment",
+      "page": 102
+    },
+    {
+      "level": 1,
+      "title": "4.3 Government and the Private Sector",
+      "page": 114
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 121
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 122
+    },
+    {
+      "level": 1,
+      "title": "Assessment Questions",
+      "page": 122
+    },
+    {
+      "level": 1,
+      "title": "Endnotes",
+      "page": 124
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5 The Impact of Culture and Time on Business Ethics",
+      "page": 127
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 127
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 127
+    },
+    {
+      "level": 1,
+      "title": "5.1 The Relationship between Business Ethics and Culture",
+      "page": 128
+    },
+    {
+      "level": 1,
+      "title": "5.2 Business Ethics over Time",
+      "page": 134
+    },
+    {
+      "level": 1,
+      "title": "5.3 The Influence of Geography and Religion",
+      "page": 138
+    },
+    {
+      "level": 1,
+      "title": "5.4 Are the Values Central to Business Ethics Universal?",
+      "page": 143
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 149
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 150
+    },
+    {
+      "level": 1,
+      "title": "Assessment Questions",
+      "page": 150
+    },
+    {
+      "level": 1,
+      "title": "Endnotes",
+      "page": 151
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6 What Employers Owe Employees",
+      "page": 155
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 155
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 155
+    },
+    {
+      "level": 1,
+      "title": "6.1 The Workplace Environment and Working Conditions",
+      "page": 156
+    },
+    {
+      "level": 1,
+      "title": "6.2 What Constitutes a Fair Wage?",
+      "page": 165
+    },
+    {
+      "level": 1,
+      "title": "6.3 An Organized Workforce",
+      "page": 172
+    },
+    {
+      "level": 1,
+      "title": "6.4 Privacy in the Workplace",
+      "page": 178
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 183
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 184
+    },
+    {
+      "level": 1,
+      "title": "Assessment Questions",
+      "page": 184
+    },
+    {
+      "level": 1,
+      "title": "Endnotes",
+      "page": 185
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7 What Employees Owe Employers",
+      "page": 189
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 189
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 189
+    },
+    {
+      "level": 1,
+      "title": "7.1 Loyalty to the Company",
+      "page": 190
+    },
+    {
+      "level": 1,
+      "title": "7.2 Loyalty to the Brand and to Customers",
+      "page": 196
+    },
+    {
+      "level": 1,
+      "title": "7.3 Contributing to a Positive Work Atmosphere",
+      "page": 200
+    },
+    {
+      "level": 1,
+      "title": "7.4 Financial Integrity",
+      "page": 204
+    },
+    {
+      "level": 1,
+      "title": "7.5 Criticism of the Company and Whistleblowing",
+      "page": 209
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 216
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 217
+    },
+    {
+      "level": 1,
+      "title": "Assessment Questions",
+      "page": 217
+    },
+    {
+      "level": 1,
+      "title": "Endnotes",
+      "page": 219
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8 Recognizing and Respecting the Rights of All",
+      "page": 223
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 223
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 223
+    },
+    {
+      "level": 1,
+      "title": "8.1 Diversity and Inclusion in the Workforce",
+      "page": 224
+    },
+    {
+      "level": 1,
+      "title": "8.2 Accommodating Different Abilities and Faiths",
+      "page": 229
+    },
+    {
+      "level": 1,
+      "title": "8.3 Sexual Identification and Orientation",
+      "page": 234
+    },
+    {
+      "level": 1,
+      "title": "8.4 Income Inequalities",
+      "page": 237
+    },
+    {
+      "level": 1,
+      "title": "8.5 Animal Rights and the Implications for Business",
+      "page": 241
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 248
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 249
+    },
+    {
+      "level": 1,
+      "title": "Assessment Questions",
+      "page": 249
+    },
+    {
+      "level": 1,
+      "title": "Endnotes",
+      "page": 251
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9 Professions under the Microscope",
+      "page": 255
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 255
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 255
+    },
+    {
+      "level": 1,
+      "title": "9.1 Entrepreneurship and Start-Up Culture",
+      "page": 256
+    },
+    {
+      "level": 1,
+      "title": "9.2 The Influence of Advertising",
+      "page": 261
+    },
+    {
+      "level": 1,
+      "title": "9.3 The Insurance Industry",
+      "page": 265
+    },
+    {
+      "level": 1,
+      "title": "9.4 Ethical Issues in the Provision of Health Care",
+      "page": 269
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 277
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 278
+    },
+    {
+      "level": 1,
+      "title": "Assessment Questions",
+      "page": 278
+    },
+    {
+      "level": 1,
+      "title": "Endnotes",
+      "page": 280
+    },
+    {
+      "level": 0,
+      "title": "Chapter 10 Changing Work Environments and Future Trends",
+      "page": 283
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 283
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 283
+    },
+    {
+      "level": 1,
+      "title": "10.1 More Telecommuting or Less?",
+      "page": 284
+    },
+    {
+      "level": 1,
+      "title": "10.2 Workplace Campuses",
+      "page": 289
+    },
+    {
+      "level": 1,
+      "title": "10.3 Alternatives to Traditional Patterns of Work",
+      "page": 293
+    },
+    {
+      "level": 1,
+      "title": "10.4 Robotics, Artificial Intelligence, and the Workplace of the Future",
+      "page": 300
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 304
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 305
+    },
+    {
+      "level": 1,
+      "title": "Assessment Questions",
+      "page": 305
+    },
+    {
+      "level": 1,
+      "title": "Endnotes",
+      "page": 307
+    },
+    {
+      "level": 0,
+      "title": "Chapter 11 Epilogue: Why Ethics Still Matter",
+      "page": 311
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 311
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 311
+    },
+    {
+      "level": 1,
+      "title": "11.1 Business Ethics in an Evolving Environment",
+      "page": 311
+    },
+    {
+      "level": 1,
+      "title": "11.2 Committing to an Ethical View",
+      "page": 314
+    },
+    {
+      "level": 1,
+      "title": "11.3 Becoming an Ethical Professional",
+      "page": 317
+    },
+    {
+      "level": 1,
+      "title": "11.4 Making a Difference in the Business World",
+      "page": 321
+    },
+    {
+      "level": 1,
+      "title": "Endnotes",
+      "page": 325
+    },
+    {
+      "level": 0,
+      "title": "Appendix A The Lives of Ethical Philosophers",
+      "page": 327
+    },
+    {
+      "level": 1,
+      "title": "The Ethics of Aristotle: Virtue Theory",
+      "page": 327
+    },
+    {
+      "level": 1,
+      "title": "The Ethics of Bentham and Mill: Utilitarianism",
+      "page": 328
+    },
+    {
+      "level": 1,
+      "title": "The Ethics of Kant: Deontology",
+      "page": 329
+    },
+    {
+      "level": 1,
+      "title": "The Ethics of John Rawls: Justice Theory",
+      "page": 330
+    },
+    {
+      "level": 0,
+      "title": "Appendix B Profiles in Business Ethics: Contemporary Thought Leaders",
+      "page": 333
+    },
+    {
+      "level": 1,
+      "title": "Dan Bane, chairman and chief executive officer of Trader Joe’s",
+      "page": 333
+    },
+    {
+      "level": 1,
+      "title": "Mary T. Barra, chairman and CEO of General Motors",
+      "page": 334
+    },
+    {
+      "level": 1,
+      "title": "Marc Benioff, chairman, CEO, and founder of Salesforce",
+      "page": 334
+    },
+    {
+      "level": 1,
+      "title": "John C. (Jack) Bogle, founder of The Vanguard Group",
+      "page": 336
+    },
+    {
+      "level": 1,
+      "title": "Yvon Chouinard, founder, and Rose Marcario, CEO and president of Patagonia Works",
+      "page": 336
+    },
+    {
+      "level": 1,
+      "title": "Tony Hsieh, CEO of Zappos",
+      "page": 337
+    },
+    {
+      "level": 1,
+      "title": "Kim Jordan, CEO of New Belgium Brewing Company",
+      "page": 338
+    },
+    {
+      "level": 1,
+      "title": "Indra Nooyi, chairman and CEO of PepsiCo",
+      "page": 339
+    },
+    {
+      "level": 1,
+      "title": "Jostein Solheim, CEO of Ben & Jerry’s",
+      "page": 340
+    },
+    {
+      "level": 0,
+      "title": "Appendix C A Succinct Theory of Business Ethics",
+      "page": 343
+    },
+    {
+      "level": 1,
+      "title": "The Nature of Business Ethics",
+      "page": 343
+    },
+    {
+      "level": 1,
+      "title": "The Nature of the Ethical Business Leader",
+      "page": 343
+    },
+    {
+      "level": 0,
+      "title": "Answer Key",
+      "page": 345
+    },
+    {
+      "level": 1,
+      "title": "Chapter 1",
+      "page": 345
+    },
+    {
+      "level": 1,
+      "title": "Chapter 2",
+      "page": 345
+    },
+    {
+      "level": 1,
+      "title": "Chapter 3",
+      "page": 346
+    },
+    {
+      "level": 1,
+      "title": "Chapter 4",
+      "page": 347
+    },
+    {
+      "level": 1,
+      "title": "Chapter 5",
+      "page": 347
+    },
+    {
+      "level": 1,
+      "title": "Chapter 6",
+      "page": 348
+    },
+    {
+      "level": 1,
+      "title": "Chapter 7",
+      "page": 349
+    },
+    {
+      "level": 1,
+      "title": "Chapter 8",
+      "page": 350
+    },
+    {
+      "level": 1,
+      "title": "Chapter 9",
+      "page": 350
+    },
+    {
+      "level": 1,
+      "title": "Chapter 10",
+      "page": 351
+    },
+    {
+      "level": 0,
+      "title": "Index",
+      "page": 353
+    }
+  ],
+  "description": "Business Ethics is designed to meet the scope and sequence requirements of the single-semester business ethics course. This title includes innovative features designed to enhance student learning, including case studies, application scenarios, and links to video interviews with executives, all of which help instill in students a sense of ethical awareness and responsibility.",
+  "toc_source": "pdf_outline"
+}

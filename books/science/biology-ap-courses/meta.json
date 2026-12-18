@@ -1,0 +1,2649 @@
+{
+  "title": "Biology for AP® Courses",
+  "slug": "biology-ap-courses",
+  "openstax_id": 162,
+  "language": "en",
+  "authors": [
+    "Yael Avissar",
+    "Jung Choi",
+    "Jean DeSaix",
+    "Vladimir Jurukovski",
+    "Connie Rye",
+    "Robert Wise",
+    "Julianne Zedalis",
+    "John Eggebrecht"
+  ],
+  "subjects": [
+    "Science"
+  ],
+  "primary_subject": "Science",
+  "k12_subjects": [
+    {
+      "category": "Science",
+      "name": "Biology"
+    },
+    {
+      "category": "Science",
+      "name": "Science"
+    }
+  ],
+  "cte_pathways": [],
+  "book_state": "deprecated",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY-NC-SA 4.0",
+  "isbn_digital": "978-1-947172-41-8",
+  "isbn_print": "978-1-947172-40-1",
+  "official_web_url": "https://openstax.org/details/books/biology-ap-courses",
+  "online_reader_url": "https://openstax.org/books/biology-ap-courses/pages/1-introduction",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/Biology-AP-Courses_-_WEB.pdf",
+  "pdf_filename": "biology-ap-courses.pdf",
+  "pdf_bytes": 265033179,
+  "page_count": 1745,
+  "word_count": 748169,
+  "text_paths": [
+    "books/science/biology-ap-courses/text.txt"
+  ],
+  "markdown_paths": [
+    "books/science/biology-ap-courses/book.md"
+  ],
+  "chapters": [
+    "Chapter 1 The Study of Life",
+    "Chapter 2 The Chemical Foundation of Life",
+    "Chapter 3 Biological Macromolecules",
+    "Chapter 4 Cell Structure",
+    "Chapter 5 Structure and Function of Plasma Membranes",
+    "Chapter 6 Metabolism",
+    "Chapter 7 Cellular Respiration",
+    "Chapter 8 Photosynthesis",
+    "Chapter 9 Cell Communication",
+    "Chapter 10 Cell Reproduction",
+    "Chapter 11 Meiosis and Sexual Reproduction",
+    "Chapter 12 Mendel's Experiments and Heredity",
+    "Chapter 13 Modern Understandings of Inheritance",
+    "Chapter 14 DNA Structure and Function",
+    "Chapter 15 Genes and Proteins",
+    "Chapter 16 Gene Regulation",
+    "Chapter 17 Biotechnology and Genomics",
+    "Chapter 18 Evolution and Origin of Species",
+    "Chapter 19 The Evolution of Populations",
+    "Chapter 20 Phylogenies and the History of Life",
+    "Chapter 21 Viruses",
+    "Chapter 22 Prokaryotes: Bacteria and Archaea",
+    "Chapter 23 Plant Form and Physiology",
+    "Chapter 24 The Animal Body: Basic Form and Function",
+    "Chapter 25 Animal Nutrition and the Digestive System",
+    "Chapter 26 The Nervous System",
+    "Chapter 27 Sensory Systems",
+    "Chapter 28 The Endocrine System",
+    "Chapter 29 The Musculoskeletal System",
+    "Chapter 30 The Respiratory System",
+    "Chapter 31 The Circulatory System",
+    "Chapter 32 Osmotic Regulation and Excretion",
+    "Chapter 33 The Immune System",
+    "Chapter 34 Animal Reproduction and Development",
+    "Chapter 35 Ecology and the Biosphere",
+    "Chapter 36 Population and Community Ecology",
+    "Chapter 37 Ecosystems",
+    "Chapter 38 Conservation Biology and Biodiversity"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contents",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 19
+    },
+    {
+      "level": 1,
+      "title": "About OpenStax",
+      "page": 19
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1 The Study of Life",
+      "page": 29
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 29
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 29
+    },
+    {
+      "level": 1,
+      "title": "1.1 The Science of Biology",
+      "page": 30
+    },
+    {
+      "level": 1,
+      "title": "1.2 Themes and Concepts of Biology",
+      "page": 39
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 53
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 54
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 54
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 55
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 56
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2 The Chemical Foundation of Life",
+      "page": 59
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 59
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 59
+    },
+    {
+      "level": 1,
+      "title": "2.1 Atoms, Isotopes, Ions, and Molecules: The Building Blocks",
+      "page": 60
+    },
+    {
+      "level": 1,
+      "title": "2.2 Water",
+      "page": 75
+    },
+    {
+      "level": 1,
+      "title": "2.3 Carbon",
+      "page": 84
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 92
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 93
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 94
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 96
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 97
+    },
+    {
+      "level": 1,
+      "title": "Science Practice Challenge Questions",
+      "page": 98
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3 Biological Macromolecules",
+      "page": 103
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 103
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 103
+    },
+    {
+      "level": 1,
+      "title": "3.1 Synthesis of Biological Macromolecules",
+      "page": 104
+    },
+    {
+      "level": 1,
+      "title": "3.2 Carbohydrates",
+      "page": 107
+    },
+    {
+      "level": 1,
+      "title": "3.3 Lipids",
+      "page": 117
+    },
+    {
+      "level": 1,
+      "title": "3.4 Proteins",
+      "page": 126
+    },
+    {
+      "level": 1,
+      "title": "3.5 Nucleic Acids",
+      "page": 137
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 145
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 146
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 147
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 150
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 153
+    },
+    {
+      "level": 1,
+      "title": "Science Practice Challenge Questions",
+      "page": 156
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4 Cell Structure",
+      "page": 161
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 161
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 161
+    },
+    {
+      "level": 1,
+      "title": "4.1 Studying Cells",
+      "page": 162
+    },
+    {
+      "level": 1,
+      "title": "4.2 Prokaryotic Cells",
+      "page": 164
+    },
+    {
+      "level": 1,
+      "title": "4.3 Eukaryotic Cells",
+      "page": 169
+    },
+    {
+      "level": 1,
+      "title": "4.4 The Endomembrane System and Proteins",
+      "page": 179
+    },
+    {
+      "level": 1,
+      "title": "4.5 Cytoskeleton",
+      "page": 185
+    },
+    {
+      "level": 1,
+      "title": "4.6 Connections between Cells and Cellular Activities",
+      "page": 191
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 195
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 196
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 197
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 199
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 202
+    },
+    {
+      "level": 1,
+      "title": "Science Practice Challenge Questions",
+      "page": 204
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5 Structure and Function of Plasma Membranes",
+      "page": 207
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 207
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 207
+    },
+    {
+      "level": 1,
+      "title": "5.1 Components and Structure",
+      "page": 208
+    },
+    {
+      "level": 1,
+      "title": "5.2 Passive Transport",
+      "page": 216
+    },
+    {
+      "level": 1,
+      "title": "5.3 Active Transport",
+      "page": 225
+    },
+    {
+      "level": 1,
+      "title": "5.4 Bulk Transport",
+      "page": 230
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 236
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 237
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 238
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 240
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 242
+    },
+    {
+      "level": 1,
+      "title": "Science Practice Challenge Questions",
+      "page": 245
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6 Metabolism",
+      "page": 247
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 247
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 247
+    },
+    {
+      "level": 1,
+      "title": "6.1 Energy and Metabolism",
+      "page": 248
+    },
+    {
+      "level": 1,
+      "title": "6.2 Potential, Kinetic, Free, and Activation Energy",
+      "page": 253
+    },
+    {
+      "level": 1,
+      "title": "6.3 The Laws of Thermodynamics",
+      "page": 261
+    },
+    {
+      "level": 1,
+      "title": "6.4 ATP: Adenosine Triphosphate",
+      "page": 264
+    },
+    {
+      "level": 1,
+      "title": "6.5 Enzymes",
+      "page": 267
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 275
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 275
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 277
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 279
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 283
+    },
+    {
+      "level": 1,
+      "title": "Science Practice Challenge Questions",
+      "page": 284
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7 Cellular Respiration",
+      "page": 289
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 289
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 289
+    },
+    {
+      "level": 1,
+      "title": "7.1 Energy in Living Systems",
+      "page": 290
+    },
+    {
+      "level": 1,
+      "title": "7.2 Glycolysis",
+      "page": 295
+    },
+    {
+      "level": 1,
+      "title": "7.3 Oxidation of Pyruvate and the Citric Acid Cycle",
+      "page": 300
+    },
+    {
+      "level": 1,
+      "title": "7.4 Oxidative Phosphorylation",
+      "page": 306
+    },
+    {
+      "level": 1,
+      "title": "7.5 Metabolism without Oxygen",
+      "page": 311
+    },
+    {
+      "level": 1,
+      "title": "7.6 Connections of Carbohydrate, Protein, and Lipid Metabolic Pathways",
+      "page": 316
+    },
+    {
+      "level": 1,
+      "title": "7.7 Regulation of Cellular Respiration",
+      "page": 319
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 324
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 324
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 325
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 327
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 331
+    },
+    {
+      "level": 1,
+      "title": "Science Practice Challenge Questions",
+      "page": 333
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8 Photosynthesis",
+      "page": 337
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 337
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 337
+    },
+    {
+      "level": 1,
+      "title": "8.1 Overview of Photosynthesis",
+      "page": 338
+    },
+    {
+      "level": 1,
+      "title": "8.2 The Light-Dependent Reaction of Photosynthesis",
+      "page": 344
+    },
+    {
+      "level": 1,
+      "title": "8.3 Using Light to Make Organic Molecules",
+      "page": 353
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 360
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 361
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 361
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 363
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 365
+    },
+    {
+      "level": 1,
+      "title": "Science Practice Challenge Questions",
+      "page": 367
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9 Cell Communication",
+      "page": 371
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 371
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 371
+    },
+    {
+      "level": 1,
+      "title": "9.1 Signaling Molecules and Cellular Receptors",
+      "page": 372
+    },
+    {
+      "level": 1,
+      "title": "9.2 Propagation of the Signal",
+      "page": 382
+    },
+    {
+      "level": 1,
+      "title": "9.3 Response to the Signal",
+      "page": 386
+    },
+    {
+      "level": 1,
+      "title": "9.4 Signaling in Single-Celled Organisms",
+      "page": 391
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 396
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 397
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 398
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 400
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 402
+    },
+    {
+      "level": 1,
+      "title": "Science Practice Challenge Questions",
+      "page": 404
+    },
+    {
+      "level": 0,
+      "title": "Chapter 10 Cell Reproduction",
+      "page": 407
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 407
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 407
+    },
+    {
+      "level": 1,
+      "title": "10.1 Cell Division",
+      "page": 407
+    },
+    {
+      "level": 1,
+      "title": "10.2 The Cell Cycle",
+      "page": 412
+    },
+    {
+      "level": 1,
+      "title": "10.3 Control of the Cell Cycle",
+      "page": 422
+    },
+    {
+      "level": 1,
+      "title": "10.4 Cancer and the Cell Cycle",
+      "page": 428
+    },
+    {
+      "level": 1,
+      "title": "10.5 Prokaryotic Cell Division",
+      "page": 431
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 434
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 435
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 436
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 437
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 439
+    },
+    {
+      "level": 1,
+      "title": "Science Practice Challenge Questions",
+      "page": 442
+    },
+    {
+      "level": 0,
+      "title": "Chapter 11 Meiosis and Sexual Reproduction",
+      "page": 445
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 445
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 445
+    },
+    {
+      "level": 1,
+      "title": "11.1 The Process of Meiosis",
+      "page": 446
+    },
+    {
+      "level": 1,
+      "title": "11.2 Sexual Reproduction",
+      "page": 457
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 462
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 462
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 463
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 464
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 466
+    },
+    {
+      "level": 1,
+      "title": "Science Practice Challenge Questions",
+      "page": 467
+    },
+    {
+      "level": 0,
+      "title": "Chapter 12 Mendel's Experiments and Heredity",
+      "page": 469
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 469
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 469
+    },
+    {
+      "level": 1,
+      "title": "12.1 Mendel’s Experiments and the Laws of Probability",
+      "page": 470
+    },
+    {
+      "level": 1,
+      "title": "12.2 Characteristics and Traits",
+      "page": 477
+    },
+    {
+      "level": 1,
+      "title": "12.3 Laws of Inheritance",
+      "page": 492
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 502
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 503
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 504
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 506
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 508
+    },
+    {
+      "level": 1,
+      "title": "Science Practice Challenge Questions",
+      "page": 509
+    },
+    {
+      "level": 0,
+      "title": "Chapter 13 Modern Understandings of Inheritance",
+      "page": 515
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 515
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 515
+    },
+    {
+      "level": 1,
+      "title": "13.1 Chromosomal Theory and Genetic Linkages",
+      "page": 515
+    },
+    {
+      "level": 1,
+      "title": "13.2 Chromosomal Basis of Inherited Disorders",
+      "page": 521
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 532
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 532
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 532
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 533
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 534
+    },
+    {
+      "level": 1,
+      "title": "Science Practice Challenge Questions",
+      "page": 536
+    },
+    {
+      "level": 0,
+      "title": "Chapter 14 DNA Structure and Function",
+      "page": 539
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 539
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 539
+    },
+    {
+      "level": 1,
+      "title": "14.1 Historical Basis of Modern Understanding",
+      "page": 540
+    },
+    {
+      "level": 1,
+      "title": "14.2 DNA Structure and Sequencing",
+      "page": 544
+    },
+    {
+      "level": 1,
+      "title": "14.3 Basics of DNA Replication",
+      "page": 553
+    },
+    {
+      "level": 1,
+      "title": "14.4 DNA Replication in Prokaryotes",
+      "page": 555
+    },
+    {
+      "level": 1,
+      "title": "14.5 DNA Replication in Eukaryotes",
+      "page": 559
+    },
+    {
+      "level": 1,
+      "title": "14.6 DNA Repair",
+      "page": 562
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 568
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 568
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 569
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 572
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 577
+    },
+    {
+      "level": 1,
+      "title": "Science Practice Challenge Questions",
+      "page": 581
+    },
+    {
+      "level": 0,
+      "title": "Chapter 15 Genes and Proteins",
+      "page": 585
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 585
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 585
+    },
+    {
+      "level": 1,
+      "title": "15.1 The Genetic Code",
+      "page": 585
+    },
+    {
+      "level": 1,
+      "title": "15.2 Prokaryotic Transcription",
+      "page": 592
+    },
+    {
+      "level": 1,
+      "title": "15.3 Eukaryotic Transcription",
+      "page": 596
+    },
+    {
+      "level": 1,
+      "title": "15.4 RNA Processing in Eukaryotes",
+      "page": 601
+    },
+    {
+      "level": 1,
+      "title": "15.5 Ribosomes and Protein Synthesis",
+      "page": 606
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 612
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 613
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 614
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 616
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 618
+    },
+    {
+      "level": 1,
+      "title": "Science Practice Challenge Questions",
+      "page": 620
+    },
+    {
+      "level": 0,
+      "title": "Chapter 16 Gene Regulation",
+      "page": 625
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 625
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 625
+    },
+    {
+      "level": 1,
+      "title": "16.1 Regulation of Gene Expression",
+      "page": 626
+    },
+    {
+      "level": 1,
+      "title": "16.2 Prokaryotic Gene Regulation",
+      "page": 629
+    },
+    {
+      "level": 1,
+      "title": "16.3 Eukaryotic Epigenetic Gene Regulation",
+      "page": 634
+    },
+    {
+      "level": 1,
+      "title": "16.4 Eukaryotic Transcriptional Gene Regulation",
+      "page": 638
+    },
+    {
+      "level": 1,
+      "title": "16.5 Eukaryotic Post-transcriptional Gene Regulation",
+      "page": 642
+    },
+    {
+      "level": 1,
+      "title": "16.6 Eukaryotic Translational and Post-translational Gene Regulation",
+      "page": 645
+    },
+    {
+      "level": 1,
+      "title": "16.7 Cancer and Gene Regulation",
+      "page": 647
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 652
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 653
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 654
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 657
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 659
+    },
+    {
+      "level": 1,
+      "title": "Science Practice Challenge Questions",
+      "page": 664
+    },
+    {
+      "level": 0,
+      "title": "Chapter 17 Biotechnology and Genomics",
+      "page": 665
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 665
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 665
+    },
+    {
+      "level": 1,
+      "title": "17.1 Biotechnology",
+      "page": 665
+    },
+    {
+      "level": 1,
+      "title": "17.2 Mapping Genomes",
+      "page": 679
+    },
+    {
+      "level": 1,
+      "title": "17.3 Whole-Genome Sequencing",
+      "page": 683
+    },
+    {
+      "level": 1,
+      "title": "17.4 Applying Genomics",
+      "page": 687
+    },
+    {
+      "level": 1,
+      "title": "17.5 Genomics and Proteomics",
+      "page": 691
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 693
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 694
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 695
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 697
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 700
+    },
+    {
+      "level": 1,
+      "title": "Science Practice Challenge Questions",
+      "page": 701
+    },
+    {
+      "level": 0,
+      "title": "Chapter 18 Evolution and Origin of Species",
+      "page": 705
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 705
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 705
+    },
+    {
+      "level": 1,
+      "title": "18.1 Understanding Evolution",
+      "page": 705
+    },
+    {
+      "level": 1,
+      "title": "18.2 Formation of New Species",
+      "page": 717
+    },
+    {
+      "level": 1,
+      "title": "18.3 Reconnection and Rates of Speciation",
+      "page": 729
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 732
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 732
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 733
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 735
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 739
+    },
+    {
+      "level": 1,
+      "title": "Science Practice Challenge Questions",
+      "page": 747
+    },
+    {
+      "level": 0,
+      "title": "Chapter 19 The Evolution of Populations",
+      "page": 753
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 753
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 753
+    },
+    {
+      "level": 1,
+      "title": "19.1 Population Evolution",
+      "page": 754
+    },
+    {
+      "level": 1,
+      "title": "19.2 Population Genetics",
+      "page": 759
+    },
+    {
+      "level": 1,
+      "title": "19.3 Adaptive Evolution",
+      "page": 769
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 776
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 776
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 777
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 779
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 781
+    },
+    {
+      "level": 1,
+      "title": "Science Practice Challenge Questions",
+      "page": 786
+    },
+    {
+      "level": 0,
+      "title": "Chapter 20 Phylogenies and the History of Life",
+      "page": 791
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 791
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 791
+    },
+    {
+      "level": 1,
+      "title": "20.1 Organizing Life on Earth",
+      "page": 792
+    },
+    {
+      "level": 1,
+      "title": "20.2 Determining Evolutionary Relationships",
+      "page": 798
+    },
+    {
+      "level": 1,
+      "title": "20.3 Perspectives on the Phylogenetic Tree",
+      "page": 807
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 817
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 817
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 818
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 821
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 822
+    },
+    {
+      "level": 1,
+      "title": "Science Practice Challenge Questions",
+      "page": 827
+    },
+    {
+      "level": 0,
+      "title": "Chapter 21 Viruses",
+      "page": 831
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 831
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 831
+    },
+    {
+      "level": 1,
+      "title": "21.1 Viral Evolution, Morphology, and Classification",
+      "page": 832
+    },
+    {
+      "level": 1,
+      "title": "21.2 Virus Infection and Hosts",
+      "page": 841
+    },
+    {
+      "level": 1,
+      "title": "21.3 Prevention and Treatment of Viral Infections",
+      "page": 849
+    },
+    {
+      "level": 1,
+      "title": "21.4 Other Acellular Entities: Prions and Viroids",
+      "page": 854
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 858
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 859
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 859
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 862
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 865
+    },
+    {
+      "level": 1,
+      "title": "Science Practice Challenge Questions",
+      "page": 867
+    },
+    {
+      "level": 0,
+      "title": "Chapter 22 Prokaryotes: Bacteria and Archaea",
+      "page": 871
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 871
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 871
+    },
+    {
+      "level": 1,
+      "title": "22.1 Prokaryotic Diversity",
+      "page": 872
+    },
+    {
+      "level": 1,
+      "title": "22.2 Structure of Prokaryotes",
+      "page": 879
+    },
+    {
+      "level": 1,
+      "title": "22.3 Prokaryotic Metabolism",
+      "page": 889
+    },
+    {
+      "level": 1,
+      "title": "22.4 Bacterial Diseases in Humans",
+      "page": 893
+    },
+    {
+      "level": 1,
+      "title": "22.5 Beneficial Prokaryotes",
+      "page": 901
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 906
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 907
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 908
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 912
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 917
+    },
+    {
+      "level": 1,
+      "title": "Science Practice Challenge Questions",
+      "page": 922
+    },
+    {
+      "level": 0,
+      "title": "Chapter 23 Plant Form and Physiology",
+      "page": 929
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 929
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 929
+    },
+    {
+      "level": 1,
+      "title": "23.1 The Plant Body",
+      "page": 930
+    },
+    {
+      "level": 1,
+      "title": "23.2 Stems",
+      "page": 932
+    },
+    {
+      "level": 1,
+      "title": "23.3 Roots",
+      "page": 941
+    },
+    {
+      "level": 1,
+      "title": "23.4 Leaves",
+      "page": 944
+    },
+    {
+      "level": 1,
+      "title": "23.5 Transport of Water and Solutes in Plants",
+      "page": 951
+    },
+    {
+      "level": 1,
+      "title": "23.6 Plant Sensory Systems and Responses",
+      "page": 962
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 974
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 976
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 977
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 983
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 990
+    },
+    {
+      "level": 1,
+      "title": "Science Practice Challenge Questions",
+      "page": 994
+    },
+    {
+      "level": 0,
+      "title": "Chapter 24 The Animal Body: Basic Form and Function",
+      "page": 999
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 999
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 999
+    },
+    {
+      "level": 1,
+      "title": "24.1 Animal Form and Function",
+      "page": 1000
+    },
+    {
+      "level": 1,
+      "title": "24.2 Animal Primary Tissues",
+      "page": 1007
+    },
+    {
+      "level": 1,
+      "title": "24.3 Homeostasis",
+      "page": 1018
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1028
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 1028
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 1029
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 1031
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 1033
+    },
+    {
+      "level": 0,
+      "title": "Chapter 25 Animal Nutrition and the Digestive System",
+      "page": 1039
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1039
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 1039
+    },
+    {
+      "level": 1,
+      "title": "25.1 Digestive Systems",
+      "page": 1040
+    },
+    {
+      "level": 1,
+      "title": "25.2 Nutrition and Energy Production",
+      "page": 1053
+    },
+    {
+      "level": 1,
+      "title": "25.3 Digestive System Processes",
+      "page": 1062
+    },
+    {
+      "level": 1,
+      "title": "25.4 Digestive System Regulation",
+      "page": 1068
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1070
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 1071
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 1071
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 1074
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 1079
+    },
+    {
+      "level": 1,
+      "title": "Science Practice Challenge Questions",
+      "page": 1083
+    },
+    {
+      "level": 0,
+      "title": "Chapter 26 The Nervous System",
+      "page": 1085
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1085
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 1085
+    },
+    {
+      "level": 1,
+      "title": "26.1 Neurons and Glial Cells",
+      "page": 1086
+    },
+    {
+      "level": 1,
+      "title": "26.2 How Neurons Communicate",
+      "page": 1094
+    },
+    {
+      "level": 1,
+      "title": "26.3 The Central Nervous System",
+      "page": 1107
+    },
+    {
+      "level": 1,
+      "title": "26.4 The Peripheral Nervous System",
+      "page": 1114
+    },
+    {
+      "level": 1,
+      "title": "26.5 Nervous System Disorders",
+      "page": 1118
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1126
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 1127
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 1128
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 1129
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 1130
+    },
+    {
+      "level": 1,
+      "title": "Science Practice Challenge Questions",
+      "page": 1136
+    },
+    {
+      "level": 0,
+      "title": "Chapter 27 Sensory Systems",
+      "page": 1141
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1141
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 1141
+    },
+    {
+      "level": 1,
+      "title": "27.1 Sensory Processes",
+      "page": 1142
+    },
+    {
+      "level": 1,
+      "title": "27.2 Somatosensation",
+      "page": 1146
+    },
+    {
+      "level": 1,
+      "title": "27.3 Taste and Smell",
+      "page": 1150
+    },
+    {
+      "level": 1,
+      "title": "27.4 Hearing and Vestibular Sensation",
+      "page": 1154
+    },
+    {
+      "level": 1,
+      "title": "27.5 Vision",
+      "page": 1160
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1168
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 1169
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 1170
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 1173
+    },
+    {
+      "level": 1,
+      "title": "Science Practice Challenge Questions",
+      "page": 1177
+    },
+    {
+      "level": 0,
+      "title": "Chapter 28 The Endocrine System",
+      "page": 1181
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1181
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 1181
+    },
+    {
+      "level": 1,
+      "title": "28.1 Types of Hormones",
+      "page": 1181
+    },
+    {
+      "level": 1,
+      "title": "28.2 How Hormones Work",
+      "page": 1185
+    },
+    {
+      "level": 1,
+      "title": "28.3 Regulation of Body Processes",
+      "page": 1189
+    },
+    {
+      "level": 1,
+      "title": "28.4 Regulation of Hormone Production",
+      "page": 1201
+    },
+    {
+      "level": 1,
+      "title": "28.5 Endocrine Glands",
+      "page": 1203
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1211
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 1213
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 1214
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 1218
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 1221
+    },
+    {
+      "level": 1,
+      "title": "Science Practice Challenge Questions",
+      "page": 1226
+    },
+    {
+      "level": 0,
+      "title": "Chapter 29 The Musculoskeletal System",
+      "page": 1229
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1229
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 1229
+    },
+    {
+      "level": 1,
+      "title": "29.1 Types of Skeletal Systems",
+      "page": 1230
+    },
+    {
+      "level": 1,
+      "title": "29.2 Bone",
+      "page": 1242
+    },
+    {
+      "level": 1,
+      "title": "29.3 Joints and Skeletal Movement",
+      "page": 1250
+    },
+    {
+      "level": 1,
+      "title": "29.4 Muscle Contraction and Locomotion",
+      "page": 1258
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1268
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 1270
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 1271
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 1273
+    },
+    {
+      "level": 1,
+      "title": "Science Practice Challenge Questions",
+      "page": 1275
+    },
+    {
+      "level": 0,
+      "title": "Chapter 30 The Respiratory System",
+      "page": 1279
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1279
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 1279
+    },
+    {
+      "level": 1,
+      "title": "30.1 Systems of Gas Exchange",
+      "page": 1279
+    },
+    {
+      "level": 1,
+      "title": "30.2 Gas Exchange across Respiratory Surfaces",
+      "page": 1287
+    },
+    {
+      "level": 1,
+      "title": "30.3 Breathing",
+      "page": 1293
+    },
+    {
+      "level": 1,
+      "title": "30.4 Transport of Gases in Human Bodily Fluids",
+      "page": 1301
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1306
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 1307
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 1308
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 1310
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 1313
+    },
+    {
+      "level": 1,
+      "title": "Science Practice Challenge Questions",
+      "page": 1316
+    },
+    {
+      "level": 0,
+      "title": "Chapter 31 The Circulatory System",
+      "page": 1317
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1317
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 1317
+    },
+    {
+      "level": 1,
+      "title": "31.1 Overview of the Circulatory System",
+      "page": 1318
+    },
+    {
+      "level": 1,
+      "title": "31.2 Components of the Blood",
+      "page": 1322
+    },
+    {
+      "level": 1,
+      "title": "31.3 Mammalian Heart and Blood Vessels",
+      "page": 1329
+    },
+    {
+      "level": 1,
+      "title": "31.4 Blood Flow and Blood Pressure Regulation",
+      "page": 1339
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1343
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 1344
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 1345
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 1350
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 1352
+    },
+    {
+      "level": 1,
+      "title": "Science Practice Challenge Questions",
+      "page": 1355
+    },
+    {
+      "level": 0,
+      "title": "Chapter 32 Osmotic Regulation and Excretion",
+      "page": 1359
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1359
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 1359
+    },
+    {
+      "level": 1,
+      "title": "32.1 Osmoregulation and Osmotic Balance",
+      "page": 1360
+    },
+    {
+      "level": 1,
+      "title": "32.2 The Kidneys and Osmoregulatory Organs",
+      "page": 1364
+    },
+    {
+      "level": 1,
+      "title": "32.3 Excretion Systems",
+      "page": 1372
+    },
+    {
+      "level": 1,
+      "title": "32.4 Nitrogenous Wastes",
+      "page": 1374
+    },
+    {
+      "level": 1,
+      "title": "32.5 Hormonal Control of Osmoregulatory Functions",
+      "page": 1378
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1382
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 1383
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 1384
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 1387
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 1391
+    },
+    {
+      "level": 0,
+      "title": "Chapter 33 The Immune System",
+      "page": 1401
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1401
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 1401
+    },
+    {
+      "level": 1,
+      "title": "33.1 Innate Immune Response",
+      "page": 1402
+    },
+    {
+      "level": 1,
+      "title": "33.2 Adaptive Immune Response",
+      "page": 1410
+    },
+    {
+      "level": 1,
+      "title": "33.3 Antibodies",
+      "page": 1424
+    },
+    {
+      "level": 1,
+      "title": "33.4 Disruptions in the Immune System",
+      "page": 1430
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1434
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 1435
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 1436
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 1439
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 1442
+    },
+    {
+      "level": 1,
+      "title": "Science Practice Challenge Questions",
+      "page": 1448
+    },
+    {
+      "level": 0,
+      "title": "Chapter 34 Animal Reproduction and Development",
+      "page": 1451
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1451
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 1451
+    },
+    {
+      "level": 1,
+      "title": "34.1 Reproduction Methods",
+      "page": 1452
+    },
+    {
+      "level": 1,
+      "title": "34.2 Fertilization",
+      "page": 1457
+    },
+    {
+      "level": 1,
+      "title": "34.3 Human Reproductive Anatomy and Gametogenesis",
+      "page": 1460
+    },
+    {
+      "level": 1,
+      "title": "34.4 Hormonal Control of Human Reproduction",
+      "page": 1469
+    },
+    {
+      "level": 1,
+      "title": "34.5 Fertilization and Early Embryonic Development",
+      "page": 1477
+    },
+    {
+      "level": 1,
+      "title": "34.6 Organogenesis and Vertebrate Axis Formation",
+      "page": 1481
+    },
+    {
+      "level": 1,
+      "title": "34.7 Human Pregnancy and Birth",
+      "page": 1484
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1490
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 1491
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 1492
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 1496
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 1501
+    },
+    {
+      "level": 1,
+      "title": "Science Practice Challenge Questions",
+      "page": 1505
+    },
+    {
+      "level": 0,
+      "title": "Chapter 35 Ecology and the Biosphere",
+      "page": 1507
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1507
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 1507
+    },
+    {
+      "level": 1,
+      "title": "35.1 The Scope of Ecology",
+      "page": 1508
+    },
+    {
+      "level": 1,
+      "title": "35.2 Biogeography",
+      "page": 1512
+    },
+    {
+      "level": 1,
+      "title": "35.3 Terrestrial Biomes",
+      "page": 1520
+    },
+    {
+      "level": 1,
+      "title": "35.4 Aquatic Biomes",
+      "page": 1527
+    },
+    {
+      "level": 1,
+      "title": "35.5 Climate and the Effects of Global Climate Change",
+      "page": 1534
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1541
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 1542
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 1543
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 1547
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 1552
+    },
+    {
+      "level": 1,
+      "title": "Science Practice Challenge Questions",
+      "page": 1555
+    },
+    {
+      "level": 0,
+      "title": "Chapter 36 Population and Community Ecology",
+      "page": 1557
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1557
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 1557
+    },
+    {
+      "level": 1,
+      "title": "36.1 Population Demography",
+      "page": 1558
+    },
+    {
+      "level": 1,
+      "title": "36.2 Life Histories and Natural Selection",
+      "page": 1566
+    },
+    {
+      "level": 1,
+      "title": "36.3 Environmental Limits to Population Growth",
+      "page": 1570
+    },
+    {
+      "level": 1,
+      "title": "36.4 Population Dynamics and Regulation",
+      "page": 1576
+    },
+    {
+      "level": 1,
+      "title": "36.5 Human Population Growth",
+      "page": 1581
+    },
+    {
+      "level": 1,
+      "title": "36.6 Community Ecology",
+      "page": 1586
+    },
+    {
+      "level": 1,
+      "title": "36.7 Behavioral Biology: Proximate and Ultimate Causes of Behavior",
+      "page": 1600
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1614
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 1615
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 1616
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 1623
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 1632
+    },
+    {
+      "level": 1,
+      "title": "Science Practice Challenge Questions",
+      "page": 1645
+    },
+    {
+      "level": 0,
+      "title": "Chapter 37 Ecosystems",
+      "page": 1647
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1647
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 1647
+    },
+    {
+      "level": 1,
+      "title": "37.1 Ecology for Ecosystems",
+      "page": 1647
+    },
+    {
+      "level": 1,
+      "title": "37.2 Energy Flow through Ecosystems",
+      "page": 1657
+    },
+    {
+      "level": 1,
+      "title": "37.3 Biogeochemical Cycles",
+      "page": 1665
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1678
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 1679
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 1679
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 1681
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 1684
+    },
+    {
+      "level": 1,
+      "title": "Science Practice Challenge Questions",
+      "page": 1687
+    },
+    {
+      "level": 0,
+      "title": "Chapter 38 Conservation Biology and Biodiversity",
+      "page": 1689
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1689
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 1689
+    },
+    {
+      "level": 1,
+      "title": "38.1 The Biodiversity Crisis",
+      "page": 1689
+    },
+    {
+      "level": 1,
+      "title": "38.2 The Importance of Biodiversity to Human Life",
+      "page": 1701
+    },
+    {
+      "level": 1,
+      "title": "38.3 Threats to Biodiversity",
+      "page": 1704
+    },
+    {
+      "level": 1,
+      "title": "38.4 Preserving Biodiversity",
+      "page": 1713
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1720
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 1720
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 1721
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 1724
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 1728
+    },
+    {
+      "level": 0,
+      "title": "Appendix A The Periodic Table of Elements",
+      "page": 1733
+    },
+    {
+      "level": 0,
+      "title": "Appendix B Geological Time",
+      "page": 1735
+    },
+    {
+      "level": 0,
+      "title": "Appendix C Measurements and the Metric System",
+      "page": 1737
+    },
+    {
+      "level": 0,
+      "title": "Index",
+      "page": 1739
+    },
+    {
+      "level": 0,
+      "title": "Blank Page",
+      "page": 2
+    }
+  ],
+  "description": "Biology for AP® Courses covers the scope and sequence requirements of a typical two-semester Advanced Placement® biology course. The text provides comprehensive coverage of foundational research and core biology concepts through an evolutionary lens. Biology for AP® Courses was designed to meet and exceed the requirements of the College Board’s AP® Biology framework while allowing significant flexibility for instructors. Each section of the book includes an introduction based on the AP® curriculum and includes rich features that engage students in scientific practice and AP® test preparation; it also highlights careers and research opportunities in biological sciences.Advanced Placement® and AP® are trademarks registered and/or owned by the College Board, which was not involved in the production of, and does not endorse, this textbook.",
+  "toc_source": "pdf_outline"
+}

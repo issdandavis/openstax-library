@@ -1,0 +1,846 @@
+{
+  "title": "Workplace Software and Skills",
+  "slug": "workplace-software-skills",
+  "openstax_id": 745,
+  "language": "en",
+  "authors": [
+    "Tammie Bolling",
+    "Angela Mitchell",
+    "Tanya Scott",
+    "Nyrobi Wheeler",
+    "Bridget Lepore",
+    "Janine Walton",
+    "Timothy Burgoyne",
+    "Rick Arguello",
+    "Valeree Falduto"
+  ],
+  "subjects": [
+    "Business",
+    "Computer Science"
+  ],
+  "primary_subject": "Business",
+  "k12_subjects": [
+    {
+      "category": "Career and Technical Education",
+      "name": "Business"
+    },
+    {
+      "category": "Career and Technical Education",
+      "name": "Information Technology"
+    },
+    {
+      "category": "Career and Technical Education",
+      "name": "Career & Technical Education"
+    }
+  ],
+  "cte_pathways": [
+    "Business",
+    "Career & Technical Education",
+    "Information Technology"
+  ],
+  "book_state": "live",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY-NC-SA 4.0",
+  "isbn_digital": "978-1-961584-31-0",
+  "isbn_print": "978-1-711470-81-8",
+  "official_web_url": "https://openstax.org/details/books/workplace-software-skills",
+  "online_reader_url": "https://openstax.org/books/workplace-software-skills/pages/1-chapter-scenario",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/Workplace_Software_and_Skills_-_WEB_IlfJtcP.pdf",
+  "pdf_filename": "workplace-software-skills.pdf",
+  "pdf_bytes": 290264175,
+  "page_count": 1047,
+  "word_count": 342233,
+  "text_paths": [
+    "books/business/workplace-software-skills/text.txt"
+  ],
+  "markdown_paths": [
+    "books/business/workplace-software-skills/book.md"
+  ],
+  "chapters": [
+    "Chapter 1 Technology in Everyday Life and Business",
+    "Chapter 2 Essentials of Software Applications for Business",
+    "Chapter 3 Creating and Working in Documents",
+    "Chapter 4 Document Preparation",
+    "Chapter 5 Advanced Document Preparation",
+    "Chapter 6 Preparing Presentations",
+    "Chapter 7 Advanced Presentation Skills",
+    "Chapter 8 Content Management Systems and Social Media in Business",
+    "Chapter 9 Working with Spreadsheets",
+    "Chapter 10 Advanced Excel Formulas, Functions, and Techniques",
+    "Chapter 11 Advanced Excel Spreadsheets: Statistical and Data Analysis",
+    "Chapter 12 Using Excel in Accounting and Financial Reporting",
+    "Chapter 13 Understanding and Using Databases",
+    "Chapter 14 Advanced Database Use",
+    "Chapter 15 Integrating Applications"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contents",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 11
+    },
+    {
+      "level": 1,
+      "title": "About OpenStax",
+      "page": 11
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1 Technology in Everyday Life and Business",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "Chapter Scenario",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "1.1 Computing from Inception to Today",
+      "page": 18
+    },
+    {
+      "level": 1,
+      "title": "1.2 Computer Hardware and Networks",
+      "page": 37
+    },
+    {
+      "level": 1,
+      "title": "1.3 The Internet, Cloud Computing, and the Internet of Things",
+      "page": 42
+    },
+    {
+      "level": 1,
+      "title": "1.4 Safety, Security, Privacy, and the Ethical Use of Technology",
+      "page": 56
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 61
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2 Essentials of Software Applications for Business",
+      "page": 69
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 69
+    },
+    {
+      "level": 1,
+      "title": "Chapter Scenario",
+      "page": 69
+    },
+    {
+      "level": 1,
+      "title": "2.1 Software Basics",
+      "page": 70
+    },
+    {
+      "level": 1,
+      "title": "2.2 Files and Folders",
+      "page": 74
+    },
+    {
+      "level": 1,
+      "title": "2.3 Communication and Calendar Applications",
+      "page": 84
+    },
+    {
+      "level": 1,
+      "title": "2.4 Essentials of Microsoft 365",
+      "page": 96
+    },
+    {
+      "level": 1,
+      "title": "2.5 Essentials of Google Workspace",
+      "page": 115
+    },
+    {
+      "level": 1,
+      "title": "2.6 Collaboration",
+      "page": 131
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 138
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3 Creating and Working in Documents",
+      "page": 147
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 147
+    },
+    {
+      "level": 1,
+      "title": "Chapter Scenario",
+      "page": 147
+    },
+    {
+      "level": 1,
+      "title": "3.1 Navigating Microsoft Word",
+      "page": 148
+    },
+    {
+      "level": 1,
+      "title": "3.2 Formatting Document Layout in Microsoft Word",
+      "page": 153
+    },
+    {
+      "level": 1,
+      "title": "3.3 Formatting Document Content in Microsoft Word",
+      "page": 161
+    },
+    {
+      "level": 1,
+      "title": "3.4 Collaborative Editing and Reviewing in Microsoft Word",
+      "page": 169
+    },
+    {
+      "level": 1,
+      "title": "3.5 Document Design",
+      "page": 176
+    },
+    {
+      "level": 1,
+      "title": "3.6 Navigating Google Docs",
+      "page": 180
+    },
+    {
+      "level": 1,
+      "title": "3.7 Formatting Layout and Content in Google Docs",
+      "page": 186
+    },
+    {
+      "level": 1,
+      "title": "3.8 Collaborative Editing and Reviewing in Google Docs",
+      "page": 198
+    },
+    {
+      "level": 1,
+      "title": "3.9 Versions and Version History",
+      "page": 207
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 219
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4 Document Preparation",
+      "page": 227
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 227
+    },
+    {
+      "level": 1,
+      "title": "Chapter Scenario",
+      "page": 227
+    },
+    {
+      "level": 1,
+      "title": "4.1 Microsoft Word: Advanced Formatting Features",
+      "page": 227
+    },
+    {
+      "level": 1,
+      "title": "4.2 Working with Graphics and Text Tools in Microsoft Word",
+      "page": 244
+    },
+    {
+      "level": 1,
+      "title": "4.3 Managing Long Documents in Microsoft Word",
+      "page": 266
+    },
+    {
+      "level": 1,
+      "title": "4.4 Google Docs: Enhanced Formatting Features",
+      "page": 282
+    },
+    {
+      "level": 1,
+      "title": "4.5 Working with Graphics and Text Tools in Google Docs",
+      "page": 292
+    },
+    {
+      "level": 1,
+      "title": "4.6 Managing Long Documents in Google Docs",
+      "page": 309
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 318
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5 Advanced Document Preparation",
+      "page": 325
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 325
+    },
+    {
+      "level": 1,
+      "title": "Chapter Scenario",
+      "page": 325
+    },
+    {
+      "level": 1,
+      "title": "5.1 Creating Different Document Types in Microsoft Word",
+      "page": 326
+    },
+    {
+      "level": 1,
+      "title": "5.2 Mail Merge in Microsoft Word",
+      "page": 340
+    },
+    {
+      "level": 1,
+      "title": "5.3 Creating Forms in Microsoft Word",
+      "page": 347
+    },
+    {
+      "level": 1,
+      "title": "5.4 Creating Different Document Types in Google Docs",
+      "page": 357
+    },
+    {
+      "level": 1,
+      "title": "5.5 Creating Forms in Google Docs",
+      "page": 366
+    },
+    {
+      "level": 1,
+      "title": "5.6 Advanced Collaboration in Google Docs",
+      "page": 380
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 390
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6 Preparing Presentations",
+      "page": 397
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 397
+    },
+    {
+      "level": 1,
+      "title": "Chapter Scenario",
+      "page": 397
+    },
+    {
+      "level": 1,
+      "title": "6.1 Presentation and Design Essentials",
+      "page": 398
+    },
+    {
+      "level": 1,
+      "title": "6.2 Designing a Presentation in Microsoft PowerPoint",
+      "page": 403
+    },
+    {
+      "level": 1,
+      "title": "6.3 Formatting Microsoft PowerPoint Slides: Layout and Design Principles",
+      "page": 417
+    },
+    {
+      "level": 1,
+      "title": "6.4 Adding Visuals and Features to Microsoft PowerPoint Slides",
+      "page": 421
+    },
+    {
+      "level": 1,
+      "title": "6.5 Designing a Presentation in Google Slides",
+      "page": 435
+    },
+    {
+      "level": 1,
+      "title": "6.6 Creating Google Slides: Layout and Text",
+      "page": 438
+    },
+    {
+      "level": 1,
+      "title": "6.7 Adding Visuals and Features to Google Slides",
+      "page": 442
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 448
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7 Advanced Presentation Skills",
+      "page": 457
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 457
+    },
+    {
+      "level": 1,
+      "title": "Chapter Scenario",
+      "page": 457
+    },
+    {
+      "level": 1,
+      "title": "7.1 Effective Presentation Skills",
+      "page": 457
+    },
+    {
+      "level": 1,
+      "title": "7.2 Finalizing a Slide Collection",
+      "page": 462
+    },
+    {
+      "level": 1,
+      "title": "7.3 Preparing a Microsoft PowerPoint Collection for Presentation",
+      "page": 478
+    },
+    {
+      "level": 1,
+      "title": "7.4 Preparing a Google Slides Collection for Presentation",
+      "page": 505
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 516
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8 Content Management Systems and Social Media in Business",
+      "page": 525
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 525
+    },
+    {
+      "level": 1,
+      "title": "Chapter Scenario",
+      "page": 525
+    },
+    {
+      "level": 1,
+      "title": "8.1 What Are Content Management Systems?",
+      "page": 526
+    },
+    {
+      "level": 1,
+      "title": "8.2 Common Content Management Systems",
+      "page": 536
+    },
+    {
+      "level": 1,
+      "title": "8.3 Creating Content with a Content Management System",
+      "page": 542
+    },
+    {
+      "level": 1,
+      "title": "8.4 Search Engine Optimization",
+      "page": 556
+    },
+    {
+      "level": 1,
+      "title": "8.5 Social Media in Business",
+      "page": 562
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 570
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9 Working with Spreadsheets",
+      "page": 577
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 577
+    },
+    {
+      "level": 1,
+      "title": "Chapter Scenario",
+      "page": 577
+    },
+    {
+      "level": 1,
+      "title": "9.1 Microsoft Excel Basics",
+      "page": 578
+    },
+    {
+      "level": 1,
+      "title": "9.2 Text and Numbers in Microsoft Excel",
+      "page": 586
+    },
+    {
+      "level": 1,
+      "title": "9.3 Calculations and Basic Formulas in Microsoft Excel",
+      "page": 591
+    },
+    {
+      "level": 1,
+      "title": "9.4 Formatting and Templates in Microsoft Excel",
+      "page": 596
+    },
+    {
+      "level": 1,
+      "title": "9.5 Google Sheets Basics",
+      "page": 607
+    },
+    {
+      "level": 1,
+      "title": "9.6 Text and Numbers in Google Sheets",
+      "page": 613
+    },
+    {
+      "level": 1,
+      "title": "9.7 Calculations and Basic Formulas in Google Sheets",
+      "page": 619
+    },
+    {
+      "level": 1,
+      "title": "9.8 Formatting and Templates in Google Sheets",
+      "page": 625
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 634
+    },
+    {
+      "level": 0,
+      "title": "Chapter 10 Advanced Excel Formulas, Functions, and Techniques",
+      "page": 645
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 645
+    },
+    {
+      "level": 1,
+      "title": "Chapter Scenario",
+      "page": 645
+    },
+    {
+      "level": 1,
+      "title": "10.1 Data Tables and Ranges",
+      "page": 646
+    },
+    {
+      "level": 1,
+      "title": "10.2 More About Formulas",
+      "page": 655
+    },
+    {
+      "level": 1,
+      "title": "10.3 Using Arithmetic, Statistical, and Logical Functions",
+      "page": 665
+    },
+    {
+      "level": 1,
+      "title": "10.4 PivotTables",
+      "page": 671
+    },
+    {
+      "level": 1,
+      "title": "10.5 Auditing Formulas and Fixing Errors",
+      "page": 679
+    },
+    {
+      "level": 1,
+      "title": "10.6 Advanced Formatting Techniques",
+      "page": 692
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 702
+    },
+    {
+      "level": 0,
+      "title": "Chapter 11 Advanced Excel Spreadsheets: Statistical and Data Analysis",
+      "page": 715
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 715
+    },
+    {
+      "level": 1,
+      "title": "Chapter Scenario",
+      "page": 715
+    },
+    {
+      "level": 1,
+      "title": "11.1 Understanding Data, Data Validation, and Data Tables",
+      "page": 716
+    },
+    {
+      "level": 1,
+      "title": "11.2 Statistical Functions",
+      "page": 738
+    },
+    {
+      "level": 1,
+      "title": "11.3 What-If Analysis",
+      "page": 762
+    },
+    {
+      "level": 1,
+      "title": "11.4 PivotTables/Charts",
+      "page": 767
+    },
+    {
+      "level": 1,
+      "title": "11.5 Data Analysis Charts",
+      "page": 777
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 791
+    },
+    {
+      "level": 0,
+      "title": "Chapter 12 Using Excel in Accounting and Financial Reporting",
+      "page": 797
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 797
+    },
+    {
+      "level": 1,
+      "title": "Chapter Scenario",
+      "page": 797
+    },
+    {
+      "level": 1,
+      "title": "12.1 Basic Accounting",
+      "page": 798
+    },
+    {
+      "level": 1,
+      "title": "12.2 Financial Functions in Microsoft Excel",
+      "page": 801
+    },
+    {
+      "level": 1,
+      "title": "12.3 Integrating Microsoft Excel and Accounting Programs",
+      "page": 812
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 816
+    },
+    {
+      "level": 0,
+      "title": "Chapter 13 Understanding and Using Databases",
+      "page": 821
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 821
+    },
+    {
+      "level": 1,
+      "title": "Chapter Scenario",
+      "page": 821
+    },
+    {
+      "level": 1,
+      "title": "13.1 What Is a Database?",
+      "page": 821
+    },
+    {
+      "level": 1,
+      "title": "13.2 Microsoft Access: Main Features and Navigation",
+      "page": 832
+    },
+    {
+      "level": 1,
+      "title": "13.3 Querying a Database",
+      "page": 841
+    },
+    {
+      "level": 1,
+      "title": "13.4 Maintaining Records in a Database",
+      "page": 859
+    },
+    {
+      "level": 1,
+      "title": "13.5 Creating Reports in Microsoft Access",
+      "page": 866
+    },
+    {
+      "level": 1,
+      "title": "13.6 Creating Forms in Microsoft Access",
+      "page": 874
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 884
+    },
+    {
+      "level": 0,
+      "title": "Chapter 14 Advanced Database Use",
+      "page": 893
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 893
+    },
+    {
+      "level": 1,
+      "title": "Chapter Scenario",
+      "page": 893
+    },
+    {
+      "level": 1,
+      "title": "14.1 Advanced Queries in Microsoft Access",
+      "page": 894
+    },
+    {
+      "level": 1,
+      "title": "14.2 Multiple Table Forms",
+      "page": 909
+    },
+    {
+      "level": 1,
+      "title": "14.3 Customizing Forms",
+      "page": 920
+    },
+    {
+      "level": 1,
+      "title": "14.4 Customizing Reports",
+      "page": 931
+    },
+    {
+      "level": 1,
+      "title": "14.5 Using Macros",
+      "page": 942
+    },
+    {
+      "level": 1,
+      "title": "14.6 Data Analysis and Integration",
+      "page": 948
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 955
+    },
+    {
+      "level": 0,
+      "title": "Chapter 15 Integrating Applications",
+      "page": 963
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 963
+    },
+    {
+      "level": 1,
+      "title": "Chapter Scenario",
+      "page": 963
+    },
+    {
+      "level": 1,
+      "title": "15.1 Microsoft 365: Collaboration and Integration",
+      "page": 964
+    },
+    {
+      "level": 1,
+      "title": "15.2 Microsoft Word: Integration with Microsoft Excel and Microsoft Access",
+      "page": 972
+    },
+    {
+      "level": 1,
+      "title": "15.3 Microsoft Word and Microsoft PowerPoint Integration",
+      "page": 986
+    },
+    {
+      "level": 1,
+      "title": "15.4 Microsoft Excel and Microsoft PowerPoint Integration",
+      "page": 993
+    },
+    {
+      "level": 1,
+      "title": "15.5 Microsoft Excel and Microsoft Access Integration",
+      "page": 1002
+    },
+    {
+      "level": 1,
+      "title": "15.6 Integrating Data from Other Programs into Google Workspace",
+      "page": 1008
+    },
+    {
+      "level": 1,
+      "title": "15.7 New Developments: The Role of Artificial Intelligence",
+      "page": 1028
+    },
+    {
+      "level": 1,
+      "title": "15.8 Mastering Workplace Software Skills: A Project",
+      "page": 1030
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 1032
+    },
+    {
+      "level": 0,
+      "title": "Index",
+      "page": 1039
+    }
+  ],
+  "description": "Workplace Software and Skills is designed to flexibly support a range of courses covering computer literacy, Microsoft Office, and Google Suite applications. The textbook covers both hard and soft skills that are applicable to a broad range of academic majors and careers. Chapters combine studio learning and guided practice with scaffolded activities designed to reinforce a student’s ability to perform higher-order tasks independently. Workplace Software and Skills leverages complementary product features in spreadsheet, word processing, presentation, and similar applications. Modules are designed for maximum flexibility by including both Microsoft Office Suite and Google Suite applications, in order to best reflect the skills needed for today’s workforce. Authentic activities and real-world contexts develop a cumulative and thorough understanding, which reinforces the importance of cross-platform proficiency. Highly visible features also note Apple/Mac functions as needed.",
+  "toc_source": "pdf_outline"
+}

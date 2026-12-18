@@ -1,0 +1,797 @@
+{
+  "title": "Intermediate Algebra 2e",
+  "slug": "intermediate-algebra-2e",
+  "openstax_id": 418,
+  "language": "en",
+  "authors": [
+    "Lynn Marecek",
+    "Andrea Honeycutt Mathis"
+  ],
+  "subjects": [
+    "Math"
+  ],
+  "primary_subject": "Math",
+  "k12_subjects": [
+    {
+      "category": "Math",
+      "name": "Algebra"
+    },
+    {
+      "category": "Math",
+      "name": "Math"
+    }
+  ],
+  "cte_pathways": [],
+  "book_state": "live",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY-NC-SA 4.0",
+  "isbn_digital": "978-1-951693-24-4",
+  "isbn_print": "978-1-975076-49-8",
+  "official_web_url": "https://openstax.org/details/books/intermediate-algebra-2e",
+  "online_reader_url": "https://openstax.org/books/intermediate-algebra-2e/pages/1-introduction",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/intermediate-algebra-2e_-_WEB.pdf",
+  "pdf_filename": "intermediate-algebra-2e.pdf",
+  "pdf_bytes": 80988726,
+  "page_count": 1335,
+  "word_count": 261564,
+  "text_paths": [
+    "books/math/intermediate-algebra-2e/text.txt"
+  ],
+  "markdown_paths": [
+    "books/math/intermediate-algebra-2e/book.md"
+  ],
+  "chapters": [
+    "Chapter 1 Foundations",
+    "Chapter 2 Solving Linear Equations",
+    "Chapter 3 Graphs and Functions",
+    "Chapter 4 Systems of Linear Equations",
+    "Chapter 5 Polynomials and Polynomial Functions",
+    "Chapter 6 Factoring",
+    "Chapter 7 Rational Expressions and Functions",
+    "Chapter 8 Roots and Radicals",
+    "Chapter 9 Quadratic Equations and Functions",
+    "Chapter 10 Exponential and Logarithmic Functions",
+    "Chapter 11 Conics",
+    "Chapter 12 Sequences, Series and Binomial Theorem"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contents",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 11
+    },
+    {
+      "level": 1,
+      "title": "About OpenStax",
+      "page": 11
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1 Foundations",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "1.1 Use the Language of Algebra",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "1.2 Integers",
+      "page": 36
+    },
+    {
+      "level": 1,
+      "title": "1.3 Fractions",
+      "page": 53
+    },
+    {
+      "level": 1,
+      "title": "1.4 Decimals",
+      "page": 67
+    },
+    {
+      "level": 1,
+      "title": "1.5 Properties of Real Numbers",
+      "page": 83
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 94
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 100
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2 Solving Linear Equations",
+      "page": 105
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 105
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 105
+    },
+    {
+      "level": 1,
+      "title": "2.1 Use a General Strategy to Solve Linear Equations",
+      "page": 105
+    },
+    {
+      "level": 1,
+      "title": "2.2 Use a Problem Solving Strategy",
+      "page": 122
+    },
+    {
+      "level": 1,
+      "title": "2.3 Solve a Formula for a Specific Variable",
+      "page": 142
+    },
+    {
+      "level": 1,
+      "title": "2.4 Solve Mixture and Uniform Motion Applications",
+      "page": 159
+    },
+    {
+      "level": 1,
+      "title": "2.5 Solve Linear Inequalities",
+      "page": 178
+    },
+    {
+      "level": 1,
+      "title": "2.6 Solve Compound Inequalities",
+      "page": 197
+    },
+    {
+      "level": 1,
+      "title": "2.7 Solve Absolute Value Inequalities",
+      "page": 207
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 219
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 223
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3 Graphs and Functions",
+      "page": 233
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 233
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 233
+    },
+    {
+      "level": 1,
+      "title": "3.1 Graph Linear Equations in Two Variables",
+      "page": 233
+    },
+    {
+      "level": 1,
+      "title": "3.2 Slope of a Line",
+      "page": 259
+    },
+    {
+      "level": 1,
+      "title": "3.3 Find the Equation of a Line",
+      "page": 283
+    },
+    {
+      "level": 1,
+      "title": "3.4 Graph Linear Inequalities in Two Variables",
+      "page": 298
+    },
+    {
+      "level": 1,
+      "title": "3.5 Relations and Functions",
+      "page": 316
+    },
+    {
+      "level": 1,
+      "title": "3.6 Graphs of Functions",
+      "page": 329
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 347
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 352
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4 Systems of Linear Equations",
+      "page": 365
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 365
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 365
+    },
+    {
+      "level": 1,
+      "title": "4.1 Solve Systems of Linear Equations with Two Variables",
+      "page": 365
+    },
+    {
+      "level": 1,
+      "title": "4.2 Solve Applications with Systems of Equations",
+      "page": 387
+    },
+    {
+      "level": 1,
+      "title": "4.3 Solve Mixture Applications with Systems of Equations",
+      "page": 406
+    },
+    {
+      "level": 1,
+      "title": "4.4 Solve Systems of Equations with Three Variables",
+      "page": 421
+    },
+    {
+      "level": 1,
+      "title": "4.5 Solve Systems of Equations Using Matrices",
+      "page": 433
+    },
+    {
+      "level": 1,
+      "title": "4.6 Solve Systems of Equations Using Determinants",
+      "page": 446
+    },
+    {
+      "level": 1,
+      "title": "4.7 Graphing Systems of Linear Inequalities",
+      "page": 460
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 476
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 479
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5 Polynomials and Polynomial Functions",
+      "page": 487
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 487
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 487
+    },
+    {
+      "level": 1,
+      "title": "5.1 Add and Subtract Polynomials",
+      "page": 487
+    },
+    {
+      "level": 1,
+      "title": "5.2 Properties of Exponents and Scientific Notation",
+      "page": 500
+    },
+    {
+      "level": 1,
+      "title": "5.3 Multiply Polynomials",
+      "page": 523
+    },
+    {
+      "level": 1,
+      "title": "5.4 Dividing Polynomials",
+      "page": 538
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 551
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 554
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6 Factoring",
+      "page": 561
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 561
+    },
+    {
+      "level": 1,
+      "title": "Introduction to Factoring",
+      "page": 561
+    },
+    {
+      "level": 1,
+      "title": "6.1 Greatest Common Factor and Factor by Grouping",
+      "page": 561
+    },
+    {
+      "level": 1,
+      "title": "6.2 Factor Trinomials",
+      "page": 569
+    },
+    {
+      "level": 1,
+      "title": "6.3 Factor Special Products",
+      "page": 586
+    },
+    {
+      "level": 1,
+      "title": "6.4 General Strategy for Factoring Polynomials",
+      "page": 598
+    },
+    {
+      "level": 1,
+      "title": "6.5 Polynomial Equations",
+      "page": 607
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 623
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 626
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7 Rational Expressions and Functions",
+      "page": 631
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 631
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 631
+    },
+    {
+      "level": 1,
+      "title": "7.1 Multiply and Divide Rational Expressions",
+      "page": 631
+    },
+    {
+      "level": 1,
+      "title": "7.2 Add and Subtract Rational Expressions",
+      "page": 645
+    },
+    {
+      "level": 1,
+      "title": "7.3 Simplify Complex Rational Expressions",
+      "page": 659
+    },
+    {
+      "level": 1,
+      "title": "7.4 Solve Rational Equations",
+      "page": 670
+    },
+    {
+      "level": 1,
+      "title": "7.5 Solve Applications with Rational Equations",
+      "page": 683
+    },
+    {
+      "level": 1,
+      "title": "7.6 Solve Rational Inequalities",
+      "page": 708
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 719
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 721
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8 Roots and Radicals",
+      "page": 729
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 729
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 729
+    },
+    {
+      "level": 1,
+      "title": "8.1 Simplify Expressions with Roots",
+      "page": 729
+    },
+    {
+      "level": 1,
+      "title": "8.2 Simplify Radical Expressions",
+      "page": 744
+    },
+    {
+      "level": 1,
+      "title": "8.3 Simplify Rational Exponents",
+      "page": 761
+    },
+    {
+      "level": 1,
+      "title": "8.4 Add, Subtract, and Multiply Radical Expressions",
+      "page": 774
+    },
+    {
+      "level": 1,
+      "title": "8.5 Divide Radical Expressions",
+      "page": 786
+    },
+    {
+      "level": 1,
+      "title": "8.6 Solve Radical Equations",
+      "page": 798
+    },
+    {
+      "level": 1,
+      "title": "8.7 Use Radicals in Functions",
+      "page": 812
+    },
+    {
+      "level": 1,
+      "title": "8.8 Use the Complex Number System",
+      "page": 820
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 834
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 837
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9 Quadratic Equations and Functions",
+      "page": 845
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 845
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 845
+    },
+    {
+      "level": 1,
+      "title": "9.1 Solve Quadratic Equations Using the Square Root Property",
+      "page": 845
+    },
+    {
+      "level": 1,
+      "title": "9.2 Solve Quadratic Equations by Completing the Square",
+      "page": 856
+    },
+    {
+      "level": 1,
+      "title": "9.3 Solve Quadratic Equations Using the Quadratic Formula",
+      "page": 870
+    },
+    {
+      "level": 1,
+      "title": "9.4 Solve Equations in Quadratic Form",
+      "page": 884
+    },
+    {
+      "level": 1,
+      "title": "9.5 Solve Applications of Quadratic Equations",
+      "page": 890
+    },
+    {
+      "level": 1,
+      "title": "9.6 Graph Quadratic Functions Using Properties",
+      "page": 904
+    },
+    {
+      "level": 1,
+      "title": "9.7 Graph Quadratic Functions Using Transformations",
+      "page": 930
+    },
+    {
+      "level": 1,
+      "title": "9.8 Solve Quadratic Inequalities",
+      "page": 949
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 959
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 962
+    },
+    {
+      "level": 0,
+      "title": "Chapter 10 Exponential and Logarithmic Functions",
+      "page": 969
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 969
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 969
+    },
+    {
+      "level": 1,
+      "title": "10.1 Finding Composite and Inverse Functions",
+      "page": 969
+    },
+    {
+      "level": 1,
+      "title": "10.2 Evaluate and Graph Exponential Functions",
+      "page": 985
+    },
+    {
+      "level": 1,
+      "title": "10.3 Evaluate and Graph Logarithmic Functions",
+      "page": 999
+    },
+    {
+      "level": 1,
+      "title": "10.4 Use the Properties of Logarithms",
+      "page": 1015
+    },
+    {
+      "level": 1,
+      "title": "10.5 Solve Exponential and Logarithmic Equations",
+      "page": 1025
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 1036
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 1039
+    },
+    {
+      "level": 0,
+      "title": "Chapter 11 Conics",
+      "page": 1047
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1047
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 1047
+    },
+    {
+      "level": 1,
+      "title": "11.1 Distance and Midpoint Formulas; Circles",
+      "page": 1047
+    },
+    {
+      "level": 1,
+      "title": "11.2 Parabolas",
+      "page": 1061
+    },
+    {
+      "level": 1,
+      "title": "11.3 Ellipses",
+      "page": 1080
+    },
+    {
+      "level": 1,
+      "title": "11.4 Hyperbolas",
+      "page": 1095
+    },
+    {
+      "level": 1,
+      "title": "11.5 Solve Systems of Nonlinear Equations",
+      "page": 1108
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 1123
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 1128
+    },
+    {
+      "level": 0,
+      "title": "Chapter 12 Sequences, Series and Binomial Theorem",
+      "page": 1135
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1135
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 1135
+    },
+    {
+      "level": 1,
+      "title": "12.1 Sequences",
+      "page": 1135
+    },
+    {
+      "level": 1,
+      "title": "12.2 Arithmetic Sequences",
+      "page": 1147
+    },
+    {
+      "level": 1,
+      "title": "12.3 Geometric Sequences and Series",
+      "page": 1157
+    },
+    {
+      "level": 1,
+      "title": "12.4 Binomial Theorem",
+      "page": 1171
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 1184
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 1185
+    },
+    {
+      "level": 0,
+      "title": "Answer Key",
+      "page": 1191
+    },
+    {
+      "level": 1,
+      "title": "Chapter 1",
+      "page": 1191
+    },
+    {
+      "level": 1,
+      "title": "Chapter 2",
+      "page": 1197
+    },
+    {
+      "level": 1,
+      "title": "Chapter 3",
+      "page": 1209
+    },
+    {
+      "level": 1,
+      "title": "Chapter 4",
+      "page": 1235
+    },
+    {
+      "level": 1,
+      "title": "Chapter 5",
+      "page": 1248
+    },
+    {
+      "level": 1,
+      "title": "Chapter 6",
+      "page": 1255
+    },
+    {
+      "level": 1,
+      "title": "Chapter 7",
+      "page": 1260
+    },
+    {
+      "level": 1,
+      "title": "Chapter 8",
+      "page": 1267
+    },
+    {
+      "level": 1,
+      "title": "Chapter 9",
+      "page": 1279
+    },
+    {
+      "level": 1,
+      "title": "Chapter 10",
+      "page": 1298
+    },
+    {
+      "level": 1,
+      "title": "Chapter 11",
+      "page": 1308
+    },
+    {
+      "level": 1,
+      "title": "Chapter 12",
+      "page": 1326
+    },
+    {
+      "level": 0,
+      "title": "Index",
+      "page": 1333
+    }
+  ],
+  "description": "Intermediate Algebra 2e is designed to meet the scope and sequence requirements of a one-semester intermediate algebra course. The book’s organization makes it easy to adapt to a variety of course syllabi. The text expands on the fundamental concepts of algebra while addressing the needs of students with diverse backgrounds and learning styles. The material is presented as a sequence of clear steps, building on concepts presented in prealgebra and elementary algebra courses.The second edition contains detailed updates and accuracy revisions to address comments and suggestions from users. Dozens of faculty experts worked through the text, exercises and problems, graphics, and solutions to identify areas needing improvement. Though the authors made significant changes and enhancements, exercise and problem numbers remain nearly the same in order to ensure a smooth transition for faculty. The first edition of Intermediate Algebra by OpenStax is available in web view here.",
+  "toc_source": "pdf_outline"
+}

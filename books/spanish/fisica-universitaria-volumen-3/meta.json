@@ -1,0 +1,731 @@
+{
+  "title": "Física universitaria volumen 3",
+  "slug": "fisica-universitaria-volumen-3",
+  "openstax_id": 548,
+  "language": "es",
+  "authors": [
+    "Stephen D. Druger",
+    "William Moebs",
+    "Samuel J. Ling",
+    "Jeff Sanny",
+    "David Anderson",
+    "Daniel Bowman",
+    "Gerald Friedman",
+    "Edw. S. Ginsberg",
+    "Kenneth Podolak",
+    "Takashi Sato",
+    "David Smith",
+    "Joseph Trout",
+    "Kevin Wheelock",
+    "Dedra Demaree",
+    "Richard Ludlow",
+    "Patrick Motl",
+    "Lev Gasparov",
+    "Lee LaRue",
+    "Mark Lattery",
+    "Tao Pang",
+    "Alice Kolakowska"
+  ],
+  "subjects": [
+    "Science"
+  ],
+  "primary_subject": "Spanish",
+  "k12_subjects": [],
+  "cte_pathways": [],
+  "book_state": "live",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_from_pdf": "CC BY 4.0",
+  "isbn_digital": "978-1-951693-45-9",
+  "isbn_print": null,
+  "official_web_url": "https://openstax.org/details/books/física-universitaria-volumen-3",
+  "online_reader_url": "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-3/pages/1-introduccion",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/FisicaUniversitariaVolumen3WEB_UGpB6A5.pdf",
+  "pdf_filename": "fisica-universitaria-volumen-3.pdf",
+  "pdf_bytes": 48525279,
+  "page_count": 639,
+  "word_count": 248906,
+  "text_paths": [
+    "books/spanish/fisica-universitaria-volumen-3/text.txt"
+  ],
+  "markdown_paths": [
+    "books/spanish/fisica-universitaria-volumen-3/book.md"
+  ],
+  "chapters": [
+    "Capítulo 1 La naturaleza de la luz",
+    "Capítulo 2 Óptica geométrica y formación de imágenes",
+    "Capítulo 3 Interferencias",
+    "Capítulo 4 Difracción",
+    "Capítulo 5 Relatividad",
+    "Capítulo 6 Fotones y ondas de materia",
+    "Capítulo 7 Mecánica cuántica",
+    "Capítulo 8 Estructura atómica",
+    "Capítulo 9 Física de la materia condensada",
+    "Capítulo 10 Física nuclear",
+    "Capítulo 11 Física de partículas y cosmología"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contenido",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Prefacio",
+      "page": 11
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 1 La naturaleza de la luz",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "1.1 La propagación de la luz",
+      "page": 18
+    },
+    {
+      "level": 1,
+      "title": "1.2 La ley de reflexión",
+      "page": 22
+    },
+    {
+      "level": 1,
+      "title": "1.3 Refracción",
+      "page": 26
+    },
+    {
+      "level": 1,
+      "title": "1.4 Reflexión interna total",
+      "page": 29
+    },
+    {
+      "level": 1,
+      "title": "1.5 Dispersión",
+      "page": 35
+    },
+    {
+      "level": 1,
+      "title": "1.6 Principio de Huygens",
+      "page": 39
+    },
+    {
+      "level": 1,
+      "title": "1.7 Polarización",
+      "page": 44
+    },
+    {
+      "level": 1,
+      "title": "Revisión Del Capítulo",
+      "page": 56
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 2 Óptica geométrica y formación de imágenes",
+      "page": 67
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 67
+    },
+    {
+      "level": 1,
+      "title": "2.1 Imágenes formadas por espejos planos",
+      "page": 68
+    },
+    {
+      "level": 1,
+      "title": "2.2 Espejos esféricos",
+      "page": 70
+    },
+    {
+      "level": 1,
+      "title": "2.3 Imágenes formadas por refracción",
+      "page": 81
+    },
+    {
+      "level": 1,
+      "title": "2.4 Lentes delgadas",
+      "page": 84
+    },
+    {
+      "level": 1,
+      "title": "2.5 El ojo",
+      "page": 96
+    },
+    {
+      "level": 1,
+      "title": "2.6 La cámara",
+      "page": 104
+    },
+    {
+      "level": 1,
+      "title": "2.7 La lupa simple",
+      "page": 106
+    },
+    {
+      "level": 1,
+      "title": "2.8 Microscopios y telescopios",
+      "page": 109
+    },
+    {
+      "level": 1,
+      "title": "Revisión Del Capítulo",
+      "page": 118
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 3 Interferencias",
+      "page": 131
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 131
+    },
+    {
+      "level": 1,
+      "title": "3.1 Interferencia de doble rendija de Young",
+      "page": 131
+    },
+    {
+      "level": 1,
+      "title": "3.2 Matemáticas de la interferencia",
+      "page": 135
+    },
+    {
+      "level": 1,
+      "title": "3.3 Interferencias de rendijas múltiples",
+      "page": 138
+    },
+    {
+      "level": 1,
+      "title": "3.4 Interferencia de película delgada",
+      "page": 140
+    },
+    {
+      "level": 1,
+      "title": "3.5 El interferómetro de Michelson",
+      "page": 146
+    },
+    {
+      "level": 1,
+      "title": "Revisión Del Capítulo",
+      "page": 151
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 4 Difracción",
+      "page": 159
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 159
+    },
+    {
+      "level": 1,
+      "title": "4.1 Difracción de una rendija",
+      "page": 160
+    },
+    {
+      "level": 1,
+      "title": "4.2 Intensidad en la difracción de una rendija",
+      "page": 164
+    },
+    {
+      "level": 1,
+      "title": "4.3 Difracción de doble rendija",
+      "page": 169
+    },
+    {
+      "level": 1,
+      "title": "4.4 Rejillas de difracción",
+      "page": 172
+    },
+    {
+      "level": 1,
+      "title": "4.5 Aberturas circulares y resolución",
+      "page": 177
+    },
+    {
+      "level": 1,
+      "title": "4.6 Difracción de rayos X",
+      "page": 184
+    },
+    {
+      "level": 1,
+      "title": "4.7 Holografía",
+      "page": 186
+    },
+    {
+      "level": 1,
+      "title": "Revisión Del Capítulo",
+      "page": 189
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 5 Relatividad",
+      "page": 201
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 201
+    },
+    {
+      "level": 1,
+      "title": "5.1 Invariancia de las leyes físicas",
+      "page": 202
+    },
+    {
+      "level": 1,
+      "title": "5.2 Relatividad de la simultaneidad",
+      "page": 205
+    },
+    {
+      "level": 1,
+      "title": "5.3 Dilatación del tiempo",
+      "page": 207
+    },
+    {
+      "level": 1,
+      "title": "5.4 Contracción de longitud",
+      "page": 217
+    },
+    {
+      "level": 1,
+      "title": "5.5 La transformación de Lorentz",
+      "page": 222
+    },
+    {
+      "level": 1,
+      "title": "5.6 Transformación relativista de la velocidad",
+      "page": 232
+    },
+    {
+      "level": 1,
+      "title": "5.7 Efecto Doppler para la luz",
+      "page": 236
+    },
+    {
+      "level": 1,
+      "title": "5.8 Momento relativista",
+      "page": 239
+    },
+    {
+      "level": 1,
+      "title": "5.9 Energía relativista",
+      "page": 241
+    },
+    {
+      "level": 1,
+      "title": "Revisión Del Capítulo",
+      "page": 251
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 6 Fotones y ondas de materia",
+      "page": 263
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 263
+    },
+    {
+      "level": 1,
+      "title": "6.1 Radiación de cuerpo negro",
+      "page": 264
+    },
+    {
+      "level": 1,
+      "title": "6.2 Efecto fotoeléctrico",
+      "page": 272
+    },
+    {
+      "level": 1,
+      "title": "6.3 El efecto Compton",
+      "page": 279
+    },
+    {
+      "level": 1,
+      "title": "6.4 Modelo de Bohr del átomo de hidrógeno",
+      "page": 284
+    },
+    {
+      "level": 1,
+      "title": "6.5 Las ondas de materia de De Broglie",
+      "page": 294
+    },
+    {
+      "level": 1,
+      "title": "6.6 Dualidad onda-partícula",
+      "page": 302
+    },
+    {
+      "level": 1,
+      "title": "Revisión Del Capítulo",
+      "page": 308
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 7 Mecánica cuántica",
+      "page": 321
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 321
+    },
+    {
+      "level": 1,
+      "title": "7.1 Funciones de onda",
+      "page": 322
+    },
+    {
+      "level": 1,
+      "title": "7.2 El principio de incertidumbre de Heisenberg",
+      "page": 334
+    },
+    {
+      "level": 1,
+      "title": "7.3 La ecuación de Schrӧdinger",
+      "page": 338
+    },
+    {
+      "level": 1,
+      "title": "7.4 La partícula cuántica en una caja",
+      "page": 341
+    },
+    {
+      "level": 1,
+      "title": "7.5 El oscilador armónico cuántico",
+      "page": 347
+    },
+    {
+      "level": 1,
+      "title": "7.6 El efecto túnel de las partículas a través de las barreras de potencial",
+      "page": 353
+    },
+    {
+      "level": 1,
+      "title": "Revisión Del Capítulo",
+      "page": 365
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 8 Estructura atómica",
+      "page": 375
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 375
+    },
+    {
+      "level": 1,
+      "title": "8.1 El átomo de hidrógeno",
+      "page": 376
+    },
+    {
+      "level": 1,
+      "title": "8.2 Momento dipolar magnético orbital del electrón",
+      "page": 385
+    },
+    {
+      "level": 1,
+      "title": "8.3 Espín del electrón",
+      "page": 389
+    },
+    {
+      "level": 1,
+      "title": "8.4 El principio de exclusión y la tabla periódica",
+      "page": 394
+    },
+    {
+      "level": 1,
+      "title": "8.5 Espectros atómicos y rayos X",
+      "page": 400
+    },
+    {
+      "level": 1,
+      "title": "8.6 Láseres",
+      "page": 411
+    },
+    {
+      "level": 1,
+      "title": "Revisión Del Capítulo",
+      "page": 415
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 9 Física de la materia condensada",
+      "page": 423
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 423
+    },
+    {
+      "level": 1,
+      "title": "9.1 Tipos de enlaces moleculares",
+      "page": 424
+    },
+    {
+      "level": 1,
+      "title": "9.2 Espectros moleculares",
+      "page": 429
+    },
+    {
+      "level": 1,
+      "title": "9.3 Enlaces en los sólidos cristalinos",
+      "page": 433
+    },
+    {
+      "level": 1,
+      "title": "9.4 Modelo de electrones libres de los metales",
+      "page": 439
+    },
+    {
+      "level": 1,
+      "title": "9.5 Teoría de bandas de los sólidos",
+      "page": 444
+    },
+    {
+      "level": 1,
+      "title": "9.6 Semiconductores y dopaje",
+      "page": 448
+    },
+    {
+      "level": 1,
+      "title": "9.7 Dispositivos semiconductores",
+      "page": 451
+    },
+    {
+      "level": 1,
+      "title": "9.8 Superconductividad",
+      "page": 457
+    },
+    {
+      "level": 1,
+      "title": "Revisión Del Capítulo",
+      "page": 464
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 10 Física nuclear",
+      "page": 473
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 474
+    },
+    {
+      "level": 1,
+      "title": "10.1 Propiedades de los núcleos",
+      "page": 474
+    },
+    {
+      "level": 1,
+      "title": "10.2 Energía de enlace nuclear",
+      "page": 479
+    },
+    {
+      "level": 1,
+      "title": "10.3 Decaimiento radioactivo",
+      "page": 482
+    },
+    {
+      "level": 1,
+      "title": "10.4 Reacciones nucleares",
+      "page": 488
+    },
+    {
+      "level": 1,
+      "title": "10.5 Fisión",
+      "page": 497
+    },
+    {
+      "level": 1,
+      "title": "10.6 Fusión nuclear",
+      "page": 503
+    },
+    {
+      "level": 1,
+      "title": "10.7 Usos médicos y efectos biológicos de la radiación nuclear",
+      "page": 509
+    },
+    {
+      "level": 1,
+      "title": "Revisión Del Capítulo",
+      "page": 518
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 11 Física de partículas y cosmología",
+      "page": 529
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 529
+    },
+    {
+      "level": 1,
+      "title": "11.1 Introducción a la física de partículas",
+      "page": 530
+    },
+    {
+      "level": 1,
+      "title": "11.2 Leyes de conservación de las partículas",
+      "page": 535
+    },
+    {
+      "level": 1,
+      "title": "11.3 Cuarks",
+      "page": 540
+    },
+    {
+      "level": 1,
+      "title": "11.4 Aceleradores y detectores de partículas",
+      "page": 545
+    },
+    {
+      "level": 1,
+      "title": "11.5 El modelo estándar",
+      "page": 553
+    },
+    {
+      "level": 1,
+      "title": "11.6 El Big Bang",
+      "page": 559
+    },
+    {
+      "level": 1,
+      "title": "11.7 Evolución del universo primigenio",
+      "page": 564
+    },
+    {
+      "level": 1,
+      "title": "Revisión Del Capítulo",
+      "page": 572
+    },
+    {
+      "level": 0,
+      "title": "Apéndice A Unidades",
+      "page": 581
+    },
+    {
+      "level": 0,
+      "title": "Apéndice B Factores de conversión",
+      "page": 585
+    },
+    {
+      "level": 0,
+      "title": "Apéndice C Constantes fundamentales",
+      "page": 589
+    },
+    {
+      "level": 0,
+      "title": "Apéndice D Datos astronómicos",
+      "page": 591
+    },
+    {
+      "level": 0,
+      "title": "Apéndice E Fórmulas matemáticas",
+      "page": 593
+    },
+    {
+      "level": 0,
+      "title": "Apéndice F Química",
+      "page": 597
+    },
+    {
+      "level": 0,
+      "title": "Apéndice G El alfabeto griego",
+      "page": 599
+    },
+    {
+      "level": 0,
+      "title": "Clave de Respuestas",
+      "page": 601
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 1",
+      "page": 601
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 2",
+      "page": 603
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 3",
+      "page": 610
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 4",
+      "page": 612
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 5",
+      "page": 613
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 6",
+      "page": 617
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 7",
+      "page": 619
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 8",
+      "page": 621
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 9",
+      "page": 625
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 10",
+      "page": 628
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 11",
+      "page": 631
+    },
+    {
+      "level": 0,
+      "title": "Índice",
+      "page": 635
+    },
+    {
+      "level": 0,
+      "title": "Blank Page",
+      "page": 2
+    }
+  ],
+  "description": "Física universitaria es una colección de tres volúmenes que cumple con los requisitos de alcance y secuencia para los cursos de física de dos y tres semestres con base en el cálculo. El volumen 1 abarca la mecánica, el sonido, las oscilaciones y las ondas. El volumen 2 abarca la termodinámica, la electricidad y el magnetismo, y el volumen 3 abarca la óptica y la física moderna. Este libro de texto hace hincapié en la conexión entre la teoría y la práctica, por lo que los conceptos de la física se tornan interesantes y accesibles para los estudiantes. Al mismo tiempo, se mantiene el rigor matemático propio de la materia. Los ejemplos frecuentes y categóricos se centran en cómo abordar un problema, cómo trabajar con las ecuaciones y cómo comprobar y generalizar el resultado.Física universitaria fue traducido de su versión original en inglés después de varios años de uso por cientos de colegios y universidades. La traducción fue realizada por especialistas e incluye el texto en español, e",
+  "toc_source": "pdf_outline"
+}

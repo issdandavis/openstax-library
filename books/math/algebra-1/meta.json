@@ -1,0 +1,5575 @@
+{
+  "title": "Algebra 1",
+  "slug": "algebra-1",
+  "openstax_id": 867,
+  "language": "en",
+  "authors": [
+    "Lynn Marecek",
+    "MaryAnne Anthony-Smith",
+    "Andrea Honeycutt Mathis",
+    "Jay Abramson",
+    "Sharon North",
+    "Amy Baldwin",
+    "Alyssa Howell"
+  ],
+  "subjects": [
+    "Math"
+  ],
+  "primary_subject": "Math",
+  "k12_subjects": [
+    {
+      "category": "Math",
+      "name": "Algebra"
+    },
+    {
+      "category": "Math",
+      "name": "Math"
+    }
+  ],
+  "cte_pathways": [],
+  "book_state": "live",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY-NC-SA 4.0",
+  "isbn_digital": "978-1-961584-47-1",
+  "isbn_print": "979-8-385195-88-6",
+  "official_web_url": "https://openstax.org/details/books/algebra-1",
+  "online_reader_url": "https://openstax.org/books/algebra-1/pages/quick-start",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/algebra-1_-_WEB.pdf",
+  "pdf_filename": "algebra-1.pdf",
+  "pdf_bytes": 82715252,
+  "page_count": 1535,
+  "word_count": 305786,
+  "text_paths": [
+    "books/math/algebra-1/text.txt"
+  ],
+  "markdown_paths": [
+    "books/math/algebra-1/book.md"
+  ],
+  "chapters": [
+    "Unit 1 Overview and Readiness",
+    "Unit 2 Overview and Readiness",
+    "Unit 3 Overview and Readiness",
+    "Unit 4 Overview and Readiness",
+    "Unit 5 Overview and Readiness",
+    "Unit 6 Overview and Readiness",
+    "Unit 6 Inquiry Project: Area Model Multiplication",
+    "Unit 7 Overview and Readiness",
+    "Unit 8 Overview and Readiness",
+    "Unit 9 Overview and Readiness"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contents",
+      "page": 7
+    },
+    {
+      "level": 1,
+      "title": "About this Course",
+      "page": 35
+    },
+    {
+      "level": 0,
+      "title": "Students Start Here",
+      "page": 37
+    },
+    {
+      "level": 1,
+      "title": "Quick Start",
+      "page": 37
+    },
+    {
+      "level": 1,
+      "title": "Using Desmos",
+      "page": 39
+    },
+    {
+      "level": 1,
+      "title": "Additional Resources",
+      "page": 42
+    },
+    {
+      "level": 0,
+      "title": "Unit 1 Overview and Readiness",
+      "page": 43
+    },
+    {
+      "level": 1,
+      "title": "Unit 1 Overview",
+      "page": 43
+    },
+    {
+      "level": 1,
+      "title": "Solve Linear Equations: Mini-Lesson Review",
+      "page": 43
+    },
+    {
+      "level": 1,
+      "title": "Classify Equations: Mini-Lesson Review",
+      "page": 45
+    },
+    {
+      "level": 1,
+      "title": "Find Coordinates: Mini-Lesson Review",
+      "page": 47
+    },
+    {
+      "level": 1,
+      "title": "Unit 1 Overview: Wrap Up",
+      "page": 49
+    },
+    {
+      "level": 0,
+      "title": "Lesson 1.1 Exploring Expressions and Equations",
+      "page": 51
+    },
+    {
+      "level": 1,
+      "title": "1.1.0 Lesson Overview",
+      "page": 51
+    },
+    {
+      "level": 1,
+      "title": "1.1.1 Understanding Value",
+      "page": 51
+    },
+    {
+      "level": 1,
+      "title": "1.1.2 Creating Expressions to Estimate Cost, Part 1",
+      "page": 51
+    },
+    {
+      "level": 1,
+      "title": "1.1.3 Understanding Constraints",
+      "page": 54
+    },
+    {
+      "level": 1,
+      "title": "1.1.4 Creating Expressions to Estimate Cost, Part 2",
+      "page": 56
+    },
+    {
+      "level": 1,
+      "title": "1.1.5 Practice",
+      "page": 57
+    },
+    {
+      "level": 1,
+      "title": "1.1.6 Lesson Summary",
+      "page": 59
+    },
+    {
+      "level": 0,
+      "title": "Lesson 1.2 Writing Equations to Model Relationships, Part 1",
+      "page": 61
+    },
+    {
+      "level": 1,
+      "title": "1.2.0 Lesson Overview",
+      "page": 61
+    },
+    {
+      "level": 1,
+      "title": "1.2.1 Finding the Percent of 200",
+      "page": 61
+    },
+    {
+      "level": 1,
+      "title": "1.2.2 Modeling with Equations to Find Edges in Platonic Solids",
+      "page": 61
+    },
+    {
+      "level": 1,
+      "title": "1.2.3 Writing Equations to Represent Relationships",
+      "page": 64
+    },
+    {
+      "level": 1,
+      "title": "1.2.4 Writing Equations to Represent Relationships with Percentages",
+      "page": 66
+    },
+    {
+      "level": 1,
+      "title": "1.2.5 Writing Equations to Represent T-Shirts",
+      "page": 67
+    },
+    {
+      "level": 1,
+      "title": "1.2.6 Practice",
+      "page": 68
+    },
+    {
+      "level": 1,
+      "title": "1.2.7 Lesson Summary",
+      "page": 70
+    },
+    {
+      "level": 0,
+      "title": "Lesson 1.3 Writing Equations to Model Relationships, Part 2",
+      "page": 71
+    },
+    {
+      "level": 1,
+      "title": "1.3.0 Lesson Overview",
+      "page": 71
+    },
+    {
+      "level": 1,
+      "title": "1.3.1 Finding a Relationship between x and y",
+      "page": 71
+    },
+    {
+      "level": 1,
+      "title": "1.3.2 Describing Relationships Using Words and Equations",
+      "page": 71
+    },
+    {
+      "level": 1,
+      "title": "1.3.3 Identifying and Representing Relationships",
+      "page": 74
+    },
+    {
+      "level": 1,
+      "title": "1.3.4 Writing an Equation to Represent a Relationship",
+      "page": 76
+    },
+    {
+      "level": 1,
+      "title": "1.3.5 Practice",
+      "page": 77
+    },
+    {
+      "level": 1,
+      "title": "1.3.6 Lesson Summary",
+      "page": 79
+    },
+    {
+      "level": 0,
+      "title": "Lesson 1.4 Equations and Their Solutions",
+      "page": 81
+    },
+    {
+      "level": 1,
+      "title": "1.4.0 Lesson Overview",
+      "page": 81
+    },
+    {
+      "level": 1,
+      "title": "1.4.1 Finding the Solution to an Equation in One Variable, Part 1",
+      "page": 81
+    },
+    {
+      "level": 1,
+      "title": "1.4.2 Writing Equations to Represent Constraints",
+      "page": 81
+    },
+    {
+      "level": 1,
+      "title": "1.4.3 Finding the Solution to an Equation in Two Variables",
+      "page": 83
+    },
+    {
+      "level": 1,
+      "title": "1.4.4 Finding the Solution to an Equation in One Variable, Part 2",
+      "page": 84
+    },
+    {
+      "level": 1,
+      "title": "1.4.5 Practice",
+      "page": 86
+    },
+    {
+      "level": 1,
+      "title": "1.4.6 Lesson Summary",
+      "page": 88
+    },
+    {
+      "level": 0,
+      "title": "Lesson 1.5 Equations and Their Graphs",
+      "page": 89
+    },
+    {
+      "level": 1,
+      "title": "1.5.0 Lesson Overview",
+      "page": 89
+    },
+    {
+      "level": 1,
+      "title": "1.5.1 Analyzing Graphs of Linear Equations",
+      "page": 89
+    },
+    {
+      "level": 1,
+      "title": "1.5.2 Graphing Linear Functions in Two Variables",
+      "page": 90
+    },
+    {
+      "level": 1,
+      "title": "1.5.3 Examining an Equation in Two Variables and Its Graph, Part 1",
+      "page": 91
+    },
+    {
+      "level": 1,
+      "title": "1.5.4 Writing, Graphing, and Solving a Linear Equation",
+      "page": 94
+    },
+    {
+      "level": 1,
+      "title": "1.5.5 Examining an Equation in Two Variables and Its Graph, Part 2",
+      "page": 97
+    },
+    {
+      "level": 1,
+      "title": "1.5.6 Practice",
+      "page": 98
+    },
+    {
+      "level": 1,
+      "title": "1.5.7 Lesson Summary",
+      "page": 100
+    },
+    {
+      "level": 0,
+      "title": "Lesson 1.6 Equivalent Equations",
+      "page": 101
+    },
+    {
+      "level": 1,
+      "title": "1.6.0 Lesson Overview",
+      "page": 101
+    },
+    {
+      "level": 1,
+      "title": "1.6.1 Exploring Equivalent Expressions",
+      "page": 101
+    },
+    {
+      "level": 1,
+      "title": "1.6.2 Expressing Relationships as Equations",
+      "page": 101
+    },
+    {
+      "level": 1,
+      "title": "1.6.3 Exploring Related Equations",
+      "page": 103
+    },
+    {
+      "level": 1,
+      "title": "1.6.4 Recognizing Related Equations",
+      "page": 105
+    },
+    {
+      "level": 1,
+      "title": "1.6.5 Practice",
+      "page": 106
+    },
+    {
+      "level": 1,
+      "title": "1.6.6 Lesson Summary",
+      "page": 108
+    },
+    {
+      "level": 0,
+      "title": "Lesson 1.7 Explaining Steps for Rewriting Equations",
+      "page": 109
+    },
+    {
+      "level": 1,
+      "title": "1.7.0 Lesson Overview",
+      "page": 109
+    },
+    {
+      "level": 1,
+      "title": "1.7.1 Determining if Zero Is a Solution",
+      "page": 109
+    },
+    {
+      "level": 1,
+      "title": "1.7.2 Explaining Acceptable Moves to Solve an Equation",
+      "page": 109
+    },
+    {
+      "level": 1,
+      "title": "1.7.3 Understanding Equations with No Solution or Infinitely Many",
+      "page": 112
+    },
+    {
+      "level": 1,
+      "title": "1.7.4 Solving Equations by Dividing Values",
+      "page": 115
+    },
+    {
+      "level": 1,
+      "title": "1.7.5 Practice",
+      "page": 116
+    },
+    {
+      "level": 1,
+      "title": "1.7.6 Lesson Summary",
+      "page": 117
+    },
+    {
+      "level": 0,
+      "title": "Lesson 1.8 Choosing the Correct Variable to Solve For, Part 1",
+      "page": 119
+    },
+    {
+      "level": 1,
+      "title": "1.8.0 Lesson Overview",
+      "page": 119
+    },
+    {
+      "level": 1,
+      "title": "1.8.1 Expressing Relationships between Two Quantities",
+      "page": 119
+    },
+    {
+      "level": 1,
+      "title": "1.8.2 Identifying the Most Useful Form of an Equation",
+      "page": 120
+    },
+    {
+      "level": 1,
+      "title": "1.8.3 Writing Equations and Isolating Variables",
+      "page": 124
+    },
+    {
+      "level": 1,
+      "title": "1.8.4 Writing Equations Given Dimensions of Shapes",
+      "page": 126
+    },
+    {
+      "level": 1,
+      "title": "1.8.5 Practice",
+      "page": 127
+    },
+    {
+      "level": 1,
+      "title": "1.8.6 Lesson Summary",
+      "page": 129
+    },
+    {
+      "level": 0,
+      "title": "Lesson 1.9 Choosing the Correct Variable to Solve For, Part 2",
+      "page": 131
+    },
+    {
+      "level": 1,
+      "title": "1.9.0 Lesson Overview",
+      "page": 131
+    },
+    {
+      "level": 1,
+      "title": "1.9.1 Rearranging an Equation in Three Variables",
+      "page": 131
+    },
+    {
+      "level": 1,
+      "title": "1.9.2 Writing an Equation to Represent a Constraint",
+      "page": 132
+    },
+    {
+      "level": 1,
+      "title": "1.9.3 Writing and Rearranging Equations in Two Variables",
+      "page": 134
+    },
+    {
+      "level": 1,
+      "title": "1.9.4 Solving for a Specified Variable",
+      "page": 138
+    },
+    {
+      "level": 1,
+      "title": "1.9.5 Practice",
+      "page": 139
+    },
+    {
+      "level": 1,
+      "title": "1.9.6 Lesson Summary",
+      "page": 140
+    },
+    {
+      "level": 0,
+      "title": "Lesson 1.10 Connecting Equations to Graphs, Part 1",
+      "page": 141
+    },
+    {
+      "level": 1,
+      "title": "1.10.0 Lesson Overview",
+      "page": 141
+    },
+    {
+      "level": 1,
+      "title": "1.10.1 Interpreting Equations in Context",
+      "page": 141
+    },
+    {
+      "level": 1,
+      "title": "1.10.2 Graphing Equations in Context",
+      "page": 142
+    },
+    {
+      "level": 1,
+      "title": "1.10.3 Writing and Graphing Equations in Standard Form",
+      "page": 148
+    },
+    {
+      "level": 1,
+      "title": "1.10.4 Matching Equations and Graphs",
+      "page": 149
+    },
+    {
+      "level": 1,
+      "title": "1.10.5 Practice",
+      "page": 150
+    },
+    {
+      "level": 1,
+      "title": "1.10.6 Lesson Summary",
+      "page": 152
+    },
+    {
+      "level": 0,
+      "title": "Lesson 1.11 Connecting Equations to Graphs, Part 2",
+      "page": 153
+    },
+    {
+      "level": 1,
+      "title": "1.11.0 Lesson Overview",
+      "page": 153
+    },
+    {
+      "level": 1,
+      "title": "1.11.1 Applying the Distributive Property to Rewrite Expressions",
+      "page": 153
+    },
+    {
+      "level": 1,
+      "title": "1.11.2 Relating Two-Variable Equations, Their Graphs, and Situations",
+      "page": 153
+    },
+    {
+      "level": 1,
+      "title": "1.11.3 Reasoning Symbolically and Abstractly about Linear Equations",
+      "page": 157
+    },
+    {
+      "level": 1,
+      "title": "1.11.4 Identifying the Features of a Graph",
+      "page": 159
+    },
+    {
+      "level": 1,
+      "title": "1.11.5 Practice",
+      "page": 160
+    },
+    {
+      "level": 1,
+      "title": "1.11.6 Lesson Summary",
+      "page": 162
+    },
+    {
+      "level": 0,
+      "title": "Lesson 1.12 Writing the Equation of a Line",
+      "page": 163
+    },
+    {
+      "level": 1,
+      "title": "1.12.0 Lesson Overview",
+      "page": 163
+    },
+    {
+      "level": 1,
+      "title": "1.12.1 Using the Slope Formula",
+      "page": 163
+    },
+    {
+      "level": 1,
+      "title": "1.12.2 Writing an Equation Given the Slope and y -intercept",
+      "page": 163
+    },
+    {
+      "level": 1,
+      "title": "1.12.3 Writing an Equation Given the Slope and a Point",
+      "page": 166
+    },
+    {
+      "level": 1,
+      "title": "1.12.4 Writing Equations in Different Forms",
+      "page": 168
+    },
+    {
+      "level": 1,
+      "title": "1.12.5 Writing an Equation Given Two Points",
+      "page": 170
+    },
+    {
+      "level": 1,
+      "title": "1.12.6 Choosing a Method to Write an Equation",
+      "page": 172
+    },
+    {
+      "level": 1,
+      "title": "1.12.7 Practice",
+      "page": 174
+    },
+    {
+      "level": 1,
+      "title": "1.12.8 Lesson Summary",
+      "page": 176
+    },
+    {
+      "level": 0,
+      "title": "Lesson 1.13 Lines from Tables and Graphs",
+      "page": 177
+    },
+    {
+      "level": 1,
+      "title": "1.13.0 Lesson Overview",
+      "page": 177
+    },
+    {
+      "level": 1,
+      "title": "1.13.1 Writing Linear Equations",
+      "page": 177
+    },
+    {
+      "level": 1,
+      "title": "1.13.2 Creating Tables from Verbal Descriptions",
+      "page": 177
+    },
+    {
+      "level": 1,
+      "title": "1.13.3 Matching Tables, Equations, and Graphs",
+      "page": 180
+    },
+    {
+      "level": 1,
+      "title": "1.13.4 Creating a Table from an Equation",
+      "page": 182
+    },
+    {
+      "level": 1,
+      "title": "1.13.5 Practice",
+      "page": 183
+    },
+    {
+      "level": 1,
+      "title": "1.13.6 Lesson Summary",
+      "page": 185
+    },
+    {
+      "level": 0,
+      "title": "Lesson 1.14 Writing Equations of Parallel and Perpendicular Lines",
+      "page": 187
+    },
+    {
+      "level": 1,
+      "title": "1.14.0 Lesson Overview",
+      "page": 187
+    },
+    {
+      "level": 1,
+      "title": "1.14.1 Using Point-Slope Form to Write the Equation of a Line",
+      "page": 187
+    },
+    {
+      "level": 1,
+      "title": "1.14.2 Writing Equations for Point-Slope and Slope-Intercept",
+      "page": 188
+    },
+    {
+      "level": 1,
+      "title": "1.14.3 Writing an Equation of a Line Parallel to a Given Line",
+      "page": 189
+    },
+    {
+      "level": 1,
+      "title": "1.14.4 Writing an Equation of a Line Perpendicular to a Given Line",
+      "page": 192
+    },
+    {
+      "level": 1,
+      "title": "1.14.5 Writing an Equation of a Line Parallel or Perpendicular to an Axis",
+      "page": 194
+    },
+    {
+      "level": 1,
+      "title": "1.14.6 Drawing Parallel and Perpendicular Lines",
+      "page": 198
+    },
+    {
+      "level": 1,
+      "title": "1.14.7 Practice",
+      "page": 199
+    },
+    {
+      "level": 1,
+      "title": "1.14.8 Lesson Summary",
+      "page": 201
+    },
+    {
+      "level": 0,
+      "title": "Lesson 1.15 Direct Variation",
+      "page": 203
+    },
+    {
+      "level": 1,
+      "title": "1.15.0 Lesson Overview",
+      "page": 203
+    },
+    {
+      "level": 1,
+      "title": "1.15.1 Solving Proportions",
+      "page": 203
+    },
+    {
+      "level": 1,
+      "title": "1.15.2 Modeling Equations Using Direct Variation",
+      "page": 203
+    },
+    {
+      "level": 1,
+      "title": "1.15.3 Using Direct Variation to Solve Application Problems, Part 1",
+      "page": 205
+    },
+    {
+      "level": 1,
+      "title": "1.15.4 Using Direct Variation to Solve Application Problems, Part 2",
+      "page": 207
+    },
+    {
+      "level": 1,
+      "title": "1.15.5 Practice",
+      "page": 208
+    },
+    {
+      "level": 1,
+      "title": "1.15.6 Lesson Summary",
+      "page": 209
+    },
+    {
+      "level": 0,
+      "title": "Project 1: Slopes and Intercepts",
+      "page": 211
+    },
+    {
+      "level": 1,
+      "title": "Project 1 Overview",
+      "page": 211
+    },
+    {
+      "level": 1,
+      "title": "Notice and Wonder Graph Features",
+      "page": 211
+    },
+    {
+      "level": 1,
+      "title": "Matching Graph and Equations",
+      "page": 211
+    },
+    {
+      "level": 1,
+      "title": "Unit 1 Wrap Up",
+      "page": 214
+    },
+    {
+      "level": 0,
+      "title": "Unit 2 Overview and Readiness",
+      "page": 215
+    },
+    {
+      "level": 1,
+      "title": "Unit 2 Overview",
+      "page": 215
+    },
+    {
+      "level": 1,
+      "title": "Determine the Ordered Pair: Mini-Lesson Review",
+      "page": 215
+    },
+    {
+      "level": 1,
+      "title": "Find the Slope and y-intercept: Mini-Lesson Review",
+      "page": 218
+    },
+    {
+      "level": 1,
+      "title": "Find the x- and y-intercepts: Mini-Lesson Review",
+      "page": 220
+    },
+    {
+      "level": 1,
+      "title": "Unit 2 Overview: Wrap Up",
+      "page": 222
+    },
+    {
+      "level": 0,
+      "title": "Lesson 2.1 Writing and Graphing Systems of Equations",
+      "page": 223
+    },
+    {
+      "level": 1,
+      "title": "2.1.0 Lesson Overview",
+      "page": 223
+    },
+    {
+      "level": 1,
+      "title": "2.1.1 Understanding Constraints and Values",
+      "page": 223
+    },
+    {
+      "level": 1,
+      "title": "2.1.2 Writing and Graphing Equations",
+      "page": 224
+    },
+    {
+      "level": 1,
+      "title": "2.1.3 Meeting Constraints",
+      "page": 228
+    },
+    {
+      "level": 1,
+      "title": "2.1.4 Exploring a System of Equations",
+      "page": 230
+    },
+    {
+      "level": 1,
+      "title": "2.1.5 Practice",
+      "page": 232
+    },
+    {
+      "level": 1,
+      "title": "2.1.6 Lesson Summary",
+      "page": 234
+    },
+    {
+      "level": 0,
+      "title": "Lesson 2.2 Writing Systems of Equations",
+      "page": 235
+    },
+    {
+      "level": 1,
+      "title": "2.2.0 Lesson Overview",
+      "page": 235
+    },
+    {
+      "level": 1,
+      "title": "2.2.1 Interpreting Graphs of Systems of Equations",
+      "page": 235
+    },
+    {
+      "level": 1,
+      "title": "2.2.2 Writing Systems of Equations from Tables",
+      "page": 236
+    },
+    {
+      "level": 1,
+      "title": "2.2.3 Graphs of Systems of Equations",
+      "page": 238
+    },
+    {
+      "level": 1,
+      "title": "2.2.4 Systems of Equations in the Real-World",
+      "page": 243
+    },
+    {
+      "level": 1,
+      "title": "2.2.5 Practice",
+      "page": 244
+    },
+    {
+      "level": 1,
+      "title": "2.2.6 Lesson Summary",
+      "page": 247
+    },
+    {
+      "level": 0,
+      "title": "Lesson 2.3 Solving Systems by Substitution",
+      "page": 249
+    },
+    {
+      "level": 1,
+      "title": "2.3.0 Lesson Overview",
+      "page": 249
+    },
+    {
+      "level": 1,
+      "title": "2.3.1 Finding Connections between Graphs and Equations",
+      "page": 249
+    },
+    {
+      "level": 1,
+      "title": "2.3.2 Checking Solutions in Systems",
+      "page": 250
+    },
+    {
+      "level": 1,
+      "title": "2.3.3 Solving Equations Using Substitution",
+      "page": 252
+    },
+    {
+      "level": 1,
+      "title": "2.3.4 Solving More Equations",
+      "page": 254
+    },
+    {
+      "level": 1,
+      "title": "2.3.5 Practice",
+      "page": 256
+    },
+    {
+      "level": 1,
+      "title": "2.3.6 Lesson Summary",
+      "page": 258
+    },
+    {
+      "level": 0,
+      "title": "Lesson 2.4 Solving Systems by Elimination, Part 1",
+      "page": 259
+    },
+    {
+      "level": 1,
+      "title": "2.4.0 Lesson Overview",
+      "page": 259
+    },
+    {
+      "level": 1,
+      "title": "2.4.1 Combining Two True Equations",
+      "page": 259
+    },
+    {
+      "level": 1,
+      "title": "2.4.2 Adding Equations",
+      "page": 260
+    },
+    {
+      "level": 1,
+      "title": "2.4.3 Adding and Subtracting Systems of Equations and Using Their Graphs",
+      "page": 262
+    },
+    {
+      "level": 1,
+      "title": "2.4.4 Determining the Best Method for Solving a System of Equations",
+      "page": 266
+    },
+    {
+      "level": 1,
+      "title": "2.4.5 Practice",
+      "page": 267
+    },
+    {
+      "level": 1,
+      "title": "2.4.6 Lesson Summary",
+      "page": 269
+    },
+    {
+      "level": 0,
+      "title": "Lesson 2.5 Solving Systems by Elimination, Part 2",
+      "page": 271
+    },
+    {
+      "level": 1,
+      "title": "2.5.0 Lesson Overview",
+      "page": 271
+    },
+    {
+      "level": 1,
+      "title": "2.5.1 Writing and Evaluating New Equations",
+      "page": 271
+    },
+    {
+      "level": 1,
+      "title": "2.5.2 Adding Two Equations in a System",
+      "page": 272
+    },
+    {
+      "level": 1,
+      "title": "2.5.3 Solving Systems of Linear Equations in Two Variables",
+      "page": 274
+    },
+    {
+      "level": 1,
+      "title": "2.5.4 Solving Systems of Equations Using Real-World Examples",
+      "page": 276
+    },
+    {
+      "level": 1,
+      "title": "2.5.5 Practice",
+      "page": 277
+    },
+    {
+      "level": 1,
+      "title": "2.5.6 Lesson Summary",
+      "page": 279
+    },
+    {
+      "level": 0,
+      "title": "Lesson 2.6 Solving Systems by Elimination, Part 3",
+      "page": 281
+    },
+    {
+      "level": 1,
+      "title": "2.6.0 Lesson Overview",
+      "page": 281
+    },
+    {
+      "level": 1,
+      "title": "2.6.1 Multiplying Equations by a Number",
+      "page": 281
+    },
+    {
+      "level": 1,
+      "title": "2.6.2 Writing a New System to Solve a Given System",
+      "page": 282
+    },
+    {
+      "level": 1,
+      "title": "2.6.3 Finding Solutions to Unordered Sets of Equivalent Systems",
+      "page": 284
+    },
+    {
+      "level": 1,
+      "title": "2.6.4 Building Equivalent Systems",
+      "page": 286
+    },
+    {
+      "level": 1,
+      "title": "2.6.5 Practice",
+      "page": 287
+    },
+    {
+      "level": 1,
+      "title": "2.6.6 Lesson Summary",
+      "page": 289
+    },
+    {
+      "level": 0,
+      "title": "Lesson 2.7 Systems of Linear Equations and Their Solutions",
+      "page": 291
+    },
+    {
+      "level": 1,
+      "title": "2.7.0 Lesson Overview",
+      "page": 291
+    },
+    {
+      "level": 1,
+      "title": "2.7.1 Systems of Linear Equations with Infinitely Many Solutions",
+      "page": 291
+    },
+    {
+      "level": 1,
+      "title": "2.7.2 Systems of Linear Equations with No Solution",
+      "page": 291
+    },
+    {
+      "level": 1,
+      "title": "2.7.3 Sorting Systems of Equations Based on Number of Solutions",
+      "page": 293
+    },
+    {
+      "level": 1,
+      "title": "2.7.4 Writing Consistent and Inconsistent Systems of Equations",
+      "page": 294
+    },
+    {
+      "level": 1,
+      "title": "2.7.5 Practice",
+      "page": 295
+    },
+    {
+      "level": 1,
+      "title": "2.7.6 Lesson Summary",
+      "page": 297
+    },
+    {
+      "level": 0,
+      "title": "Lesson 2.8 Representing Situations with Inequalities",
+      "page": 299
+    },
+    {
+      "level": 1,
+      "title": "2.8.0 Lesson Overview",
+      "page": 299
+    },
+    {
+      "level": 1,
+      "title": "2.8.1 Understanding Inequality Symbols",
+      "page": 299
+    },
+    {
+      "level": 1,
+      "title": "2.8.2 Identifying Constraints in Inequalities",
+      "page": 299
+    },
+    {
+      "level": 1,
+      "title": "2.8.3 Writing Inequalities to Represent Constraints",
+      "page": 301
+    },
+    {
+      "level": 1,
+      "title": "2.8.4 Writing More Inequalities",
+      "page": 302
+    },
+    {
+      "level": 1,
+      "title": "2.8.5 Practice",
+      "page": 303
+    },
+    {
+      "level": 1,
+      "title": "2.8.6 Lesson Summary",
+      "page": 305
+    },
+    {
+      "level": 0,
+      "title": "Lesson 2.9 Solutions to Inequalities",
+      "page": 307
+    },
+    {
+      "level": 1,
+      "title": "2.9.0 Lesson Overview",
+      "page": 307
+    },
+    {
+      "level": 1,
+      "title": "2.9.1 Writing Solutions to Inequalities",
+      "page": 307
+    },
+    {
+      "level": 1,
+      "title": "2.9.2 Graphing Inequalities",
+      "page": 307
+    },
+    {
+      "level": 1,
+      "title": "2.9.3 Understanding the Meaning of an Inequality",
+      "page": 310
+    },
+    {
+      "level": 1,
+      "title": "2.9.4 Making Sense of Inequalities and Their Solutions",
+      "page": 312
+    },
+    {
+      "level": 1,
+      "title": "2.9.5 Comparing Equality and Inequality",
+      "page": 312
+    },
+    {
+      "level": 1,
+      "title": "2.9.6 Using Technology to Visualize Inequality Solutions",
+      "page": 315
+    },
+    {
+      "level": 1,
+      "title": "2.9.7 Identifying Inequality Solutions on a Graph",
+      "page": 316
+    },
+    {
+      "level": 1,
+      "title": "2.9.8 Practice",
+      "page": 317
+    },
+    {
+      "level": 1,
+      "title": "2.9.9 Lesson Summary",
+      "page": 319
+    },
+    {
+      "level": 0,
+      "title": "Lesson 2.10 Writing and Solving Inequalities in One Variable",
+      "page": 321
+    },
+    {
+      "level": 1,
+      "title": "2.10.0 Lesson Overview",
+      "page": 321
+    },
+    {
+      "level": 1,
+      "title": "2.10.1 Writing an Inequality to Represent a Constraint",
+      "page": 321
+    },
+    {
+      "level": 1,
+      "title": "2.10.2 Using Inequalities to Solve a Problem",
+      "page": 321
+    },
+    {
+      "level": 1,
+      "title": "2.10.3 Different Ways of Solving an Inequality",
+      "page": 323
+    },
+    {
+      "level": 1,
+      "title": "2.10.4 Matching Inequalities and Solutions",
+      "page": 325
+    },
+    {
+      "level": 1,
+      "title": "2.10.5 Solving Inequalities",
+      "page": 326
+    },
+    {
+      "level": 1,
+      "title": "2.10.6 Writing Inequalities to Represent a Situation",
+      "page": 329
+    },
+    {
+      "level": 1,
+      "title": "2.10.7 Practice",
+      "page": 331
+    },
+    {
+      "level": 1,
+      "title": "2.10.8 Lesson Summary",
+      "page": 333
+    },
+    {
+      "level": 0,
+      "title": "Lesson 2.11 Graphing Linear Inequalities in Two Variables",
+      "page": 335
+    },
+    {
+      "level": 1,
+      "title": "2.11.0 Lesson Overview",
+      "page": 335
+    },
+    {
+      "level": 1,
+      "title": "2.11.1 Using Computation and Reasoning",
+      "page": 335
+    },
+    {
+      "level": 1,
+      "title": "2.11.2 Finding Solutions to Inequalities on the Coordinate Plane",
+      "page": 335
+    },
+    {
+      "level": 1,
+      "title": "2.11.3 Sketching Solutions to Inequalities",
+      "page": 338
+    },
+    {
+      "level": 1,
+      "title": "2.11.4 Shading Boundary Line Regions",
+      "page": 344
+    },
+    {
+      "level": 1,
+      "title": "2.11.5 Practice",
+      "page": 345
+    },
+    {
+      "level": 1,
+      "title": "2.11.6 Lesson Summary",
+      "page": 347
+    },
+    {
+      "level": 0,
+      "title": "Lesson 2.12 Using Linear Inequalities as Constraints",
+      "page": 349
+    },
+    {
+      "level": 1,
+      "title": "2.12.0 Lesson Overview",
+      "page": 349
+    },
+    {
+      "level": 1,
+      "title": "2.12.1 Sketching a Graph to Represent an Equation",
+      "page": 349
+    },
+    {
+      "level": 1,
+      "title": "2.12.2 Writing an Inequality to Represent a Constraint",
+      "page": 350
+    },
+    {
+      "level": 1,
+      "title": "2.12.3 Graphing Solutions and Interpreting Points",
+      "page": 351
+    },
+    {
+      "level": 1,
+      "title": "2.12.4 Recognizing Points Along Boundary Line",
+      "page": 354
+    },
+    {
+      "level": 1,
+      "title": "2.12.5 Recognizing Points for an Inequality",
+      "page": 354
+    },
+    {
+      "level": 1,
+      "title": "2.12.6 Practice",
+      "page": 356
+    },
+    {
+      "level": 1,
+      "title": "2.12.7 Lesson Summary",
+      "page": 361
+    },
+    {
+      "level": 0,
+      "title": "Lesson 2.13 Solving Problems with Inequalities in Two Variables",
+      "page": 363
+    },
+    {
+      "level": 1,
+      "title": "2.13.0 Lesson Overview",
+      "page": 363
+    },
+    {
+      "level": 1,
+      "title": "2.13.1 Graphing Inequalities with Technology",
+      "page": 363
+    },
+    {
+      "level": 1,
+      "title": "2.13.2 Solving Problems with Inequalities in Two Variables",
+      "page": 364
+    },
+    {
+      "level": 1,
+      "title": "2.13.3 Matching Representations of Inequalities",
+      "page": 368
+    },
+    {
+      "level": 1,
+      "title": "2.13.4 Solving Inequality Problems Using Tables",
+      "page": 370
+    },
+    {
+      "level": 1,
+      "title": "2.13.5 Graphing Solutions to an Inequality",
+      "page": 376
+    },
+    {
+      "level": 1,
+      "title": "2.13.6 Practice",
+      "page": 378
+    },
+    {
+      "level": 1,
+      "title": "2.13.7 Lesson Summary",
+      "page": 381
+    },
+    {
+      "level": 0,
+      "title": "Lesson 2.14 Solutions to Systems of Linear Inequalities in Two Variables",
+      "page": 383
+    },
+    {
+      "level": 1,
+      "title": "2.14.0 Lesson Overview",
+      "page": 383
+    },
+    {
+      "level": 1,
+      "title": "2.14.1 Modeling Equations to Solve a Riddle",
+      "page": 383
+    },
+    {
+      "level": 1,
+      "title": "2.14.2 Finding a Pair of Values that Satisfies Multiple Inequalities",
+      "page": 383
+    },
+    {
+      "level": 1,
+      "title": "2.14.3 Writing Systems of Inequalities that Represent Situations",
+      "page": 386
+    },
+    {
+      "level": 1,
+      "title": "2.14.4 Graphing Solutions of Systems of Inequalities",
+      "page": 389
+    },
+    {
+      "level": 1,
+      "title": "2.14.5 Writing Inequalities for Situations and Representing on a Graph",
+      "page": 393
+    },
+    {
+      "level": 1,
+      "title": "2.14.6 Practice",
+      "page": 394
+    },
+    {
+      "level": 1,
+      "title": "2.14.7 Lesson Summary",
+      "page": 396
+    },
+    {
+      "level": 0,
+      "title": "Lesson 2.15 Solving Problems with Systems of Linear Inequalities in Two Variables",
+      "page": 397
+    },
+    {
+      "level": 1,
+      "title": "2.15.0 Lesson Overview",
+      "page": 397
+    },
+    {
+      "level": 1,
+      "title": "2.15.1 Analyzing Graphs that Represent Linear Equations and Inequalities",
+      "page": 397
+    },
+    {
+      "level": 1,
+      "title": "2.15.2 Determining if Points on Boundary Lines Are Solutions to a System",
+      "page": 398
+    },
+    {
+      "level": 1,
+      "title": "2.15.3 Solving Problems to Satisfy Multiple Constraints Simultaneously",
+      "page": 402
+    },
+    {
+      "level": 1,
+      "title": "2.15.4 Identifying Graph Regions Included in a System’s Solution",
+      "page": 405
+    },
+    {
+      "level": 1,
+      "title": "2.15.5 Practice",
+      "page": 406
+    },
+    {
+      "level": 1,
+      "title": "2.15.6 Lesson Summary",
+      "page": 409
+    },
+    {
+      "level": 0,
+      "title": "Project 2: Modeling with Systems of Inequalities in Two Variables",
+      "page": 411
+    },
+    {
+      "level": 1,
+      "title": "Project 2 Overview",
+      "page": 411
+    },
+    {
+      "level": 1,
+      "title": "Determine a Solution to Inequalities",
+      "page": 411
+    },
+    {
+      "level": 1,
+      "title": "Interpret a Set of Mathematical Models",
+      "page": 411
+    },
+    {
+      "level": 1,
+      "title": "Perform Mathematical Modeling",
+      "page": 412
+    },
+    {
+      "level": 1,
+      "title": "Unit 2 Wrap Up",
+      "page": 414
+    },
+    {
+      "level": 0,
+      "title": "Unit 3 Overview and Readiness",
+      "page": 415
+    },
+    {
+      "level": 1,
+      "title": "Unit 3 Overview",
+      "page": 415
+    },
+    {
+      "level": 1,
+      "title": "Distinguish Patterns: Mini-Lesson Review",
+      "page": 415
+    },
+    {
+      "level": 1,
+      "title": "Identify Positive and Negative Trends: Mini-Lesson Review",
+      "page": 418
+    },
+    {
+      "level": 1,
+      "title": "Interpret Slope and y-intercept: Mini-Lesson Review",
+      "page": 420
+    },
+    {
+      "level": 1,
+      "title": "Unit 3 Overview: Wrap Up",
+      "page": 422
+    },
+    {
+      "level": 0,
+      "title": "Lesson 3.1 Linear Models",
+      "page": 425
+    },
+    {
+      "level": 1,
+      "title": "3.1.0 Lesson Overview",
+      "page": 425
+    },
+    {
+      "level": 1,
+      "title": "3.1.1 Exploring Scatter Plots",
+      "page": 425
+    },
+    {
+      "level": 1,
+      "title": "3.1.2 Creating a Scatter Plot Using Data",
+      "page": 426
+    },
+    {
+      "level": 1,
+      "title": "3.1.3 Interpreting the Slope and Vertical Intercept of a Linear Model",
+      "page": 430
+    },
+    {
+      "level": 1,
+      "title": "3.1.4 Interpreting the Slope and Vertical Intercept of a Scatter Plot",
+      "page": 432
+    },
+    {
+      "level": 1,
+      "title": "3.1.5 Using an Equation for a Fit Line",
+      "page": 437
+    },
+    {
+      "level": 1,
+      "title": "3.1.6 Practice",
+      "page": 439
+    },
+    {
+      "level": 1,
+      "title": "3.1.7 Lesson Summary",
+      "page": 443
+    },
+    {
+      "level": 0,
+      "title": "Lesson 3.2 Fitting Lines",
+      "page": 445
+    },
+    {
+      "level": 1,
+      "title": "3.2.0 Lesson Overview",
+      "page": 445
+    },
+    {
+      "level": 1,
+      "title": "3.2.1 Selecting the Best Line",
+      "page": 445
+    },
+    {
+      "level": 1,
+      "title": "3.2.2 Determining the Best Line That Fits the Data",
+      "page": 446
+    },
+    {
+      "level": 1,
+      "title": "3.2.3 Writing Linear Models without Technology",
+      "page": 449
+    },
+    {
+      "level": 1,
+      "title": "3.2.4 Assessing the Fit of a Linear Model",
+      "page": 452
+    },
+    {
+      "level": 1,
+      "title": "3.2.5 Working with Fitted Lines",
+      "page": 457
+    },
+    {
+      "level": 1,
+      "title": "3.2.6 Practice",
+      "page": 458
+    },
+    {
+      "level": 1,
+      "title": "3.2.7 Lesson Summary",
+      "page": 460
+    },
+    {
+      "level": 0,
+      "title": "Lesson 3.3 Residuals",
+      "page": 461
+    },
+    {
+      "level": 1,
+      "title": "3.3.0 Lesson Overview",
+      "page": 461
+    },
+    {
+      "level": 1,
+      "title": "3.3.1 Subtracting an Estimated Value from an Actual Value",
+      "page": 461
+    },
+    {
+      "level": 1,
+      "title": "3.3.2 Plotting and Analyzing Residuals",
+      "page": 462
+    },
+    {
+      "level": 1,
+      "title": "3.3.3 Matching Residuals Graphs to Scatter Plots",
+      "page": 465
+    },
+    {
+      "level": 1,
+      "title": "3.3.4 Identifying Best Fit Line for Residuals on a Graph",
+      "page": 469
+    },
+    {
+      "level": 1,
+      "title": "3.3.5 Practice",
+      "page": 471
+    },
+    {
+      "level": 1,
+      "title": "3.3.6 Lesson Summary",
+      "page": 474
+    },
+    {
+      "level": 0,
+      "title": "Lesson 3.4 The Correlation Coefficient",
+      "page": 475
+    },
+    {
+      "level": 1,
+      "title": "3.4.0 Lesson Overview",
+      "page": 475
+    },
+    {
+      "level": 1,
+      "title": "3.4.1 Comparing Scatter Plots with Linear and Nonlinear Trends",
+      "page": 475
+    },
+    {
+      "level": 1,
+      "title": "3.4.2 Recognizing Differences in Scatter Plots",
+      "page": 476
+    },
+    {
+      "level": 1,
+      "title": "3.4.3 Finding the Correlation Coefficient with Technology",
+      "page": 480
+    },
+    {
+      "level": 1,
+      "title": "3.4.4 Matching Correlation Coefficients",
+      "page": 483
+    },
+    {
+      "level": 1,
+      "title": "3.4.5 Using Correlation Coefficient to Determine Best Fit",
+      "page": 492
+    },
+    {
+      "level": 1,
+      "title": "3.4.6 Practice",
+      "page": 493
+    },
+    {
+      "level": 1,
+      "title": "3.4.7 Lesson Summary",
+      "page": 497
+    },
+    {
+      "level": 0,
+      "title": "Lesson 3.5 Using the Correlation Coefficient",
+      "page": 499
+    },
+    {
+      "level": 1,
+      "title": "3.5.0 Lesson Overview",
+      "page": 499
+    },
+    {
+      "level": 1,
+      "title": "3.5.1 Using Bivariate Data in Context",
+      "page": 499
+    },
+    {
+      "level": 1,
+      "title": "3.5.2 Finding and Using Correlation Coefficient to Interpret the Strength of Linear Relationships",
+      "page": 501
+    },
+    {
+      "level": 1,
+      "title": "3.5.3 Using Correlation Coefficient to Describe Relationships between Two Variables",
+      "page": 505
+    },
+    {
+      "level": 1,
+      "title": "3.5.4 Interpreting the Correlation Coefficient",
+      "page": 507
+    },
+    {
+      "level": 1,
+      "title": "3.5.5 Practice",
+      "page": 508
+    },
+    {
+      "level": 1,
+      "title": "3.5.6 Lesson Summary",
+      "page": 510
+    },
+    {
+      "level": 0,
+      "title": "Lesson 3.6 Causal Relationships",
+      "page": 511
+    },
+    {
+      "level": 1,
+      "title": "3.6.0 Lesson Overview",
+      "page": 511
+    },
+    {
+      "level": 1,
+      "title": "3.6.1 Describe the Relationship between Variables",
+      "page": 511
+    },
+    {
+      "level": 1,
+      "title": "3.6.2 Describing How Two Variables Are Related",
+      "page": 511
+    },
+    {
+      "level": 1,
+      "title": "3.6.3 Using the Term Causal Relationship",
+      "page": 515
+    },
+    {
+      "level": 1,
+      "title": "3.6.4 Determining the Type of Relationship",
+      "page": 517
+    },
+    {
+      "level": 1,
+      "title": "3.6.5 Practice",
+      "page": 518
+    },
+    {
+      "level": 1,
+      "title": "3.6.6 Lesson Summary",
+      "page": 519
+    },
+    {
+      "level": 0,
+      "title": "Project 3: Two-Variable Statistics",
+      "page": 521
+    },
+    {
+      "level": 1,
+      "title": "Project 3 Overview",
+      "page": 521
+    },
+    {
+      "level": 1,
+      "title": "Estimate Lengths",
+      "page": 521
+    },
+    {
+      "level": 1,
+      "title": "Analyze Data",
+      "page": 521
+    },
+    {
+      "level": 1,
+      "title": "Unit 3 Wrap Up",
+      "page": 522
+    },
+    {
+      "level": 0,
+      "title": "Inquiry Project: Defining Functions",
+      "page": 523
+    },
+    {
+      "level": 1,
+      "title": "Inquiry Project Overview",
+      "page": 523
+    },
+    {
+      "level": 1,
+      "title": "Simulating Relationships",
+      "page": 523
+    },
+    {
+      "level": 1,
+      "title": "What is a function?",
+      "page": 524
+    },
+    {
+      "level": 1,
+      "title": "Different Kinds of Functions",
+      "page": 526
+    },
+    {
+      "level": 0,
+      "title": "Unit 4 Overview and Readiness",
+      "page": 529
+    },
+    {
+      "level": 1,
+      "title": "Unit 4 Overview",
+      "page": 529
+    },
+    {
+      "level": 1,
+      "title": "Find Slope: Mini-Lesson Review",
+      "page": 529
+    },
+    {
+      "level": 1,
+      "title": "Describe Graphs: Mini-Lesson Review",
+      "page": 533
+    },
+    {
+      "level": 1,
+      "title": "Extend a Pattern: Mini-Lesson Review",
+      "page": 536
+    },
+    {
+      "level": 1,
+      "title": "Unit 4 Overview: Wrap Up",
+      "page": 537
+    },
+    {
+      "level": 0,
+      "title": "Lesson 4.1 Describing and Graphing Situations",
+      "page": 539
+    },
+    {
+      "level": 1,
+      "title": "4.1.0 Lesson Overview",
+      "page": 539
+    },
+    {
+      "level": 1,
+      "title": "4.1.1 Contrasting Two Relationships by Reasoning",
+      "page": 539
+    },
+    {
+      "level": 1,
+      "title": "4.1.2 Reasoning Graphically about the Relationship between the Two Quantities",
+      "page": 542
+    },
+    {
+      "level": 1,
+      "title": "4.1.3 Examining Relations and Functions",
+      "page": 544
+    },
+    {
+      "level": 1,
+      "title": "4.1.4 Describing Functional Relationships",
+      "page": 547
+    },
+    {
+      "level": 1,
+      "title": "4.1.5 Modeling Relationships between Two Variables",
+      "page": 549
+    },
+    {
+      "level": 1,
+      "title": "4.1.6 Practice",
+      "page": 550
+    },
+    {
+      "level": 1,
+      "title": "4.1.7 Lesson Summary",
+      "page": 552
+    },
+    {
+      "level": 0,
+      "title": "Lesson 4.2 Function Notation",
+      "page": 553
+    },
+    {
+      "level": 1,
+      "title": "4.2.0 Lesson Overview",
+      "page": 553
+    },
+    {
+      "level": 1,
+      "title": "4.2.1 Interpreting Graphs to Answer Questions",
+      "page": 553
+    },
+    {
+      "level": 1,
+      "title": "4.2.2 Interpreting Statements Written in Function Notation",
+      "page": 555
+    },
+    {
+      "level": 1,
+      "title": "4.2.3 Finding a Unique Output for Each Input",
+      "page": 557
+    },
+    {
+      "level": 1,
+      "title": "4.2.4 Understanding Function Notation Using Application Problems",
+      "page": 560
+    },
+    {
+      "level": 1,
+      "title": "4.2.5 Practice",
+      "page": 561
+    },
+    {
+      "level": 1,
+      "title": "4.2.6 Lesson Summary",
+      "page": 563
+    },
+    {
+      "level": 0,
+      "title": "Lesson 4.3 Interpreting Using Function Notation",
+      "page": 565
+    },
+    {
+      "level": 1,
+      "title": "4.3.0 Lesson Overview",
+      "page": 565
+    },
+    {
+      "level": 1,
+      "title": "4.3.1 Comparing Function Values",
+      "page": 565
+    },
+    {
+      "level": 1,
+      "title": "4.3.2 Writing Statements from Function Notation",
+      "page": 566
+    },
+    {
+      "level": 1,
+      "title": "4.3.3 Comparing Statements in Function Notation",
+      "page": 568
+    },
+    {
+      "level": 1,
+      "title": "4.3.4 Using Function Notation with a Real-World Example",
+      "page": 569
+    },
+    {
+      "level": 1,
+      "title": "4.3.5 Practice",
+      "page": 571
+    },
+    {
+      "level": 1,
+      "title": "4.3.6 Lesson Summary",
+      "page": 573
+    },
+    {
+      "level": 0,
+      "title": "Lesson 4.4 Using Function Notation to Describe Rules, Part 1",
+      "page": 575
+    },
+    {
+      "level": 1,
+      "title": "4.4.0 Lesson Overview",
+      "page": 575
+    },
+    {
+      "level": 1,
+      "title": "4.4.1 Using Function Notation in Tables of Values",
+      "page": 575
+    },
+    {
+      "level": 1,
+      "title": "4.4.2 Defining Functions by a Rule",
+      "page": 576
+    },
+    {
+      "level": 1,
+      "title": "4.4.3 Using Tables to Find Function Rules",
+      "page": 578
+    },
+    {
+      "level": 1,
+      "title": "4.4.4 Writing a Rule Using Function Notation",
+      "page": 581
+    },
+    {
+      "level": 1,
+      "title": "4.4.5 Practice",
+      "page": 582
+    },
+    {
+      "level": 1,
+      "title": "4.4.6 Lesson Summary",
+      "page": 584
+    },
+    {
+      "level": 0,
+      "title": "Lesson 4.5 Using Function Notation to Describe Rules, Part 2",
+      "page": 585
+    },
+    {
+      "level": 1,
+      "title": "4.5.0 Lesson Overview",
+      "page": 585
+    },
+    {
+      "level": 1,
+      "title": "4.5.1 Finding Solutions of Equations",
+      "page": 585
+    },
+    {
+      "level": 1,
+      "title": "4.5.2 Using the Vertical Line Test",
+      "page": 585
+    },
+    {
+      "level": 1,
+      "title": "4.5.3 Comparing Functions",
+      "page": 589
+    },
+    {
+      "level": 1,
+      "title": "4.5.4 Using Function Notation and Graphing Technology",
+      "page": 590
+    },
+    {
+      "level": 1,
+      "title": "4.5.5 Using Graphical and Algebraic Approaches for Finding Unknowns of Linear Functions",
+      "page": 592
+    },
+    {
+      "level": 1,
+      "title": "4.5.6 Practice",
+      "page": 593
+    },
+    {
+      "level": 1,
+      "title": "4.5.7 Lesson Summary",
+      "page": 595
+    },
+    {
+      "level": 0,
+      "title": "Lesson 4.6 Features of Graphs",
+      "page": 597
+    },
+    {
+      "level": 1,
+      "title": "4.6.0 Lesson Overview",
+      "page": 597
+    },
+    {
+      "level": 1,
+      "title": "4.6.1 Interpreting Statements in Function Notation",
+      "page": 597
+    },
+    {
+      "level": 1,
+      "title": "4.6.2 Analyzing Graphs of Functions",
+      "page": 598
+    },
+    {
+      "level": 1,
+      "title": "4.6.3 Connecting Graphical and Verbal Representations of a Function",
+      "page": 600
+    },
+    {
+      "level": 1,
+      "title": "4.6.4 Key Features of Linear Functions",
+      "page": 603
+    },
+    {
+      "level": 1,
+      "title": "4.6.5 Interpreting Graphs",
+      "page": 606
+    },
+    {
+      "level": 1,
+      "title": "4.6.6 Practice",
+      "page": 607
+    },
+    {
+      "level": 1,
+      "title": "4.6.7 Lesson Summary",
+      "page": 610
+    },
+    {
+      "level": 0,
+      "title": "Lesson 4.7 Finding Slope",
+      "page": 611
+    },
+    {
+      "level": 1,
+      "title": "4.7.0 Lesson Overview",
+      "page": 611
+    },
+    {
+      "level": 1,
+      "title": "4.7.1 Evaluating Fractions",
+      "page": 611
+    },
+    {
+      "level": 1,
+      "title": "4.7.2 Finding Slope From Tables, Graphs, and Points",
+      "page": 611
+    },
+    {
+      "level": 1,
+      "title": "4.7.3 Writing Linear Equations",
+      "page": 616
+    },
+    {
+      "level": 1,
+      "title": "4.7.4 Writing Equations From Two Points",
+      "page": 618
+    },
+    {
+      "level": 1,
+      "title": "4.7.5 Practice",
+      "page": 620
+    },
+    {
+      "level": 1,
+      "title": "4.7.6 Lesson Summary",
+      "page": 621
+    },
+    {
+      "level": 0,
+      "title": "Lesson 4.8 Using Graphs to Find Average Rate of Change",
+      "page": 623
+    },
+    {
+      "level": 1,
+      "title": "4.8.0 Lesson Overview",
+      "page": 623
+    },
+    {
+      "level": 1,
+      "title": "4.8.1 Comparing Changes in Output Based on Input",
+      "page": 623
+    },
+    {
+      "level": 1,
+      "title": "4.8.2 Average Rate of Change and Slope",
+      "page": 623
+    },
+    {
+      "level": 1,
+      "title": "4.8.3 Finding and Interpreting Average Rates of Change",
+      "page": 627
+    },
+    {
+      "level": 1,
+      "title": "4.8.4 Rate of Change of Linear Functions",
+      "page": 629
+    },
+    {
+      "level": 1,
+      "title": "4.8.5 Interpreting Average Rates of Change with Real-World Examples",
+      "page": 633
+    },
+    {
+      "level": 1,
+      "title": "4.8.6 Practice",
+      "page": 634
+    },
+    {
+      "level": 1,
+      "title": "4.8.7 Lesson Summary",
+      "page": 637
+    },
+    {
+      "level": 0,
+      "title": "Lesson 4.9 Interpreting and Creating Graphs",
+      "page": 639
+    },
+    {
+      "level": 1,
+      "title": "4.9.0 Lesson Overview",
+      "page": 639
+    },
+    {
+      "level": 1,
+      "title": "4.9.1 Analyzing and Comparing the Properties of Graphs",
+      "page": 639
+    },
+    {
+      "level": 1,
+      "title": "4.9.2 Interpreting Graphs Without Units",
+      "page": 641
+    },
+    {
+      "level": 1,
+      "title": "4.9.3 Sketching Graphs of Functions",
+      "page": 646
+    },
+    {
+      "level": 1,
+      "title": "4.9.4 Representing Quantities in a Situation",
+      "page": 648
+    },
+    {
+      "level": 1,
+      "title": "4.9.5 Using Verbal Descriptions to Create Graphs of Functions",
+      "page": 649
+    },
+    {
+      "level": 1,
+      "title": "4.9.6 Practice",
+      "page": 651
+    },
+    {
+      "level": 1,
+      "title": "4.9.7 Lesson Summary",
+      "page": 653
+    },
+    {
+      "level": 0,
+      "title": "Lesson 4.10 Comparing Graphs",
+      "page": 655
+    },
+    {
+      "level": 1,
+      "title": "4.10.0 Lesson Overview",
+      "page": 655
+    },
+    {
+      "level": 1,
+      "title": "4.10.1 Analyzing Graphs and Statements in Function Notation",
+      "page": 655
+    },
+    {
+      "level": 1,
+      "title": "4.10.2 Interpreting Graphs and Statements in Terms of a Situation",
+      "page": 656
+    },
+    {
+      "level": 1,
+      "title": "4.10.3 Comparing Functions Represented in Separate Graphs",
+      "page": 658
+    },
+    {
+      "level": 1,
+      "title": "4.10.4 Comparing Graphs and Statements that Represent Functions without a Context",
+      "page": 662
+    },
+    {
+      "level": 1,
+      "title": "4.10.5 Analyzing Functions Using Real-World Context",
+      "page": 664
+    },
+    {
+      "level": 1,
+      "title": "4.10.6 Practice",
+      "page": 665
+    },
+    {
+      "level": 1,
+      "title": "4.10.7 Lesson Summary",
+      "page": 668
+    },
+    {
+      "level": 0,
+      "title": "Lesson 4.11 Graphing a Function Using Transformations",
+      "page": 669
+    },
+    {
+      "level": 1,
+      "title": "4.11.0 Lesson Overview",
+      "page": 669
+    },
+    {
+      "level": 1,
+      "title": "4.11.1 Graphing Linear Functions",
+      "page": 669
+    },
+    {
+      "level": 1,
+      "title": "4.11.2 Vertical Shifts",
+      "page": 670
+    },
+    {
+      "level": 1,
+      "title": "4.11.3 Horizontal Shifts",
+      "page": 671
+    },
+    {
+      "level": 1,
+      "title": "4.11.4 Vertical Stretches and Compressions",
+      "page": 676
+    },
+    {
+      "level": 1,
+      "title": "4.11.5 Horizontal Stretches and Compressions",
+      "page": 679
+    },
+    {
+      "level": 1,
+      "title": "4.11.6 Graphing Using Transformations",
+      "page": 686
+    },
+    {
+      "level": 1,
+      "title": "4.11.7 Practice",
+      "page": 687
+    },
+    {
+      "level": 1,
+      "title": "4.11.8 Lesson Summary",
+      "page": 690
+    },
+    {
+      "level": 0,
+      "title": "Lesson 4.12 Domain and Range, Part 1",
+      "page": 691
+    },
+    {
+      "level": 1,
+      "title": "4.12.0 Lesson Overview",
+      "page": 691
+    },
+    {
+      "level": 1,
+      "title": "4.12.1 Determining Reasonable Inputs and Outputs",
+      "page": 691
+    },
+    {
+      "level": 1,
+      "title": "4.12.2 Domain: The Input of a Function",
+      "page": 692
+    },
+    {
+      "level": 1,
+      "title": "4.12.3 Range: The Output of a Function",
+      "page": 694
+    },
+    {
+      "level": 1,
+      "title": "4.12.4 Using Graphs to Determine the Domain of a Function",
+      "page": 698
+    },
+    {
+      "level": 1,
+      "title": "4.12.5 Using Functions to Answer Real-World Questions",
+      "page": 698
+    },
+    {
+      "level": 1,
+      "title": "4.12.6 Practice",
+      "page": 699
+    },
+    {
+      "level": 1,
+      "title": "4.12.7 Lesson Summary",
+      "page": 701
+    },
+    {
+      "level": 0,
+      "title": "Lesson 4.13 Domain and Range, Part 2",
+      "page": 703
+    },
+    {
+      "level": 1,
+      "title": "4.13.0 Lesson Overview",
+      "page": 703
+    },
+    {
+      "level": 1,
+      "title": "4.13.1 Different Features of a Graph",
+      "page": 703
+    },
+    {
+      "level": 1,
+      "title": "4.13.2 Graphs of Functions",
+      "page": 704
+    },
+    {
+      "level": 1,
+      "title": "4.13.3 Finding Domain and Range Using a Graph",
+      "page": 708
+    },
+    {
+      "level": 1,
+      "title": "4.13.4 Real-World Domain and Range",
+      "page": 711
+    },
+    {
+      "level": 1,
+      "title": "4.13.5 Graph of a Function and the Domain and Range Connection",
+      "page": 714
+    },
+    {
+      "level": 1,
+      "title": "4.13.6 Practice",
+      "page": 715
+    },
+    {
+      "level": 1,
+      "title": "4.13.7 Lesson Summary",
+      "page": 718
+    },
+    {
+      "level": 0,
+      "title": "Lesson 4.14 Sequences",
+      "page": 719
+    },
+    {
+      "level": 1,
+      "title": "4.14.0 Lesson Overview",
+      "page": 719
+    },
+    {
+      "level": 1,
+      "title": "4.14.1 Describe the Pattern",
+      "page": 719
+    },
+    {
+      "level": 1,
+      "title": "4.14.2 What Is a Sequence?",
+      "page": 719
+    },
+    {
+      "level": 1,
+      "title": "4.14.3 The Connection between Sequences and Terms",
+      "page": 720
+    },
+    {
+      "level": 1,
+      "title": "4.14.4 Rules for a Sequence",
+      "page": 722
+    },
+    {
+      "level": 1,
+      "title": "4.14.5 Practice",
+      "page": 723
+    },
+    {
+      "level": 1,
+      "title": "4.14.6 Lesson Summary",
+      "page": 724
+    },
+    {
+      "level": 0,
+      "title": "Lesson 4.15 Introducing Geometric Sequences",
+      "page": 725
+    },
+    {
+      "level": 1,
+      "title": "4.15.0 Lesson Overview",
+      "page": 725
+    },
+    {
+      "level": 1,
+      "title": "4.15.1 What Are the Patterns?",
+      "page": 725
+    },
+    {
+      "level": 1,
+      "title": "4.15.2 Using Tables and Graphs to Represent Geometric Sequences",
+      "page": 725
+    },
+    {
+      "level": 1,
+      "title": "4.15.3 Complete the Sequence",
+      "page": 727
+    },
+    {
+      "level": 1,
+      "title": "4.15.4 Connecting the Common Ratio and the Term in a Sequence",
+      "page": 729
+    },
+    {
+      "level": 1,
+      "title": "4.15.5 Practice",
+      "page": 730
+    },
+    {
+      "level": 1,
+      "title": "4.15.6 Lesson Summary",
+      "page": 732
+    },
+    {
+      "level": 0,
+      "title": "Lesson 4.16 Introducing Arithmetic Sequences",
+      "page": 733
+    },
+    {
+      "level": 1,
+      "title": "4.16.0 Lesson Overview",
+      "page": 733
+    },
+    {
+      "level": 1,
+      "title": "4.16.1 Interpreting Function Notation",
+      "page": 733
+    },
+    {
+      "level": 1,
+      "title": "4.16.2 What Is an Arithmetic Sequence?",
+      "page": 733
+    },
+    {
+      "level": 1,
+      "title": "4.16.3 A Sequence Is a Type of Function",
+      "page": 735
+    },
+    {
+      "level": 1,
+      "title": "4.16.4 Identify and Generate Sequences",
+      "page": 736
+    },
+    {
+      "level": 1,
+      "title": "4.16.5 Practice",
+      "page": 737
+    },
+    {
+      "level": 1,
+      "title": "4.16.6 Lesson Summary",
+      "page": 739
+    },
+    {
+      "level": 0,
+      "title": "Lesson 4.17 Representing Sequences",
+      "page": 741
+    },
+    {
+      "level": 1,
+      "title": "4.17.0 Lesson Overview",
+      "page": 741
+    },
+    {
+      "level": 1,
+      "title": "4.17.1 Define a Sequence",
+      "page": 741
+    },
+    {
+      "level": 1,
+      "title": "4.17.2 What Is a Recursive Definition?",
+      "page": 741
+    },
+    {
+      "level": 1,
+      "title": "4.17.3 Ways to Represent a Sequence",
+      "page": 745
+    },
+    {
+      "level": 1,
+      "title": "4.17.4 Geometric Recursive Definitions",
+      "page": 747
+    },
+    {
+      "level": 1,
+      "title": "4.17.5 Practice",
+      "page": 748
+    },
+    {
+      "level": 1,
+      "title": "4.17.6 Lesson Summary",
+      "page": 750
+    },
+    {
+      "level": 0,
+      "title": "Lesson 4.18 The nᵗʰ Term of a Sequence",
+      "page": 751
+    },
+    {
+      "level": 1,
+      "title": "4.18.0 Lesson Overview",
+      "page": 751
+    },
+    {
+      "level": 1,
+      "title": "4.18.1 Repeated Operations",
+      "page": 751
+    },
+    {
+      "level": 1,
+      "title": "4.18.2 Identifying Domain for a Function",
+      "page": 751
+    },
+    {
+      "level": 1,
+      "title": "4.18.3 Define an Arithmetic Sequence by the nth Term",
+      "page": 752
+    },
+    {
+      "level": 1,
+      "title": "4.18.4 Define a Geometric Sequence by the nth Term",
+      "page": 754
+    },
+    {
+      "level": 1,
+      "title": "4.18.5 Interchanging between Formulas",
+      "page": 756
+    },
+    {
+      "level": 1,
+      "title": "4.18.6 Different Types of Equations",
+      "page": 760
+    },
+    {
+      "level": 1,
+      "title": "4.18.7 Practice",
+      "page": 761
+    },
+    {
+      "level": 1,
+      "title": "4.18.8 Lesson Summary",
+      "page": 763
+    },
+    {
+      "level": 0,
+      "title": "Project 4: Using Functions to Model Battery Power",
+      "page": 765
+    },
+    {
+      "level": 1,
+      "title": "Project 4 Overview",
+      "page": 765
+    },
+    {
+      "level": 1,
+      "title": "Estimate Time to Charge a Battery",
+      "page": 765
+    },
+    {
+      "level": 1,
+      "title": "Analyze Percent Charge Over Time",
+      "page": 765
+    },
+    {
+      "level": 1,
+      "title": "Write an Equation to Model Data",
+      "page": 766
+    },
+    {
+      "level": 1,
+      "title": "Unit 4 Wrap Up",
+      "page": 768
+    },
+    {
+      "level": 0,
+      "title": "Unit 5 Overview and Readiness",
+      "page": 769
+    },
+    {
+      "level": 1,
+      "title": "Unit 5 Overview",
+      "page": 769
+    },
+    {
+      "level": 1,
+      "title": "Write Linear Functions from a Graph: Mini-Lesson Review",
+      "page": 770
+    },
+    {
+      "level": 1,
+      "title": "Interpret Linear Functions: Mini-Lesson Review",
+      "page": 772
+    },
+    {
+      "level": 1,
+      "title": "Evaluate Exponential Expressions: Mini-Lesson Review",
+      "page": 773
+    },
+    {
+      "level": 1,
+      "title": "Unit 5 Overview: Wrap Up",
+      "page": 775
+    },
+    {
+      "level": 0,
+      "title": "Lesson 5.1 Properties of Exponents",
+      "page": 777
+    },
+    {
+      "level": 1,
+      "title": "5.1.0 Lesson Overview",
+      "page": 777
+    },
+    {
+      "level": 1,
+      "title": "5.1.1 Understanding Exponents",
+      "page": 777
+    },
+    {
+      "level": 1,
+      "title": "5.1.2 Using Product and Quotient Properties for Exponents",
+      "page": 777
+    },
+    {
+      "level": 1,
+      "title": "5.1.3 Using Zero Exponent Property and Negative Exponents",
+      "page": 781
+    },
+    {
+      "level": 1,
+      "title": "5.1.4 Using Power Properties for Exponents",
+      "page": 783
+    },
+    {
+      "level": 1,
+      "title": "5.1.5 Simplifying Exponents",
+      "page": 787
+    },
+    {
+      "level": 1,
+      "title": "5.1.6 Practice",
+      "page": 789
+    },
+    {
+      "level": 1,
+      "title": "5.1.7 Lesson Summary",
+      "page": 791
+    },
+    {
+      "level": 0,
+      "title": "Lesson 5.2 Rational Exponents",
+      "page": 793
+    },
+    {
+      "level": 1,
+      "title": "5.2.0 Lesson Overview",
+      "page": 793
+    },
+    {
+      "level": 1,
+      "title": "5.2.1 Perfect Squares Revisited",
+      "page": 793
+    },
+    {
+      "level": 1,
+      "title": "5.2.2 The nth Root",
+      "page": 793
+    },
+    {
+      "level": 1,
+      "title": "5.2.3 Radicals and Rational Exponents",
+      "page": 795
+    },
+    {
+      "level": 1,
+      "title": "5.2.4 Properties of Exponents with Rationals",
+      "page": 797
+    },
+    {
+      "level": 1,
+      "title": "5.2.5 Practice",
+      "page": 798
+    },
+    {
+      "level": 1,
+      "title": "5.2.6 Lesson Summary",
+      "page": 800
+    },
+    {
+      "level": 0,
+      "title": "Lesson 5.3 Patterns of Growth",
+      "page": 801
+    },
+    {
+      "level": 1,
+      "title": "5.3.0 Lesson Overview",
+      "page": 801
+    },
+    {
+      "level": 1,
+      "title": "5.3.1 Creating a Pictorial Representation of Exponential Growth",
+      "page": 802
+    },
+    {
+      "level": 1,
+      "title": "5.3.2 Exploring Different Growth Patterns",
+      "page": 802
+    },
+    {
+      "level": 1,
+      "title": "5.3.3 Compare and Contrast Two Patterns",
+      "page": 805
+    },
+    {
+      "level": 1,
+      "title": "5.3.4 Match Expressions and Tables with Situations",
+      "page": 809
+    },
+    {
+      "level": 1,
+      "title": "5.3.5 Describe Mathematically Changes in Growth",
+      "page": 811
+    },
+    {
+      "level": 1,
+      "title": "5.3.6 Practice",
+      "page": 812
+    },
+    {
+      "level": 1,
+      "title": "5.3.7 Lesson Summary",
+      "page": 815
+    },
+    {
+      "level": 0,
+      "title": "Lesson 5.4 Representing Exponential Growth",
+      "page": 817
+    },
+    {
+      "level": 1,
+      "title": "5.4.0 Lesson Overview",
+      "page": 817
+    },
+    {
+      "level": 1,
+      "title": "5.4.1 Exponent Rules",
+      "page": 817
+    },
+    {
+      "level": 1,
+      "title": "5.4.2 Zero Exponent Rule",
+      "page": 817
+    },
+    {
+      "level": 1,
+      "title": "5.4.3 Exponential Change: The Growth Factor",
+      "page": 819
+    },
+    {
+      "level": 1,
+      "title": "5.4.4 Graphing Exponential Expressions",
+      "page": 822
+    },
+    {
+      "level": 1,
+      "title": "5.4.5 Interpret the Growth Factor of the Equation",
+      "page": 826
+    },
+    {
+      "level": 1,
+      "title": "5.4.6 Practice",
+      "page": 827
+    },
+    {
+      "level": 1,
+      "title": "5.4.7 Lesson Summary",
+      "page": 830
+    },
+    {
+      "level": 0,
+      "title": "Lesson 5.5 Representing Exponential Decay",
+      "page": 831
+    },
+    {
+      "level": 1,
+      "title": "5.5.0 Lesson Overview",
+      "page": 831
+    },
+    {
+      "level": 1,
+      "title": "5.5.1 Identifying Linear and Exponential Quantities",
+      "page": 831
+    },
+    {
+      "level": 1,
+      "title": "5.5.2 Exponential Decay",
+      "page": 831
+    },
+    {
+      "level": 1,
+      "title": "5.5.3 Using Graphs to Represent Exponential Decay",
+      "page": 833
+    },
+    {
+      "level": 1,
+      "title": "5.5.4 Justifying Exponential Models",
+      "page": 838
+    },
+    {
+      "level": 1,
+      "title": "5.5.5 Writing Equations to Represent Exponential Decay",
+      "page": 840
+    },
+    {
+      "level": 1,
+      "title": "5.5.6 Practice",
+      "page": 841
+    },
+    {
+      "level": 1,
+      "title": "5.5.7 Lesson Summary",
+      "page": 844
+    },
+    {
+      "level": 0,
+      "title": "Lesson 5.6 Negative Exponents and Scientific Notation",
+      "page": 845
+    },
+    {
+      "level": 1,
+      "title": "5.6.0 Lesson Overview",
+      "page": 845
+    },
+    {
+      "level": 1,
+      "title": "5.6.1 Checking Exponent Rules",
+      "page": 845
+    },
+    {
+      "level": 1,
+      "title": "5.6.2 Interpreting Negative Exponents in Exponential Growth",
+      "page": 846
+    },
+    {
+      "level": 1,
+      "title": "5.6.3 Interpreting Negative Exponents in Exponential Decay",
+      "page": 848
+    },
+    {
+      "level": 1,
+      "title": "5.6.4 Using Scientific Notation",
+      "page": 852
+    },
+    {
+      "level": 1,
+      "title": "5.6.5 Applying Scientific Notation",
+      "page": 855
+    },
+    {
+      "level": 1,
+      "title": "5.6.6 Interpreting Negative Exponents and Scientific Notation",
+      "page": 858
+    },
+    {
+      "level": 1,
+      "title": "5.6.7 Practice",
+      "page": 859
+    },
+    {
+      "level": 1,
+      "title": "5.6.8 Lesson Summary",
+      "page": 861
+    },
+    {
+      "level": 0,
+      "title": "Lesson 5.7 Analyzing Graphs",
+      "page": 863
+    },
+    {
+      "level": 1,
+      "title": "5.7.0 Lesson Overview",
+      "page": 863
+    },
+    {
+      "level": 1,
+      "title": "5.7.1 Patterns in Real Numbers",
+      "page": 863
+    },
+    {
+      "level": 1,
+      "title": "5.7.2 Comparing Graphs",
+      "page": 863
+    },
+    {
+      "level": 1,
+      "title": "5.7.3 Describing Graphs",
+      "page": 867
+    },
+    {
+      "level": 1,
+      "title": "5.7.4 Quantities that Change Exponentially",
+      "page": 871
+    },
+    {
+      "level": 1,
+      "title": "5.7.5 Practice",
+      "page": 873
+    },
+    {
+      "level": 1,
+      "title": "5.7.6 Lesson Summary",
+      "page": 876
+    },
+    {
+      "level": 0,
+      "title": "Lesson 5.8 Exponential Situations as Functions",
+      "page": 877
+    },
+    {
+      "level": 1,
+      "title": "5.8.0 Lesson Overview",
+      "page": 877
+    },
+    {
+      "level": 1,
+      "title": "5.8.1 Meaning of a Function Presented Graphically",
+      "page": 877
+    },
+    {
+      "level": 1,
+      "title": "5.8.2 Represent a Function as a Table of Values, Graph, and Equation",
+      "page": 877
+    },
+    {
+      "level": 1,
+      "title": "5.8.3 Using Function Language and Notation",
+      "page": 879
+    },
+    {
+      "level": 1,
+      "title": "5.8.4 Function Notation",
+      "page": 881
+    },
+    {
+      "level": 1,
+      "title": "5.8.5 Practice",
+      "page": 882
+    },
+    {
+      "level": 1,
+      "title": "5.8.6 Lesson Summary",
+      "page": 884
+    },
+    {
+      "level": 0,
+      "title": "Lesson 5.9 Interpreting Exponential Functions",
+      "page": 885
+    },
+    {
+      "level": 1,
+      "title": "5.9.0 Lesson Overview",
+      "page": 885
+    },
+    {
+      "level": 1,
+      "title": "5.9.1 Evaluating Expressions for Different Values of x",
+      "page": 885
+    },
+    {
+      "level": 1,
+      "title": "5.9.2 Analyze Underlying Relationship in a Graph of a Function",
+      "page": 885
+    },
+    {
+      "level": 1,
+      "title": "5.9.3 Graph Equations to Solve Problems",
+      "page": 887
+    },
+    {
+      "level": 1,
+      "title": "5.9.4 Deciding on Graphing Window",
+      "page": 889
+    },
+    {
+      "level": 1,
+      "title": "5.9.5 Interpret Graphs to Find Approximate Values",
+      "page": 890
+    },
+    {
+      "level": 1,
+      "title": "5.9.6 Practice",
+      "page": 892
+    },
+    {
+      "level": 1,
+      "title": "5.9.7 Lesson Summary",
+      "page": 893
+    },
+    {
+      "level": 0,
+      "title": "Lesson 5.10 Looking at Rates of Change",
+      "page": 895
+    },
+    {
+      "level": 1,
+      "title": "5.10.0 Lesson Overview",
+      "page": 895
+    },
+    {
+      "level": 1,
+      "title": "5.10.1 Calculate an Average Rate of Change from Two Points",
+      "page": 895
+    },
+    {
+      "level": 1,
+      "title": "5.10.2 Explore Average Rates of Change in an Exponential Growth Function",
+      "page": 896
+    },
+    {
+      "level": 1,
+      "title": "5.10.3 Explore Average Rates of Change in an Exponential Decay Context",
+      "page": 899
+    },
+    {
+      "level": 1,
+      "title": "5.10.4 Average Rate of Change",
+      "page": 901
+    },
+    {
+      "level": 1,
+      "title": "5.10.5 Practice",
+      "page": 902
+    },
+    {
+      "level": 1,
+      "title": "5.10.6 Lesson Summary",
+      "page": 904
+    },
+    {
+      "level": 0,
+      "title": "Lesson 5.11 Modeling Exponential Behavior",
+      "page": 905
+    },
+    {
+      "level": 1,
+      "title": "5.11.0 Lesson Overview",
+      "page": 905
+    },
+    {
+      "level": 1,
+      "title": "5.11.1 Changing the Graphing Window",
+      "page": 905
+    },
+    {
+      "level": 1,
+      "title": "5.11.2 Choosing an Appropriate Model",
+      "page": 906
+    },
+    {
+      "level": 1,
+      "title": "5.11.3 Modeling with Exponential Functions",
+      "page": 909
+    },
+    {
+      "level": 1,
+      "title": "5.11.4 Examine Exponential Decay in Context",
+      "page": 910
+    },
+    {
+      "level": 1,
+      "title": "5.11.5 Using Relationship Models to Answer Questions",
+      "page": 914
+    },
+    {
+      "level": 1,
+      "title": "5.11.6 Practice",
+      "page": 915
+    },
+    {
+      "level": 1,
+      "title": "5.11.7 Lesson Summary",
+      "page": 916
+    },
+    {
+      "level": 0,
+      "title": "Lesson 5.12 Reasoning about Exponential Graphs, Part 1",
+      "page": 917
+    },
+    {
+      "level": 1,
+      "title": "5.12.0 Lesson Overview",
+      "page": 917
+    },
+    {
+      "level": 1,
+      "title": "5.12.1 Modeling Exponential Decay",
+      "page": 917
+    },
+    {
+      "level": 1,
+      "title": "5.12.2 Equations and Their Graphs",
+      "page": 917
+    },
+    {
+      "level": 1,
+      "title": "5.12.3 Graphs Representing Exponential Decay",
+      "page": 919
+    },
+    {
+      "level": 1,
+      "title": "5.12.4 Possible Equation for a Function on a Graph",
+      "page": 922
+    },
+    {
+      "level": 1,
+      "title": "5.12.5 Practice",
+      "page": 924
+    },
+    {
+      "level": 1,
+      "title": "5.12.6 Lesson Summary",
+      "page": 927
+    },
+    {
+      "level": 0,
+      "title": "Lesson 5.13 Reasoning about Exponential Graphs, Part 2",
+      "page": 929
+    },
+    {
+      "level": 1,
+      "title": "5.13.0 Lesson Overview",
+      "page": 929
+    },
+    {
+      "level": 1,
+      "title": "5.13.1 Comparing Functions",
+      "page": 929
+    },
+    {
+      "level": 1,
+      "title": "5.13.2 Creating Exponential Functions from Graphs",
+      "page": 929
+    },
+    {
+      "level": 1,
+      "title": "5.13.3 Comparing Exponential Functions",
+      "page": 933
+    },
+    {
+      "level": 1,
+      "title": "5.13.4 Interpreting Features of an Exponential Graph",
+      "page": 935
+    },
+    {
+      "level": 1,
+      "title": "5.13.5 Practice",
+      "page": 936
+    },
+    {
+      "level": 1,
+      "title": "5.13.6 Lesson Summary",
+      "page": 938
+    },
+    {
+      "level": 0,
+      "title": "Lesson 5.14 Which One Changes Faster?",
+      "page": 939
+    },
+    {
+      "level": 1,
+      "title": "5.14.0 Lesson Overview",
+      "page": 939
+    },
+    {
+      "level": 1,
+      "title": "5.14.1 Distinguish Linear and Exponential Growth",
+      "page": 939
+    },
+    {
+      "level": 1,
+      "title": "5.14.2 Using Tables to Compare Linear and Exponential Growth Functions",
+      "page": 940
+    },
+    {
+      "level": 1,
+      "title": "5.14.3 Compare Linear Functions with Exponential Functions",
+      "page": 943
+    },
+    {
+      "level": 1,
+      "title": "5.14.4 Using Function Notation to Compare Linear and Exponential Functions",
+      "page": 947
+    },
+    {
+      "level": 1,
+      "title": "5.14.5 Practice",
+      "page": 948
+    },
+    {
+      "level": 1,
+      "title": "5.14.6 Lesson Summary",
+      "page": 950
+    },
+    {
+      "level": 0,
+      "title": "Lesson 5.15 Changes Over Equal Intervals",
+      "page": 951
+    },
+    {
+      "level": 1,
+      "title": "5.15.0 Lesson Overview",
+      "page": 951
+    },
+    {
+      "level": 1,
+      "title": "5.15.1 Writing Equivalent Expressions",
+      "page": 951
+    },
+    {
+      "level": 1,
+      "title": "5.15.2 Linear Function Constant Rate of Change",
+      "page": 951
+    },
+    {
+      "level": 1,
+      "title": "5.15.3 Growth Rate of an Exponential Function",
+      "page": 953
+    },
+    {
+      "level": 1,
+      "title": "5.15.4 Comparing Linear and Exponential Growth",
+      "page": 956
+    },
+    {
+      "level": 1,
+      "title": "5.15.5 Practice",
+      "page": 958
+    },
+    {
+      "level": 1,
+      "title": "5.15.6 Lesson Summary",
+      "page": 960
+    },
+    {
+      "level": 0,
+      "title": "Project 5: Introduction to Exponential Functions",
+      "page": 961
+    },
+    {
+      "level": 1,
+      "title": "Project 5 Overview",
+      "page": 961
+    },
+    {
+      "level": 1,
+      "title": "Analyze Data",
+      "page": 961
+    },
+    {
+      "level": 1,
+      "title": "Write Equations to Model Populations",
+      "page": 961
+    },
+    {
+      "level": 1,
+      "title": "Open-ended Modeling with Data Investigation",
+      "page": 962
+    },
+    {
+      "level": 1,
+      "title": "Unit 5 Wrap Up",
+      "page": 964
+    },
+    {
+      "level": 0,
+      "title": "Unit 6 Overview and Readiness",
+      "page": 965
+    },
+    {
+      "level": 1,
+      "title": "Unit 6 Overview",
+      "page": 965
+    },
+    {
+      "level": 1,
+      "title": "Simplify Expressions Using Properties of Exponents: Mini-Lesson Review",
+      "page": 965
+    },
+    {
+      "level": 1,
+      "title": "Simplify Expressions Using the Distributive Property: Mini-Lesson Review",
+      "page": 968
+    },
+    {
+      "level": 1,
+      "title": "Find the Greatest Common Factor: Mini-Lesson Review",
+      "page": 969
+    },
+    {
+      "level": 1,
+      "title": "Unit 6 Overview: Wrap Up",
+      "page": 971
+    },
+    {
+      "level": 0,
+      "title": "Unit 6 Inquiry Project: Area Model Multiplication",
+      "page": 973
+    },
+    {
+      "level": 1,
+      "title": "Inquiry Project Overview",
+      "page": 973
+    },
+    {
+      "level": 1,
+      "title": "Discovering an Area Model",
+      "page": 973
+    },
+    {
+      "level": 1,
+      "title": "Understanding an Area Model",
+      "page": 974
+    },
+    {
+      "level": 1,
+      "title": "Using an Area Model",
+      "page": 975
+    },
+    {
+      "level": 1,
+      "title": "Applying an Area Model to Polynomials",
+      "page": 976
+    },
+    {
+      "level": 0,
+      "title": "Lesson 6.1 Add and Subtract Polynomials",
+      "page": 979
+    },
+    {
+      "level": 1,
+      "title": "6.1.0 Lesson Overview",
+      "page": 979
+    },
+    {
+      "level": 1,
+      "title": "6.1.1 Understanding Polynomials",
+      "page": 979
+    },
+    {
+      "level": 1,
+      "title": "6.1.2 Adding and Subtracting Polynomials",
+      "page": 980
+    },
+    {
+      "level": 1,
+      "title": "6.1.3 Evaluating a Polynomial Function for a Given Value",
+      "page": 983
+    },
+    {
+      "level": 1,
+      "title": "6.1.4 Adding and Subtracting Polynomial Functions",
+      "page": 985
+    },
+    {
+      "level": 1,
+      "title": "6.1.5 Reviewing Polynomial Addition and Subtraction",
+      "page": 988
+    },
+    {
+      "level": 1,
+      "title": "6.1.6 Practice",
+      "page": 989
+    },
+    {
+      "level": 1,
+      "title": "6.1.7 Lesson Summary",
+      "page": 990
+    },
+    {
+      "level": 0,
+      "title": "Lesson 6.2 Multiplying Polynomials",
+      "page": 991
+    },
+    {
+      "level": 1,
+      "title": "6.2.0 Lesson Overview",
+      "page": 991
+    },
+    {
+      "level": 1,
+      "title": "6.2.1 Multiplying Monomials",
+      "page": 991
+    },
+    {
+      "level": 1,
+      "title": "6.2.2 Multiplying Binomials",
+      "page": 992
+    },
+    {
+      "level": 1,
+      "title": "6.2.3 Multiplying a Polynomial by a Polynomial",
+      "page": 997
+    },
+    {
+      "level": 1,
+      "title": "6.2.4 Multiplying Special Products",
+      "page": 999
+    },
+    {
+      "level": 1,
+      "title": "6.2.5 Multiplying Polynomial Functions",
+      "page": 1002
+    },
+    {
+      "level": 1,
+      "title": "6.2.6 Practice",
+      "page": 1003
+    },
+    {
+      "level": 1,
+      "title": "6.2.7 Lesson Summary",
+      "page": 1005
+    },
+    {
+      "level": 0,
+      "title": "Lesson 6.3 Dividing Polynomials",
+      "page": 1007
+    },
+    {
+      "level": 1,
+      "title": "6.3.0 Lesson Overview",
+      "page": 1007
+    },
+    {
+      "level": 1,
+      "title": "6.3.1 Dividing by Monomials",
+      "page": 1007
+    },
+    {
+      "level": 1,
+      "title": "6.3.2 Dividing Polynomials Using Long Division",
+      "page": 1008
+    },
+    {
+      "level": 1,
+      "title": "6.3.3 Dividing Polynomials Using Synthetic Division",
+      "page": 1013
+    },
+    {
+      "level": 1,
+      "title": "6.3.4 Dividing Polynomial Functions and the Remainder Theorem",
+      "page": 1016
+    },
+    {
+      "level": 1,
+      "title": "6.3.5 Using the Factor Theorem",
+      "page": 1019
+    },
+    {
+      "level": 1,
+      "title": "6.3.6 Practice",
+      "page": 1021
+    },
+    {
+      "level": 1,
+      "title": "6.3.7 Lesson Summary",
+      "page": 1023
+    },
+    {
+      "level": 0,
+      "title": "Lesson 6.4 Greatest Common Factor and Factor by Grouping",
+      "page": 1025
+    },
+    {
+      "level": 1,
+      "title": "6.4.0 Lesson Overview",
+      "page": 1025
+    },
+    {
+      "level": 1,
+      "title": "6.4.1 Finding Factors",
+      "page": 1025
+    },
+    {
+      "level": 1,
+      "title": "6.4.2 Finding the GCF of Two or More Expressions",
+      "page": 1025
+    },
+    {
+      "level": 1,
+      "title": "6.4.3 Factoring the GCF from Polynomials",
+      "page": 1027
+    },
+    {
+      "level": 1,
+      "title": "6.4.4 Factoring Polynomials by Grouping",
+      "page": 1030
+    },
+    {
+      "level": 1,
+      "title": "6.4.5 Can You Factor the Polynomial?",
+      "page": 1032
+    },
+    {
+      "level": 1,
+      "title": "6.4.6 Practice",
+      "page": 1033
+    },
+    {
+      "level": 1,
+      "title": "6.4.7 Lesson Summary",
+      "page": 1034
+    },
+    {
+      "level": 0,
+      "title": "Lesson 6.5 Factor Trinomials",
+      "page": 1035
+    },
+    {
+      "level": 1,
+      "title": "6.5.0 Lesson Overview",
+      "page": 1035
+    },
+    {
+      "level": 1,
+      "title": "6.5.1 Undoing FOIL",
+      "page": 1035
+    },
+    {
+      "level": 1,
+      "title": "6.5.2 Factoring Trinomials with Leading Coefficients of 1",
+      "page": 1036
+    },
+    {
+      "level": 1,
+      "title": "6.5.3 Factoring Trinomials Using Trial and Error",
+      "page": 1041
+    },
+    {
+      "level": 1,
+      "title": "6.5.4 Factoring Trinomials Using the “ac” Method and Substitution",
+      "page": 1045
+    },
+    {
+      "level": 1,
+      "title": "6.5.5 Choosing Your Own Method to Factor Trinomials",
+      "page": 1048
+    },
+    {
+      "level": 1,
+      "title": "6.5.6 Practice",
+      "page": 1049
+    },
+    {
+      "level": 1,
+      "title": "6.5.7 Lesson Summary",
+      "page": 1051
+    },
+    {
+      "level": 0,
+      "title": "Lesson 6.6 Factor Special Products",
+      "page": 1053
+    },
+    {
+      "level": 1,
+      "title": "6.6.0 Lesson Overview",
+      "page": 1053
+    },
+    {
+      "level": 1,
+      "title": "6.6.1 Identifying Perfect Square Trinomials",
+      "page": 1053
+    },
+    {
+      "level": 1,
+      "title": "6.6.2 Factoring Perfect Square Trinomials",
+      "page": 1053
+    },
+    {
+      "level": 1,
+      "title": "6.6.3 Factoring the Difference of Squares",
+      "page": 1058
+    },
+    {
+      "level": 1,
+      "title": "6.6.4 Sorting Polynomials by Factoring Methods",
+      "page": 1061
+    },
+    {
+      "level": 1,
+      "title": "6.6.5 Practice",
+      "page": 1063
+    },
+    {
+      "level": 1,
+      "title": "6.6.6 Lesson Summary",
+      "page": 1065
+    },
+    {
+      "level": 0,
+      "title": "Lesson 6.7 General Strategy for Factoring Polynomials",
+      "page": 1067
+    },
+    {
+      "level": 1,
+      "title": "6.7.0 Lesson Overview",
+      "page": 1067
+    },
+    {
+      "level": 1,
+      "title": "6.7.1 Factoring Strategies for Polynomials",
+      "page": 1067
+    },
+    {
+      "level": 1,
+      "title": "6.7.2 Reviewing General Strategies to Factor a Polynomial",
+      "page": 1067
+    },
+    {
+      "level": 1,
+      "title": "6.7.3 Implementing General Strategies for Factoring",
+      "page": 1070
+    },
+    {
+      "level": 1,
+      "title": "6.7.4 Is the Polynomial Completely Factored?",
+      "page": 1073
+    },
+    {
+      "level": 1,
+      "title": "6.7.5 Practice",
+      "page": 1074
+    },
+    {
+      "level": 1,
+      "title": "6.7.6 Lesson Summary",
+      "page": 1076
+    },
+    {
+      "level": 0,
+      "title": "Project 6: Polynomials and Rectangles",
+      "page": 1077
+    },
+    {
+      "level": 1,
+      "title": "Project 6 Overview",
+      "page": 1077
+    },
+    {
+      "level": 1,
+      "title": "Areas of Rectangles",
+      "page": 1077
+    },
+    {
+      "level": 1,
+      "title": "Dimensions and Areas of Rectangles",
+      "page": 1078
+    },
+    {
+      "level": 1,
+      "title": "Create Your Own Rectangles",
+      "page": 1078
+    },
+    {
+      "level": 1,
+      "title": "Unit 6 Wrap Up",
+      "page": 1080
+    },
+    {
+      "level": 0,
+      "title": "Unit 7 Overview and Readiness",
+      "page": 1081
+    },
+    {
+      "level": 1,
+      "title": "Unit 7 Overview",
+      "page": 1081
+    },
+    {
+      "level": 1,
+      "title": "Multiply Binomials: Mini-Lesson Review",
+      "page": 1081
+    },
+    {
+      "level": 1,
+      "title": "Factor Trinomials: Mini-Lesson Review",
+      "page": 1083
+    },
+    {
+      "level": 1,
+      "title": "Compare Linear and Exponential Functions: Mini-Lesson Review",
+      "page": 1085
+    },
+    {
+      "level": 1,
+      "title": "Unit 7 Overview: Wrap Up",
+      "page": 1089
+    },
+    {
+      "level": 0,
+      "title": "Lesson 7.1 Patterns of Change",
+      "page": 1091
+    },
+    {
+      "level": 1,
+      "title": "7.1.0 Lesson Overview",
+      "page": 1091
+    },
+    {
+      "level": 1,
+      "title": "7.1.1 Noticing New Patterns of Change",
+      "page": 1092
+    },
+    {
+      "level": 1,
+      "title": "7.1.2 The Relationship between Length and Area",
+      "page": 1093
+    },
+    {
+      "level": 1,
+      "title": "7.1.3 Plotting Measurements",
+      "page": 1094
+    },
+    {
+      "level": 1,
+      "title": "7.1.4 The Input and Output of a Function",
+      "page": 1096
+    },
+    {
+      "level": 1,
+      "title": "7.1.5 Practice",
+      "page": 1097
+    },
+    {
+      "level": 1,
+      "title": "7.1.6 Lesson Summary",
+      "page": 1099
+    },
+    {
+      "level": 0,
+      "title": "Lesson 7.2 Introduction to Quadratic Relationships",
+      "page": 1101
+    },
+    {
+      "level": 1,
+      "title": "7.2.0 Lesson Overview",
+      "page": 1101
+    },
+    {
+      "level": 1,
+      "title": "7.2.1 Squares in a Geometric Pattern",
+      "page": 1101
+    },
+    {
+      "level": 1,
+      "title": "7.2.2 Constant and Exponential Change",
+      "page": 1102
+    },
+    {
+      "level": 1,
+      "title": "7.2.3 Quadratic Expressions",
+      "page": 1105
+    },
+    {
+      "level": 1,
+      "title": "7.2.4 Quadratic Relationships",
+      "page": 1107
+    },
+    {
+      "level": 1,
+      "title": "7.2.5 Practice",
+      "page": 1109
+    },
+    {
+      "level": 1,
+      "title": "7.2.6 Lesson Summary",
+      "page": 1111
+    },
+    {
+      "level": 0,
+      "title": "Lesson 7.3 Determining if a Function is Quadratic",
+      "page": 1113
+    },
+    {
+      "level": 1,
+      "title": "7.3.0 Lesson Overview",
+      "page": 1113
+    },
+    {
+      "level": 1,
+      "title": "7.3.1 Quadratic Expressions and Area",
+      "page": 1113
+    },
+    {
+      "level": 1,
+      "title": "7.3.2 Writing Equations for Patterns with Squares",
+      "page": 1114
+    },
+    {
+      "level": 1,
+      "title": "7.3.3 Quadratic Sequences",
+      "page": 1116
+    },
+    {
+      "level": 1,
+      "title": "7.3.4 Is the Pattern a Quadratic Function?",
+      "page": 1118
+    },
+    {
+      "level": 1,
+      "title": "7.3.5 Practice",
+      "page": 1119
+    },
+    {
+      "level": 1,
+      "title": "7.3.6 Lesson Summary",
+      "page": 1121
+    },
+    {
+      "level": 0,
+      "title": "Lesson 7.4 Comparing Quadratic and Exponential Functions",
+      "page": 1123
+    },
+    {
+      "level": 1,
+      "title": "7.4.0 Lesson Overview",
+      "page": 1123
+    },
+    {
+      "level": 1,
+      "title": "7.4.1 Comparing Expressions",
+      "page": 1123
+    },
+    {
+      "level": 1,
+      "title": "7.4.2 Exploring Linear, Exponential, and Quadratic Growth",
+      "page": 1123
+    },
+    {
+      "level": 1,
+      "title": "7.4.3 Comparing Exponential and Quadratic Functions",
+      "page": 1126
+    },
+    {
+      "level": 1,
+      "title": "7.4.4 Comparing Exponential and Quadratic Expressions",
+      "page": 1128
+    },
+    {
+      "level": 1,
+      "title": "7.4.5 Practice",
+      "page": 1129
+    },
+    {
+      "level": 1,
+      "title": "7.4.6 Lesson Summary",
+      "page": 1131
+    },
+    {
+      "level": 0,
+      "title": "Lesson 7.5 Building Quadratic Functions to Describe Situations, Part 1",
+      "page": 1133
+    },
+    {
+      "level": 1,
+      "title": "7.5.0 Lesson Overview",
+      "page": 1133
+    },
+    {
+      "level": 1,
+      "title": "7.5.1 Numerical Patterns",
+      "page": 1133
+    },
+    {
+      "level": 1,
+      "title": "7.5.2 A Time-Distance Quadratic Model",
+      "page": 1133
+    },
+    {
+      "level": 1,
+      "title": "7.5.3 Distance as a Quadratic Function of Elapsed Time",
+      "page": 1135
+    },
+    {
+      "level": 1,
+      "title": "7.5.4 A Quadratic Expression that Represents the Relationship between Distance and Time",
+      "page": 1137
+    },
+    {
+      "level": 1,
+      "title": "7.5.5 Practice",
+      "page": 1138
+    },
+    {
+      "level": 1,
+      "title": "7.5.6 Lesson Summary",
+      "page": 1140
+    },
+    {
+      "level": 0,
+      "title": "Lesson 7.6 Building Quadratic Functions to Describe Situations, Part 2",
+      "page": 1141
+    },
+    {
+      "level": 1,
+      "title": "7.6.0 Lesson Overview",
+      "page": 1141
+    },
+    {
+      "level": 1,
+      "title": "7.6.1 Using Linear Functions to Describe Constant Speed",
+      "page": 1141
+    },
+    {
+      "level": 1,
+      "title": "7.6.2 The Force of Gravity Change in Quadratic Functions",
+      "page": 1142
+    },
+    {
+      "level": 1,
+      "title": "7.6.3 Using Quadratic Functions to Describe Height",
+      "page": 1143
+    },
+    {
+      "level": 1,
+      "title": "7.6.4 Interpreting Graphs of Quadratic Functions",
+      "page": 1145
+    },
+    {
+      "level": 1,
+      "title": "7.6.5 Practice",
+      "page": 1146
+    },
+    {
+      "level": 1,
+      "title": "7.6.6 Lesson Summary",
+      "page": 1148
+    },
+    {
+      "level": 0,
+      "title": "Lesson 7.7 Domain, Range, Vertex, and Zeros of Quadratic Functions",
+      "page": 1149
+    },
+    {
+      "level": 1,
+      "title": "7.7.0 Lesson Overview",
+      "page": 1149
+    },
+    {
+      "level": 1,
+      "title": "7.7.1 Comparing Graphs of Functions",
+      "page": 1150
+    },
+    {
+      "level": 1,
+      "title": "7.7.2 Modeling Real-World Data with Quadratic Functions",
+      "page": 1150
+    },
+    {
+      "level": 1,
+      "title": "7.7.3 The Domain, Vertex, and Zero of Quadratic Functions",
+      "page": 1153
+    },
+    {
+      "level": 1,
+      "title": "7.7.4 Relate the Domain of a Function to Its Graph",
+      "page": 1157
+    },
+    {
+      "level": 1,
+      "title": "7.7.5 Practice",
+      "page": 1158
+    },
+    {
+      "level": 1,
+      "title": "7.7.6 Lesson Summary",
+      "page": 1161
+    },
+    {
+      "level": 0,
+      "title": "Lesson 7.8 Equivalent Quadratic Expressions",
+      "page": 1163
+    },
+    {
+      "level": 1,
+      "title": "7.8.0 Lesson Overview",
+      "page": 1163
+    },
+    {
+      "level": 1,
+      "title": "7.8.1 Area Diagrams",
+      "page": 1163
+    },
+    {
+      "level": 1,
+      "title": "7.8.2 Using the Distributive Property to Write Equivalent Expressions",
+      "page": 1163
+    },
+    {
+      "level": 1,
+      "title": "7.8.3 Using Diagrams to Find Equivalent Quadratic Expressions",
+      "page": 1165
+    },
+    {
+      "level": 1,
+      "title": "7.8.4 Writing Equivalent Expressions",
+      "page": 1167
+    },
+    {
+      "level": 1,
+      "title": "7.8.5 Practice",
+      "page": 1169
+    },
+    {
+      "level": 1,
+      "title": "7.8.6 Lesson Summary",
+      "page": 1171
+    },
+    {
+      "level": 0,
+      "title": "Lesson 7.9 Standard Form and Factored Form",
+      "page": 1173
+    },
+    {
+      "level": 1,
+      "title": "7.9.0 Lesson Overview",
+      "page": 1173
+    },
+    {
+      "level": 1,
+      "title": "7.9.1 Solving Equations Using Opposite Operations",
+      "page": 1173
+    },
+    {
+      "level": 1,
+      "title": "7.9.2 Finding Products of Differences",
+      "page": 1173
+    },
+    {
+      "level": 1,
+      "title": "7.9.3 Standard and Factored Forms of Quadratic Expressions",
+      "page": 1175
+    },
+    {
+      "level": 1,
+      "title": "7.9.4 Expressions in Standard Form",
+      "page": 1176
+    },
+    {
+      "level": 1,
+      "title": "7.9.5 Practice",
+      "page": 1177
+    },
+    {
+      "level": 1,
+      "title": "7.9.6 Lesson Summary",
+      "page": 1178
+    },
+    {
+      "level": 0,
+      "title": "Lesson 7.10 Graphs of Functions in Standard and Factored Forms",
+      "page": 1179
+    },
+    {
+      "level": 1,
+      "title": "7.10.0 Lesson Overview",
+      "page": 1179
+    },
+    {
+      "level": 1,
+      "title": "7.10.1 Graphs of Linear Equations",
+      "page": 1179
+    },
+    {
+      "level": 1,
+      "title": "7.10.2 Quadratic Forms and Their Graphs",
+      "page": 1180
+    },
+    {
+      "level": 1,
+      "title": "7.10.3 The x- and y-intercepts of Quadratic Expressions",
+      "page": 1182
+    },
+    {
+      "level": 1,
+      "title": "7.10.4 Using the Standard Form of an Equation to Find the x- and y-intercepts",
+      "page": 1186
+    },
+    {
+      "level": 1,
+      "title": "7.10.5 Practice",
+      "page": 1187
+    },
+    {
+      "level": 1,
+      "title": "7.10.6 Lesson Summary",
+      "page": 1188
+    },
+    {
+      "level": 0,
+      "title": "Lesson 7.11 Graphing from the Factored Form",
+      "page": 1189
+    },
+    {
+      "level": 1,
+      "title": "7.11.0 Lesson Overview",
+      "page": 1189
+    },
+    {
+      "level": 1,
+      "title": "7.11.1 Finding Coordinates",
+      "page": 1189
+    },
+    {
+      "level": 1,
+      "title": "7.11.2 The Factored Form of a Quadratic Expression and the x-intercepts of Its Graph",
+      "page": 1190
+    },
+    {
+      "level": 1,
+      "title": "7.11.3 Sketching a Graph of a Quadratic Function Using at Least Three Identifiable Points",
+      "page": 1191
+    },
+    {
+      "level": 1,
+      "title": "7.11.4 Using the Vertex and Axis of Symmetry of Quadratics",
+      "page": 1193
+    },
+    {
+      "level": 1,
+      "title": "7.11.5 Graphs of Quadratic Functions",
+      "page": 1195
+    },
+    {
+      "level": 1,
+      "title": "7.11.6 Practice",
+      "page": 1196
+    },
+    {
+      "level": 1,
+      "title": "7.11.7 Lesson Summary",
+      "page": 1198
+    },
+    {
+      "level": 0,
+      "title": "Lesson 7.12 Graphing the Standard Form, Part 1",
+      "page": 1199
+    },
+    {
+      "level": 1,
+      "title": "7.12.0 Lesson Overview",
+      "page": 1199
+    },
+    {
+      "level": 1,
+      "title": "7.12.1 Using Coefficients and Constant Terms to Identify Graphs of Linear Equations",
+      "page": 1199
+    },
+    {
+      "level": 1,
+      "title": "7.12.2 Transformations with Quadratic Functions",
+      "page": 1200
+    },
+    {
+      "level": 1,
+      "title": "7.12.3 Understanding the Behaviors of a Graph in Relation to Its Quadratic Expression",
+      "page": 1204
+    },
+    {
+      "level": 1,
+      "title": "7.12.4 Representations of Quadratic Functions",
+      "page": 1211
+    },
+    {
+      "level": 1,
+      "title": "7.12.5 Identifying Graphs of Quadratic Equations",
+      "page": 1213
+    },
+    {
+      "level": 1,
+      "title": "7.12.6 Practice",
+      "page": 1214
+    },
+    {
+      "level": 1,
+      "title": "7.12.7 Lesson Summary",
+      "page": 1218
+    },
+    {
+      "level": 0,
+      "title": "Lesson 7.13 Graphing the Standard Form, Part 2",
+      "page": 1219
+    },
+    {
+      "level": 1,
+      "title": "7.13.0 Lesson Overview",
+      "page": 1219
+    },
+    {
+      "level": 1,
+      "title": "7.13.1 Equivalent Expressions",
+      "page": 1219
+    },
+    {
+      "level": 1,
+      "title": "7.13.2 The Linear Term in a Quadratic Expression",
+      "page": 1220
+    },
+    {
+      "level": 1,
+      "title": "7.13.3 Writing Equations that Represent a Graph",
+      "page": 1222
+    },
+    {
+      "level": 1,
+      "title": "7.13.4 Writing Quadratic Equations from Real Solutions",
+      "page": 1224
+    },
+    {
+      "level": 1,
+      "title": "7.13.5 Graphing Quadratic Equations",
+      "page": 1225
+    },
+    {
+      "level": 1,
+      "title": "7.13.6 Practice",
+      "page": 1227
+    },
+    {
+      "level": 1,
+      "title": "7.13.7 Lesson Summary",
+      "page": 1231
+    },
+    {
+      "level": 0,
+      "title": "Lesson 7.14 Graphs That Represent Situations",
+      "page": 1233
+    },
+    {
+      "level": 1,
+      "title": "7.14.0 Lesson Overview",
+      "page": 1233
+    },
+    {
+      "level": 1,
+      "title": "7.14.1 Evaluating Quadratic Functions in the Real World",
+      "page": 1233
+    },
+    {
+      "level": 1,
+      "title": "7.14.2 Interpreting a Functional Relationship between Two Quantities",
+      "page": 1234
+    },
+    {
+      "level": 1,
+      "title": "7.14.3 Analyzing Functions Using Different Representations",
+      "page": 1236
+    },
+    {
+      "level": 1,
+      "title": "7.14.4 Using Quadratic Functions to Solve Problems",
+      "page": 1237
+    },
+    {
+      "level": 1,
+      "title": "7.14.5 Identifying Key Features of Graphed Functions",
+      "page": 1238
+    },
+    {
+      "level": 1,
+      "title": "7.14.6 Practice",
+      "page": 1239
+    },
+    {
+      "level": 1,
+      "title": "7.14.7 Lesson Summary",
+      "page": 1241
+    },
+    {
+      "level": 0,
+      "title": "Lesson 7.15 Vertex Form",
+      "page": 1243
+    },
+    {
+      "level": 1,
+      "title": "7.15.0 Lesson Overview",
+      "page": 1243
+    },
+    {
+      "level": 1,
+      "title": "7.15.1 Analyzing Two Sets of Equations",
+      "page": 1243
+    },
+    {
+      "level": 1,
+      "title": "7.15.2 The Vertex Form",
+      "page": 1243
+    },
+    {
+      "level": 1,
+      "title": "7.15.3 The Coordinates of the Vertex",
+      "page": 1246
+    },
+    {
+      "level": 1,
+      "title": "7.15.4 The Graph of a Function in Vertex Form",
+      "page": 1248
+    },
+    {
+      "level": 1,
+      "title": "7.15.5 Practice",
+      "page": 1249
+    },
+    {
+      "level": 1,
+      "title": "7.15.6 Lesson Summary",
+      "page": 1251
+    },
+    {
+      "level": 0,
+      "title": "Lesson 7.16 Graphing from the Vertex Form",
+      "page": 1253
+    },
+    {
+      "level": 1,
+      "title": "7.16.0 Lesson Overview",
+      "page": 1253
+    },
+    {
+      "level": 1,
+      "title": "7.16.1 Three Forms of Quadratic Expressions",
+      "page": 1253
+    },
+    {
+      "level": 1,
+      "title": "7.16.2 Graph Functions in Vertex Form",
+      "page": 1253
+    },
+    {
+      "level": 1,
+      "title": "7.16.3 Quadratic Equations and Graphs",
+      "page": 1256
+    },
+    {
+      "level": 1,
+      "title": "7.16.4 Sketching A Graph of an Equation",
+      "page": 1260
+    },
+    {
+      "level": 1,
+      "title": "7.16.5 Practice",
+      "page": 1261
+    },
+    {
+      "level": 1,
+      "title": "7.16.6 Lesson Summary",
+      "page": 1263
+    },
+    {
+      "level": 0,
+      "title": "Lesson 7.17 Changing the Vertex",
+      "page": 1265
+    },
+    {
+      "level": 1,
+      "title": "7.17.0 Lesson Overview",
+      "page": 1265
+    },
+    {
+      "level": 1,
+      "title": "7.17.1 Quadratic Expressions in Different Forms",
+      "page": 1265
+    },
+    {
+      "level": 1,
+      "title": "7.17.2 Modify Expressions to Translate Graphs",
+      "page": 1266
+    },
+    {
+      "level": 1,
+      "title": "7.17.3 Changing the Parameters of a Quadratic Expression",
+      "page": 1270
+    },
+    {
+      "level": 1,
+      "title": "7.17.4 Transforming the Parent Function",
+      "page": 1272
+    },
+    {
+      "level": 1,
+      "title": "7.17.5 Equations of Graph Translations",
+      "page": 1273
+    },
+    {
+      "level": 1,
+      "title": "7.17.6 Practice",
+      "page": 1274
+    },
+    {
+      "level": 1,
+      "title": "7.17.7 Lesson Summary",
+      "page": 1277
+    },
+    {
+      "level": 0,
+      "title": "Project 7: Design a Fountain",
+      "page": 1279
+    },
+    {
+      "level": 1,
+      "title": "Project 7 Overview",
+      "page": 1279
+    },
+    {
+      "level": 1,
+      "title": "Introduction to Fountain Design",
+      "page": 1279
+    },
+    {
+      "level": 1,
+      "title": "Design a Fountain",
+      "page": 1279
+    },
+    {
+      "level": 1,
+      "title": "Unit 7 Wrap Up",
+      "page": 1282
+    },
+    {
+      "level": 0,
+      "title": "Unit 8 Overview and Readiness",
+      "page": 1283
+    },
+    {
+      "level": 1,
+      "title": "Unit 8 Overview",
+      "page": 1283
+    },
+    {
+      "level": 1,
+      "title": "Write Equivalent Expressions: Mini-Lesson Review",
+      "page": 1283
+    },
+    {
+      "level": 1,
+      "title": "Find Intercepts: Mini-Lesson Review",
+      "page": 1284
+    },
+    {
+      "level": 1,
+      "title": "Match Quadratic Graphs and Their Equations: Mini-Lesson Review",
+      "page": 1286
+    },
+    {
+      "level": 1,
+      "title": "Unit 8 Overview: Wrap Up",
+      "page": 1288
+    },
+    {
+      "level": 0,
+      "title": "Lesson 8.1 Finding Unknown Inputs",
+      "page": 1289
+    },
+    {
+      "level": 1,
+      "title": "8.1.0 Lesson Overview",
+      "page": 1289
+    },
+    {
+      "level": 1,
+      "title": "8.1.1 Understanding a Situation with Quadratic Equations",
+      "page": 1289
+    },
+    {
+      "level": 1,
+      "title": "8.1.2 Modeling a Quadratic Problem",
+      "page": 1290
+    },
+    {
+      "level": 1,
+      "title": "8.1.3 Formulating a Quadratic Equation to Represent the Model",
+      "page": 1291
+    },
+    {
+      "level": 1,
+      "title": "8.1.4 Interpreting a Solution",
+      "page": 1294
+    },
+    {
+      "level": 1,
+      "title": "8.1.5 Practice",
+      "page": 1295
+    },
+    {
+      "level": 1,
+      "title": "8.1.6 Lesson Summary",
+      "page": 1297
+    },
+    {
+      "level": 0,
+      "title": "Lesson 8.2 When and Why Do We Write Quadratic Equations?",
+      "page": 1299
+    },
+    {
+      "level": 1,
+      "title": "8.2.0 Lesson Overview",
+      "page": 1299
+    },
+    {
+      "level": 1,
+      "title": "8.2.1 Interpreting Equations in Context",
+      "page": 1299
+    },
+    {
+      "level": 1,
+      "title": "8.2.2 Exploring Non-Graphing Strategies to Solve Quadratic Equations",
+      "page": 1300
+    },
+    {
+      "level": 1,
+      "title": "8.2.3 Solving a Quadratic Equation Set Equal to Zero",
+      "page": 1301
+    },
+    {
+      "level": 1,
+      "title": "8.2.4 Solving a Real-World Problem Using Quadratic Equations",
+      "page": 1303
+    },
+    {
+      "level": 1,
+      "title": "8.2.5 Practice",
+      "page": 1304
+    },
+    {
+      "level": 1,
+      "title": "8.2.6 Lesson Summary",
+      "page": 1306
+    },
+    {
+      "level": 0,
+      "title": "Lesson 8.3 Solving Quadratic Equations by Reasoning",
+      "page": 1307
+    },
+    {
+      "level": 1,
+      "title": "8.3.0 Lesson Overview",
+      "page": 1307
+    },
+    {
+      "level": 1,
+      "title": "8.3.1 Determining the Number of Solutions",
+      "page": 1307
+    },
+    {
+      "level": 1,
+      "title": "8.3.2 Recognizing Pairs of Solutions",
+      "page": 1307
+    },
+    {
+      "level": 1,
+      "title": "8.3.3 Solving More Complex Quadratic Equations",
+      "page": 1310
+    },
+    {
+      "level": 1,
+      "title": "8.3.4 Finding the Solutions",
+      "page": 1312
+    },
+    {
+      "level": 1,
+      "title": "8.3.5 Practice",
+      "page": 1313
+    },
+    {
+      "level": 1,
+      "title": "8.3.6 Lesson Summary",
+      "page": 1315
+    },
+    {
+      "level": 0,
+      "title": "Lesson 8.4 Solving Quadratic Equations with the Zero Product Property",
+      "page": 1317
+    },
+    {
+      "level": 1,
+      "title": "8.4.0 Lesson Overview",
+      "page": 1317
+    },
+    {
+      "level": 1,
+      "title": "8.4.1 Introducing the Zero Product Property",
+      "page": 1317
+    },
+    {
+      "level": 1,
+      "title": "8.4.2 Solving Equations of Increasing Complexity Using Reasoning",
+      "page": 1317
+    },
+    {
+      "level": 1,
+      "title": "8.4.3 Applying the Zero Product Property to Solve a Real-World Projectile Problem",
+      "page": 1319
+    },
+    {
+      "level": 1,
+      "title": "8.4.4 Solving Equations Using the Zero Product Property and Reasoning",
+      "page": 1321
+    },
+    {
+      "level": 1,
+      "title": "8.4.5 Practice",
+      "page": 1322
+    },
+    {
+      "level": 1,
+      "title": "8.4.6 Lesson Summary",
+      "page": 1324
+    },
+    {
+      "level": 0,
+      "title": "Lesson 8.5 How Many Solutions?",
+      "page": 1325
+    },
+    {
+      "level": 1,
+      "title": "8.5.0 Lesson Overview",
+      "page": 1325
+    },
+    {
+      "level": 1,
+      "title": "8.5.1 Reviewing Zero Product Property",
+      "page": 1325
+    },
+    {
+      "level": 1,
+      "title": "8.5.2 Interpreting Graphs to Solve Quadratic Equations",
+      "page": 1325
+    },
+    {
+      "level": 1,
+      "title": "8.5.3 Choosing an Effective Strategy to Solve Quadratic Equations",
+      "page": 1329
+    },
+    {
+      "level": 1,
+      "title": "8.5.4 Analyzing Errors When Solving Quadratic Equations",
+      "page": 1331
+    },
+    {
+      "level": 1,
+      "title": "8.5.5 Practice",
+      "page": 1332
+    },
+    {
+      "level": 1,
+      "title": "8.5.6 Lesson Summary",
+      "page": 1334
+    },
+    {
+      "level": 0,
+      "title": "Lesson 8.6 Rewriting Quadratic Expressions in Factored Form, Part 1",
+      "page": 1335
+    },
+    {
+      "level": 1,
+      "title": "8.6.0 Lesson Overview",
+      "page": 1335
+    },
+    {
+      "level": 1,
+      "title": "8.6.1 Finding and Reasoning Unknown Factors",
+      "page": 1335
+    },
+    {
+      "level": 1,
+      "title": "8.6.2 Using Diagrams to Understand Equivalent Expressions",
+      "page": 1336
+    },
+    {
+      "level": 1,
+      "title": "8.6.3 Rewriting Quadratic Expressions in Standard Form",
+      "page": 1340
+    },
+    {
+      "level": 1,
+      "title": "8.6.4 Finding the Missing Numbers in Pairs of Equivalent Expressions",
+      "page": 1342
+    },
+    {
+      "level": 1,
+      "title": "8.6.5 Practice",
+      "page": 1343
+    },
+    {
+      "level": 1,
+      "title": "8.6.6 Lesson Summary",
+      "page": 1345
+    },
+    {
+      "level": 0,
+      "title": "Lesson 8.7 Rewriting Quadratic Expressions in Factored Form, Part 2",
+      "page": 1347
+    },
+    {
+      "level": 1,
+      "title": "8.7.0 Lesson Overview",
+      "page": 1347
+    },
+    {
+      "level": 1,
+      "title": "8.7.1 Understanding Sums and Products of Integers",
+      "page": 1347
+    },
+    {
+      "level": 1,
+      "title": "8.7.2 Interpreting Negative Constant Terms When Factoring Quadratic Expressions",
+      "page": 1347
+    },
+    {
+      "level": 1,
+      "title": "8.7.3 Analyzing Factors of 100 and –100",
+      "page": 1350
+    },
+    {
+      "level": 1,
+      "title": "8.7.4 Finding the Missing Terms",
+      "page": 1354
+    },
+    {
+      "level": 1,
+      "title": "8.7.5 Practice",
+      "page": 1355
+    },
+    {
+      "level": 1,
+      "title": "8.7.6 Lesson Summary",
+      "page": 1357
+    },
+    {
+      "level": 0,
+      "title": "Lesson 8.8 Rewriting Quadratic Expressions in Factored Form, Part 3",
+      "page": 1359
+    },
+    {
+      "level": 1,
+      "title": "8.8.0 Lesson Overview",
+      "page": 1359
+    },
+    {
+      "level": 1,
+      "title": "8.8.1 Evaluating Expressions Using Mental Math",
+      "page": 1359
+    },
+    {
+      "level": 1,
+      "title": "8.8.2 Recognizing the Expanded Product of the Difference of Two Squares",
+      "page": 1359
+    },
+    {
+      "level": 1,
+      "title": "8.8.3 Factoring Quadratic Equations without a Linear Term",
+      "page": 1362
+    },
+    {
+      "level": 1,
+      "title": "8.8.4 Determining if an Expression Can Be Rewritten in Factored Form",
+      "page": 1364
+    },
+    {
+      "level": 1,
+      "title": "8.8.5 Practice",
+      "page": 1365
+    },
+    {
+      "level": 1,
+      "title": "8.8.6 Lesson Summary",
+      "page": 1367
+    },
+    {
+      "level": 0,
+      "title": "Lesson 8.9 Solving Quadratic Equations by Using Factored Form",
+      "page": 1369
+    },
+    {
+      "level": 1,
+      "title": "8.9.0 Lesson Overview",
+      "page": 1369
+    },
+    {
+      "level": 1,
+      "title": "8.9.1 Finding a Solution through Substitution",
+      "page": 1369
+    },
+    {
+      "level": 1,
+      "title": "8.9.2 Using Factored Form and the Zero Product Property to Solve Quadratic Equations",
+      "page": 1369
+    },
+    {
+      "level": 1,
+      "title": "8.9.3 Writing an Equation to Represent a Quadratic Function with Only One Solution",
+      "page": 1371
+    },
+    {
+      "level": 1,
+      "title": "8.9.4 Solving More Quadratic Equations",
+      "page": 1373
+    },
+    {
+      "level": 1,
+      "title": "8.9.5 Practice",
+      "page": 1374
+    },
+    {
+      "level": 1,
+      "title": "8.9.6 Lesson Summary",
+      "page": 1376
+    },
+    {
+      "level": 0,
+      "title": "Lesson 8.10 Rewriting Quadratic Expressions in Factored Form, Part 4",
+      "page": 1377
+    },
+    {
+      "level": 1,
+      "title": "8.10.0 Lesson Overview",
+      "page": 1377
+    },
+    {
+      "level": 1,
+      "title": "8.10.1 Analyzing Various Quadratic Expressions",
+      "page": 1377
+    },
+    {
+      "level": 1,
+      "title": "8.10.2 Working with Quadratic Factored Form with Leading Coefficient Other Than One",
+      "page": 1377
+    },
+    {
+      "level": 1,
+      "title": "8.10.3 Using Technology to Find Rational Factors",
+      "page": 1381
+    },
+    {
+      "level": 1,
+      "title": "8.10.4 Finding the Factors of Quadratic Expressions in Standard Form",
+      "page": 1383
+    },
+    {
+      "level": 1,
+      "title": "8.10.5 Solving Quadratic Equations by Any Method",
+      "page": 1385
+    },
+    {
+      "level": 1,
+      "title": "8.10.6 Practice",
+      "page": 1387
+    },
+    {
+      "level": 1,
+      "title": "8.10.7 Lesson Summary",
+      "page": 1389
+    },
+    {
+      "level": 0,
+      "title": "Lesson 8.11 Writing Quadratic Equations Given Real Solutions",
+      "page": 1391
+    },
+    {
+      "level": 1,
+      "title": "8.11.0 Lesson Overview",
+      "page": 1391
+    },
+    {
+      "level": 1,
+      "title": "8.11.1 Relating a Quadratic Function and Its Zeros",
+      "page": 1391
+    },
+    {
+      "level": 1,
+      "title": "8.11.2 Finding a Quadratic Function from Its Zeros",
+      "page": 1391
+    },
+    {
+      "level": 1,
+      "title": "8.11.3 Finding a Quadratic Function from Its Zeros and a Point",
+      "page": 1394
+    },
+    {
+      "level": 1,
+      "title": "8.11.4 Writing Quadratics When Given Any Format",
+      "page": 1398
+    },
+    {
+      "level": 1,
+      "title": "8.11.5 Practice",
+      "page": 1399
+    },
+    {
+      "level": 1,
+      "title": "8.11.6 Lesson Summary",
+      "page": 1401
+    },
+    {
+      "level": 0,
+      "title": "Lesson 8.12 Using Technology to Find the Quadratic Regression",
+      "page": 1403
+    },
+    {
+      "level": 1,
+      "title": "8.12.0 Lesson Overview",
+      "page": 1403
+    },
+    {
+      "level": 1,
+      "title": "8.12.1 Graphing a Quadratic Data Set Using Technology",
+      "page": 1403
+    },
+    {
+      "level": 1,
+      "title": "8.12.2 Finding the Curve of Best Fit",
+      "page": 1404
+    },
+    {
+      "level": 1,
+      "title": "8.12.3 Making Predictions Using a Quadratic Model",
+      "page": 1407
+    },
+    {
+      "level": 1,
+      "title": "8.12.4 Finding the Missing Data in the Set",
+      "page": 1409
+    },
+    {
+      "level": 1,
+      "title": "8.12.5 Practice",
+      "page": 1411
+    },
+    {
+      "level": 1,
+      "title": "8.12.6 Lesson Summary",
+      "page": 1414
+    },
+    {
+      "level": 0,
+      "title": "Project 8: Modeling Rocket Flight",
+      "page": 1415
+    },
+    {
+      "level": 1,
+      "title": "Project 8 Overview",
+      "page": 1415
+    },
+    {
+      "level": 1,
+      "title": "Relate Zeros to the Factored Form of Quadratic Equations",
+      "page": 1415
+    },
+    {
+      "level": 1,
+      "title": "Convert between Factored Form and Standard Form",
+      "page": 1416
+    },
+    {
+      "level": 1,
+      "title": "Model a Rocket Flight Using a Quadratic Equation",
+      "page": 1416
+    },
+    {
+      "level": 1,
+      "title": "Unit 8 Wrap Up",
+      "page": 1418
+    },
+    {
+      "level": 0,
+      "title": "Unit 9 Overview and Readiness",
+      "page": 1419
+    },
+    {
+      "level": 1,
+      "title": "Unit 9 Overview",
+      "page": 1419
+    },
+    {
+      "level": 1,
+      "title": "Simplifying Radicals: Mini-Lesson Review",
+      "page": 1419
+    },
+    {
+      "level": 1,
+      "title": "Factoring Perfect Square Trinomials: Mini-Lesson Review",
+      "page": 1421
+    },
+    {
+      "level": 1,
+      "title": "Transformations: Mini-Lesson Review",
+      "page": 1423
+    },
+    {
+      "level": 1,
+      "title": "Unit 9 Overview: Wrap Up",
+      "page": 1424
+    },
+    {
+      "level": 0,
+      "title": "Lesson 9.1 What Are Perfect Squares?",
+      "page": 1425
+    },
+    {
+      "level": 1,
+      "title": "9.1.0 Lesson Overview",
+      "page": 1425
+    },
+    {
+      "level": 1,
+      "title": "9.1.1 Equations with Quadratic Expressions on Both Sides of the Equal Sign",
+      "page": 1425
+    },
+    {
+      "level": 1,
+      "title": "9.1.2 Recognizing Structure in Perfect-Square Expressions",
+      "page": 1425
+    },
+    {
+      "level": 1,
+      "title": "9.1.3 Solving Multi Step Quadratic Equations Using Perfect Squares",
+      "page": 1427
+    },
+    {
+      "level": 1,
+      "title": "9.1.4 Explain Why an Expression Is a Perfect Square",
+      "page": 1429
+    },
+    {
+      "level": 1,
+      "title": "9.1.5 Practice",
+      "page": 1430
+    },
+    {
+      "level": 1,
+      "title": "9.1.6 Lesson Summary",
+      "page": 1432
+    },
+    {
+      "level": 0,
+      "title": "Lesson 9.2 Completing the Square, Part 1",
+      "page": 1433
+    },
+    {
+      "level": 1,
+      "title": "9.2.0 Lesson Overview",
+      "page": 1433
+    },
+    {
+      "level": 1,
+      "title": "9.2.1 Different Forms of Perfect Squares",
+      "page": 1433
+    },
+    {
+      "level": 1,
+      "title": "9.2.2 Standard and Factored Forms of Perfect Squares",
+      "page": 1433
+    },
+    {
+      "level": 1,
+      "title": "9.2.3 Completing the Square",
+      "page": 1435
+    },
+    {
+      "level": 1,
+      "title": "9.2.4 Making a Perfect Square",
+      "page": 1438
+    },
+    {
+      "level": 1,
+      "title": "9.2.5 Practice",
+      "page": 1439
+    },
+    {
+      "level": 1,
+      "title": "9.2.6 Lesson Summary",
+      "page": 1442
+    },
+    {
+      "level": 0,
+      "title": "Lesson 9.3 Completing the Square, Part 2",
+      "page": 1443
+    },
+    {
+      "level": 1,
+      "title": "9.3.0 Lesson Overview",
+      "page": 1443
+    },
+    {
+      "level": 1,
+      "title": "9.3.1 Solving Equations with Fractions",
+      "page": 1443
+    },
+    {
+      "level": 1,
+      "title": "9.3.2 Using Completing the Square to Solve Equations",
+      "page": 1443
+    },
+    {
+      "level": 1,
+      "title": "9.3.3 Solve by Completing the Square",
+      "page": 1446
+    },
+    {
+      "level": 1,
+      "title": "9.3.4 Completing the Square with Fractions",
+      "page": 1448
+    },
+    {
+      "level": 1,
+      "title": "9.3.5 Practice",
+      "page": 1449
+    },
+    {
+      "level": 1,
+      "title": "9.3.6 Lesson Summary",
+      "page": 1452
+    },
+    {
+      "level": 0,
+      "title": "Lesson 9.4 Completing the Square, Part 3",
+      "page": 1453
+    },
+    {
+      "level": 1,
+      "title": "9.4.0 Lesson Overview",
+      "page": 1453
+    },
+    {
+      "level": 1,
+      "title": "9.4.1 Perfect Squares with Coefficients Other than 1",
+      "page": 1453
+    },
+    {
+      "level": 1,
+      "title": "9.4.2 Rewrite Squared Expressions",
+      "page": 1453
+    },
+    {
+      "level": 1,
+      "title": "9.4.3 Standard Form and Squared Factors",
+      "page": 1455
+    },
+    {
+      "level": 1,
+      "title": "9.4.4 Three Different Methods for Solving an Equation",
+      "page": 1457
+    },
+    {
+      "level": 1,
+      "title": "9.4.5 Perfect Square and Squared Factors",
+      "page": 1458
+    },
+    {
+      "level": 1,
+      "title": "9.4.6 Practice",
+      "page": 1459
+    },
+    {
+      "level": 1,
+      "title": "9.4.7 Lesson Summary",
+      "page": 1461
+    },
+    {
+      "level": 0,
+      "title": "Lesson 9.5 Quadratic Equations with Irrational Solutions",
+      "page": 1463
+    },
+    {
+      "level": 1,
+      "title": "9.5.0 Lesson Overview",
+      "page": 1463
+    },
+    {
+      "level": 1,
+      "title": "9.5.1 Roots of Squares",
+      "page": 1463
+    },
+    {
+      "level": 1,
+      "title": "9.5.2 Solutions Written as Square Roots",
+      "page": 1463
+    },
+    {
+      "level": 1,
+      "title": "9.5.3 Finding Irrational Solutions by Completing the Square",
+      "page": 1465
+    },
+    {
+      "level": 1,
+      "title": "9.5.4 Finding Exact Solutions",
+      "page": 1467
+    },
+    {
+      "level": 1,
+      "title": "9.5.5 Practice",
+      "page": 1468
+    },
+    {
+      "level": 1,
+      "title": "9.5.6 Lesson Summary",
+      "page": 1472
+    },
+    {
+      "level": 0,
+      "title": "Lesson 9.6 The Quadratic Formula",
+      "page": 1473
+    },
+    {
+      "level": 1,
+      "title": "9.6.0 Lesson Overview",
+      "page": 1473
+    },
+    {
+      "level": 1,
+      "title": "9.6.1 Evaluating Expressions",
+      "page": 1473
+    },
+    {
+      "level": 1,
+      "title": "9.6.2 Choosing the Best Method to Solve an Equation",
+      "page": 1473
+    },
+    {
+      "level": 1,
+      "title": "9.6.3 The Quadratic Formula",
+      "page": 1475
+    },
+    {
+      "level": 1,
+      "title": "9.6.4 Solving Equations Using the Quadratic Formula",
+      "page": 1477
+    },
+    {
+      "level": 1,
+      "title": "9.6.5 Practice",
+      "page": 1478
+    },
+    {
+      "level": 1,
+      "title": "9.6.6 Lesson Summary",
+      "page": 1480
+    },
+    {
+      "level": 0,
+      "title": "Lesson 9.7 Applying the Quadratic Formula",
+      "page": 1481
+    },
+    {
+      "level": 1,
+      "title": "9.7.0 Lesson Overview",
+      "page": 1481
+    },
+    {
+      "level": 1,
+      "title": "9.7.1 Evaluating Variable Expressions",
+      "page": 1481
+    },
+    {
+      "level": 1,
+      "title": "9.7.2 Common Calculation Errors When Using the Quadratic Formula",
+      "page": 1481
+    },
+    {
+      "level": 1,
+      "title": "9.7.3 Different Methods of Checking Solutions of Quadratic Equations",
+      "page": 1484
+    },
+    {
+      "level": 1,
+      "title": "9.7.4 Practice Spotting Calculation Errors",
+      "page": 1486
+    },
+    {
+      "level": 1,
+      "title": "9.7.5 Practice",
+      "page": 1487
+    },
+    {
+      "level": 1,
+      "title": "9.7.6 Lesson Summary",
+      "page": 1489
+    },
+    {
+      "level": 0,
+      "title": "Lesson 9.8 Deriving the Quadratic Formula",
+      "page": 1491
+    },
+    {
+      "level": 1,
+      "title": "9.8.0 Lesson Overview",
+      "page": 1491
+    },
+    {
+      "level": 1,
+      "title": "9.8.1 Deriving the Quadratic Formula, Part 1",
+      "page": 1492
+    },
+    {
+      "level": 1,
+      "title": "9.8.2 Deriving the Quadratic Formula, Part 2",
+      "page": 1494
+    },
+    {
+      "level": 1,
+      "title": "9.8.3 Understanding That the Quadratic Formula Is the Combined Steps of Completing the Square",
+      "page": 1496
+    },
+    {
+      "level": 1,
+      "title": "9.8.4 Practice",
+      "page": 1498
+    },
+    {
+      "level": 1,
+      "title": "9.8.5 Lesson Summary",
+      "page": 1500
+    },
+    {
+      "level": 0,
+      "title": "Lesson 9.9 Writing Quadratics in Different Forms",
+      "page": 1501
+    },
+    {
+      "level": 1,
+      "title": "9.9.0 Lesson Overview",
+      "page": 1501
+    },
+    {
+      "level": 1,
+      "title": "9.9.1 Finding the Vertex in Vertex Form",
+      "page": 1501
+    },
+    {
+      "level": 1,
+      "title": "9.9.2 Different Forms of Quadratics",
+      "page": 1501
+    },
+    {
+      "level": 1,
+      "title": "9.9.3 Vertex Form Given a Vertex and Point",
+      "page": 1503
+    },
+    {
+      "level": 1,
+      "title": "9.9.4 Rewriting Quadratics",
+      "page": 1504
+    },
+    {
+      "level": 1,
+      "title": "9.9.5 Practice",
+      "page": 1506
+    },
+    {
+      "level": 1,
+      "title": "9.9.6 Lesson Summary",
+      "page": 1507
+    },
+    {
+      "level": 0,
+      "title": "Lesson 9.10 Rewriting Quadratic Expressions in Vertex Form",
+      "page": 1509
+    },
+    {
+      "level": 1,
+      "title": "9.10.0 Lesson Overview",
+      "page": 1509
+    },
+    {
+      "level": 1,
+      "title": "9.10.1 The Vertex and Intercepts of a Function",
+      "page": 1509
+    },
+    {
+      "level": 1,
+      "title": "9.10.2 Expanding from Factored Form to Standard Form",
+      "page": 1510
+    },
+    {
+      "level": 1,
+      "title": "9.10.3 Converting from Standard Form to Vertex Form",
+      "page": 1511
+    },
+    {
+      "level": 1,
+      "title": "9.10.4 Rewriting Expressions in Vertex Form",
+      "page": 1512
+    },
+    {
+      "level": 1,
+      "title": "9.10.5 Different Forms of Quadratic Expressions",
+      "page": 1513
+    },
+    {
+      "level": 1,
+      "title": "9.10.6 Vertex Form and Coordinates of the Vertex",
+      "page": 1514
+    },
+    {
+      "level": 1,
+      "title": "9.10.7 Practice",
+      "page": 1515
+    },
+    {
+      "level": 1,
+      "title": "9.10.8 Lesson Summary",
+      "page": 1518
+    },
+    {
+      "level": 0,
+      "title": "Lesson 9.11 Using Quadratic Expressions in Vertex Form to Solve Problems",
+      "page": 1519
+    },
+    {
+      "level": 1,
+      "title": "9.11.0 Lesson Overview",
+      "page": 1519
+    },
+    {
+      "level": 1,
+      "title": "9.11.1 Maximum and Minimum Value of a Function",
+      "page": 1519
+    },
+    {
+      "level": 1,
+      "title": "9.11.2 Does the Vertex Represent the Minimum or Maximum Value?",
+      "page": 1520
+    },
+    {
+      "level": 1,
+      "title": "9.11.3 Comparing Maximums between Quadratics",
+      "page": 1523
+    },
+    {
+      "level": 1,
+      "title": "9.11.4 Maximum, Minimum, and Analyzing the Vertex",
+      "page": 1525
+    },
+    {
+      "level": 1,
+      "title": "9.11.5 Practice",
+      "page": 1526
+    },
+    {
+      "level": 1,
+      "title": "9.11.6 Lesson Summary",
+      "page": 1528
+    },
+    {
+      "level": 0,
+      "title": "Project 9: Using Quadratic Equations to Model Situations and Solve Problems",
+      "page": 1529
+    },
+    {
+      "level": 1,
+      "title": "Project 9 Overview",
+      "page": 1529
+    },
+    {
+      "level": 1,
+      "title": "Equations of Two Lines and a Curve",
+      "page": 1529
+    },
+    {
+      "level": 1,
+      "title": "Analyze a Dive",
+      "page": 1529
+    },
+    {
+      "level": 1,
+      "title": "A Linear Function and a Quadratic Function",
+      "page": 1529
+    },
+    {
+      "level": 1,
+      "title": "Profit from a River Cruise",
+      "page": 1530
+    },
+    {
+      "level": 1,
+      "title": "Unit 9 Wrap Up",
+      "page": 1532
+    },
+    {
+      "level": 0,
+      "title": "Index",
+      "page": 1533
+    }
+  ],
+  "description": "Algebra 1 is a complete high school algebra curriculum that is 100% aligned with the Texas Essential Knowledge and Skills (TEKS) and the English Language Proficiency Standards (ELPS). OpenStax Algebra 1 is a high-quality instructional material (HQIM) that is flexible enough for core adoption and adaptable enough to support a wide range of teaching strategies and student needs. Algebra 1 is a research-backed curriculum designed to strengthen teaching and learning in all classrooms.The OpenStax Algebra 1 curriculum is structured across nine units that guide students from linear to exponential to quadratic functions, emphasizing how these patterns differ. Students explore mathematical relationships through tables, equations, graphs, and real-world contexts, beginning with patterns of repeated addition or subtraction (linear), moving into multiplication or division (exponential), and culminating in models that both increase and decrease (quadratic). Each unit includes a readiness pre-asses",
+  "toc_source": "pdf_outline"
+}

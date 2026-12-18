@@ -1,0 +1,960 @@
+{
+  "title": "Contemporary Mathematics",
+  "slug": "contemporary-mathematics",
+  "openstax_id": 689,
+  "language": "en",
+  "authors": [
+    "Donna Kirk",
+    "Barbara Boschmans",
+    "Brian Beaudrie",
+    "Matthew Cathey",
+    "Valeree Falduto",
+    "Maureen Gerlofs",
+    "Quin Hearn",
+    "Ian Walters"
+  ],
+  "subjects": [
+    "Math"
+  ],
+  "primary_subject": "Math",
+  "k12_subjects": [],
+  "cte_pathways": [],
+  "book_state": "live",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY-NC-SA 4.0",
+  "isbn_digital": "978-1-951693-68-8",
+  "isbn_print": "978-1-711470-55-9",
+  "official_web_url": "https://openstax.org/details/books/contemporary-mathematics",
+  "online_reader_url": "https://openstax.org/books/contemporary-mathematics/pages/1-introduction",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/contemporary-mathematics_-_WEB.pdf",
+  "pdf_filename": "contemporary-mathematics.pdf",
+  "pdf_bytes": 106819604,
+  "page_count": 1899,
+  "word_count": 566491,
+  "text_paths": [
+    "books/math/contemporary-mathematics/text.txt"
+  ],
+  "markdown_paths": [
+    "books/math/contemporary-mathematics/book.md"
+  ],
+  "chapters": [
+    "Chapter 1 Sets",
+    "Chapter 2 Logic",
+    "Chapter 3 Real Number Systems and Number Theory",
+    "Chapter 4 Number Representation and Calculation",
+    "Chapter 5 Algebra",
+    "Chapter 6 Money Management",
+    "Chapter 7 Probability",
+    "Chapter 8 Statistics",
+    "Chapter 9 Metric Measurement",
+    "Chapter 10 Geometry",
+    "Chapter 11 Voting and Apportionment",
+    "Chapter 12 Graph Theory",
+    "Chapter 13 Math and..."
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contents",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 11
+    },
+    {
+      "level": 1,
+      "title": "About OpenStax",
+      "page": 11
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1 Sets",
+      "page": 15
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 15
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 15
+    },
+    {
+      "level": 1,
+      "title": "1.1 Basic Set Concepts",
+      "page": 16
+    },
+    {
+      "level": 1,
+      "title": "1.2 Subsets",
+      "page": 24
+    },
+    {
+      "level": 1,
+      "title": "1.3 Understanding Venn Diagrams",
+      "page": 30
+    },
+    {
+      "level": 1,
+      "title": "1.4 Set Operations with Two Sets",
+      "page": 39
+    },
+    {
+      "level": 1,
+      "title": "1.5 Set Operations with Three Sets",
+      "page": 50
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 61
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2 Logic",
+      "page": 69
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 69
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 69
+    },
+    {
+      "level": 1,
+      "title": "2.1 Statements and Quantifiers",
+      "page": 70
+    },
+    {
+      "level": 1,
+      "title": "2.2 Compound Statements",
+      "page": 80
+    },
+    {
+      "level": 1,
+      "title": "2.3 Constructing Truth Tables",
+      "page": 88
+    },
+    {
+      "level": 1,
+      "title": "2.4 Truth Tables for the Conditional and Biconditional",
+      "page": 97
+    },
+    {
+      "level": 1,
+      "title": "2.5 Equivalent Statements",
+      "page": 106
+    },
+    {
+      "level": 1,
+      "title": "2.6 De Morgan’s Laws",
+      "page": 112
+    },
+    {
+      "level": 1,
+      "title": "2.7 Logical Arguments",
+      "page": 118
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 126
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3 Real Number Systems and Number Theory",
+      "page": 137
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 137
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 137
+    },
+    {
+      "level": 1,
+      "title": "3.1 Prime and Composite Numbers",
+      "page": 138
+    },
+    {
+      "level": 1,
+      "title": "3.2 The Integers",
+      "page": 159
+    },
+    {
+      "level": 1,
+      "title": "3.3 Order of Operations",
+      "page": 168
+    },
+    {
+      "level": 1,
+      "title": "3.4 Rational Numbers",
+      "page": 175
+    },
+    {
+      "level": 1,
+      "title": "3.5 Irrational Numbers",
+      "page": 201
+    },
+    {
+      "level": 1,
+      "title": "3.6 Real Numbers",
+      "page": 213
+    },
+    {
+      "level": 1,
+      "title": "3.7 Clock Arithmetic",
+      "page": 221
+    },
+    {
+      "level": 1,
+      "title": "3.8 Exponents",
+      "page": 228
+    },
+    {
+      "level": 1,
+      "title": "3.9 Scientific Notation",
+      "page": 237
+    },
+    {
+      "level": 1,
+      "title": "3.10 Arithmetic Sequences",
+      "page": 249
+    },
+    {
+      "level": 1,
+      "title": "3.11 Geometric Sequences",
+      "page": 256
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 264
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4 Number Representation and Calculation",
+      "page": 277
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 277
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 277
+    },
+    {
+      "level": 1,
+      "title": "4.1 Hindu-Arabic Positional System",
+      "page": 278
+    },
+    {
+      "level": 1,
+      "title": "4.2 Early Numeration Systems",
+      "page": 283
+    },
+    {
+      "level": 1,
+      "title": "4.3 Converting with Base Systems",
+      "page": 298
+    },
+    {
+      "level": 1,
+      "title": "4.4 Addition and Subtraction in Base Systems",
+      "page": 310
+    },
+    {
+      "level": 1,
+      "title": "4.5 Multiplication and Division in Base Systems",
+      "page": 325
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 338
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5 Algebra",
+      "page": 343
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 343
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 343
+    },
+    {
+      "level": 1,
+      "title": "5.1 Algebraic Expressions",
+      "page": 344
+    },
+    {
+      "level": 1,
+      "title": "5.2 Linear Equations in One Variable with Applications",
+      "page": 356
+    },
+    {
+      "level": 1,
+      "title": "5.3 Linear Inequalities in One Variable with Applications",
+      "page": 366
+    },
+    {
+      "level": 1,
+      "title": "5.4 Ratios and Proportions",
+      "page": 376
+    },
+    {
+      "level": 1,
+      "title": "5.5 Graphing Linear Equations and Inequalities",
+      "page": 386
+    },
+    {
+      "level": 1,
+      "title": "5.6 Quadratic Equations In One Variable with Applications",
+      "page": 413
+    },
+    {
+      "level": 1,
+      "title": "5.7 Functions",
+      "page": 437
+    },
+    {
+      "level": 1,
+      "title": "5.8 Graphing Functions",
+      "page": 456
+    },
+    {
+      "level": 1,
+      "title": "5.9 Systems of Linear Equations in Two Variables",
+      "page": 483
+    },
+    {
+      "level": 1,
+      "title": "5.10 Systems of Linear Inequalities in Two Variables",
+      "page": 500
+    },
+    {
+      "level": 1,
+      "title": "5.11 Linear Programming",
+      "page": 528
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 540
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6 Money Management",
+      "page": 553
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 553
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 553
+    },
+    {
+      "level": 1,
+      "title": "6.1 Understanding Percent",
+      "page": 554
+    },
+    {
+      "level": 1,
+      "title": "6.2 Discounts, Markups, and Sales Tax",
+      "page": 562
+    },
+    {
+      "level": 1,
+      "title": "6.3 Simple Interest",
+      "page": 576
+    },
+    {
+      "level": 1,
+      "title": "6.4 Compound Interest",
+      "page": 589
+    },
+    {
+      "level": 1,
+      "title": "6.5 Making a Personal Budget",
+      "page": 599
+    },
+    {
+      "level": 1,
+      "title": "6.6 Methods of Savings",
+      "page": 611
+    },
+    {
+      "level": 1,
+      "title": "6.7 Investments",
+      "page": 622
+    },
+    {
+      "level": 1,
+      "title": "6.8 The Basics of Loans",
+      "page": 640
+    },
+    {
+      "level": 1,
+      "title": "6.9 Understanding Student Loans",
+      "page": 655
+    },
+    {
+      "level": 1,
+      "title": "6.10 Credit Cards",
+      "page": 666
+    },
+    {
+      "level": 1,
+      "title": "6.11 Buying or Leasing a Car",
+      "page": 685
+    },
+    {
+      "level": 1,
+      "title": "6.12 Renting and Homeownership",
+      "page": 697
+    },
+    {
+      "level": 1,
+      "title": "6.13 Income Tax",
+      "page": 707
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 716
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7 Probability",
+      "page": 733
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 733
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 733
+    },
+    {
+      "level": 1,
+      "title": "7.1 The Multiplication Rule for Counting",
+      "page": 734
+    },
+    {
+      "level": 1,
+      "title": "7.2 Permutations",
+      "page": 738
+    },
+    {
+      "level": 1,
+      "title": "7.3 Combinations",
+      "page": 742
+    },
+    {
+      "level": 1,
+      "title": "7.4 Tree Diagrams, Tables, and Outcomes",
+      "page": 748
+    },
+    {
+      "level": 1,
+      "title": "7.5 Basic Concepts of Probability",
+      "page": 761
+    },
+    {
+      "level": 1,
+      "title": "7.6 Probability with Permutations and Combinations",
+      "page": 773
+    },
+    {
+      "level": 1,
+      "title": "7.7 What Are the Odds?",
+      "page": 776
+    },
+    {
+      "level": 1,
+      "title": "7.8 The Addition Rule for Probability",
+      "page": 781
+    },
+    {
+      "level": 1,
+      "title": "7.9 Conditional Probability and the Multiplication Rule",
+      "page": 787
+    },
+    {
+      "level": 1,
+      "title": "7.10 The Binomial Distribution",
+      "page": 800
+    },
+    {
+      "level": 1,
+      "title": "7.11 Expected Value",
+      "page": 807
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 818
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8 Statistics",
+      "page": 825
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 825
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 825
+    },
+    {
+      "level": 1,
+      "title": "8.1 Gathering and Organizing Data",
+      "page": 826
+    },
+    {
+      "level": 1,
+      "title": "8.2 Visualizing Data",
+      "page": 837
+    },
+    {
+      "level": 1,
+      "title": "8.3 Mean, Median and Mode",
+      "page": 867
+    },
+    {
+      "level": 1,
+      "title": "8.4 Range and Standard Deviation",
+      "page": 883
+    },
+    {
+      "level": 1,
+      "title": "8.5 Percentiles",
+      "page": 889
+    },
+    {
+      "level": 1,
+      "title": "8.6 The Normal Distribution",
+      "page": 893
+    },
+    {
+      "level": 1,
+      "title": "8.7 Applications of the Normal Distribution",
+      "page": 913
+    },
+    {
+      "level": 1,
+      "title": "8.8 Scatter Plots, Correlation, and Regression Lines",
+      "page": 917
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 944
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9 Metric Measurement",
+      "page": 953
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 953
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 953
+    },
+    {
+      "level": 1,
+      "title": "9.1 The Metric System",
+      "page": 954
+    },
+    {
+      "level": 1,
+      "title": "9.2 Measuring Area",
+      "page": 962
+    },
+    {
+      "level": 1,
+      "title": "9.3 Measuring Volume",
+      "page": 970
+    },
+    {
+      "level": 1,
+      "title": "9.4 Measuring Weight",
+      "page": 980
+    },
+    {
+      "level": 1,
+      "title": "9.5 Measuring Temperature",
+      "page": 987
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 997
+    },
+    {
+      "level": 0,
+      "title": "Chapter 10 Geometry",
+      "page": 1003
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1003
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 1003
+    },
+    {
+      "level": 1,
+      "title": "10.1 Points, Lines, and Planes",
+      "page": 1004
+    },
+    {
+      "level": 1,
+      "title": "10.2 Angles",
+      "page": 1017
+    },
+    {
+      "level": 1,
+      "title": "10.3 Triangles",
+      "page": 1029
+    },
+    {
+      "level": 1,
+      "title": "10.4 Polygons, Perimeter, and Circumference",
+      "page": 1045
+    },
+    {
+      "level": 1,
+      "title": "10.5 Tessellations",
+      "page": 1062
+    },
+    {
+      "level": 1,
+      "title": "10.6 Area",
+      "page": 1078
+    },
+    {
+      "level": 1,
+      "title": "10.7 Volume and Surface Area",
+      "page": 1097
+    },
+    {
+      "level": 1,
+      "title": "10.8 Right Triangle Trigonometry",
+      "page": 1108
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 1127
+    },
+    {
+      "level": 0,
+      "title": "Chapter 11 Voting and Apportionment",
+      "page": 1139
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1139
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 1139
+    },
+    {
+      "level": 1,
+      "title": "11.1 Voting Methods",
+      "page": 1140
+    },
+    {
+      "level": 1,
+      "title": "11.2 Fairness in Voting Methods",
+      "page": 1172
+    },
+    {
+      "level": 1,
+      "title": "11.3 Standard Divisors, Standard Quotas, and the Apportionment Problem",
+      "page": 1189
+    },
+    {
+      "level": 1,
+      "title": "11.4 Apportionment Methods",
+      "page": 1201
+    },
+    {
+      "level": 1,
+      "title": "11.5 Fairness in Apportionment Methods",
+      "page": 1222
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 1236
+    },
+    {
+      "level": 0,
+      "title": "Chapter 12 Graph Theory",
+      "page": 1247
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1247
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 1247
+    },
+    {
+      "level": 1,
+      "title": "12.1 Graph Basics",
+      "page": 1248
+    },
+    {
+      "level": 1,
+      "title": "12.2 Graph Structures",
+      "page": 1259
+    },
+    {
+      "level": 1,
+      "title": "12.3 Comparing Graphs",
+      "page": 1275
+    },
+    {
+      "level": 1,
+      "title": "12.4 Navigating Graphs",
+      "page": 1293
+    },
+    {
+      "level": 1,
+      "title": "12.5 Euler Circuits",
+      "page": 1319
+    },
+    {
+      "level": 1,
+      "title": "12.6 Euler Trails",
+      "page": 1336
+    },
+    {
+      "level": 1,
+      "title": "12.7 Hamilton Cycles",
+      "page": 1350
+    },
+    {
+      "level": 1,
+      "title": "12.8 Hamilton Paths",
+      "page": 1361
+    },
+    {
+      "level": 1,
+      "title": "12.9 Traveling Salesperson Problem",
+      "page": 1374
+    },
+    {
+      "level": 1,
+      "title": "12.10 Trees",
+      "page": 1390
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 1412
+    },
+    {
+      "level": 0,
+      "title": "Chapter 13 Math and...",
+      "page": 1427
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1427
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 1427
+    },
+    {
+      "level": 1,
+      "title": "13.1 Math and Art",
+      "page": 1428
+    },
+    {
+      "level": 1,
+      "title": "13.2 Math and the Environment",
+      "page": 1435
+    },
+    {
+      "level": 1,
+      "title": "13.3 Math and Medicine",
+      "page": 1441
+    },
+    {
+      "level": 1,
+      "title": "13.4 Math and Music",
+      "page": 1448
+    },
+    {
+      "level": 1,
+      "title": "13.5 Math and Sports",
+      "page": 1454
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 1458
+    },
+    {
+      "level": 0,
+      "title": "Appendix A Co-Req Appendix: Integer Powers of 10",
+      "page": 1469
+    },
+    {
+      "level": 1,
+      "title": "Nonnegative Integer Powers of 10",
+      "page": 1469
+    },
+    {
+      "level": 1,
+      "title": "Negative Integer Powers of 10",
+      "page": 1469
+    },
+    {
+      "level": 1,
+      "title": "Multiplying Integers by Positive Powers of 10",
+      "page": 1470
+    },
+    {
+      "level": 1,
+      "title": "Multiplying by Negative Powers of 10",
+      "page": 1470
+    },
+    {
+      "level": 1,
+      "title": "Moving the Decimal Place",
+      "page": 1471
+    },
+    {
+      "level": 0,
+      "title": "Answer Key",
+      "page": 1473
+    },
+    {
+      "level": 1,
+      "title": "Chapter 1",
+      "page": 1473
+    },
+    {
+      "level": 1,
+      "title": "Chapter 2",
+      "page": 1483
+    },
+    {
+      "level": 1,
+      "title": "Chapter 3",
+      "page": 1519
+    },
+    {
+      "level": 1,
+      "title": "Chapter 4",
+      "page": 1568
+    },
+    {
+      "level": 1,
+      "title": "Chapter 5",
+      "page": 1603
+    },
+    {
+      "level": 1,
+      "title": "Chapter 6",
+      "page": 1671
+    },
+    {
+      "level": 1,
+      "title": "Chapter 7",
+      "page": 1719
+    },
+    {
+      "level": 1,
+      "title": "Chapter 8",
+      "page": 1745
+    },
+    {
+      "level": 1,
+      "title": "Chapter 9",
+      "page": 1790
+    },
+    {
+      "level": 1,
+      "title": "Chapter 10",
+      "page": 1805
+    },
+    {
+      "level": 1,
+      "title": "Chapter 11",
+      "page": 1831
+    },
+    {
+      "level": 1,
+      "title": "Chapter 12",
+      "page": 1869
+    },
+    {
+      "level": 1,
+      "title": "Chapter 13",
+      "page": 1888
+    },
+    {
+      "level": 0,
+      "title": "Index",
+      "page": 1897
+    }
+  ],
+  "description": "Contemporary Mathematics is designed to meet the scope and sequence requirements for a liberal arts mathematics course. This resource provides stand-alone sections with a focus on showing relevance in the features as well as the examples, exercises, and exposition. Contemporary Mathematics integrates technology applications, projects, and highlights a diverse group of contributors to mathematics, statistics, and related fields.",
+  "toc_source": "pdf_outline"
+}

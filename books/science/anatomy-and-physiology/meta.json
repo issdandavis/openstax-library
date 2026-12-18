@@ -1,0 +1,1505 @@
+{
+  "title": "Anatomy and Physiology",
+  "slug": "anatomy-and-physiology",
+  "openstax_id": 35,
+  "language": "en",
+  "authors": [
+    "William Blaker",
+    "Julie Bowers",
+    "Matthew Barlow",
+    "Michael Hortsch",
+    "Emily Bradshaw",
+    "J. Gordon Betts",
+    "Kathleen Tallman",
+    "Boyd Campbell",
+    "Rohinton Tarapore",
+    "Branko Jablanovic",
+    "Pamela Dobbins",
+    "Brian Shmaefsky",
+    "Barbara Christie-Pope",
+    "Douglas Sizemore",
+    "Maurice Culver",
+    "Debra McLaughlin",
+    "Bruce Maring",
+    "Peter Dukehart",
+    "Kelly A. Young",
+    "Susan Dentel",
+    "Elizabeth Tattersall",
+    "Margaret Weck",
+    "Neil Westergaard",
+    "James A. Wise",
+    "Eddie Johnson",
+    "Marnie Chapman",
+    "William Kleinelp",
+    "Brenda Leady",
+    "Susanna Heinze",
+    "Julie May",
+    "Ann Caplea",
+    "Brandon Poe",
+    "Kim Aaronson",
+    "Lopamudra Agarwal",
+    "Gary Allen",
+    "Nishi Bryska",
+    "Susan Caley Opsal",
+    "Norman Johnson",
+    "Sarah Leupen",
+    "Robert Mallet",
+    "Kenneth Crane",
+    "Heather Cushman",
+    "Dean H. Kruse",
+    "Chaya Gopalan",
+    "Mark Hubley",
+    "Oksana Korol",
+    "Dale Horeth",
+    "Kathleen Weiss",
+    "Sharon Ellerton",
+    "Janis Thompson",
+    "Rita Thrasher",
+    "Nicholas Mitchell",
+    "David Van Wylen",
+    "Elisabeth Martin",
+    "Ivan Paul",
+    "Lihua Liang",
+    "David Wortham",
+    "Jody E. Johnson",
+    "Shobhana Natarajan",
+    "Betsy Ott",
+    "Sondra Dubowsky",
+    "Mary Jane Niles",
+    "Mark Thomas",
+    "Mike Pyle",
+    "Umesh Yadav",
+    "Ann Henninger",
+    "Mark Womble",
+    "Elizabeth DuPriest",
+    "Timothy Ballard",
+    "Phillip Nicotera",
+    "Michael Giangrande",
+    "Natalie Maxwell",
+    "Peter DeSaix",
+    "Cameron Perkins",
+    "Robert Rawding",
+    "Lynn Gargan",
+    "Jeff Keyte",
+    "Victor Greco",
+    "Robert Allison",
+    "Heather Armbruster",
+    "Lynn Wandrey",
+    "David Pfeiffer",
+    "Mark Jonasson",
+    "Susan Spencer",
+    "Leigh Kleinert",
+    "Jason Schreer",
+    "Thomas Pilat",
+    "Ikemefuna Nwosu",
+    "Patty Dolan",
+    "Ellen DuPré",
+    "John Lepri",
+    "Carla Endres",
+    "Eileen Preston",
+    "Eric Sun",
+    "Tom Swenson",
+    "Tony Yates",
+    "Justin York",
+    "Cheri Zao",
+    "Elena Zoubina",
+    "Noelle Cutter",
+    "Lynnette Danzl-Tauer",
+    "Myriam Feldman",
+    "Jane Davis",
+    "Rosemary Hubbard",
+    "Aaron Payette",
+    "Greg Fitch",
+    "Robert Sullivan",
+    "AnnMarie DelliPizzi",
+    "Cynthia Standley",
+    "Shobhana Natarajan",
+    "Scott Payne",
+    "Laird Sheldahl",
+    "Pam Elf"
+  ],
+  "subjects": [
+    "Science"
+  ],
+  "primary_subject": "Science",
+  "k12_subjects": [],
+  "cte_pathways": [],
+  "book_state": "retired",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_from_pdf": "CC BY 4.0",
+  "isbn_digital": "978-1-947172-04-3",
+  "isbn_print": "978-1-938168-13-0",
+  "official_web_url": "https://openstax.org/details/books/anatomy-and-physiology",
+  "online_reader_url": "https://openstax.org/books/anatomy-and-physiology/pages/1-introduction",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/AnatomyandPhysiology-OP.pdf",
+  "pdf_filename": "anatomy-and-physiology.pdf",
+  "pdf_bytes": 135405076,
+  "page_count": 1420,
+  "word_count": 607183,
+  "text_paths": [
+    "books/science/anatomy-and-physiology/text.txt"
+  ],
+  "markdown_paths": [
+    "books/science/anatomy-and-physiology/book.md"
+  ],
+  "chapters": [
+    "Chapter 1. An Introduction to the Human Body",
+    "Chapter 2. The Chemical Level of Organization",
+    "Chapter 3. The Cellular Level of Organization",
+    "Chapter 4. The Tissue Level of Organization",
+    "Chapter 5. The Integumentary System",
+    "Chapter 6. Bone Tissue and the Skeletal System",
+    "Chapter 7. Axial Skeleton",
+    "Chapter 8. The Appendicular Skeleton",
+    "Chapter 9. Joints",
+    "Chapter 10. Muscle Tissue",
+    "Chapter 11. The Muscular System",
+    "Chapter 12. The Nervous System and Nervous Tissue",
+    "Chapter 13. Anatomy of the Nervous System",
+    "Chapter 14. The Somatic Nervous System",
+    "Chapter 15. The Autonomic Nervous System",
+    "Chapter 16. The Neurological Exam",
+    "Chapter 17. The Endocrine System",
+    "Chapter 18. The Cardiovascular System: Blood",
+    "Chapter 19. The Cardiovascular System: The Heart",
+    "Chapter 20. The Cardiovascular System: Blood Vessels and Circulation",
+    "Chapter 21. The Lymphatic and Immune System",
+    "Chapter 22. The Respiratory System",
+    "Chapter 23. The Digestive System",
+    "Chapter 24. Metabolism and Nutrition",
+    "Chapter 25. The Urinary System",
+    "Chapter 26. Fluid, Electrolyte, and Acid-Base Balance",
+    "Chapter 27. The Reproductive System",
+    "Chapter 28. Development and Inheritance"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 11
+    },
+    {
+      "level": 1,
+      "title": "1. About OpenStax",
+      "page": 11
+    },
+    {
+      "level": 1,
+      "title": "2. About OpenStax Resources",
+      "page": 11
+    },
+    {
+      "level": 1,
+      "title": "3. About Anatomy and Physiology",
+      "page": 11
+    },
+    {
+      "level": 1,
+      "title": "4. Additional Resources",
+      "page": 14
+    },
+    {
+      "level": 1,
+      "title": "5. About the Authors",
+      "page": 14
+    },
+    {
+      "level": 1,
+      "title": "6. Special Thanks",
+      "page": 16
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1. An Introduction to the Human Body",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "1.1. Overview of Anatomy and Physiology*",
+      "page": 18
+    },
+    {
+      "level": 1,
+      "title": "1.2. Structural Organization of the Human Body*",
+      "page": 19
+    },
+    {
+      "level": 1,
+      "title": "1.3. Functions of Human Life*",
+      "page": 24
+    },
+    {
+      "level": 1,
+      "title": "1.4. Requirements for Human Life*",
+      "page": 26
+    },
+    {
+      "level": 1,
+      "title": "1.5. Homeostasis*",
+      "page": 30
+    },
+    {
+      "level": 1,
+      "title": "1.6. Anatomical Terminology*",
+      "page": 33
+    },
+    {
+      "level": 1,
+      "title": "1.7. Medical Imaging*",
+      "page": 39
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 44
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2. The Chemical Level of Organization",
+      "page": 51
+    },
+    {
+      "level": 1,
+      "title": "2.1. Elements and Atoms: The Building Blocks of Matter*",
+      "page": 52
+    },
+    {
+      "level": 1,
+      "title": "2.2. Chemical Bonds*",
+      "page": 59
+    },
+    {
+      "level": 1,
+      "title": "2.3. Chemical Reactions*",
+      "page": 64
+    },
+    {
+      "level": 1,
+      "title": "2.4. Inorganic Compounds Essential to Human Functioning*",
+      "page": 68
+    },
+    {
+      "level": 1,
+      "title": "2.5. Organic Compounds Essential to Human Functioning*",
+      "page": 74
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 89
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3. The Cellular Level of Organization",
+      "page": 97
+    },
+    {
+      "level": 1,
+      "title": "3.1. The Cell Membrane*",
+      "page": 98
+    },
+    {
+      "level": 1,
+      "title": "3.2. The Cytoplasm and Cellular Organelles*",
+      "page": 107
+    },
+    {
+      "level": 1,
+      "title": "3.3. The Nucleus and DNA Replication*",
+      "page": 114
+    },
+    {
+      "level": 1,
+      "title": "3.4. Protein Synthesis*",
+      "page": 120
+    },
+    {
+      "level": 1,
+      "title": "3.5. Cell Growth and Division*",
+      "page": 125
+    },
+    {
+      "level": 1,
+      "title": "3.6. Cellular Differentiation*",
+      "page": 131
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 136
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4. The Tissue Level of Organization",
+      "page": 145
+    },
+    {
+      "level": 1,
+      "title": "4.1. Types of Tissues*",
+      "page": 146
+    },
+    {
+      "level": 1,
+      "title": "4.2. Epithelial Tissue*",
+      "page": 150
+    },
+    {
+      "level": 1,
+      "title": "4.3. Connective Tissue Supports and Protects*",
+      "page": 160
+    },
+    {
+      "level": 1,
+      "title": "4.4. Muscle Tissue and Motion*",
+      "page": 170
+    },
+    {
+      "level": 1,
+      "title": "4.5. Nervous Tissue Mediates Perception and Response*",
+      "page": 172
+    },
+    {
+      "level": 1,
+      "title": "4.6. Tissue Injury and Aging*",
+      "page": 174
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 180
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5. The Integumentary System",
+      "page": 189
+    },
+    {
+      "level": 1,
+      "title": "5.1. Layers of the Skin*",
+      "page": 190
+    },
+    {
+      "level": 1,
+      "title": "5.2. Accessory Structures of the Skin*",
+      "page": 201
+    },
+    {
+      "level": 1,
+      "title": "5.3. Functions of the Integumentary System*",
+      "page": 206
+    },
+    {
+      "level": 1,
+      "title": "5.4. Diseases, Disorders, and Injuries of the Integumentary System*",
+      "page": 211
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 217
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6. Bone Tissue and the Skeletal System",
+      "page": 223
+    },
+    {
+      "level": 1,
+      "title": "6.1. The Functions of the Skeletal System*",
+      "page": 224
+    },
+    {
+      "level": 1,
+      "title": "6.2. Bone Classification*",
+      "page": 228
+    },
+    {
+      "level": 1,
+      "title": "6.3. Bone Structure*",
+      "page": 230
+    },
+    {
+      "level": 1,
+      "title": "6.4. Bone Formation and Development*",
+      "page": 241
+    },
+    {
+      "level": 1,
+      "title": "6.5. Fractures: Bone Repair*",
+      "page": 247
+    },
+    {
+      "level": 1,
+      "title": "6.6. Exercise, Nutrition, Hormones, and Bone Tissue*",
+      "page": 251
+    },
+    {
+      "level": 1,
+      "title": "6.7. Calcium Homeostasis: Interactions of the Skeletal System and Other Organ Systems*",
+      "page": 255
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 257
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7. Axial Skeleton",
+      "page": 265
+    },
+    {
+      "level": 1,
+      "title": "7.1. Divisions of the Skeletal System*",
+      "page": 266
+    },
+    {
+      "level": 1,
+      "title": "7.2. The Skull*",
+      "page": 268
+    },
+    {
+      "level": 1,
+      "title": "7.3. The Vertebral Column*",
+      "page": 286
+    },
+    {
+      "level": 1,
+      "title": "7.4. The Thoracic Cage*",
+      "page": 299
+    },
+    {
+      "level": 1,
+      "title": "7.5. Embryonic Development of the Axial Skeleton*",
+      "page": 301
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 304
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8. The Appendicular Skeleton",
+      "page": 317
+    },
+    {
+      "level": 1,
+      "title": "8.1. The Pectoral Girdle*",
+      "page": 318
+    },
+    {
+      "level": 1,
+      "title": "8.2. Bones of the Upper Limb*",
+      "page": 322
+    },
+    {
+      "level": 1,
+      "title": "8.3. The Pelvic Girdle and Pelvis*",
+      "page": 332
+    },
+    {
+      "level": 1,
+      "title": "8.4. Bones of the Lower Limb*",
+      "page": 338
+    },
+    {
+      "level": 1,
+      "title": "8.5. Development of the Appendicular Skeleton*",
+      "page": 346
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 351
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9. Joints",
+      "page": 365
+    },
+    {
+      "level": 1,
+      "title": "9.1. Classification of Joints*",
+      "page": 366
+    },
+    {
+      "level": 1,
+      "title": "9.2. Fibrous Joints*",
+      "page": 368
+    },
+    {
+      "level": 1,
+      "title": "9.3. Cartilaginous Joints*",
+      "page": 371
+    },
+    {
+      "level": 1,
+      "title": "9.4. Synovial Joints*",
+      "page": 372
+    },
+    {
+      "level": 1,
+      "title": "9.5. Types of Body Movements*",
+      "page": 381
+    },
+    {
+      "level": 1,
+      "title": "9.6. Anatomy of Selected Synovial Joints*",
+      "page": 386
+    },
+    {
+      "level": 1,
+      "title": "9.7. Development of Joints*",
+      "page": 402
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 403
+    },
+    {
+      "level": 0,
+      "title": "Chapter 10. Muscle Tissue",
+      "page": 415
+    },
+    {
+      "level": 1,
+      "title": "10.1. Overview of Muscle Tissues*",
+      "page": 416
+    },
+    {
+      "level": 1,
+      "title": "10.2. Skeletal Muscle*",
+      "page": 417
+    },
+    {
+      "level": 1,
+      "title": "10.3. Muscle Fiber Contraction and Relaxation*",
+      "page": 423
+    },
+    {
+      "level": 1,
+      "title": "10.4. Nervous System Control of Muscle Tension*",
+      "page": 431
+    },
+    {
+      "level": 1,
+      "title": "10.5. Types of Muscle Fibers*",
+      "page": 437
+    },
+    {
+      "level": 1,
+      "title": "10.6. Exercise and Muscle Performance*",
+      "page": 438
+    },
+    {
+      "level": 1,
+      "title": "10.7. Cardiac Muscle Tissue*",
+      "page": 441
+    },
+    {
+      "level": 1,
+      "title": "10.8. Smooth Muscle*",
+      "page": 442
+    },
+    {
+      "level": 1,
+      "title": "10.9. Development and Regeneration of Muscle Tissue*",
+      "page": 445
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 447
+    },
+    {
+      "level": 0,
+      "title": "Chapter 11. The Muscular System",
+      "page": 455
+    },
+    {
+      "level": 1,
+      "title": "11.1. Interactions of Skeletal Muscles, Their Fascicle Arrangement, and Their Lever Systems*",
+      "page": 456
+    },
+    {
+      "level": 1,
+      "title": "11.2. Naming Skeletal Muscles*",
+      "page": 460
+    },
+    {
+      "level": 1,
+      "title": "11.3. Axial Muscles of the Head, Neck, and Back*",
+      "page": 463
+    },
+    {
+      "level": 1,
+      "title": "11.4. Axial Muscles of the Abdominal Wall and Thorax*",
+      "page": 474
+    },
+    {
+      "level": 1,
+      "title": "11.5. Muscles of the Pectoral Girdle and Upper Limbs*",
+      "page": 481
+    },
+    {
+      "level": 1,
+      "title": "11.6. Appendicular Muscles of the Pelvic Girdle and Lower Limbs*",
+      "page": 492
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 501
+    },
+    {
+      "level": 0,
+      "title": "Chapter 12. The Nervous System and Nervous Tissue",
+      "page": 513
+    },
+    {
+      "level": 1,
+      "title": "12.1. Basic Structure and Function of the Nervous System*",
+      "page": 514
+    },
+    {
+      "level": 1,
+      "title": "12.2. Nervous Tissue*",
+      "page": 522
+    },
+    {
+      "level": 1,
+      "title": "12.3. The Function of Nervous Tissue*",
+      "page": 530
+    },
+    {
+      "level": 1,
+      "title": "12.4. The Action Potential*",
+      "page": 533
+    },
+    {
+      "level": 1,
+      "title": "12.5. Communication Between Neurons*",
+      "page": 541
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 550
+    },
+    {
+      "level": 0,
+      "title": "Chapter 13. Anatomy of the Nervous System",
+      "page": 559
+    },
+    {
+      "level": 1,
+      "title": "13.1. The Embryologic Perspective*",
+      "page": 560
+    },
+    {
+      "level": 1,
+      "title": "13.2. The Central Nervous System*",
+      "page": 567
+    },
+    {
+      "level": 1,
+      "title": "13.3. Circulation and the Central Nervous System*",
+      "page": 579
+    },
+    {
+      "level": 1,
+      "title": "13.4. The Peripheral Nervous System*",
+      "page": 586
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 598
+    },
+    {
+      "level": 0,
+      "title": "Chapter 14. The Somatic Nervous System",
+      "page": 609
+    },
+    {
+      "level": 1,
+      "title": "14.1. Sensory Perception*",
+      "page": 610
+    },
+    {
+      "level": 1,
+      "title": "14.2. Central Processing*",
+      "page": 631
+    },
+    {
+      "level": 1,
+      "title": "14.3. Motor Responses*",
+      "page": 645
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 653
+    },
+    {
+      "level": 0,
+      "title": "Chapter 15. The Autonomic Nervous System",
+      "page": 665
+    },
+    {
+      "level": 1,
+      "title": "15.1. Divisions of the Autonomic Nervous System*",
+      "page": 666
+    },
+    {
+      "level": 1,
+      "title": "15.2. Autonomic Reflexes and Homeostasis*",
+      "page": 675
+    },
+    {
+      "level": 1,
+      "title": "15.3. Central Control*",
+      "page": 683
+    },
+    {
+      "level": 1,
+      "title": "15.4. Drugs that Affect the Autonomic System*",
+      "page": 687
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 694
+    },
+    {
+      "level": 0,
+      "title": "Chapter 16. The Neurological Exam",
+      "page": 701
+    },
+    {
+      "level": 1,
+      "title": "16.1. Overview of the Neurological Exam*",
+      "page": 702
+    },
+    {
+      "level": 1,
+      "title": "16.2. The Mental Status Exam*",
+      "page": 706
+    },
+    {
+      "level": 1,
+      "title": "16.3. The Cranial Nerve Exam*",
+      "page": 713
+    },
+    {
+      "level": 1,
+      "title": "16.4. The Sensory and Motor Exams*",
+      "page": 722
+    },
+    {
+      "level": 1,
+      "title": "16.5. The Coordination and Gait Exams*",
+      "page": 727
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 732
+    },
+    {
+      "level": 0,
+      "title": "Chapter 17. The Endocrine System",
+      "page": 741
+    },
+    {
+      "level": 1,
+      "title": "17.1. An Overview of the Endocrine System*",
+      "page": 742
+    },
+    {
+      "level": 1,
+      "title": "17.2. Hormones*",
+      "page": 745
+    },
+    {
+      "level": 1,
+      "title": "17.3. The Pituitary Gland and Hypothalamus*",
+      "page": 753
+    },
+    {
+      "level": 1,
+      "title": "17.4. The Thyroid Gland*",
+      "page": 761
+    },
+    {
+      "level": 1,
+      "title": "17.5. The Parathyroid Glands*",
+      "page": 766
+    },
+    {
+      "level": 1,
+      "title": "17.6. The Adrenal Glands*",
+      "page": 769
+    },
+    {
+      "level": 1,
+      "title": "17.7. The Pineal Gland*",
+      "page": 772
+    },
+    {
+      "level": 1,
+      "title": "17.8. Gonadal and Placental Hormones*",
+      "page": 773
+    },
+    {
+      "level": 1,
+      "title": "17.9. The Endocrine Pancreas*",
+      "page": 774
+    },
+    {
+      "level": 1,
+      "title": "17.10. Organs with Secondary Endocrine Functions*",
+      "page": 780
+    },
+    {
+      "level": 1,
+      "title": "17.11. Development and Aging of the Endocrine System*",
+      "page": 782
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 784
+    },
+    {
+      "level": 0,
+      "title": "Chapter 18. The Cardiovascular System: Blood",
+      "page": 793
+    },
+    {
+      "level": 1,
+      "title": "18.1. An Overview of Blood*",
+      "page": 794
+    },
+    {
+      "level": 1,
+      "title": "18.2. Production of the Formed Elements*",
+      "page": 798
+    },
+    {
+      "level": 1,
+      "title": "18.3. Erythrocytes*",
+      "page": 801
+    },
+    {
+      "level": 1,
+      "title": "18.4. Leukocytes and Platelets*",
+      "page": 808
+    },
+    {
+      "level": 1,
+      "title": "18.5. Hemostasis*",
+      "page": 814
+    },
+    {
+      "level": 1,
+      "title": "18.6. Blood Typing*",
+      "page": 820
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 825
+    },
+    {
+      "level": 0,
+      "title": "Chapter 19. The Cardiovascular System: The Heart",
+      "page": 833
+    },
+    {
+      "level": 1,
+      "title": "19.1. Heart Anatomy*",
+      "page": 834
+    },
+    {
+      "level": 1,
+      "title": "19.2. Cardiac Muscle and Electrical Activity*",
+      "page": 856
+    },
+    {
+      "level": 1,
+      "title": "19.3. Cardiac Cycle*",
+      "page": 870
+    },
+    {
+      "level": 1,
+      "title": "19.4. Cardiac Physiology*",
+      "page": 875
+    },
+    {
+      "level": 1,
+      "title": "19.5. Development of the Heart*",
+      "page": 886
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 888
+    },
+    {
+      "level": 0,
+      "title": "Chapter 20. The Cardiovascular System: Blood Vessels and Circulation",
+      "page": 897
+    },
+    {
+      "level": 1,
+      "title": "20.1. Structure and Function of Blood Vessels*",
+      "page": 898
+    },
+    {
+      "level": 1,
+      "title": "20.2. Blood Flow, Blood Pressure, and Resistance*",
+      "page": 910
+    },
+    {
+      "level": 1,
+      "title": "20.3. Capillary Exchange*",
+      "page": 920
+    },
+    {
+      "level": 1,
+      "title": "20.4. Homeostatic Regulation of the Vascular System*",
+      "page": 922
+    },
+    {
+      "level": 1,
+      "title": "20.5. Circulatory Pathways*",
+      "page": 932
+    },
+    {
+      "level": 1,
+      "title": "20.6. Development of Blood Vessels and Fetal Circulation*",
+      "page": 968
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 971
+    },
+    {
+      "level": 0,
+      "title": "Chapter 21. The Lymphatic and Immune System",
+      "page": 985
+    },
+    {
+      "level": 1,
+      "title": "21.1. Anatomy of the Lymphatic and Immune Systems*",
+      "page": 986
+    },
+    {
+      "level": 1,
+      "title": "21.2. Barrier Defenses and the Innate Immune Response*",
+      "page": 1000
+    },
+    {
+      "level": 1,
+      "title": "21.3. The Adaptive Immune Response: T lymphocytes and Their Functional Types*",
+      "page": 1006
+    },
+    {
+      "level": 1,
+      "title": "21.4. The Adaptive Immune Response: B-lymphocytes and Antibodies*",
+      "page": 1014
+    },
+    {
+      "level": 1,
+      "title": "21.5. The Immune Response against Pathogens*",
+      "page": 1021
+    },
+    {
+      "level": 1,
+      "title": "21.6. Diseases Associated with Depressed or Overactive Immune Responses*",
+      "page": 1024
+    },
+    {
+      "level": 1,
+      "title": "21.7. Transplantation and Cancer Immunology*",
+      "page": 1028
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 1034
+    },
+    {
+      "level": 0,
+      "title": "Chapter 22. The Respiratory System",
+      "page": 1043
+    },
+    {
+      "level": 1,
+      "title": "22.1. Organs and Structures of the Respiratory System*",
+      "page": 1044
+    },
+    {
+      "level": 1,
+      "title": "22.2. The Lungs*",
+      "page": 1055
+    },
+    {
+      "level": 1,
+      "title": "22.3. The Process of Breathing*",
+      "page": 1058
+    },
+    {
+      "level": 1,
+      "title": "22.4. Gas Exchange*",
+      "page": 1067
+    },
+    {
+      "level": 1,
+      "title": "22.5. Transport of Gases*",
+      "page": 1073
+    },
+    {
+      "level": 1,
+      "title": "22.6. Modifications in Respiratory Functions*",
+      "page": 1079
+    },
+    {
+      "level": 1,
+      "title": "22.7. Embryonic Development of the Respiratory System*",
+      "page": 1081
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 1084
+    },
+    {
+      "level": 0,
+      "title": "Chapter 23. The Digestive System",
+      "page": 1095
+    },
+    {
+      "level": 1,
+      "title": "23.1. Overview of the Digestive System*",
+      "page": 1096
+    },
+    {
+      "level": 1,
+      "title": "23.2. Digestive System Processes and Regulation*",
+      "page": 1102
+    },
+    {
+      "level": 1,
+      "title": "23.3. The Mouth, Pharynx, and Esophagus*",
+      "page": 1107
+    },
+    {
+      "level": 1,
+      "title": "23.4. The Stomach*",
+      "page": 1117
+    },
+    {
+      "level": 1,
+      "title": "23.5. The Small and Large Intestines*",
+      "page": 1123
+    },
+    {
+      "level": 1,
+      "title": "23.6. Accessory Organs in Digestion: The Liver, Pancreas, and Gallbladder*",
+      "page": 1133
+    },
+    {
+      "level": 1,
+      "title": "23.7. Chemical Digestion and Absorption: A Closer Look*",
+      "page": 1139
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 1149
+    },
+    {
+      "level": 0,
+      "title": "Chapter 24. Metabolism and Nutrition",
+      "page": 1159
+    },
+    {
+      "level": 1,
+      "title": "24.1. Overview of Metabolic Reactions*",
+      "page": 1160
+    },
+    {
+      "level": 1,
+      "title": "24.2. Carbohydrate Metabolism*",
+      "page": 1165
+    },
+    {
+      "level": 1,
+      "title": "24.3. Lipid Metabolism*",
+      "page": 1178
+    },
+    {
+      "level": 1,
+      "title": "24.4. Protein Metabolism*",
+      "page": 1184
+    },
+    {
+      "level": 1,
+      "title": "24.5. Metabolic States of the Body*",
+      "page": 1190
+    },
+    {
+      "level": 1,
+      "title": "24.6. Energy and Heat Balance*",
+      "page": 1195
+    },
+    {
+      "level": 1,
+      "title": "24.7. Nutrition and Diet*",
+      "page": 1197
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 1204
+    },
+    {
+      "level": 0,
+      "title": "Chapter 25. The Urinary System",
+      "page": 1211
+    },
+    {
+      "level": 1,
+      "title": "25.1. Physical Characteristics of Urine*",
+      "page": 1212
+    },
+    {
+      "level": 1,
+      "title": "25.2. Gross Anatomy of Urine Transport*",
+      "page": 1215
+    },
+    {
+      "level": 1,
+      "title": "25.3. Gross Anatomy of the Kidney*",
+      "page": 1219
+    },
+    {
+      "level": 1,
+      "title": "25.4. Microscopic Anatomy of the Kidney*",
+      "page": 1224
+    },
+    {
+      "level": 1,
+      "title": "25.5. Physiology of Urine Formation*",
+      "page": 1228
+    },
+    {
+      "level": 1,
+      "title": "25.6. Tubular Reabsorption*",
+      "page": 1231
+    },
+    {
+      "level": 1,
+      "title": "25.7. Regulation of Renal Blood Flow*",
+      "page": 1240
+    },
+    {
+      "level": 1,
+      "title": "25.8. Endocrine Regulation of Kidney Function*",
+      "page": 1241
+    },
+    {
+      "level": 1,
+      "title": "25.9. Regulation of Fluid Volume and Composition*",
+      "page": 1243
+    },
+    {
+      "level": 1,
+      "title": "25.10. The Urinary System and Homeostasis*",
+      "page": 1246
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 1249
+    },
+    {
+      "level": 0,
+      "title": "Chapter 26. Fluid, Electrolyte, and Acid-Base Balance",
+      "page": 1257
+    },
+    {
+      "level": 1,
+      "title": "26.1. Body Fluids and Fluid Compartments*",
+      "page": 1258
+    },
+    {
+      "level": 1,
+      "title": "26.2. Water Balance*",
+      "page": 1266
+    },
+    {
+      "level": 1,
+      "title": "26.3. Electrolyte Balance*",
+      "page": 1269
+    },
+    {
+      "level": 1,
+      "title": "26.4. Acid-Base Balance*",
+      "page": 1274
+    },
+    {
+      "level": 1,
+      "title": "26.5. Disorders of Acid-Base Balance*",
+      "page": 1279
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 1283
+    },
+    {
+      "level": 0,
+      "title": "Chapter 27. The Reproductive System",
+      "page": 1289
+    },
+    {
+      "level": 1,
+      "title": "27.1. Anatomy and Physiology of the Male Reproductive System*",
+      "page": 1290
+    },
+    {
+      "level": 1,
+      "title": "27.2. Anatomy and Physiology of the Female Reproductive System*",
+      "page": 1301
+    },
+    {
+      "level": 1,
+      "title": "27.3. Development of the Male and Female Reproductive Systems*",
+      "page": 1319
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 1323
+    },
+    {
+      "level": 0,
+      "title": "Chapter 28. Development and Inheritance",
+      "page": 1329
+    },
+    {
+      "level": 1,
+      "title": "28.1. Fertilization*",
+      "page": 1330
+    },
+    {
+      "level": 1,
+      "title": "28.2. Embryonic Development*",
+      "page": 1335
+    },
+    {
+      "level": 1,
+      "title": "28.3. Fetal Development*",
+      "page": 1347
+    },
+    {
+      "level": 1,
+      "title": "28.4. Maternal Changes During Pregnancy, Labor, and Birth*",
+      "page": 1351
+    },
+    {
+      "level": 1,
+      "title": "28.5. Adjustments of the Infant at Birth and Postnatal Stages*",
+      "page": 1357
+    },
+    {
+      "level": 1,
+      "title": "28.6. Lactation*",
+      "page": 1360
+    },
+    {
+      "level": 1,
+      "title": "28.7. Patterns of Inheritance*",
+      "page": 1364
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 1374
+    },
+    {
+      "level": 0,
+      "title": "Solutions",
+      "page": 1383
+    },
+    {
+      "level": 1,
+      "title": "Chapter 1",
+      "page": 1383
+    },
+    {
+      "level": 1,
+      "title": "Chapter 2",
+      "page": 1383
+    },
+    {
+      "level": 1,
+      "title": "Chapter 3",
+      "page": 1383
+    },
+    {
+      "level": 1,
+      "title": "Chapter 4",
+      "page": 1384
+    },
+    {
+      "level": 1,
+      "title": "Chapter 5",
+      "page": 1384
+    },
+    {
+      "level": 1,
+      "title": "Chapter 6",
+      "page": 1384
+    },
+    {
+      "level": 1,
+      "title": "Chapter 7",
+      "page": 1385
+    },
+    {
+      "level": 1,
+      "title": "Chapter 8",
+      "page": 1386
+    },
+    {
+      "level": 1,
+      "title": "Chapter 9",
+      "page": 1386
+    },
+    {
+      "level": 1,
+      "title": "Chapter 10",
+      "page": 1387
+    },
+    {
+      "level": 1,
+      "title": "Chapter 11",
+      "page": 1387
+    },
+    {
+      "level": 1,
+      "title": "Chapter 12",
+      "page": 1388
+    },
+    {
+      "level": 1,
+      "title": "Chapter 13",
+      "page": 1388
+    },
+    {
+      "level": 1,
+      "title": "Chapter 14",
+      "page": 1388
+    },
+    {
+      "level": 1,
+      "title": "Chapter 15",
+      "page": 1389
+    },
+    {
+      "level": 1,
+      "title": "Chapter 16",
+      "page": 1389
+    },
+    {
+      "level": 1,
+      "title": "Chapter 17",
+      "page": 1389
+    },
+    {
+      "level": 1,
+      "title": "Chapter 18",
+      "page": 1390
+    },
+    {
+      "level": 1,
+      "title": "Chapter 19",
+      "page": 1390
+    },
+    {
+      "level": 1,
+      "title": "Chapter 20",
+      "page": 1391
+    },
+    {
+      "level": 1,
+      "title": "Chapter 21",
+      "page": 1391
+    },
+    {
+      "level": 1,
+      "title": "Chapter 22",
+      "page": 1391
+    },
+    {
+      "level": 1,
+      "title": "Chapter 23",
+      "page": 1392
+    },
+    {
+      "level": 1,
+      "title": "Chapter 24",
+      "page": 1392
+    },
+    {
+      "level": 1,
+      "title": "Chapter 25",
+      "page": 1393
+    },
+    {
+      "level": 1,
+      "title": "Chapter 26",
+      "page": 1393
+    },
+    {
+      "level": 1,
+      "title": "Chapter 27",
+      "page": 1393
+    },
+    {
+      "level": 1,
+      "title": "Chapter 28",
+      "page": 1394
+    },
+    {
+      "level": 0,
+      "title": "References",
+      "page": 1395
+    },
+    {
+      "level": 1,
+      "title": "Index",
+      "page": 1397
+    },
+    {
+      "level": 0,
+      "title": "Anatomy and Physiology.pdf",
+      "page": null
+    },
+    {
+      "level": 1,
+      "title": "Blank Page",
+      "page": 2
+    }
+  ],
+  "description": "Anatomy and Physiology is a dynamic textbook for the two-semester human anatomy and physiology course for life science and allied health majors. The book is organized by body system and covers standard scope and sequence requirements. Its lucid text, strategically constructed art, career features, and links to external learning tools address the critical teaching and learning challenges in the course. The web-based version of Anatomy and Physiology also features links to surgical videos, histology, and interactive diagrams.",
+  "toc_source": "pdf_outline"
+}

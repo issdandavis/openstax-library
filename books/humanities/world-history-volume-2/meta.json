@@ -1,0 +1,1005 @@
+{
+  "title": "World History, Volume 2: from 1400",
+  "slug": "world-history-volume-2",
+  "openstax_id": 623,
+  "language": "en",
+  "authors": [
+    "Ann Kordas",
+    "Ryan J. Lynch",
+    "Brooke Nelson",
+    "Julie Tatlock",
+    "Chris Bingley",
+    "Celeste Chamberland",
+    "Scott Corbett",
+    "Rick Gianni",
+    "Jennifer Lawrence",
+    "Jamie McCandless",
+    "Cristina Mehrtens",
+    "Anthony Miller",
+    "Abigail Owen",
+    "David Price",
+    "Kim Richardson",
+    "Christopher S Rose",
+    "Joseph Snyder",
+    "Christopher Thrasher",
+    "David Toye",
+    "Alexander Wathen",
+    "Grace Hunt Watkinson",
+    "Joel Webb"
+  ],
+  "subjects": [
+    "Humanities"
+  ],
+  "primary_subject": "Humanities",
+  "k12_subjects": [
+    {
+      "category": "Social Studies",
+      "name": "World History"
+    },
+    {
+      "category": "Social Studies",
+      "name": "Social Studies"
+    }
+  ],
+  "cte_pathways": [],
+  "book_state": "live",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY-NC-SA 4.0",
+  "isbn_digital": "978-1-951693-62-6",
+  "isbn_print": "978-1-7114714-3-3",
+  "official_web_url": "https://openstax.org/details/books/world-history-volume-2",
+  "online_reader_url": "https://openstax.org/books/world-history-volume-2/pages/1-introduction",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/World_History_Volume_2-WEB.pdf",
+  "pdf_filename": "world-history-volume-2.pdf",
+  "pdf_bytes": 132663448,
+  "page_count": 723,
+  "word_count": 325715,
+  "text_paths": [
+    "books/humanities/world-history-volume-2/text.txt"
+  ],
+  "markdown_paths": [
+    "books/humanities/world-history-volume-2/book.md"
+  ],
+  "chapters": [
+    "Chapter 1 Understanding the Past",
+    "Chapter 2 Exchange in East Asia and the Indian Ocean",
+    "Chapter 3 Early Modern Africa and the Wider World",
+    "Chapter 4 The Islamic World",
+    "Chapter 5 Foundations of the Atlantic World",
+    "Chapter 6 Colonization and Economic Expansion",
+    "Chapter 7 Revolutions in Europe and North America",
+    "Chapter 8 Revolutions in Latin America",
+    "Chapter 9 Expansion in the Industrial Age",
+    "Chapter 10 Life and Labor in the Industrial World",
+    "Chapter 11 The War to End All Wars",
+    "Chapter 12 The Interwar Period",
+    "Chapter 13 The Causes and Consequences of World War II",
+    "Chapter 14 Cold War Conflicts",
+    "Chapter 15 The Contemporary World and Ongoing Challenges"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contents",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 11
+    },
+    {
+      "level": 1,
+      "title": "About OpenStax",
+      "page": 11
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1 Understanding the Past",
+      "page": 19
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 19
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 19
+    },
+    {
+      "level": 1,
+      "title": "1.1 Developing a Global Perspective",
+      "page": 20
+    },
+    {
+      "level": 1,
+      "title": "1.2 Primary Sources",
+      "page": 24
+    },
+    {
+      "level": 1,
+      "title": "1.3 Causation and Interpretation in History",
+      "page": 34
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 40
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 40
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 41
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2 Exchange in East Asia and the Indian Ocean",
+      "page": 43
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 43
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 43
+    },
+    {
+      "level": 1,
+      "title": "2.1 India and International Connections",
+      "page": 45
+    },
+    {
+      "level": 1,
+      "title": "2.2 The Malacca Sultanate",
+      "page": 60
+    },
+    {
+      "level": 1,
+      "title": "2.3 Exchange in East Asia",
+      "page": 66
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 80
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 80
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 81
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3 Early Modern Africa and the Wider World",
+      "page": 85
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 85
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 85
+    },
+    {
+      "level": 1,
+      "title": "3.1 The Roots of African Trade",
+      "page": 87
+    },
+    {
+      "level": 1,
+      "title": "3.2 The Songhai Empire",
+      "page": 94
+    },
+    {
+      "level": 1,
+      "title": "3.3 The Swahili Coast",
+      "page": 101
+    },
+    {
+      "level": 1,
+      "title": "3.4 The Trans-Saharan Slave Trade",
+      "page": 108
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 117
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 117
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 118
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4 The Islamic World",
+      "page": 121
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 121
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 121
+    },
+    {
+      "level": 1,
+      "title": "4.1 A Connected Islamic World",
+      "page": 123
+    },
+    {
+      "level": 1,
+      "title": "4.2 The Ottoman Empire",
+      "page": 133
+    },
+    {
+      "level": 1,
+      "title": "4.3 The Safavid Empire",
+      "page": 148
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 160
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 160
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 161
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5 Foundations of the Atlantic World",
+      "page": 165
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 165
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 165
+    },
+    {
+      "level": 1,
+      "title": "5.1 The Protestant Reformation",
+      "page": 167
+    },
+    {
+      "level": 1,
+      "title": "5.2 Crossing the Atlantic",
+      "page": 174
+    },
+    {
+      "level": 1,
+      "title": "5.3 The Mercantilist Economy",
+      "page": 190
+    },
+    {
+      "level": 1,
+      "title": "5.4 The Atlantic Slave Trade",
+      "page": 197
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 208
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 208
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 209
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6 Colonization and Economic Expansion",
+      "page": 215
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 215
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 215
+    },
+    {
+      "level": 1,
+      "title": "6.1 European Colonization in the Americas",
+      "page": 216
+    },
+    {
+      "level": 1,
+      "title": "6.2 The Rise of a Global Economy",
+      "page": 228
+    },
+    {
+      "level": 1,
+      "title": "6.3 Capitalism and the First Industrial Revolution",
+      "page": 243
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 252
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 252
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 253
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7 Revolutions in Europe and North America",
+      "page": 257
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 257
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 257
+    },
+    {
+      "level": 1,
+      "title": "7.1 The Enlightenment",
+      "page": 259
+    },
+    {
+      "level": 1,
+      "title": "7.2 The Exchange of Ideas in the Public Sphere",
+      "page": 266
+    },
+    {
+      "level": 1,
+      "title": "7.3 Revolutions: America, France, and Haiti",
+      "page": 272
+    },
+    {
+      "level": 1,
+      "title": "7.4 Nationalism, Liberalism, Conservatism, and the Political Order",
+      "page": 283
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 290
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 291
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 292
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8 Revolutions in Latin America",
+      "page": 297
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 297
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 297
+    },
+    {
+      "level": 1,
+      "title": "8.1 Revolution for Whom?",
+      "page": 299
+    },
+    {
+      "level": 1,
+      "title": "8.2 Spanish North America",
+      "page": 309
+    },
+    {
+      "level": 1,
+      "title": "8.3 Spanish South America",
+      "page": 316
+    },
+    {
+      "level": 1,
+      "title": "8.4 Portuguese South America",
+      "page": 324
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 332
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 332
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 333
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9 Expansion in the Industrial Age",
+      "page": 337
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 337
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 337
+    },
+    {
+      "level": 1,
+      "title": "9.1 The Second Industrial Revolution",
+      "page": 339
+    },
+    {
+      "level": 1,
+      "title": "9.2 Motives and Means of Imperialism",
+      "page": 355
+    },
+    {
+      "level": 1,
+      "title": "9.3 Colonial Empires",
+      "page": 361
+    },
+    {
+      "level": 1,
+      "title": "9.4 Exploitation and Resistance",
+      "page": 378
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 387
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 387
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 388
+    },
+    {
+      "level": 0,
+      "title": "Chapter 10 Life and Labor in the Industrial World",
+      "page": 391
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 391
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 391
+    },
+    {
+      "level": 1,
+      "title": "10.1 Inventions, Innovations, and Mechanization",
+      "page": 392
+    },
+    {
+      "level": 1,
+      "title": "10.2 Life in the Industrial City",
+      "page": 402
+    },
+    {
+      "level": 1,
+      "title": "10.3 Coerced and Semicoerced Labor",
+      "page": 412
+    },
+    {
+      "level": 1,
+      "title": "10.4 Communities in Diaspora",
+      "page": 415
+    },
+    {
+      "level": 1,
+      "title": "10.5 Regulation, Reform, and Revolutionary Ideologies",
+      "page": 420
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 427
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 427
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 428
+    },
+    {
+      "level": 0,
+      "title": "Chapter 11 The War to End All Wars",
+      "page": 435
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 435
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 435
+    },
+    {
+      "level": 1,
+      "title": "11.1 Alliances, Expansion, and Conflict",
+      "page": 437
+    },
+    {
+      "level": 1,
+      "title": "11.2 The Collapse of the Ottomans and the Coming of War",
+      "page": 442
+    },
+    {
+      "level": 1,
+      "title": "11.3 Total War",
+      "page": 452
+    },
+    {
+      "level": 1,
+      "title": "11.4 War on the Homefront",
+      "page": 463
+    },
+    {
+      "level": 1,
+      "title": "11.5 The War Ends",
+      "page": 470
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 477
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 477
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 478
+    },
+    {
+      "level": 0,
+      "title": "Chapter 12 The Interwar Period",
+      "page": 483
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 483
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 483
+    },
+    {
+      "level": 1,
+      "title": "12.1 Recovering from World War I",
+      "page": 484
+    },
+    {
+      "level": 1,
+      "title": "12.2 The Formation of the Soviet Union",
+      "page": 495
+    },
+    {
+      "level": 1,
+      "title": "12.3 The Great Depression",
+      "page": 501
+    },
+    {
+      "level": 1,
+      "title": "12.4 Old Empires and New Colonies",
+      "page": 508
+    },
+    {
+      "level": 1,
+      "title": "12.5 Resistance, Civil Rights, and Democracy",
+      "page": 515
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 526
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 526
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 527
+    },
+    {
+      "level": 0,
+      "title": "Chapter 13 The Causes and Consequences of World War II",
+      "page": 533
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 533
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 533
+    },
+    {
+      "level": 1,
+      "title": "13.1 An Unstable Peace",
+      "page": 535
+    },
+    {
+      "level": 1,
+      "title": "13.2 Theaters of War",
+      "page": 547
+    },
+    {
+      "level": 1,
+      "title": "13.3 Keeping the Home Fires Burning",
+      "page": 556
+    },
+    {
+      "level": 1,
+      "title": "13.4 Out of the Ashes",
+      "page": 564
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 574
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 574
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 575
+    },
+    {
+      "level": 0,
+      "title": "Chapter 14 Cold War Conflicts",
+      "page": 581
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 581
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 581
+    },
+    {
+      "level": 1,
+      "title": "14.1 The Cold War Begins",
+      "page": 583
+    },
+    {
+      "level": 1,
+      "title": "14.2 The Spread of Communism",
+      "page": 591
+    },
+    {
+      "level": 1,
+      "title": "14.3 The Non-Aligned Movement",
+      "page": 600
+    },
+    {
+      "level": 1,
+      "title": "14.4 Global Tensions and Decolonization",
+      "page": 608
+    },
+    {
+      "level": 1,
+      "title": "14.5 A New World Order",
+      "page": 620
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 626
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 626
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 627
+    },
+    {
+      "level": 0,
+      "title": "Chapter 15 The Contemporary World and Ongoing Challenges",
+      "page": 631
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 631
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 631
+    },
+    {
+      "level": 1,
+      "title": "15.1 A Global Economy",
+      "page": 632
+    },
+    {
+      "level": 1,
+      "title": "15.2 Debates about the Environment",
+      "page": 645
+    },
+    {
+      "level": 1,
+      "title": "15.3 Science and Technology for Today’s World",
+      "page": 652
+    },
+    {
+      "level": 1,
+      "title": "15.4 Ongoing Problems and Solutions",
+      "page": 663
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 678
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 678
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 679
+    },
+    {
+      "level": 0,
+      "title": "Appendix A Glossary",
+      "page": 683
+    },
+    {
+      "level": 1,
+      "title": "A",
+      "page": 683
+    },
+    {
+      "level": 0,
+      "title": "Appendix B World History, Volume 2, from 1400: Maps and Timelines",
+      "page": 691
+    },
+    {
+      "level": 1,
+      "title": "Chapter 1: Understanding the Past",
+      "page": 691
+    },
+    {
+      "level": 1,
+      "title": "Chapter 2: Exchange in East Asia and the Indian Ocean",
+      "page": 691
+    },
+    {
+      "level": 1,
+      "title": "Chapter 3: Early Modern Africa and the Wider World",
+      "page": 691
+    },
+    {
+      "level": 1,
+      "title": "Chapter 4: The Islamic World",
+      "page": 691
+    },
+    {
+      "level": 1,
+      "title": "Chapter 5: Foundations of the Atlantic World",
+      "page": 691
+    },
+    {
+      "level": 1,
+      "title": "Chapter 6: Colonization and Economic Expansion",
+      "page": 691
+    },
+    {
+      "level": 1,
+      "title": "Chapter 7: Revolutions in Europe and North America",
+      "page": 692
+    },
+    {
+      "level": 1,
+      "title": "Chapter 8: Revolutions in Latin America",
+      "page": 692
+    },
+    {
+      "level": 1,
+      "title": "Chapter 9: Expansion in the Industrial Age",
+      "page": 692
+    },
+    {
+      "level": 1,
+      "title": "Chapter 11:The War to End All Wars",
+      "page": 692
+    },
+    {
+      "level": 1,
+      "title": "Chapter 12: The Interwar Period",
+      "page": 692
+    },
+    {
+      "level": 1,
+      "title": "Chapter 13: The Causes and Consequences of World War II",
+      "page": 693
+    },
+    {
+      "level": 1,
+      "title": "Chapter 14: Cold War Conflicts",
+      "page": 693
+    },
+    {
+      "level": 1,
+      "title": "Chapter 15: The Contemporary World and Ongoing Challenges",
+      "page": 693
+    },
+    {
+      "level": 1,
+      "title": "Timelines in Volume 2, from 1400",
+      "page": 693
+    },
+    {
+      "level": 0,
+      "title": "Appendix C World Maps",
+      "page": 695
+    },
+    {
+      "level": 0,
+      "title": "Appendix D Recommended Resources for the Study of World History",
+      "page": 703
+    },
+    {
+      "level": 1,
+      "title": "How to Study World History",
+      "page": 703
+    },
+    {
+      "level": 1,
+      "title": "Resources for Primary Sources",
+      "page": 703
+    },
+    {
+      "level": 1,
+      "title": "Resources for Maps",
+      "page": 703
+    },
+    {
+      "level": 1,
+      "title": "Resources for Videos",
+      "page": 703
+    },
+    {
+      "level": 1,
+      "title": "Website Collections",
+      "page": 703
+    },
+    {
+      "level": 1,
+      "title": "Resources for Art History",
+      "page": 703
+    },
+    {
+      "level": 1,
+      "title": "Magazine Articles",
+      "page": 704
+    },
+    {
+      "level": 1,
+      "title": "Podcasts",
+      "page": 704
+    },
+    {
+      "level": 1,
+      "title": "3D Tours",
+      "page": 704
+    },
+    {
+      "level": 1,
+      "title": "Virtual Museum Content",
+      "page": 704
+    },
+    {
+      "level": 0,
+      "title": "Index",
+      "page": 705
+    }
+  ],
+  "description": "World History, Volume 2: from 1400 is designed to meet the scope and sequence of a world history course from 1400 offered at both two-year and four-year institutions. Suitable for both majors and non majors World History, Volume 2: from 1400 introduces students to a global perspective of history couched in an engaging narrative. Concepts and assessments help students think critically about the issues they encounter so they can broaden their perspective of global history. A special effort has been made to introduce and juxtapose people’s experiences of history for a rich and nuanced discussion. Primary source material represents the cultures being discussed from a firsthand perspective whenever possible. World History, Volume 2: from 1400 also includes the work of diverse and underrepresented scholars to ensure a full range of perspectives.",
+  "toc_source": "pdf_outline"
+}

@@ -1,0 +1,972 @@
+{
+  "title": "Física universitaria volumen 1",
+  "slug": "fisica-universitaria-volumen-1",
+  "openstax_id": 534,
+  "language": "es",
+  "authors": [
+    "Stephen D. Druger",
+    "William Moebs",
+    "Samuel J. Ling",
+    "Jeff Sanny",
+    "David Anderson",
+    "Daniel Bowman",
+    "Gerald Friedman",
+    "Edw. S. Ginsberg",
+    "Kenneth Podolak",
+    "Takashi Sato",
+    "David Smith",
+    "Joseph Trout",
+    "Kevin Wheelock",
+    "Dedra Demaree",
+    "Richard Ludlow",
+    "Patrick Motl",
+    "Lev Gasparov",
+    "Lee LaRue",
+    "Mark Lattery",
+    "Tao Pang",
+    "Alice Kolakowska"
+  ],
+  "subjects": [
+    "Science"
+  ],
+  "primary_subject": "Spanish",
+  "k12_subjects": [],
+  "cte_pathways": [],
+  "book_state": "live",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_from_pdf": "CC BY 4.0",
+  "isbn_digital": null,
+  "isbn_print": null,
+  "official_web_url": "https://openstax.org/details/books/física-universitaria-volumen-1",
+  "online_reader_url": "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-1/pages/1-introduccion",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/FisicaUniversitariaVolumen1-WEB_JDl3rTk.pdf",
+  "pdf_filename": "fisica-universitaria-volumen-1.pdf",
+  "pdf_bytes": 72134561,
+  "page_count": 1023,
+  "word_count": 397739,
+  "text_paths": [
+    "books/spanish/fisica-universitaria-volumen-1/text.txt"
+  ],
+  "markdown_paths": [
+    "books/spanish/fisica-universitaria-volumen-1/book.md"
+  ],
+  "chapters": [
+    "Capítulo 1 Unidades y medidas",
+    "Capítulo 2 Vectores",
+    "Capítulo 3 Movimiento rectilíneo",
+    "Capítulo 4 Movimiento en dos y tres dimensiones",
+    "Capítulo 5 Leyes del movimiento de Newton",
+    "Capítulo 6 Aplicaciones de las leyes de Newton",
+    "Capítulo 7 Trabajo y energía cinética",
+    "Capítulo 8 Energía potencial y conservación de la energía",
+    "Capítulo 9 Momento lineal y colisiones",
+    "Capítulo 10 Rotación de un eje fijo",
+    "Capítulo 11 Momento angular",
+    "Capítulo 12 Equilibrio estático y elasticidad",
+    "Capítulo 13 Gravitación",
+    "Capítulo 14 Mecánica de fluidos",
+    "Capítulo 15 Oscilaciones",
+    "Capítulo 16 Ondas",
+    "Capítulo 17 Sonido"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contenido",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Prefacio",
+      "page": 13
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 1 Unidades y medidas",
+      "page": 19
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 19
+    },
+    {
+      "level": 1,
+      "title": "1.1 El alcance y la escala de la Física",
+      "page": 20
+    },
+    {
+      "level": 1,
+      "title": "1.2 Unidades y estándares",
+      "page": 27
+    },
+    {
+      "level": 1,
+      "title": "1.3 Conversión de unidades",
+      "page": 33
+    },
+    {
+      "level": 1,
+      "title": "1.4 Análisis dimensional",
+      "page": 36
+    },
+    {
+      "level": 1,
+      "title": "1.5 Estimaciones y cálculos de Fermi",
+      "page": 39
+    },
+    {
+      "level": 1,
+      "title": "1.6 Cifras significativas",
+      "page": 42
+    },
+    {
+      "level": 1,
+      "title": "1.7 Resolver problemas de física",
+      "page": 47
+    },
+    {
+      "level": 1,
+      "title": "Revisión Del Capítulo",
+      "page": 50
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 2 Vectores",
+      "page": 59
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 59
+    },
+    {
+      "level": 1,
+      "title": "2.1 Escalares y vectores",
+      "page": 60
+    },
+    {
+      "level": 1,
+      "title": "2.2 Sistemas de coordenadas y componentes de un vector",
+      "page": 72
+    },
+    {
+      "level": 1,
+      "title": "2.3 Álgebra de vectores",
+      "page": 82
+    },
+    {
+      "level": 1,
+      "title": "2.4 Productos de los vectores",
+      "page": 91
+    },
+    {
+      "level": 1,
+      "title": "Revisión Del Capítulo",
+      "page": 103
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 3 Movimiento rectilíneo",
+      "page": 117
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 117
+    },
+    {
+      "level": 1,
+      "title": "3.1 Posición, desplazamiento y velocidad media",
+      "page": 118
+    },
+    {
+      "level": 1,
+      "title": "3.2 Velocidad y rapidez instantáneas",
+      "page": 122
+    },
+    {
+      "level": 1,
+      "title": "3.3 Aceleración media e instantánea",
+      "page": 128
+    },
+    {
+      "level": 1,
+      "title": "3.4 Movimiento con aceleración constante",
+      "page": 135
+    },
+    {
+      "level": 1,
+      "title": "3.5 Caída libre",
+      "page": 147
+    },
+    {
+      "level": 1,
+      "title": "3.6 Calcular la velocidad y el desplazamiento a partir de la aceleración",
+      "page": 153
+    },
+    {
+      "level": 1,
+      "title": "Revisión Del Capítulo",
+      "page": 157
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 4 Movimiento en dos y tres dimensiones",
+      "page": 169
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 169
+    },
+    {
+      "level": 1,
+      "title": "4.1 Vectores de desplazamiento y velocidad",
+      "page": 170
+    },
+    {
+      "level": 1,
+      "title": "4.2 Vector de aceleración",
+      "page": 177
+    },
+    {
+      "level": 1,
+      "title": "4.3 Movimiento de proyectil",
+      "page": 182
+    },
+    {
+      "level": 1,
+      "title": "4.4 Movimiento circular uniforme",
+      "page": 194
+    },
+    {
+      "level": 1,
+      "title": "4.5 Movimiento relativo en una y dos dimensiones",
+      "page": 201
+    },
+    {
+      "level": 1,
+      "title": "Revisión Del Capítulo",
+      "page": 207
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 5 Leyes del movimiento de Newton",
+      "page": 219
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 219
+    },
+    {
+      "level": 1,
+      "title": "5.1 Fuerzas",
+      "page": 220
+    },
+    {
+      "level": 1,
+      "title": "5.2 Primera ley de Newton",
+      "page": 225
+    },
+    {
+      "level": 1,
+      "title": "5.3 Segunda ley de Newton",
+      "page": 229
+    },
+    {
+      "level": 1,
+      "title": "5.4 Masa y peso",
+      "page": 240
+    },
+    {
+      "level": 1,
+      "title": "5.5 Tercera ley de Newton",
+      "page": 242
+    },
+    {
+      "level": 1,
+      "title": "5.6 Fuerzas comunes",
+      "page": 249
+    },
+    {
+      "level": 1,
+      "title": "5.7 Dibujar diagramas de cuerpo libre",
+      "page": 260
+    },
+    {
+      "level": 1,
+      "title": "Revisión Del Capítulo",
+      "page": 265
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 6 Aplicaciones de las leyes de Newton",
+      "page": 279
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 279
+    },
+    {
+      "level": 1,
+      "title": "6.1 Resolución de problemas con las leyes de Newton",
+      "page": 280
+    },
+    {
+      "level": 1,
+      "title": "6.2 Fricción",
+      "page": 296
+    },
+    {
+      "level": 1,
+      "title": "6.3 Fuerza centrípeta",
+      "page": 309
+    },
+    {
+      "level": 1,
+      "title": "6.4 Fuerza de arrastre y velocidad límite",
+      "page": 318
+    },
+    {
+      "level": 1,
+      "title": "Revisión Del Capítulo",
+      "page": 327
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 7 Trabajo y energía cinética",
+      "page": 345
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 345
+    },
+    {
+      "level": 1,
+      "title": "7.1 Trabajo",
+      "page": 346
+    },
+    {
+      "level": 1,
+      "title": "7.2 Energía cinética",
+      "page": 356
+    },
+    {
+      "level": 1,
+      "title": "7.3 Teorema de trabajo-energía",
+      "page": 359
+    },
+    {
+      "level": 1,
+      "title": "7.4 Potencia",
+      "page": 364
+    },
+    {
+      "level": 1,
+      "title": "Revisión Del Capítulo",
+      "page": 367
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 8 Energía potencial y conservación de la energía",
+      "page": 379
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 379
+    },
+    {
+      "level": 1,
+      "title": "8.1 Energía potencial de un sistema",
+      "page": 380
+    },
+    {
+      "level": 1,
+      "title": "8.2 Fuerzas conservativas y no conservativas",
+      "page": 388
+    },
+    {
+      "level": 1,
+      "title": "8.3 Conservación de la energía",
+      "page": 392
+    },
+    {
+      "level": 1,
+      "title": "8.4 Diagramas de energía potencial y estabilidad",
+      "page": 398
+    },
+    {
+      "level": 1,
+      "title": "8.5 Fuentes de energía",
+      "page": 403
+    },
+    {
+      "level": 1,
+      "title": "Revisión Del Capítulo",
+      "page": 408
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 9 Momento lineal y colisiones",
+      "page": 419
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 419
+    },
+    {
+      "level": 1,
+      "title": "9.1 Momento lineal",
+      "page": 420
+    },
+    {
+      "level": 1,
+      "title": "9.2 Impulso y colisiones",
+      "page": 422
+    },
+    {
+      "level": 1,
+      "title": "9.3 Conservación del momento lineal",
+      "page": 436
+    },
+    {
+      "level": 1,
+      "title": "9.4 Tipos de colisiones",
+      "page": 446
+    },
+    {
+      "level": 1,
+      "title": "9.5 Colisiones en varias dimensiones",
+      "page": 453
+    },
+    {
+      "level": 1,
+      "title": "9.6 Centro de masa",
+      "page": 461
+    },
+    {
+      "level": 1,
+      "title": "9.7 Propulsión de cohetes",
+      "page": 475
+    },
+    {
+      "level": 1,
+      "title": "Revisión Del Capítulo",
+      "page": 481
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 10 Rotación de un eje fijo",
+      "page": 495
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 495
+    },
+    {
+      "level": 1,
+      "title": "10.1 Variables rotacionales",
+      "page": 496
+    },
+    {
+      "level": 1,
+      "title": "10.2 Rotación con aceleración angular constante",
+      "page": 505
+    },
+    {
+      "level": 1,
+      "title": "10.3 Relacionar cantidades angulares y traslacionales",
+      "page": 510
+    },
+    {
+      "level": 1,
+      "title": "10.4 Momento de inercia y energía cinética rotacional",
+      "page": 515
+    },
+    {
+      "level": 1,
+      "title": "10.5 Calcular momentos de inercia",
+      "page": 523
+    },
+    {
+      "level": 1,
+      "title": "10.6 Torque",
+      "page": 532
+    },
+    {
+      "level": 1,
+      "title": "10.7 Segunda ley de Newton para la rotación",
+      "page": 538
+    },
+    {
+      "level": 1,
+      "title": "10.8 Trabajo y potencia en el movimiento rotacional",
+      "page": 542
+    },
+    {
+      "level": 1,
+      "title": "Revisión Del Capítulo",
+      "page": 548
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 11 Momento angular",
+      "page": 563
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 563
+    },
+    {
+      "level": 1,
+      "title": "11.1 Movimiento rodadura",
+      "page": 564
+    },
+    {
+      "level": 1,
+      "title": "11.2 Momento angular",
+      "page": 572
+    },
+    {
+      "level": 1,
+      "title": "11.3 Conservación del momento angular",
+      "page": 581
+    },
+    {
+      "level": 1,
+      "title": "11.4 Precesión de un giroscopio",
+      "page": 587
+    },
+    {
+      "level": 1,
+      "title": "Revisión Del Capítulo",
+      "page": 592
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 12 Equilibrio estático y elasticidad",
+      "page": 603
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 603
+    },
+    {
+      "level": 1,
+      "title": "12.1 Condiciones para el equilibrio estático",
+      "page": 604
+    },
+    {
+      "level": 1,
+      "title": "12.2 Ejemplos de equilibrio estático",
+      "page": 613
+    },
+    {
+      "level": 1,
+      "title": "12.3 Estrés, tensión y módulo elástico",
+      "page": 626
+    },
+    {
+      "level": 1,
+      "title": "12.4 Elasticidad y plasticidad",
+      "page": 636
+    },
+    {
+      "level": 1,
+      "title": "Revisión Del Capítulo",
+      "page": 639
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 13 Gravitación",
+      "page": 651
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 651
+    },
+    {
+      "level": 1,
+      "title": "13.1 Ley de la gravitación universal de Newton",
+      "page": 652
+    },
+    {
+      "level": 1,
+      "title": "13.2 Gravitación cerca de la superficie terrestre",
+      "page": 657
+    },
+    {
+      "level": 1,
+      "title": "13.3 Energía potencial gravitacional y energía total",
+      "page": 664
+    },
+    {
+      "level": 1,
+      "title": "13.4 Órbita satelital y energía",
+      "page": 670
+    },
+    {
+      "level": 1,
+      "title": "13.5 Leyes del movimiento planetario de Kepler",
+      "page": 677
+    },
+    {
+      "level": 1,
+      "title": "13.6 Fuerzas de marea",
+      "page": 684
+    },
+    {
+      "level": 1,
+      "title": "13.7 La teoría de la gravedad de Einstein",
+      "page": 691
+    },
+    {
+      "level": 1,
+      "title": "Revisión Del Capítulo",
+      "page": 699
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 14 Mecánica de fluidos",
+      "page": 709
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 709
+    },
+    {
+      "level": 1,
+      "title": "14.1 Fluidos, densidad y presión",
+      "page": 710
+    },
+    {
+      "level": 1,
+      "title": "14.2 Medir la presión",
+      "page": 722
+    },
+    {
+      "level": 1,
+      "title": "14.3 Principio de Pascal y la hidráulica",
+      "page": 727
+    },
+    {
+      "level": 1,
+      "title": "14.4 Principio de Arquímedes y flotabilidad",
+      "page": 732
+    },
+    {
+      "level": 1,
+      "title": "14.5 Dinámicas de fluidos",
+      "page": 736
+    },
+    {
+      "level": 1,
+      "title": "14.6 Ecuación de Bernoulli",
+      "page": 741
+    },
+    {
+      "level": 1,
+      "title": "14.7 Viscosidad y turbulencia",
+      "page": 747
+    },
+    {
+      "level": 1,
+      "title": "Revisión Del Capítulo",
+      "page": 757
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 15 Oscilaciones",
+      "page": 771
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 771
+    },
+    {
+      "level": 1,
+      "title": "15.1 Movimiento armónico simple",
+      "page": 772
+    },
+    {
+      "level": 1,
+      "title": "15.2 Energía en el movimiento armónico simple",
+      "page": 781
+    },
+    {
+      "level": 1,
+      "title": "15.3 Comparación de movimiento armónico simple y movimiento circular",
+      "page": 788
+    },
+    {
+      "level": 1,
+      "title": "15.4 Péndulos",
+      "page": 792
+    },
+    {
+      "level": 1,
+      "title": "15.5 Oscilaciones amortiguadas",
+      "page": 798
+    },
+    {
+      "level": 1,
+      "title": "15.6 Oscilaciones forzadas",
+      "page": 801
+    },
+    {
+      "level": 1,
+      "title": "Revisión Del Capítulo",
+      "page": 807
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 16 Ondas",
+      "page": 817
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 817
+    },
+    {
+      "level": 1,
+      "title": "16.1 Ondas en desplazamiento",
+      "page": 818
+    },
+    {
+      "level": 1,
+      "title": "16.2 Matemáticas de las ondas",
+      "page": 824
+    },
+    {
+      "level": 1,
+      "title": "16.3 Rapidez de onda en una cuerda estirada",
+      "page": 832
+    },
+    {
+      "level": 1,
+      "title": "16.4 La energía y la potencia de una onda",
+      "page": 836
+    },
+    {
+      "level": 1,
+      "title": "16.5 Interferencia de ondas",
+      "page": 841
+    },
+    {
+      "level": 1,
+      "title": "16.6 Ondas estacionarias y resonancia",
+      "page": 850
+    },
+    {
+      "level": 1,
+      "title": "Revisión Del Capítulo",
+      "page": 859
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 17 Sonido",
+      "page": 875
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 875
+    },
+    {
+      "level": 1,
+      "title": "17.1 Ondas sonoras",
+      "page": 876
+    },
+    {
+      "level": 1,
+      "title": "17.2 Velocidad del sonido",
+      "page": 878
+    },
+    {
+      "level": 1,
+      "title": "17.3 Intensidad del sonido",
+      "page": 887
+    },
+    {
+      "level": 1,
+      "title": "17.4 Modos normales de una onda sonora estacionaria",
+      "page": 896
+    },
+    {
+      "level": 1,
+      "title": "17.5 Fuentes de sonido musical",
+      "page": 905
+    },
+    {
+      "level": 1,
+      "title": "17.6 Batimientos",
+      "page": 910
+    },
+    {
+      "level": 1,
+      "title": "17.7 El Efecto Doppler",
+      "page": 912
+    },
+    {
+      "level": 1,
+      "title": "17.8 Ondas expansivas",
+      "page": 918
+    },
+    {
+      "level": 1,
+      "title": "Revisión Del Capítulo",
+      "page": 923
+    },
+    {
+      "level": 0,
+      "title": "Apéndice A Unidades",
+      "page": 937
+    },
+    {
+      "level": 0,
+      "title": "Apéndice B Factores de conversión",
+      "page": 941
+    },
+    {
+      "level": 0,
+      "title": "Apéndice C Constantes fundamentales",
+      "page": 945
+    },
+    {
+      "level": 0,
+      "title": "Apéndice D Datos astronómicos",
+      "page": 947
+    },
+    {
+      "level": 0,
+      "title": "Apéndice E Fórmulas matemáticas",
+      "page": 949
+    },
+    {
+      "level": 0,
+      "title": "Apéndice F Química",
+      "page": 953
+    },
+    {
+      "level": 0,
+      "title": "Apéndice G El alfabeto griego",
+      "page": 955
+    },
+    {
+      "level": 0,
+      "title": "Clave de Respuestas",
+      "page": 957
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 1",
+      "page": 957
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 2",
+      "page": 959
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 3",
+      "page": 961
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 4",
+      "page": 967
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 5",
+      "page": 973
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 6",
+      "page": 977
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 7",
+      "page": 980
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 8",
+      "page": 982
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 9",
+      "page": 984
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 10",
+      "page": 988
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 11",
+      "page": 991
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 12",
+      "page": 996
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 13",
+      "page": 997
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 14",
+      "page": 1000
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 15",
+      "page": 1003
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 16",
+      "page": 1005
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 17",
+      "page": 1011
+    },
+    {
+      "level": 0,
+      "title": "Índice",
+      "page": 1019
+    },
+    {
+      "level": 0,
+      "title": "Blank Page",
+      "page": 2
+    }
+  ],
+  "description": "Física universitaria es una colección de tres volúmenes que cumple con los requisitos de alcance y secuencia para los cursos de física de dos y tres semestres con base en el cálculo. El volumen 1 abarca la mecánica, el sonido, las oscilaciones y las ondas. El volumen 2 abarca la termodinámica, la electricidad y el magnetismo, y el volumen 3 abarca la óptica y la física moderna. Este libro de texto hace hincapié en la conexión entre la teoría y la práctica, por lo que los conceptos de la física se tornan interesantes y accesibles para los estudiantes. Al mismo tiempo, se mantiene el rigor matemático propio de la materia. Los ejemplos frecuentes y categóricos se centran en cómo abordar un problema, cómo trabajar con las ecuaciones y cómo comprobar y generalizar el resultado.Física universitaria fue traducido de su versión original en inglés después de varios años de uso por cientos de colegios y universidades. La traducción fue realizada por especialistas e incluye el texto en español, e",
+  "toc_source": "pdf_outline"
+}

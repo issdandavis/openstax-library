@@ -1,0 +1,598 @@
+{
+  "title": "Calculus Volume 2",
+  "slug": "calculus-volume-2",
+  "openstax_id": 75,
+  "language": "en",
+  "authors": [
+    "William Radulovich",
+    "Erica M. Rutter",
+    "David Smith",
+    "Gilbert Strang",
+    "Kirsten R. Messer",
+    "Alfred K. Mulzet",
+    "Nicoleta Virginia Bila",
+    "Sheri J. Boyd",
+    "Joyati Debnath",
+    "Edwin “Jed” Herman",
+    "Valeree Falduto",
+    "Elaine A. Terry",
+    "David Torain",
+    "Michelle Merriweather",
+    "Catherine Abbott",
+    "Joseph Lakey",
+    "Julie Levandosky",
+    "David McCune"
+  ],
+  "subjects": [
+    "Math"
+  ],
+  "primary_subject": "Math",
+  "k12_subjects": [
+    {
+      "category": "Math",
+      "name": "Calculus"
+    },
+    {
+      "category": "Math",
+      "name": "Math"
+    }
+  ],
+  "cte_pathways": [],
+  "book_state": "live",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY-NC-SA 4.0",
+  "isbn_digital": "978-1-947172-14-2",
+  "isbn_print": "978-1-938168-06-2",
+  "official_web_url": "https://openstax.org/details/books/calculus-volume-2",
+  "online_reader_url": "https://openstax.org/books/calculus-volume-2/pages/1-introduction",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/calculus-volume-2_-_WEB.pdf",
+  "pdf_filename": "calculus-volume-2.pdf",
+  "pdf_bytes": 47350759,
+  "page_count": 737,
+  "word_count": 153505,
+  "text_paths": [
+    "books/math/calculus-volume-2/text.txt"
+  ],
+  "markdown_paths": [
+    "books/math/calculus-volume-2/book.md"
+  ],
+  "chapters": [
+    "Chapter 1 Integration",
+    "Chapter 2 Applications of Integration",
+    "Chapter 3 Techniques of Integration",
+    "Chapter 4 Introduction to Differential Equations",
+    "Chapter 5 Sequences and Series",
+    "Chapter 6 Power Series",
+    "Chapter 7 Parametric Equations and Polar Coordinates"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contents",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 9
+    },
+    {
+      "level": 1,
+      "title": "About OpenStax",
+      "page": 9
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1 Integration",
+      "page": 13
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 13
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 13
+    },
+    {
+      "level": 1,
+      "title": "1.1 Approximating Areas",
+      "page": 14
+    },
+    {
+      "level": 1,
+      "title": "1.2 The Definite Integral",
+      "page": 32
+    },
+    {
+      "level": 1,
+      "title": "1.3 The Fundamental Theorem of Calculus",
+      "page": 48
+    },
+    {
+      "level": 1,
+      "title": "1.4 Integration Formulas and the Net Change Theorem",
+      "page": 64
+    },
+    {
+      "level": 1,
+      "title": "1.5 Substitution",
+      "page": 82
+    },
+    {
+      "level": 1,
+      "title": "1.6 Integrals Involving Exponential and Logarithmic Functions",
+      "page": 92
+    },
+    {
+      "level": 1,
+      "title": "1.7 Integrals Resulting in Inverse Trigonometric Functions",
+      "page": 102
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 109
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2 Applications of Integration",
+      "page": 115
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 115
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 115
+    },
+    {
+      "level": 1,
+      "title": "2.1 Areas between Curves",
+      "page": 116
+    },
+    {
+      "level": 1,
+      "title": "2.2 Determining Volumes by Slicing",
+      "page": 127
+    },
+    {
+      "level": 1,
+      "title": "2.3 Volumes of Revolution: Cylindrical Shells",
+      "page": 145
+    },
+    {
+      "level": 1,
+      "title": "2.4 Arc Length of a Curve and Surface Area",
+      "page": 158
+    },
+    {
+      "level": 1,
+      "title": "2.5 Physical Applications",
+      "page": 170
+    },
+    {
+      "level": 1,
+      "title": "2.6 Moments and Centers of Mass",
+      "page": 185
+    },
+    {
+      "level": 1,
+      "title": "2.7 Integrals, Exponential Functions, and Logarithms",
+      "page": 201
+    },
+    {
+      "level": 1,
+      "title": "2.8 Exponential Growth and Decay",
+      "page": 211
+    },
+    {
+      "level": 1,
+      "title": "2.9 Calculus of the Hyperbolic Functions",
+      "page": 221
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 232
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3 Techniques of Integration",
+      "page": 239
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 239
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 239
+    },
+    {
+      "level": 1,
+      "title": "3.1 Integration by Parts",
+      "page": 239
+    },
+    {
+      "level": 1,
+      "title": "3.2 Trigonometric Integrals",
+      "page": 249
+    },
+    {
+      "level": 1,
+      "title": "3.3 Trigonometric Substitution",
+      "page": 258
+    },
+    {
+      "level": 1,
+      "title": "3.4 Partial Fractions",
+      "page": 270
+    },
+    {
+      "level": 1,
+      "title": "3.5 Other Strategies for Integration",
+      "page": 280
+    },
+    {
+      "level": 1,
+      "title": "3.6 Numerical Integration",
+      "page": 284
+    },
+    {
+      "level": 1,
+      "title": "3.7 Improper Integrals",
+      "page": 296
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 311
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4 Introduction to Differential Equations",
+      "page": 315
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 315
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 315
+    },
+    {
+      "level": 1,
+      "title": "4.1 Basics of Differential Equations",
+      "page": 316
+    },
+    {
+      "level": 1,
+      "title": "4.2 Direction Fields and Numerical Methods",
+      "page": 325
+    },
+    {
+      "level": 1,
+      "title": "4.3 Separable Equations",
+      "page": 342
+    },
+    {
+      "level": 1,
+      "title": "4.4 The Logistic Equation",
+      "page": 352
+    },
+    {
+      "level": 1,
+      "title": "4.5 First-order Linear Equations",
+      "page": 364
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 377
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5 Sequences and Series",
+      "page": 381
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 381
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 381
+    },
+    {
+      "level": 1,
+      "title": "5.1 Sequences",
+      "page": 382
+    },
+    {
+      "level": 1,
+      "title": "5.2 Infinite Series",
+      "page": 402
+    },
+    {
+      "level": 1,
+      "title": "5.3 The Divergence and Integral Tests",
+      "page": 421
+    },
+    {
+      "level": 1,
+      "title": "5.4 Comparison Tests",
+      "page": 434
+    },
+    {
+      "level": 1,
+      "title": "5.5 Alternating Series",
+      "page": 445
+    },
+    {
+      "level": 1,
+      "title": "5.6 Ratio and Root Tests",
+      "page": 457
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 470
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6 Power Series",
+      "page": 477
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 477
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 477
+    },
+    {
+      "level": 1,
+      "title": "6.1 Power Series and Functions",
+      "page": 478
+    },
+    {
+      "level": 1,
+      "title": "6.2 Properties of Power Series",
+      "page": 489
+    },
+    {
+      "level": 1,
+      "title": "6.3 Taylor and Maclaurin Series",
+      "page": 505
+    },
+    {
+      "level": 1,
+      "title": "6.4 Working with Taylor Series",
+      "page": 521
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 538
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7 Parametric Equations and Polar Coordinates",
+      "page": 543
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 543
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 543
+    },
+    {
+      "level": 1,
+      "title": "7.1 Parametric Equations",
+      "page": 544
+    },
+    {
+      "level": 1,
+      "title": "7.2 Calculus of Parametric Curves",
+      "page": 558
+    },
+    {
+      "level": 1,
+      "title": "7.3 Polar Coordinates",
+      "page": 574
+    },
+    {
+      "level": 1,
+      "title": "7.4 Area and Arc Length in Polar Coordinates",
+      "page": 591
+    },
+    {
+      "level": 1,
+      "title": "7.5 Conic Sections",
+      "page": 599
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 620
+    },
+    {
+      "level": 0,
+      "title": "Appendix A Table of Integrals",
+      "page": 625
+    },
+    {
+      "level": 1,
+      "title": "Basic Integrals",
+      "page": 625
+    },
+    {
+      "level": 1,
+      "title": "Trigonometric Integrals",
+      "page": 625
+    },
+    {
+      "level": 1,
+      "title": "Exponential and Logarithmic Integrals",
+      "page": 626
+    },
+    {
+      "level": 1,
+      "title": "Hyperbolic Integrals",
+      "page": 627
+    },
+    {
+      "level": 1,
+      "title": "Inverse Trigonometric Integrals",
+      "page": 627
+    },
+    {
+      "level": 1,
+      "title": "Integrals Involving a2 + u2, a > 0",
+      "page": 628
+    },
+    {
+      "level": 1,
+      "title": "Integrals Involving u2 − a2, a > 0",
+      "page": 628
+    },
+    {
+      "level": 1,
+      "title": "Integrals Involving a2 − u2, a > 0",
+      "page": 629
+    },
+    {
+      "level": 1,
+      "title": "Integrals Involving 2au − u2, a > 0",
+      "page": 629
+    },
+    {
+      "level": 1,
+      "title": "Integrals Involving a + bu, a ≠ 0",
+      "page": 629
+    },
+    {
+      "level": 0,
+      "title": "Appendix B Table of Derivatives",
+      "page": 631
+    },
+    {
+      "level": 1,
+      "title": "General Formulas",
+      "page": 631
+    },
+    {
+      "level": 1,
+      "title": "Trigonometric Functions",
+      "page": 631
+    },
+    {
+      "level": 1,
+      "title": "Inverse Trigonometric Functions",
+      "page": 631
+    },
+    {
+      "level": 1,
+      "title": "Exponential and Logarithmic Functions",
+      "page": 631
+    },
+    {
+      "level": 1,
+      "title": "Hyperbolic Functions",
+      "page": 631
+    },
+    {
+      "level": 1,
+      "title": "Inverse Hyperbolic Functions",
+      "page": 632
+    },
+    {
+      "level": 0,
+      "title": "Appendix C Review of Pre-Calculus",
+      "page": 633
+    },
+    {
+      "level": 1,
+      "title": "Formulas from Geometry",
+      "page": 633
+    },
+    {
+      "level": 1,
+      "title": "Formulas from Algebra",
+      "page": 633
+    },
+    {
+      "level": 1,
+      "title": "Formulas from Trigonometry",
+      "page": 634
+    },
+    {
+      "level": 0,
+      "title": "Answer Key",
+      "page": 637
+    },
+    {
+      "level": 1,
+      "title": "Chapter 1",
+      "page": 637
+    },
+    {
+      "level": 1,
+      "title": "Chapter 2",
+      "page": 652
+    },
+    {
+      "level": 1,
+      "title": "Chapter 3",
+      "page": 669
+    },
+    {
+      "level": 1,
+      "title": "Chapter 4",
+      "page": 675
+    },
+    {
+      "level": 1,
+      "title": "Chapter 5",
+      "page": 688
+    },
+    {
+      "level": 1,
+      "title": "Chapter 6",
+      "page": 698
+    },
+    {
+      "level": 1,
+      "title": "Chapter 7",
+      "page": 710
+    },
+    {
+      "level": 0,
+      "title": "Index",
+      "page": 735
+    }
+  ],
+  "description": "Calculus is designed for the typical two- or three-semester general calculus course, incorporating innovative features to enhance student learning. The book guides students through the core concepts of calculus and helps them understand how those concepts apply to their lives and the world around them. Due to the comprehensive nature of the material, we are offering the book in three volumes for flexibility and efficiency. Volume 2 covers integration, differential equations, sequences and series, and parametric equations and polar coordinates.Please note that this title is published under a CC BY-NC-SA 4.0 license, which means that you are free to use and adapt, but not for commercial purposes. Changes you make need to be shared using this license.",
+  "toc_source": "pdf_outline"
+}

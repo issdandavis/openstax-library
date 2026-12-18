@@ -1,0 +1,825 @@
+{
+  "title": "College Success",
+  "slug": "college-success",
+  "openstax_id": 382,
+  "language": "en",
+  "authors": [
+    "Amy Baldwin",
+    "Lisa August",
+    "James Bennett",
+    "Sabrina Mathues",
+    "Susan Monroe",
+    "MJ O’Leary",
+    "Ann Pearson",
+    "Joshua Troesh",
+    "Margit Watts"
+  ],
+  "subjects": [
+    "College Success"
+  ],
+  "primary_subject": "College Success",
+  "k12_subjects": [
+    {
+      "category": "College Readiness",
+      "name": "College Success"
+    }
+  ],
+  "cte_pathways": [],
+  "book_state": "live",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY-NC-SA 4.0",
+  "isbn_digital": "978-1-951693-17-6",
+  "isbn_print": null,
+  "official_web_url": "https://openstax.org/details/books/college-success",
+  "online_reader_url": "https://openstax.org/books/college-success/pages/1-introduction",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/college-success_-_WEB.pdf",
+  "pdf_filename": "college-success.pdf",
+  "pdf_bytes": 87510264,
+  "page_count": 417,
+  "word_count": 181893,
+  "text_paths": [
+    "books/college-success/college-success/text.txt"
+  ],
+  "markdown_paths": [
+    "books/college-success/college-success/book.md"
+  ],
+  "chapters": [
+    "Chapter 1 Exploring College",
+    "Chapter 2 The Truth About Learning Styles",
+    "Chapter 3 Managing Your Time and Priorities",
+    "Chapter 4 Planning Your Academic Pathways",
+    "Chapter 5 Reading and Note-Taking",
+    "Chapter 6 Studying, Memory, and Test Taking",
+    "Chapter 7 Thinking",
+    "Chapter 8 Communicating",
+    "Chapter 9 Understanding Civility and Cultural Competence",
+    "Chapter 10 Understanding Financial Literacy",
+    "Chapter 11 Engaging in a Healthy Lifestyle",
+    "Chapter 12 Planning for Your Future"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contents",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 11
+    },
+    {
+      "level": 1,
+      "title": "About OpenStax",
+      "page": 11
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1 Exploring College",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "1.1 Why College?",
+      "page": 19
+    },
+    {
+      "level": 1,
+      "title": "1.2 The First Year of College Will Be an Experience",
+      "page": 24
+    },
+    {
+      "level": 1,
+      "title": "1.3 College Culture and Expectations",
+      "page": 28
+    },
+    {
+      "level": 1,
+      "title": "1.4 How Can This Book And This Course Help?",
+      "page": 38
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 40
+    },
+    {
+      "level": 1,
+      "title": "Rethinking",
+      "page": 40
+    },
+    {
+      "level": 1,
+      "title": "Where do you go from here?",
+      "page": 40
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2 The Truth About Learning Styles",
+      "page": 41
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 41
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 41
+    },
+    {
+      "level": 1,
+      "title": "2.1 The Power to Learn",
+      "page": 42
+    },
+    {
+      "level": 1,
+      "title": "2.2 The Motivated Learner",
+      "page": 46
+    },
+    {
+      "level": 1,
+      "title": "2.3 It's All in the Mindset",
+      "page": 55
+    },
+    {
+      "level": 1,
+      "title": "2.4 Learning Preferences",
+      "page": 60
+    },
+    {
+      "level": 1,
+      "title": "2.5 Personality Types and Learning",
+      "page": 64
+    },
+    {
+      "level": 1,
+      "title": "2.6 Applying What You Know about Learning",
+      "page": 68
+    },
+    {
+      "level": 1,
+      "title": "2.7 The Hidden Curriculum",
+      "page": 71
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 74
+    },
+    {
+      "level": 1,
+      "title": "Career Connection",
+      "page": 74
+    },
+    {
+      "level": 1,
+      "title": "Rethinking",
+      "page": 74
+    },
+    {
+      "level": 1,
+      "title": "Where do you go from here?",
+      "page": 74
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3 Managing Your Time and Priorities",
+      "page": 75
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 75
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 75
+    },
+    {
+      "level": 1,
+      "title": "3.1 The Benefits of Time Management",
+      "page": 76
+    },
+    {
+      "level": 1,
+      "title": "3.2 Time Management in College",
+      "page": 78
+    },
+    {
+      "level": 1,
+      "title": "3.3 Procrastination: The Enemy Within",
+      "page": 83
+    },
+    {
+      "level": 1,
+      "title": "3.4 How to Manage Time",
+      "page": 85
+    },
+    {
+      "level": 1,
+      "title": "3.5 Prioritization: Self-Management of What You Do and When You Do It",
+      "page": 92
+    },
+    {
+      "level": 1,
+      "title": "3.6 Goal Setting and Motivation",
+      "page": 100
+    },
+    {
+      "level": 1,
+      "title": "3.7 Enhanced Strategies for Time and Task Management",
+      "page": 104
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 112
+    },
+    {
+      "level": 1,
+      "title": "Career Connection",
+      "page": 112
+    },
+    {
+      "level": 1,
+      "title": "Rethinking",
+      "page": 112
+    },
+    {
+      "level": 1,
+      "title": "Where do you go from here?",
+      "page": 112
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4 Planning Your Academic Pathways",
+      "page": 113
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 113
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 113
+    },
+    {
+      "level": 1,
+      "title": "4.1 Defining Values and Setting Goals",
+      "page": 114
+    },
+    {
+      "level": 1,
+      "title": "4.2 Planning Your Degree Path",
+      "page": 120
+    },
+    {
+      "level": 1,
+      "title": "4.3 Making a Plan",
+      "page": 132
+    },
+    {
+      "level": 1,
+      "title": "4.4 Managing Change and the Unexpected",
+      "page": 138
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 144
+    },
+    {
+      "level": 1,
+      "title": "Career Connection",
+      "page": 144
+    },
+    {
+      "level": 1,
+      "title": "Rethinking",
+      "page": 144
+    },
+    {
+      "level": 1,
+      "title": "Where do you go from here?",
+      "page": 144
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5 Reading and Note-Taking",
+      "page": 147
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 147
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 147
+    },
+    {
+      "level": 1,
+      "title": "5.1 The Nature and Types of Reading",
+      "page": 148
+    },
+    {
+      "level": 1,
+      "title": "5.2 Effective Reading Strategies",
+      "page": 151
+    },
+    {
+      "level": 1,
+      "title": "5.3 Taking Notes",
+      "page": 162
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 178
+    },
+    {
+      "level": 1,
+      "title": "Career Connection",
+      "page": 178
+    },
+    {
+      "level": 1,
+      "title": "Rethinking",
+      "page": 179
+    },
+    {
+      "level": 1,
+      "title": "Where do you go from here?",
+      "page": 179
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6 Studying, Memory, and Test Taking",
+      "page": 181
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 181
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 181
+    },
+    {
+      "level": 1,
+      "title": "6.1 Memory",
+      "page": 182
+    },
+    {
+      "level": 1,
+      "title": "6.2 Studying",
+      "page": 190
+    },
+    {
+      "level": 1,
+      "title": "6.3 Test Taking",
+      "page": 198
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 205
+    },
+    {
+      "level": 1,
+      "title": "Career Connection",
+      "page": 205
+    },
+    {
+      "level": 1,
+      "title": "Rethinking",
+      "page": 205
+    },
+    {
+      "level": 1,
+      "title": "Where do you go from here?",
+      "page": 205
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7 Thinking",
+      "page": 207
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 207
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 207
+    },
+    {
+      "level": 1,
+      "title": "7.1 What Thinking Means",
+      "page": 209
+    },
+    {
+      "level": 1,
+      "title": "7.2 Creative Thinking",
+      "page": 210
+    },
+    {
+      "level": 1,
+      "title": "7.3 Analytical Thinking",
+      "page": 218
+    },
+    {
+      "level": 1,
+      "title": "7.4 Critical Thinking",
+      "page": 221
+    },
+    {
+      "level": 1,
+      "title": "7.5 Problem-Solving",
+      "page": 224
+    },
+    {
+      "level": 1,
+      "title": "7.6 Metacognition",
+      "page": 226
+    },
+    {
+      "level": 1,
+      "title": "7.7 Information Literacy",
+      "page": 229
+    },
+    {
+      "level": 1,
+      "title": "Career Connection",
+      "page": 236
+    },
+    {
+      "level": 1,
+      "title": "Rethinking",
+      "page": 236
+    },
+    {
+      "level": 1,
+      "title": "Where do you go from here?",
+      "page": 236
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8 Communicating",
+      "page": 237
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 237
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 237
+    },
+    {
+      "level": 1,
+      "title": "8.1 An Overview of Communication",
+      "page": 238
+    },
+    {
+      "level": 1,
+      "title": "8.2 Purpose of Communication",
+      "page": 241
+    },
+    {
+      "level": 1,
+      "title": "8.3 Communication and Technology",
+      "page": 242
+    },
+    {
+      "level": 1,
+      "title": "8.4 The Context of Communication",
+      "page": 251
+    },
+    {
+      "level": 1,
+      "title": "8.5 Barriers to Effective Communication",
+      "page": 256
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 261
+    },
+    {
+      "level": 1,
+      "title": "Career Connection",
+      "page": 261
+    },
+    {
+      "level": 1,
+      "title": "Rethinking",
+      "page": 262
+    },
+    {
+      "level": 1,
+      "title": "Where do you go from here?",
+      "page": 262
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9 Understanding Civility and Cultural Competence",
+      "page": 263
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 263
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 263
+    },
+    {
+      "level": 1,
+      "title": "9.1 What Is Diversity, and Why Is Everybody Talking About It?",
+      "page": 264
+    },
+    {
+      "level": 1,
+      "title": "9.2 Categories of Diversity",
+      "page": 277
+    },
+    {
+      "level": 1,
+      "title": "9.3 Navigating the Diversity Landscape",
+      "page": 283
+    },
+    {
+      "level": 1,
+      "title": "9.4 Inclusivity and Civility: What Role Can I Play?",
+      "page": 292
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 294
+    },
+    {
+      "level": 1,
+      "title": "Career Connection",
+      "page": 294
+    },
+    {
+      "level": 1,
+      "title": "Rethinking",
+      "page": 294
+    },
+    {
+      "level": 1,
+      "title": "Where do you go from here?",
+      "page": 294
+    },
+    {
+      "level": 0,
+      "title": "Chapter 10 Understanding Financial Literacy",
+      "page": 297
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 297
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 297
+    },
+    {
+      "level": 1,
+      "title": "10.1 Personal Financial Planning",
+      "page": 299
+    },
+    {
+      "level": 1,
+      "title": "10.2 Savings, Expenses, and Budgeting",
+      "page": 304
+    },
+    {
+      "level": 1,
+      "title": "10.3 Banking and Emergency Funds",
+      "page": 310
+    },
+    {
+      "level": 1,
+      "title": "10.4 Credit Cards and Other Debt",
+      "page": 316
+    },
+    {
+      "level": 1,
+      "title": "10.5 Education Debt: Paying for College",
+      "page": 320
+    },
+    {
+      "level": 1,
+      "title": "10.6 Defending against Attack: Securing Your Identity and Accounts",
+      "page": 328
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 335
+    },
+    {
+      "level": 1,
+      "title": "Career Connection",
+      "page": 335
+    },
+    {
+      "level": 1,
+      "title": "Rethinking",
+      "page": 335
+    },
+    {
+      "level": 1,
+      "title": "Where do you go from here?",
+      "page": 335
+    },
+    {
+      "level": 0,
+      "title": "Chapter 11 Engaging in a Healthy Lifestyle",
+      "page": 337
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 337
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 337
+    },
+    {
+      "level": 1,
+      "title": "11.1 Taking Care of Your Physical Health",
+      "page": 339
+    },
+    {
+      "level": 1,
+      "title": "11.2 Sleep",
+      "page": 346
+    },
+    {
+      "level": 1,
+      "title": "11.3 Taking Care of Your Emotional Health",
+      "page": 350
+    },
+    {
+      "level": 1,
+      "title": "11.4 Taking Care of Your Mental Health",
+      "page": 353
+    },
+    {
+      "level": 1,
+      "title": "11.5 Maintaining Healthy Relationships",
+      "page": 357
+    },
+    {
+      "level": 1,
+      "title": "11.6 Your Safety",
+      "page": 363
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 369
+    },
+    {
+      "level": 1,
+      "title": "Career Connection",
+      "page": 369
+    },
+    {
+      "level": 1,
+      "title": "Rethinking",
+      "page": 369
+    },
+    {
+      "level": 1,
+      "title": "Where do you go from here?",
+      "page": 369
+    },
+    {
+      "level": 0,
+      "title": "Chapter 12 Planning for Your Future",
+      "page": 371
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 371
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 371
+    },
+    {
+      "level": 1,
+      "title": "12.1 Why Worry about a Career While I'm in College?",
+      "page": 372
+    },
+    {
+      "level": 1,
+      "title": "12.2 Your Map to Success: The Career Planning Cycle",
+      "page": 377
+    },
+    {
+      "level": 1,
+      "title": "12.3 Where Can You Go from Here?",
+      "page": 396
+    },
+    {
+      "level": 0,
+      "title": "Appendix A Conducting and Presenting Research",
+      "page": 399
+    },
+    {
+      "level": 1,
+      "title": "Turning Information into Knowledge",
+      "page": 399
+    },
+    {
+      "level": 1,
+      "title": "I Did the Research—How Do I Present It?",
+      "page": 405
+    },
+    {
+      "level": 0,
+      "title": "Appendix B Recommended Readings",
+      "page": 407
+    },
+    {
+      "level": 0,
+      "title": "Appendix C Activities and Artifacts From the Book",
+      "page": 409
+    },
+    {
+      "level": 1,
+      "title": "Chapter 1: Exploring to College",
+      "page": 409
+    },
+    {
+      "level": 1,
+      "title": "Chapter 2: The Truth About Learning Styles",
+      "page": 409
+    },
+    {
+      "level": 1,
+      "title": "Chapter 3: Managing Your Time and Priorities",
+      "page": 410
+    },
+    {
+      "level": 1,
+      "title": "Chapter 4: Planning Your Academic Pathways",
+      "page": 411
+    },
+    {
+      "level": 1,
+      "title": "Chapter 5: Reading and Note-Taking",
+      "page": 413
+    },
+    {
+      "level": 1,
+      "title": "Chapter 8: Communicating",
+      "page": 414
+    },
+    {
+      "level": 0,
+      "title": "Index",
+      "page": 417
+    }
+  ],
+  "description": "OpenStax College Success is a comprehensive and contemporary resource that serves First Year Experience, Student Success, and College Transition courses. Developed with the support of hundreds of faculty and coordinators, the book addresses the evolving challenges and opportunities of today’s diverse students. Engagement, self-analysis, personal responsibility, and student support are reflected throughout the material. College Success also includes an array of student surveys and opinion polls, and OpenStax will regularly provide the results to adopting faculty.  Based on OpenStax’s open (CC BY-NC-SA) license and its wide array of formats, faculty may remix and reuse these elements according to their approach. OpenStax textbooks are always free online, and as a PDF.Robust instructor ancillaries will include lecture slides, an instructor resource manual, a test bank, and other resources.",
+  "toc_source": "pdf_outline"
+}

@@ -1,0 +1,762 @@
+{
+  "title": "Algebra and Trigonometry",
+  "slug": "algebra-and-trigonometry",
+  "openstax_id": 38,
+  "language": "en",
+  "authors": [
+    "Jay Abramson",
+    "Valeree Falduto",
+    "Rachael Gross",
+    "David Lippman",
+    "Melonie Rasmussen",
+    "Christina Fernandez",
+    "Harold Whipple",
+    "Jean-Marie Magnier",
+    "Rick Norwood",
+    "Nicholas Belloit"
+  ],
+  "subjects": [
+    "Math"
+  ],
+  "primary_subject": "Math",
+  "k12_subjects": [],
+  "cte_pathways": [],
+  "book_state": "retired",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_from_pdf": "CC BY 4.0",
+  "isbn_digital": "978-1-947172-10-4",
+  "isbn_print": "978-1-938168-37-6",
+  "official_web_url": "https://openstax.org/details/books/algebra-and-trigonometry",
+  "online_reader_url": "https://openstax.org/books/algebra-and-trigonometry/pages/1-introduction-to-prerequisites",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/AlgebraAndTrigonometry-OP_1tE6R5r.pdf",
+  "pdf_filename": "algebra-and-trigonometry.pdf",
+  "pdf_bytes": 86392139,
+  "page_count": 1220,
+  "word_count": 552923,
+  "text_paths": [
+    "books/math/algebra-and-trigonometry/text.txt"
+  ],
+  "markdown_paths": [
+    "books/math/algebra-and-trigonometry/book.md"
+  ],
+  "chapters": [
+    "Chapter 1. Prerequisites",
+    "Chapter 2. Equations and Inequalities",
+    "Chapter 3. Functions",
+    "Chapter 4. Linear Functions",
+    "Chapter 5. Polynomial and Rational Functions",
+    "Chapter 6. Exponential and Logarithmic Functions",
+    "Chapter 7. The Unit Circle: Sine and Cosine Functions",
+    "Chapter 8. Periodic Functions",
+    "Chapter 9. Trigonometric Identities and Equations",
+    "Chapter 10. Further Applications of Trigonometry",
+    "Chapter 11. Systems of Equations and Inequalities",
+    "Chapter 12. Analytic Geometry",
+    "Chapter 13. Sequences, Probability and Counting Theory"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 15
+    },
+    {
+      "level": 1,
+      "title": "1. About OpenStax",
+      "page": 15
+    },
+    {
+      "level": 1,
+      "title": "2. About OpenStax's Resources",
+      "page": 15
+    },
+    {
+      "level": 1,
+      "title": "3. About Algebra and Trigonometry",
+      "page": 16
+    },
+    {
+      "level": 1,
+      "title": "4. Pedagogical Foundations and Features",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "5. Additional Resources",
+      "page": 18
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1. Prerequisites",
+      "page": 19
+    },
+    {
+      "level": 1,
+      "title": "1.1. Real Numbers: Algebra Essentials",
+      "page": 20
+    },
+    {
+      "level": 1,
+      "title": "1.2. Exponents and Scientific Notation",
+      "page": 35
+    },
+    {
+      "level": 1,
+      "title": "1.3. Radicals and Rational Expressions",
+      "page": 49
+    },
+    {
+      "level": 1,
+      "title": "1.4. Polynomials",
+      "page": 59
+    },
+    {
+      "level": 1,
+      "title": "1.5. Factoring Polynomials",
+      "page": 67
+    },
+    {
+      "level": 1,
+      "title": "1.6. Rational Expressions",
+      "page": 76
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 84
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2. Equations and Inequalities",
+      "page": 91
+    },
+    {
+      "level": 1,
+      "title": "2.1. The Rectangular Coordinate Systems and Graphs",
+      "page": 92
+    },
+    {
+      "level": 1,
+      "title": "2.2. Linear Equations in One Variable",
+      "page": 105
+    },
+    {
+      "level": 1,
+      "title": "2.3. Models and Applications",
+      "page": 120
+    },
+    {
+      "level": 1,
+      "title": "2.4. Complex Numbers",
+      "page": 129
+    },
+    {
+      "level": 1,
+      "title": "2.5. Quadratic Equations",
+      "page": 137
+    },
+    {
+      "level": 1,
+      "title": "2.6. Other Types of Equations",
+      "page": 149
+    },
+    {
+      "level": 1,
+      "title": "2.7. Linear Equations and Absolute Value Inequalities",
+      "page": 160
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 169
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3. Functions",
+      "page": 177
+    },
+    {
+      "level": 1,
+      "title": "3.1. Functions and Function Notation",
+      "page": 178
+    },
+    {
+      "level": 1,
+      "title": "3.2. Domain and Range",
+      "page": 198
+    },
+    {
+      "level": 1,
+      "title": "3.3. Rates of Change and Behavior of Graphs",
+      "page": 214
+    },
+    {
+      "level": 1,
+      "title": "3.4. Composition of Functions",
+      "page": 227
+    },
+    {
+      "level": 1,
+      "title": "3.5. Transformation of Functions",
+      "page": 240
+    },
+    {
+      "level": 1,
+      "title": "3.6. Absolute Value Functions",
+      "page": 265
+    },
+    {
+      "level": 1,
+      "title": "3.7. Inverse Functions",
+      "page": 272
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 285
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4. Linear Functions",
+      "page": 297
+    },
+    {
+      "level": 1,
+      "title": "4.1. Linear Functions",
+      "page": 298
+    },
+    {
+      "level": 1,
+      "title": "4.2. Modeling with Linear Functions",
+      "page": 327
+    },
+    {
+      "level": 1,
+      "title": "4.3. Fitting Linear Models to Data",
+      "page": 340
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 352
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5. Polynomial and Rational Functions",
+      "page": 361
+    },
+    {
+      "level": 1,
+      "title": "5.1. Quadratic Functions",
+      "page": 362
+    },
+    {
+      "level": 1,
+      "title": "5.2. Power Functions and Polynomial Functions",
+      "page": 378
+    },
+    {
+      "level": 1,
+      "title": "5.3. Graphs of Polynomial Functions",
+      "page": 393
+    },
+    {
+      "level": 1,
+      "title": "5.4. Dividing Polynomials",
+      "page": 411
+    },
+    {
+      "level": 1,
+      "title": "5.5. Zeros of Polynomial Functions",
+      "page": 420
+    },
+    {
+      "level": 1,
+      "title": "5.6. Rational Functions",
+      "page": 432
+    },
+    {
+      "level": 1,
+      "title": "5.7. Inverses and Radical Functions",
+      "page": 453
+    },
+    {
+      "level": 1,
+      "title": "5.8. Modeling Using Variation",
+      "page": 464
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 471
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6. Exponential and Logarithmic Functions",
+      "page": 481
+    },
+    {
+      "level": 1,
+      "title": "6.1. Exponential Functions",
+      "page": 482
+    },
+    {
+      "level": 1,
+      "title": "6.2. Graphs of Exponential Functions",
+      "page": 497
+    },
+    {
+      "level": 1,
+      "title": "6.3. Logarithmic Functions",
+      "page": 509
+    },
+    {
+      "level": 1,
+      "title": "6.4. Graphs of Logarithmic Functions",
+      "page": 517
+    },
+    {
+      "level": 1,
+      "title": "6.5. Logarithmic Properties",
+      "page": 534
+    },
+    {
+      "level": 1,
+      "title": "6.6. Exponential and Logarithmic Equations",
+      "page": 544
+    },
+    {
+      "level": 1,
+      "title": "6.7. Exponential and Logarithmic Models",
+      "page": 555
+    },
+    {
+      "level": 1,
+      "title": "6.8. Fitting Exponential Models to Data",
+      "page": 570
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 583
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7. The Unit Circle: Sine and Cosine Functions",
+      "page": 593
+    },
+    {
+      "level": 1,
+      "title": "7.1. Angles",
+      "page": 594
+    },
+    {
+      "level": 1,
+      "title": "7.2. Right Triangle Trigonometry",
+      "page": 611
+    },
+    {
+      "level": 1,
+      "title": "7.3. Unit Circle",
+      "page": 622
+    },
+    {
+      "level": 1,
+      "title": "7.4. The Other Trigonometric Functions",
+      "page": 638
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 651
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8. Periodic Functions",
+      "page": 659
+    },
+    {
+      "level": 1,
+      "title": "8.1. Graphs of the Sine and Cosine Functions",
+      "page": 660
+    },
+    {
+      "level": 1,
+      "title": "8.2. Graphs of the Other Trigonometric Functions",
+      "page": 677
+    },
+    {
+      "level": 1,
+      "title": "8.3. Inverse Trigonometric Functions",
+      "page": 695
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 706
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9. Trigonometric Identities and Equations",
+      "page": 713
+    },
+    {
+      "level": 1,
+      "title": "9.1. Solving Trigonometric Equations with Identities",
+      "page": 714
+    },
+    {
+      "level": 1,
+      "title": "9.2. Sum and Difference Identities",
+      "page": 724
+    },
+    {
+      "level": 1,
+      "title": "9.3. Double-Angle, Half-Angle, and Reduction Formulas",
+      "page": 738
+    },
+    {
+      "level": 1,
+      "title": "9.4. Sum-to-Product and Product-to-Sum Formulas",
+      "page": 750
+    },
+    {
+      "level": 1,
+      "title": "9.5. Solviong Trigonometric Equations",
+      "page": 757
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 771
+    },
+    {
+      "level": 0,
+      "title": "Chapter 10. Further Applications of Trigonometry",
+      "page": 779
+    },
+    {
+      "level": 1,
+      "title": "10.1. Non-Right Triangles: Law of Sines",
+      "page": 780
+    },
+    {
+      "level": 1,
+      "title": "10.2. Non-Right Triangles: Law of Cosines",
+      "page": 794
+    },
+    {
+      "level": 1,
+      "title": "10.3. Polar Coordinates",
+      "page": 806
+    },
+    {
+      "level": 1,
+      "title": "10.4. Polar Coordinates: Graphs",
+      "page": 817
+    },
+    {
+      "level": 1,
+      "title": "10.5. Polar Form of Complex Numbers",
+      "page": 833
+    },
+    {
+      "level": 1,
+      "title": "10.6. Parametric Equations",
+      "page": 844
+    },
+    {
+      "level": 1,
+      "title": "10.7. Parametric Equations: Graphs",
+      "page": 855
+    },
+    {
+      "level": 1,
+      "title": "10.8. Vectors",
+      "page": 865
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 883
+    },
+    {
+      "level": 0,
+      "title": "Chapter 11. Systems of Equations and Inequalities",
+      "page": 893
+    },
+    {
+      "level": 1,
+      "title": "11.1. Systems of Linear Equations: Two Variables",
+      "page": 894
+    },
+    {
+      "level": 1,
+      "title": "11.2. Systems of Linear Equations: Three Variables",
+      "page": 910
+    },
+    {
+      "level": 1,
+      "title": "11.3. Systems of Nonlinear Equations and Inequalities: Two Variables",
+      "page": 921
+    },
+    {
+      "level": 1,
+      "title": "11.4. Partial Fractions",
+      "page": 931
+    },
+    {
+      "level": 1,
+      "title": "11.5. Matrices and Matrix Operations",
+      "page": 941
+    },
+    {
+      "level": 1,
+      "title": "11.6. Solving Systems with Gaussian Elimination",
+      "page": 952
+    },
+    {
+      "level": 1,
+      "title": "11.7. Solving Systems with Inverses",
+      "page": 965
+    },
+    {
+      "level": 1,
+      "title": "11.8. Solving Systems with Cramer's Rule",
+      "page": 979
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 990
+    },
+    {
+      "level": 0,
+      "title": "Chapter 12. Analytic Geometry",
+      "page": 999
+    },
+    {
+      "level": 1,
+      "title": "12.1. The Ellipse",
+      "page": 1000
+    },
+    {
+      "level": 1,
+      "title": "12.2. The Hyperbola",
+      "page": 1015
+    },
+    {
+      "level": 1,
+      "title": "12.3. The Parabola",
+      "page": 1032
+    },
+    {
+      "level": 1,
+      "title": "12.4. Rotation of Axis",
+      "page": 1045
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 1067
+    },
+    {
+      "level": 0,
+      "title": "Chapter 13. Sequences, Probability and Counting Theory",
+      "page": 1073
+    },
+    {
+      "level": 1,
+      "title": "13.1. Sequences and their Notations",
+      "page": 1074
+    },
+    {
+      "level": 1,
+      "title": "13.2. Arithmetic Sequences",
+      "page": 1087
+    },
+    {
+      "level": 1,
+      "title": "13.3. Geometric Sequences",
+      "page": 1097
+    },
+    {
+      "level": 1,
+      "title": "13.4. Series and their Notations",
+      "page": 1105
+    },
+    {
+      "level": 1,
+      "title": "13.5. Counting Principles",
+      "page": 1118
+    },
+    {
+      "level": 1,
+      "title": "13.6. Binomial Theorem",
+      "page": 1128
+    },
+    {
+      "level": 1,
+      "title": "13.7. Probability",
+      "page": 1135
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 1144
+    },
+    {
+      "level": 0,
+      "title": "Appendix A. Proofs, Identities, and Toolkit Functions",
+      "page": 1153
+    },
+    {
+      "level": 0,
+      "title": "Try It Answers",
+      "page": 1157
+    },
+    {
+      "level": 1,
+      "title": "Chapter 1",
+      "page": 1157
+    },
+    {
+      "level": 1,
+      "title": "Chapter 2",
+      "page": 1157
+    },
+    {
+      "level": 1,
+      "title": "Chapter 3",
+      "page": 1158
+    },
+    {
+      "level": 1,
+      "title": "Chapter 4",
+      "page": 1159
+    },
+    {
+      "level": 1,
+      "title": "Chapter 5",
+      "page": 1159
+    },
+    {
+      "level": 1,
+      "title": "Chapter 6",
+      "page": 1161
+    },
+    {
+      "level": 1,
+      "title": "Chapter 7",
+      "page": 1162
+    },
+    {
+      "level": 1,
+      "title": "Chapter 8",
+      "page": 1162
+    },
+    {
+      "level": 1,
+      "title": "Chapter 9",
+      "page": 1163
+    },
+    {
+      "level": 1,
+      "title": "Chapter 10",
+      "page": 1164
+    },
+    {
+      "level": 1,
+      "title": "Chapter 11",
+      "page": 1165
+    },
+    {
+      "level": 1,
+      "title": "Chapter 12",
+      "page": 1166
+    },
+    {
+      "level": 1,
+      "title": "Chapter 13",
+      "page": 1167
+    },
+    {
+      "level": 0,
+      "title": "Odd Answers",
+      "page": 1169
+    },
+    {
+      "level": 1,
+      "title": "Chapter 1",
+      "page": 1169
+    },
+    {
+      "level": 1,
+      "title": "Chapter 2",
+      "page": 1170
+    },
+    {
+      "level": 1,
+      "title": "Chapter 3",
+      "page": 1173
+    },
+    {
+      "level": 1,
+      "title": "Chapter 4",
+      "page": 1177
+    },
+    {
+      "level": 1,
+      "title": "Chapter 5",
+      "page": 1179
+    },
+    {
+      "level": 1,
+      "title": "Chapter 6",
+      "page": 1184
+    },
+    {
+      "level": 1,
+      "title": "Chapter 7",
+      "page": 1189
+    },
+    {
+      "level": 1,
+      "title": "Chapter 8",
+      "page": 1191
+    },
+    {
+      "level": 1,
+      "title": "Chapter 9",
+      "page": 1196
+    },
+    {
+      "level": 1,
+      "title": "Chapter 10",
+      "page": 1199
+    },
+    {
+      "level": 1,
+      "title": "Chapter 11",
+      "page": 1205
+    },
+    {
+      "level": 1,
+      "title": "Chapter 12",
+      "page": 1208
+    },
+    {
+      "level": 1,
+      "title": "Chapter 13",
+      "page": 1213
+    },
+    {
+      "level": 0,
+      "title": "Index",
+      "page": 1217
+    }
+  ],
+  "description": "Algebra and Trigonometry provides a comprehensive exploration of algebraic principles and meets scope and sequence requirements for a typical introductory algebra and trigonometry course. The modular approach and the richness of content ensure that the book meets the needs of a variety of courses. Algebra and Trigonometry offers a wealth of examples with detailed, conceptual explanations, building a strong foundation in the material before asking students to apply what they’ve learned.",
+  "toc_source": "pdf_outline"
+}

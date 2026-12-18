@@ -1,0 +1,1036 @@
+{
+  "title": "University Physics Volume 2",
+  "slug": "university-physics-volume-2",
+  "openstax_id": 94,
+  "language": "en",
+  "authors": [
+    "Gerald Friedman",
+    "Stephen D. Druger",
+    "Alice Kolakowska",
+    "Samuel J. Ling",
+    "David Anderson",
+    "Daniel Bowman",
+    "William Moebs",
+    "Lev Gasparov",
+    "Jeff Sanny",
+    "Lee LaRue",
+    "Mark Lattery",
+    "Richard Ludlow",
+    "Patrick Motl",
+    "Dedra Demaree",
+    "Edw. S. Ginsberg",
+    "David Smith",
+    "Joseph Trout",
+    "Kevin Wheelock",
+    "Tao Pang",
+    "Kenneth Podolak",
+    "Takashi Sato"
+  ],
+  "subjects": [
+    "Science"
+  ],
+  "primary_subject": "Science",
+  "k12_subjects": [
+    {
+      "category": "Science",
+      "name": "Physics"
+    },
+    {
+      "category": "Science",
+      "name": "Science"
+    },
+    {
+      "category": "Career and Technical Education",
+      "name": "Career & Technical Education"
+    }
+  ],
+  "cte_pathways": [
+    "Career & Technical Education"
+  ],
+  "book_state": "live",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY-NC-SA 4.0",
+  "isbn_digital": "978-1-947172-21-0",
+  "isbn_print": "978-1-938168-16-1",
+  "official_web_url": "https://openstax.org/details/books/university-physics-volume-2",
+  "online_reader_url": "https://openstax.org/books/university-physics-volume-2/pages/1-introduction",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/university-physics-volume-2_-_WEB.pdf",
+  "pdf_filename": "university-physics-volume-2.pdf",
+  "pdf_bytes": 63815745,
+  "page_count": 781,
+  "word_count": 289610,
+  "text_paths": [
+    "books/science/university-physics-volume-2/text.txt"
+  ],
+  "markdown_paths": [
+    "books/science/university-physics-volume-2/book.md"
+  ],
+  "chapters": [
+    "Chapter 1 Temperature and Heat",
+    "Chapter 2 The Kinetic Theory of Gases",
+    "Chapter 3 The First Law of Thermodynamics",
+    "Chapter 4 The Second Law of Thermodynamics",
+    "Chapter 5 Electric Charges and Fields",
+    "Chapter 6 Gauss's Law",
+    "Chapter 7 Electric Potential",
+    "Chapter 8 Capacitance",
+    "Chapter 9 Current and Resistance",
+    "Chapter 10 Direct-Current Circuits",
+    "Chapter 11 Magnetic Forces and Fields",
+    "Chapter 12 Sources of Magnetic Fields",
+    "Chapter 13 Electromagnetic Induction",
+    "Chapter 14 Inductance",
+    "Chapter 15 Alternating-Current Circuits",
+    "Chapter 16 Electromagnetic Waves"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contents",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 13
+    },
+    {
+      "level": 1,
+      "title": "About OpenStax",
+      "page": 13
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1 Temperature and Heat",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "1.1 Temperature and Thermal Equilibrium",
+      "page": 18
+    },
+    {
+      "level": 1,
+      "title": "1.2 Thermometers and Temperature Scales",
+      "page": 19
+    },
+    {
+      "level": 1,
+      "title": "1.3 Thermal Expansion",
+      "page": 21
+    },
+    {
+      "level": 1,
+      "title": "1.4 Heat Transfer, Specific Heat, and Calorimetry",
+      "page": 28
+    },
+    {
+      "level": 1,
+      "title": "1.5 Phase Changes",
+      "page": 35
+    },
+    {
+      "level": 1,
+      "title": "1.6 Mechanisms of Heat Transfer",
+      "page": 43
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 60
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2 The Kinetic Theory of Gases",
+      "page": 75
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 75
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 75
+    },
+    {
+      "level": 1,
+      "title": "2.1 Molecular Model of an Ideal Gas",
+      "page": 76
+    },
+    {
+      "level": 1,
+      "title": "2.2 Pressure, Temperature, and RMS Speed",
+      "page": 85
+    },
+    {
+      "level": 1,
+      "title": "2.3 Heat Capacity and Equipartition of Energy",
+      "page": 95
+    },
+    {
+      "level": 1,
+      "title": "2.4 Distribution of Molecular Speeds",
+      "page": 100
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 105
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3 The First Law of Thermodynamics",
+      "page": 115
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 115
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 115
+    },
+    {
+      "level": 1,
+      "title": "3.1 Thermodynamic Systems",
+      "page": 116
+    },
+    {
+      "level": 1,
+      "title": "3.2 Work, Heat, and Internal Energy",
+      "page": 118
+    },
+    {
+      "level": 1,
+      "title": "3.3 First Law of Thermodynamics",
+      "page": 122
+    },
+    {
+      "level": 1,
+      "title": "3.4 Thermodynamic Processes",
+      "page": 128
+    },
+    {
+      "level": 1,
+      "title": "3.5 Heat Capacities of an Ideal Gas",
+      "page": 131
+    },
+    {
+      "level": 1,
+      "title": "3.6 Adiabatic Processes for an Ideal Gas",
+      "page": 133
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 137
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4 The Second Law of Thermodynamics",
+      "page": 147
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 147
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 147
+    },
+    {
+      "level": 1,
+      "title": "4.1 Reversible and Irreversible Processes",
+      "page": 148
+    },
+    {
+      "level": 1,
+      "title": "4.2 Heat Engines",
+      "page": 150
+    },
+    {
+      "level": 1,
+      "title": "4.3 Refrigerators and Heat Pumps",
+      "page": 152
+    },
+    {
+      "level": 1,
+      "title": "4.4 Statements of the Second Law of Thermodynamics",
+      "page": 153
+    },
+    {
+      "level": 1,
+      "title": "4.5 The Carnot Cycle",
+      "page": 156
+    },
+    {
+      "level": 1,
+      "title": "4.6 Entropy",
+      "page": 161
+    },
+    {
+      "level": 1,
+      "title": "4.7 Entropy on a Microscopic Scale",
+      "page": 166
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 171
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5 Electric Charges and Fields",
+      "page": 181
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 181
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 181
+    },
+    {
+      "level": 1,
+      "title": "5.1 Electric Charge",
+      "page": 182
+    },
+    {
+      "level": 1,
+      "title": "5.2 Conductors, Insulators, and Charging by Induction",
+      "page": 187
+    },
+    {
+      "level": 1,
+      "title": "5.3 Coulomb's Law",
+      "page": 191
+    },
+    {
+      "level": 1,
+      "title": "5.4 Electric Field",
+      "page": 196
+    },
+    {
+      "level": 1,
+      "title": "5.5 Calculating Electric Fields of Charge Distributions",
+      "page": 202
+    },
+    {
+      "level": 1,
+      "title": "5.6 Electric Field Lines",
+      "page": 210
+    },
+    {
+      "level": 1,
+      "title": "5.7 Electric Dipoles",
+      "page": 214
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 217
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6 Gauss's Law",
+      "page": 231
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 231
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 231
+    },
+    {
+      "level": 1,
+      "title": "6.1 Electric Flux",
+      "page": 232
+    },
+    {
+      "level": 1,
+      "title": "6.2 Explaining Gauss’s Law",
+      "page": 240
+    },
+    {
+      "level": 1,
+      "title": "6.3 Applying Gauss’s Law",
+      "page": 246
+    },
+    {
+      "level": 1,
+      "title": "6.4 Conductors in Electrostatic Equilibrium",
+      "page": 258
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 267
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7 Electric Potential",
+      "page": 279
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 279
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 279
+    },
+    {
+      "level": 1,
+      "title": "7.1 Electric Potential Energy",
+      "page": 280
+    },
+    {
+      "level": 1,
+      "title": "7.2 Electric Potential and Potential Difference",
+      "page": 286
+    },
+    {
+      "level": 1,
+      "title": "7.3 Calculations of Electric Potential",
+      "page": 297
+    },
+    {
+      "level": 1,
+      "title": "7.4 Determining Field from Potential",
+      "page": 308
+    },
+    {
+      "level": 1,
+      "title": "7.5 Equipotential Surfaces and Conductors",
+      "page": 311
+    },
+    {
+      "level": 1,
+      "title": "7.6 Applications of Electrostatics",
+      "page": 319
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 324
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8 Capacitance",
+      "page": 335
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 335
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 335
+    },
+    {
+      "level": 1,
+      "title": "8.1 Capacitors and Capacitance",
+      "page": 335
+    },
+    {
+      "level": 1,
+      "title": "8.2 Capacitors in Series and in Parallel",
+      "page": 345
+    },
+    {
+      "level": 1,
+      "title": "8.3 Energy Stored in a Capacitor",
+      "page": 351
+    },
+    {
+      "level": 1,
+      "title": "8.4 Capacitor with a Dielectric",
+      "page": 354
+    },
+    {
+      "level": 1,
+      "title": "8.5 Molecular Model of a Dielectric",
+      "page": 357
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 364
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9 Current and Resistance",
+      "page": 373
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 373
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 373
+    },
+    {
+      "level": 1,
+      "title": "9.1 Electrical Current",
+      "page": 374
+    },
+    {
+      "level": 1,
+      "title": "9.2 Model of Conduction in Metals",
+      "page": 378
+    },
+    {
+      "level": 1,
+      "title": "9.3 Resistivity and Resistance",
+      "page": 383
+    },
+    {
+      "level": 1,
+      "title": "9.4 Ohm's Law",
+      "page": 392
+    },
+    {
+      "level": 1,
+      "title": "9.5 Electrical Energy and Power",
+      "page": 396
+    },
+    {
+      "level": 1,
+      "title": "9.6 Superconductors",
+      "page": 402
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 408
+    },
+    {
+      "level": 0,
+      "title": "Chapter 10 Direct-Current Circuits",
+      "page": 417
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 417
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 417
+    },
+    {
+      "level": 1,
+      "title": "10.1 Electromotive Force",
+      "page": 418
+    },
+    {
+      "level": 1,
+      "title": "10.2 Resistors in Series and Parallel",
+      "page": 425
+    },
+    {
+      "level": 1,
+      "title": "10.3 Kirchhoff's Rules",
+      "page": 437
+    },
+    {
+      "level": 1,
+      "title": "10.4 Electrical Measuring Instruments",
+      "page": 449
+    },
+    {
+      "level": 1,
+      "title": "10.5 RC Circuits",
+      "page": 452
+    },
+    {
+      "level": 1,
+      "title": "10.6 Household Wiring and Electrical Safety",
+      "page": 458
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 462
+    },
+    {
+      "level": 0,
+      "title": "Chapter 11 Magnetic Forces and Fields",
+      "page": 475
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 475
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 475
+    },
+    {
+      "level": 1,
+      "title": "11.1 Magnetism and Its Historical Discoveries",
+      "page": 476
+    },
+    {
+      "level": 1,
+      "title": "11.2 Magnetic Fields and Lines",
+      "page": 478
+    },
+    {
+      "level": 1,
+      "title": "11.3 Motion of a Charged Particle in a Magnetic Field",
+      "page": 482
+    },
+    {
+      "level": 1,
+      "title": "11.4 Magnetic Force on a Current-Carrying Conductor",
+      "page": 486
+    },
+    {
+      "level": 1,
+      "title": "11.5 Force and Torque on a Current Loop",
+      "page": 491
+    },
+    {
+      "level": 1,
+      "title": "11.6 The Hall Effect",
+      "page": 493
+    },
+    {
+      "level": 1,
+      "title": "11.7 Applications of Magnetic Forces and Fields",
+      "page": 496
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 501
+    },
+    {
+      "level": 0,
+      "title": "Chapter 12 Sources of Magnetic Fields",
+      "page": 513
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 513
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 513
+    },
+    {
+      "level": 1,
+      "title": "12.1 The Biot-Savart Law",
+      "page": 514
+    },
+    {
+      "level": 1,
+      "title": "12.2 Magnetic Field Due to a Thin Straight Wire",
+      "page": 517
+    },
+    {
+      "level": 1,
+      "title": "12.3 Magnetic Force between Two Parallel Currents",
+      "page": 521
+    },
+    {
+      "level": 1,
+      "title": "12.4 Magnetic Field of a Current Loop",
+      "page": 523
+    },
+    {
+      "level": 1,
+      "title": "12.5 Ampère’s Law",
+      "page": 526
+    },
+    {
+      "level": 1,
+      "title": "12.6 Solenoids and Toroids",
+      "page": 532
+    },
+    {
+      "level": 1,
+      "title": "12.7 Magnetism in Matter",
+      "page": 537
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 544
+    },
+    {
+      "level": 0,
+      "title": "Chapter 13 Electromagnetic Induction",
+      "page": 557
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 557
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 557
+    },
+    {
+      "level": 1,
+      "title": "13.1 Faraday’s Law",
+      "page": 558
+    },
+    {
+      "level": 1,
+      "title": "13.2 Lenz's Law",
+      "page": 562
+    },
+    {
+      "level": 1,
+      "title": "13.3 Motional Emf",
+      "page": 566
+    },
+    {
+      "level": 1,
+      "title": "13.4 Induced Electric Fields",
+      "page": 574
+    },
+    {
+      "level": 1,
+      "title": "13.5 Eddy Currents",
+      "page": 578
+    },
+    {
+      "level": 1,
+      "title": "13.6 Electric Generators and Back Emf",
+      "page": 582
+    },
+    {
+      "level": 1,
+      "title": "13.7 Applications of Electromagnetic Induction",
+      "page": 588
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 590
+    },
+    {
+      "level": 0,
+      "title": "Chapter 14 Inductance",
+      "page": 603
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 603
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 603
+    },
+    {
+      "level": 1,
+      "title": "14.1 Mutual Inductance",
+      "page": 604
+    },
+    {
+      "level": 1,
+      "title": "14.2 Self-Inductance and Inductors",
+      "page": 607
+    },
+    {
+      "level": 1,
+      "title": "14.3 Energy in a Magnetic Field",
+      "page": 612
+    },
+    {
+      "level": 1,
+      "title": "14.4 RL Circuits",
+      "page": 614
+    },
+    {
+      "level": 1,
+      "title": "14.5 Oscillations in an LC Circuit",
+      "page": 619
+    },
+    {
+      "level": 1,
+      "title": "14.6 RLC Series Circuits",
+      "page": 622
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 625
+    },
+    {
+      "level": 0,
+      "title": "Chapter 15 Alternating-Current Circuits",
+      "page": 635
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 635
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 635
+    },
+    {
+      "level": 1,
+      "title": "15.1 AC Sources",
+      "page": 636
+    },
+    {
+      "level": 1,
+      "title": "15.2 Simple AC Circuits",
+      "page": 637
+    },
+    {
+      "level": 1,
+      "title": "15.3 RLC Series Circuits with AC",
+      "page": 643
+    },
+    {
+      "level": 1,
+      "title": "15.4 Power in an AC Circuit",
+      "page": 648
+    },
+    {
+      "level": 1,
+      "title": "15.5 Resonance in an AC Circuit",
+      "page": 652
+    },
+    {
+      "level": 1,
+      "title": "15.6 Transformers",
+      "page": 657
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 661
+    },
+    {
+      "level": 0,
+      "title": "Chapter 16 Electromagnetic Waves",
+      "page": 669
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 669
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 669
+    },
+    {
+      "level": 1,
+      "title": "16.1 Maxwell’s Equations and Electromagnetic Waves",
+      "page": 670
+    },
+    {
+      "level": 1,
+      "title": "16.2 Plane Electromagnetic Waves",
+      "page": 676
+    },
+    {
+      "level": 1,
+      "title": "16.3 Energy Carried by Electromagnetic Waves",
+      "page": 683
+    },
+    {
+      "level": 1,
+      "title": "16.4 Momentum and Radiation Pressure",
+      "page": 687
+    },
+    {
+      "level": 1,
+      "title": "16.5 The Electromagnetic Spectrum",
+      "page": 692
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 699
+    },
+    {
+      "level": 0,
+      "title": "Appendix A Units",
+      "page": 711
+    },
+    {
+      "level": 0,
+      "title": "Appendix B Conversion Factors",
+      "page": 715
+    },
+    {
+      "level": 0,
+      "title": "Appendix C Fundamental Constants",
+      "page": 719
+    },
+    {
+      "level": 0,
+      "title": "Appendix D Astronomical Data",
+      "page": 721
+    },
+    {
+      "level": 0,
+      "title": "Appendix E Mathematical Formulas",
+      "page": 723
+    },
+    {
+      "level": 0,
+      "title": "Appendix F Chemistry",
+      "page": 727
+    },
+    {
+      "level": 0,
+      "title": "Appendix G The Greek Alphabet",
+      "page": 729
+    },
+    {
+      "level": 0,
+      "title": "Answer Key",
+      "page": 731
+    },
+    {
+      "level": 1,
+      "title": "Chapter 1",
+      "page": 731
+    },
+    {
+      "level": 1,
+      "title": "Chapter 2",
+      "page": 734
+    },
+    {
+      "level": 1,
+      "title": "Chapter 3",
+      "page": 737
+    },
+    {
+      "level": 1,
+      "title": "Chapter 4",
+      "page": 739
+    },
+    {
+      "level": 1,
+      "title": "Chapter 5",
+      "page": 742
+    },
+    {
+      "level": 1,
+      "title": "Chapter 6",
+      "page": 747
+    },
+    {
+      "level": 1,
+      "title": "Chapter 7",
+      "page": 751
+    },
+    {
+      "level": 1,
+      "title": "Chapter 8",
+      "page": 754
+    },
+    {
+      "level": 1,
+      "title": "Chapter 9",
+      "page": 756
+    },
+    {
+      "level": 1,
+      "title": "Chapter 10",
+      "page": 760
+    },
+    {
+      "level": 1,
+      "title": "Chapter 11",
+      "page": 764
+    },
+    {
+      "level": 1,
+      "title": "Chapter 12",
+      "page": 765
+    },
+    {
+      "level": 1,
+      "title": "Chapter 13",
+      "page": 768
+    },
+    {
+      "level": 1,
+      "title": "Chapter 14",
+      "page": 771
+    },
+    {
+      "level": 1,
+      "title": "Chapter 15",
+      "page": 773
+    },
+    {
+      "level": 1,
+      "title": "Chapter 16",
+      "page": 774
+    },
+    {
+      "level": 0,
+      "title": "Index",
+      "page": 777
+    },
+    {
+      "level": 0,
+      "title": "UniversityPhysicsVolume2.pdf",
+      "page": 1
+    },
+    {
+      "level": 1,
+      "title": "Blank Page",
+      "page": 2
+    }
+  ],
+  "description": "University Physics is a three-volume collection that meets the scope and sequence requirements for two- and three-semester calculus-based physics courses. Volume 1 covers mechanics, sound, oscillations, and waves. Volume 2 covers thermodynamics, electricity and magnetism, and Volume 3 covers optics and modern physics. This textbook emphasizes connections between theory and application, making physics concepts interesting and accessible to students while maintaining the mathematical rigor inherent in the subject. Frequent, strong examples focus on how to approach a problem, how to work with the equations, and how to check and generalize the result.",
+  "toc_source": "pdf_outline"
+}

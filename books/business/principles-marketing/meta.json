@@ -1,0 +1,1858 @@
+{
+  "title": "Principles of Marketing",
+  "slug": "principles-marketing",
+  "openstax_id": 629,
+  "language": "en",
+  "authors": [
+    "Dr. Maria Gomez Albrecht",
+    "Dr. Mark Green",
+    "Linda Hoffman",
+    "Jacqueline Babb",
+    "Lauren M. Donovan",
+    "Debra Ellerbrook",
+    "Lisa S. Goolsby",
+    "Jaciel Keltgen",
+    "Sarah M. Shepler",
+    "Deborah Toomey"
+  ],
+  "subjects": [
+    "Business"
+  ],
+  "primary_subject": "Business",
+  "k12_subjects": [
+    {
+      "category": "Career and Technical Education",
+      "name": "Business"
+    },
+    {
+      "category": "Career and Technical Education",
+      "name": "Career & Technical Education"
+    }
+  ],
+  "cte_pathways": [
+    "Business",
+    "Career & Technical Education"
+  ],
+  "book_state": "live",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY-NC-SA 4.0",
+  "isbn_digital": "978-1-951693-88-6",
+  "isbn_print": "978-1-711471-51-8",
+  "official_web_url": "https://openstax.org/details/books/principles-marketing",
+  "online_reader_url": "https://openstax.org/books/principles-marketing/pages/1-unit-introduction",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/principles-marketing_-_WEB.pdf",
+  "pdf_filename": "principles-marketing.pdf",
+  "pdf_bytes": 62477161,
+  "page_count": 707,
+  "word_count": 304007,
+  "text_paths": [
+    "books/business/principles-marketing/text.txt"
+  ],
+  "markdown_paths": [
+    "books/business/principles-marketing/book.md"
+  ],
+  "chapters": [
+    "Unit 1 Setting the Stage",
+    "Chapter 1 Marketing and Customer Value",
+    "Chapter 2 Strategic Planning in Marketing",
+    "Unit 2 Understanding the Marketplace",
+    "Chapter 3 Consumer Markets and Purchasing Behavior",
+    "Chapter 4 Business Markets and Purchasing Behavior",
+    "Chapter 5 Market Segmentation, Targeting, and Positioning",
+    "Chapter 6 Marketing Research and Market Intelligence",
+    "Chapter 7 Marketing in a Global Environment",
+    "Chapter 8 Marketing in a Diverse Marketplace",
+    "Unit 3 Product, Promotion, Price, and Place",
+    "Chapter 9 Products: Consumer Offerings",
+    "Chapter 10 Maintaining a Competitive Edge with New Offerings",
+    "Chapter 11 Services: The Intangible Product",
+    "Chapter 12 Pricing Products and Services",
+    "Chapter 13 Integrated Marketing Communications",
+    "Chapter 14 The Promotion Mix: Advertising and Public Relations",
+    "Chapter 15 The Promotion Mix: Personal Selling and Sales Promotion",
+    "Chapter 16 Direct, Online, Social Media, and Mobile Marketing",
+    "Chapter 17 Distribution: Delivering Customer Value",
+    "Chapter 18 Retailing and Wholesaling",
+    "Chapter 19 Sustainable Marketing: The New Paradigm"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contents",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 15
+    },
+    {
+      "level": 1,
+      "title": "About OpenStax",
+      "page": 15
+    },
+    {
+      "level": 1,
+      "title": "Unit 1 Unit Introduction",
+      "page": 24
+    },
+    {
+      "level": 0,
+      "title": "Unit 1 Setting the Stage",
+      "page": 24
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1 Marketing and Customer Value",
+      "page": 25
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 25
+    },
+    {
+      "level": 1,
+      "title": "In the Spotlight",
+      "page": 25
+    },
+    {
+      "level": 1,
+      "title": "1.1 Marketing and the Marketing Process",
+      "page": 26
+    },
+    {
+      "level": 1,
+      "title": "1.2 The Marketing Mix and the 4Ps of Marketing",
+      "page": 32
+    },
+    {
+      "level": 1,
+      "title": "1.3 Factors Comprising and Affecting the Marketing Environment",
+      "page": 36
+    },
+    {
+      "level": 1,
+      "title": "1.4 Evolution of the Marketing Concept",
+      "page": 41
+    },
+    {
+      "level": 1,
+      "title": "1.5 Determining Consumer Needs and Wants",
+      "page": 43
+    },
+    {
+      "level": 1,
+      "title": "1.6 Customer Relationship Management (CRM)",
+      "page": 46
+    },
+    {
+      "level": 1,
+      "title": "1.7 Ethical Marketing",
+      "page": 49
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 52
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 52
+    },
+    {
+      "level": 1,
+      "title": "Applied Marketing Knowledge: Discussion Questions",
+      "page": 54
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Exercises",
+      "page": 54
+    },
+    {
+      "level": 1,
+      "title": "Building Your Personal Brand",
+      "page": 55
+    },
+    {
+      "level": 1,
+      "title": "What Do Marketers Do?",
+      "page": 55
+    },
+    {
+      "level": 1,
+      "title": "Marketing Plan Exercise",
+      "page": 56
+    },
+    {
+      "level": 1,
+      "title": "Closing Company Case",
+      "page": 56
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 58
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2 Strategic Planning in Marketing",
+      "page": 61
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 61
+    },
+    {
+      "level": 1,
+      "title": "In the Spotlight",
+      "page": 61
+    },
+    {
+      "level": 1,
+      "title": "2.1 Developing a Strategic Plan",
+      "page": 62
+    },
+    {
+      "level": 1,
+      "title": "2.2 The Role of Marketing in the Strategic Planning Process",
+      "page": 69
+    },
+    {
+      "level": 1,
+      "title": "2.3 Purpose and Structure of the Marketing Plan",
+      "page": 78
+    },
+    {
+      "level": 1,
+      "title": "2.4 Marketing Plan Progress Using Metrics",
+      "page": 86
+    },
+    {
+      "level": 1,
+      "title": "2.5 Ethical Issues in Developing a Marketing Strategy",
+      "page": 94
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 97
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 97
+    },
+    {
+      "level": 1,
+      "title": "Applied Marketing Knowledge: Discussion Questions",
+      "page": 98
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Exercises",
+      "page": 98
+    },
+    {
+      "level": 1,
+      "title": "Building Your Personal Brand",
+      "page": 99
+    },
+    {
+      "level": 1,
+      "title": "What Do Marketers Do?",
+      "page": 99
+    },
+    {
+      "level": 1,
+      "title": "Marketing Plan Exercise",
+      "page": 99
+    },
+    {
+      "level": 1,
+      "title": "Closing Company Case",
+      "page": 99
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 101
+    },
+    {
+      "level": 1,
+      "title": "Unit 2 Unit Introduction",
+      "page": 106
+    },
+    {
+      "level": 0,
+      "title": "Unit 2 Understanding the Marketplace",
+      "page": 106
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3 Consumer Markets and Purchasing Behavior",
+      "page": 107
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 107
+    },
+    {
+      "level": 1,
+      "title": "In the Spotlight",
+      "page": 107
+    },
+    {
+      "level": 1,
+      "title": "3.1 Understanding Consumer Markets and Buying Behavior",
+      "page": 108
+    },
+    {
+      "level": 1,
+      "title": "3.2 Factors That Influence Consumer Buying Behavior",
+      "page": 111
+    },
+    {
+      "level": 1,
+      "title": "3.3 The Consumer Purchasing Decision Process",
+      "page": 125
+    },
+    {
+      "level": 1,
+      "title": "3.4 Ethical Issues in Consumer Buying Behavior",
+      "page": 130
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 134
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 134
+    },
+    {
+      "level": 1,
+      "title": "Applied Marketing Knowledge: Discussion Questions",
+      "page": 135
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Exercises",
+      "page": 135
+    },
+    {
+      "level": 1,
+      "title": "Building Your Personal Brand",
+      "page": 136
+    },
+    {
+      "level": 1,
+      "title": "What Do Marketers Do?",
+      "page": 136
+    },
+    {
+      "level": 1,
+      "title": "Closing Company Case",
+      "page": 137
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 139
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4 Business Markets and Purchasing Behavior",
+      "page": 141
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 141
+    },
+    {
+      "level": 1,
+      "title": "In the Spotlight",
+      "page": 141
+    },
+    {
+      "level": 1,
+      "title": "4.1 The Business-to-Business (B2B) Market",
+      "page": 142
+    },
+    {
+      "level": 1,
+      "title": "4.2 Buyers and Buying Situations in a B2B Market",
+      "page": 145
+    },
+    {
+      "level": 1,
+      "title": "4.3 Major Influences on B2B Buyer Behavior",
+      "page": 152
+    },
+    {
+      "level": 1,
+      "title": "4.4 Stages in the B2B Buying Process",
+      "page": 155
+    },
+    {
+      "level": 1,
+      "title": "4.5 Ethical Issues in B2B Marketing",
+      "page": 158
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 162
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 162
+    },
+    {
+      "level": 1,
+      "title": "Applied Marketing Knowledge: Discussion Questions",
+      "page": 163
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Exercises",
+      "page": 163
+    },
+    {
+      "level": 1,
+      "title": "Building Your Personal Brand",
+      "page": 164
+    },
+    {
+      "level": 1,
+      "title": "What Do Marketers Do?",
+      "page": 164
+    },
+    {
+      "level": 1,
+      "title": "Closing Company Case",
+      "page": 165
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 167
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5 Market Segmentation, Targeting, and Positioning",
+      "page": 169
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 169
+    },
+    {
+      "level": 1,
+      "title": "In the Spotlight",
+      "page": 169
+    },
+    {
+      "level": 1,
+      "title": "5.1 Market Segmentation and Consumer Markets",
+      "page": 170
+    },
+    {
+      "level": 1,
+      "title": "5.2 Segmentation of B2B Markets",
+      "page": 178
+    },
+    {
+      "level": 1,
+      "title": "5.3 Segmentation of International Markets",
+      "page": 182
+    },
+    {
+      "level": 1,
+      "title": "5.4 Essential Factors in Effective Market Segmentation",
+      "page": 187
+    },
+    {
+      "level": 1,
+      "title": "5.5 Selecting Target Markets",
+      "page": 188
+    },
+    {
+      "level": 1,
+      "title": "5.6 Product Positioning",
+      "page": 194
+    },
+    {
+      "level": 1,
+      "title": "5.7 Ethical Concerns and Target Marketing",
+      "page": 199
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 203
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 203
+    },
+    {
+      "level": 1,
+      "title": "Applied Marketing Knowledge: Discussion Questions",
+      "page": 204
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Exercises",
+      "page": 204
+    },
+    {
+      "level": 1,
+      "title": "Building Your Personal Brand",
+      "page": 204
+    },
+    {
+      "level": 1,
+      "title": "What Do Marketers Do?",
+      "page": 205
+    },
+    {
+      "level": 1,
+      "title": "Marketing Plan Exercise",
+      "page": 205
+    },
+    {
+      "level": 1,
+      "title": "Closing Company Case",
+      "page": 205
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 206
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6 Marketing Research and Market Intelligence",
+      "page": 211
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 211
+    },
+    {
+      "level": 1,
+      "title": "In the Spotlight",
+      "page": 211
+    },
+    {
+      "level": 1,
+      "title": "6.1 Marketing Research and Big Data",
+      "page": 212
+    },
+    {
+      "level": 1,
+      "title": "6.2 Sources of Marketing Information",
+      "page": 215
+    },
+    {
+      "level": 1,
+      "title": "6.3 Steps in a Successful Marketing Research Plan",
+      "page": 217
+    },
+    {
+      "level": 1,
+      "title": "6.4 Ethical Issues in Marketing Research",
+      "page": 229
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 232
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 232
+    },
+    {
+      "level": 1,
+      "title": "Applied Marketing Knowledge: Discussion Questions",
+      "page": 234
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Exercises",
+      "page": 234
+    },
+    {
+      "level": 1,
+      "title": "Building Your Personal Brand",
+      "page": 235
+    },
+    {
+      "level": 1,
+      "title": "What Do Marketers Do?",
+      "page": 235
+    },
+    {
+      "level": 1,
+      "title": "Marketing Plan Exercise",
+      "page": 236
+    },
+    {
+      "level": 1,
+      "title": "Closing Company Case",
+      "page": 236
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 237
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7 Marketing in a Global Environment",
+      "page": 239
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 239
+    },
+    {
+      "level": 1,
+      "title": "In the Spotlight",
+      "page": 239
+    },
+    {
+      "level": 1,
+      "title": "7.1 The Global Market and Advantages of International Trade",
+      "page": 240
+    },
+    {
+      "level": 1,
+      "title": "7.2 Assessment of Global Markets for Opportunities",
+      "page": 244
+    },
+    {
+      "level": 1,
+      "title": "7.3 Entering the Global Arena",
+      "page": 252
+    },
+    {
+      "level": 1,
+      "title": "7.4 Marketing in a Global Environment",
+      "page": 255
+    },
+    {
+      "level": 1,
+      "title": "7.5 Ethical Issues in the Global Marketplace",
+      "page": 258
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 261
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 261
+    },
+    {
+      "level": 1,
+      "title": "Applied Marketing Knowledge: Discussion Questions",
+      "page": 262
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Exercises",
+      "page": 262
+    },
+    {
+      "level": 1,
+      "title": "Building Your Personal Brand",
+      "page": 262
+    },
+    {
+      "level": 1,
+      "title": "What Do Marketers Do?",
+      "page": 263
+    },
+    {
+      "level": 1,
+      "title": "Closing Company Case",
+      "page": 263
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 265
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8 Marketing in a Diverse Marketplace",
+      "page": 269
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 269
+    },
+    {
+      "level": 1,
+      "title": "In the Spotlight",
+      "page": 269
+    },
+    {
+      "level": 1,
+      "title": "8.1 Strategic Marketing: Standardization versus Adaptation",
+      "page": 270
+    },
+    {
+      "level": 1,
+      "title": "8.2 Diversity and Inclusion Marketing",
+      "page": 273
+    },
+    {
+      "level": 1,
+      "title": "8.3 Multicultural Marketing",
+      "page": 281
+    },
+    {
+      "level": 1,
+      "title": "8.4 Marketing to Hispanic, Black, and Asian Consumers",
+      "page": 288
+    },
+    {
+      "level": 1,
+      "title": "8.5 Marketing to Sociodemographic Groups",
+      "page": 296
+    },
+    {
+      "level": 1,
+      "title": "8.6 Ethical Issues in Diversity Marketing",
+      "page": 303
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 307
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 307
+    },
+    {
+      "level": 1,
+      "title": "Applied Marketing Knowledge: Discussion Questions",
+      "page": 308
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Exercises",
+      "page": 309
+    },
+    {
+      "level": 1,
+      "title": "Building Your Personal Brand",
+      "page": 309
+    },
+    {
+      "level": 1,
+      "title": "What Do Marketers Do?",
+      "page": 309
+    },
+    {
+      "level": 1,
+      "title": "Closing Company Case",
+      "page": 310
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 311
+    },
+    {
+      "level": 1,
+      "title": "Unit 3 Unit Introduction",
+      "page": 316
+    },
+    {
+      "level": 0,
+      "title": "Unit 3 Product, Promotion, Price, and Place",
+      "page": 316
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9 Products: Consumer Offerings",
+      "page": 317
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 317
+    },
+    {
+      "level": 1,
+      "title": "In the Spotlight",
+      "page": 317
+    },
+    {
+      "level": 1,
+      "title": "9.1 Products, Services, and Experiences",
+      "page": 318
+    },
+    {
+      "level": 1,
+      "title": "9.2 Product Items, Product Lines, and Product Mixes",
+      "page": 323
+    },
+    {
+      "level": 1,
+      "title": "9.3 The Product Life Cycle",
+      "page": 326
+    },
+    {
+      "level": 1,
+      "title": "9.4 Marketing Strategies at Each Stage of the Product Life Cycle",
+      "page": 327
+    },
+    {
+      "level": 1,
+      "title": "9.5 Branding and Brand Development",
+      "page": 330
+    },
+    {
+      "level": 1,
+      "title": "9.6 Forms of Brand Development, Brand Loyalty, and Brand Metrics",
+      "page": 335
+    },
+    {
+      "level": 1,
+      "title": "9.7 Creating Value through Packaging and Labeling",
+      "page": 339
+    },
+    {
+      "level": 1,
+      "title": "9.8 Environmental Concerns Regarding Packaging",
+      "page": 342
+    },
+    {
+      "level": 1,
+      "title": "9.9 Ethical Issues in Packaging",
+      "page": 345
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 346
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 346
+    },
+    {
+      "level": 1,
+      "title": "Applied Marketing Knowledge: Discussion Questions",
+      "page": 347
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Exercises",
+      "page": 348
+    },
+    {
+      "level": 1,
+      "title": "Building Your Personal Brand",
+      "page": 348
+    },
+    {
+      "level": 1,
+      "title": "What Do Marketers Do?",
+      "page": 348
+    },
+    {
+      "level": 1,
+      "title": "Marketing Plan Exercise",
+      "page": 349
+    },
+    {
+      "level": 1,
+      "title": "Closing Company Case",
+      "page": 349
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 351
+    },
+    {
+      "level": 0,
+      "title": "Chapter 10 Maintaining a Competitive Edge with New Offerings",
+      "page": 353
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 353
+    },
+    {
+      "level": 1,
+      "title": "In the Spotlight",
+      "page": 353
+    },
+    {
+      "level": 1,
+      "title": "10.1 New Products from a Customer’s Perspective",
+      "page": 354
+    },
+    {
+      "level": 1,
+      "title": "10.2 Stages of the New Product Development Process",
+      "page": 358
+    },
+    {
+      "level": 1,
+      "title": "10.3 The Use of Metrics in Evaluating New Products",
+      "page": 363
+    },
+    {
+      "level": 1,
+      "title": "10.4 Factors Contributing to the Success or Failure of New Products",
+      "page": 366
+    },
+    {
+      "level": 1,
+      "title": "10.5 Stages in the Consumer Adoption Process for New Products",
+      "page": 371
+    },
+    {
+      "level": 1,
+      "title": "10.6 Ethical Considerations in New Product Development",
+      "page": 374
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 376
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 376
+    },
+    {
+      "level": 1,
+      "title": "Applied Marketing Knowledge: Discussion Questions",
+      "page": 378
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Exercises",
+      "page": 378
+    },
+    {
+      "level": 1,
+      "title": "Building Your Personal Brand",
+      "page": 378
+    },
+    {
+      "level": 1,
+      "title": "What Do Marketers Do?",
+      "page": 378
+    },
+    {
+      "level": 1,
+      "title": "Closing Company Case",
+      "page": 379
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 380
+    },
+    {
+      "level": 0,
+      "title": "Chapter 11 Services: The Intangible Product",
+      "page": 385
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 385
+    },
+    {
+      "level": 1,
+      "title": "In the Spotlight",
+      "page": 385
+    },
+    {
+      "level": 1,
+      "title": "11.1 Classification of Services",
+      "page": 385
+    },
+    {
+      "level": 1,
+      "title": "11.2 The Service-Profit Chain Model and the Service Marketing Triangle",
+      "page": 393
+    },
+    {
+      "level": 1,
+      "title": "11.3 The Gap Model of Service Quality",
+      "page": 400
+    },
+    {
+      "level": 1,
+      "title": "11.4 Ethical Considerations in Providing Services",
+      "page": 405
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 408
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 408
+    },
+    {
+      "level": 1,
+      "title": "Applied Marketing Knowledge: Discussion Questions",
+      "page": 409
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Exercises",
+      "page": 410
+    },
+    {
+      "level": 1,
+      "title": "Building Your Personal Brand",
+      "page": 410
+    },
+    {
+      "level": 1,
+      "title": "What Do Marketers Do?",
+      "page": 410
+    },
+    {
+      "level": 1,
+      "title": "Closing Company Case",
+      "page": 411
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 412
+    },
+    {
+      "level": 0,
+      "title": "Chapter 12 Pricing Products and Services",
+      "page": 415
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 415
+    },
+    {
+      "level": 1,
+      "title": "In the Spotlight",
+      "page": 415
+    },
+    {
+      "level": 1,
+      "title": "12.1 Pricing and Its Role in the Marketing Mix",
+      "page": 416
+    },
+    {
+      "level": 1,
+      "title": "12.2 The Five Critical Cs of Pricing",
+      "page": 421
+    },
+    {
+      "level": 1,
+      "title": "12.3 The Five-Step Procedure for Establishing Pricing Policy",
+      "page": 425
+    },
+    {
+      "level": 1,
+      "title": "12.4 Pricing Strategies for New Products",
+      "page": 433
+    },
+    {
+      "level": 1,
+      "title": "12.5 Pricing Strategies and Tactics for Existing Products",
+      "page": 435
+    },
+    {
+      "level": 1,
+      "title": "12.6 Ethical Considerations in Pricing",
+      "page": 437
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 440
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 440
+    },
+    {
+      "level": 1,
+      "title": "Applied Marketing Knowledge: Discussion Questions",
+      "page": 441
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Exercises",
+      "page": 441
+    },
+    {
+      "level": 1,
+      "title": "Building Your Personal Brand",
+      "page": 442
+    },
+    {
+      "level": 1,
+      "title": "What Do Marketers Do?",
+      "page": 442
+    },
+    {
+      "level": 1,
+      "title": "Marketing Plan Exercise",
+      "page": 442
+    },
+    {
+      "level": 1,
+      "title": "Closing Company Case",
+      "page": 442
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 443
+    },
+    {
+      "level": 0,
+      "title": "Chapter 13 Integrated Marketing Communications",
+      "page": 447
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 447
+    },
+    {
+      "level": 1,
+      "title": "In the Spotlight",
+      "page": 447
+    },
+    {
+      "level": 1,
+      "title": "13.1 The Promotion Mix and Its Elements",
+      "page": 448
+    },
+    {
+      "level": 1,
+      "title": "13.2 The Communication Process",
+      "page": 456
+    },
+    {
+      "level": 1,
+      "title": "13.3 Integrated Marketing Communications",
+      "page": 459
+    },
+    {
+      "level": 1,
+      "title": "13.4 Steps in the IMC Planning Process",
+      "page": 462
+    },
+    {
+      "level": 1,
+      "title": "13.5 Ethical Issues in Marketing Communication",
+      "page": 473
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 476
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 476
+    },
+    {
+      "level": 1,
+      "title": "Applied Marketing Knowledge: Discussion Questions",
+      "page": 477
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Exercises",
+      "page": 477
+    },
+    {
+      "level": 1,
+      "title": "Building Your Personal Brand",
+      "page": 478
+    },
+    {
+      "level": 1,
+      "title": "What Do Marketers Do?",
+      "page": 478
+    },
+    {
+      "level": 1,
+      "title": "Marketing Plan Exercise",
+      "page": 478
+    },
+    {
+      "level": 1,
+      "title": "Closing Company Case",
+      "page": 479
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 479
+    },
+    {
+      "level": 0,
+      "title": "Chapter 14 The Promotion Mix: Advertising and Public Relations",
+      "page": 481
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 481
+    },
+    {
+      "level": 1,
+      "title": "In the Spotlight",
+      "page": 481
+    },
+    {
+      "level": 1,
+      "title": "14.1 Advertising in the Promotion Mix",
+      "page": 482
+    },
+    {
+      "level": 1,
+      "title": "14.2 Major Decisions in Developing an Advertising Plan",
+      "page": 485
+    },
+    {
+      "level": 1,
+      "title": "14.3 The Use of Metrics to Measure Advertising Campaign Effectiveness",
+      "page": 493
+    },
+    {
+      "level": 1,
+      "title": "14.4 Public Relations and Its Role in the Promotion Mix",
+      "page": 496
+    },
+    {
+      "level": 1,
+      "title": "14.5 The Advantages and Disadvantages of Public Relations",
+      "page": 500
+    },
+    {
+      "level": 1,
+      "title": "14.6 Ethical Concerns in Advertising and Public Relations",
+      "page": 502
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 505
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 505
+    },
+    {
+      "level": 1,
+      "title": "Applied Marketing Knowledge: Discussion Questions",
+      "page": 506
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Exercises",
+      "page": 506
+    },
+    {
+      "level": 1,
+      "title": "Building Your Personal Brand",
+      "page": 506
+    },
+    {
+      "level": 1,
+      "title": "What Do Marketers Do?",
+      "page": 507
+    },
+    {
+      "level": 1,
+      "title": "Closing Company Case",
+      "page": 507
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 509
+    },
+    {
+      "level": 0,
+      "title": "Chapter 15 The Promotion Mix: Personal Selling and Sales Promotion",
+      "page": 513
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 513
+    },
+    {
+      "level": 1,
+      "title": "In the Spotlight",
+      "page": 513
+    },
+    {
+      "level": 1,
+      "title": "15.1 Personal Selling and Its Role in the Promotion Mix",
+      "page": 514
+    },
+    {
+      "level": 1,
+      "title": "15.2 Classifications of Salespeople Involved in Personal Selling",
+      "page": 516
+    },
+    {
+      "level": 1,
+      "title": "15.3 Steps in the Personal Selling Process",
+      "page": 519
+    },
+    {
+      "level": 1,
+      "title": "15.4 Management of the Sales Force",
+      "page": 524
+    },
+    {
+      "level": 1,
+      "title": "15.5 Sales Promotion and Its Role in the Promotion Mix",
+      "page": 529
+    },
+    {
+      "level": 1,
+      "title": "15.6 Main Types of Sales Promotion",
+      "page": 532
+    },
+    {
+      "level": 1,
+      "title": "15.7 Ethical Issues in Personal Selling and Sales Promotion",
+      "page": 536
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 540
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 540
+    },
+    {
+      "level": 1,
+      "title": "Applied Marketing Knowledge: Discussion Questions",
+      "page": 542
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Exercises",
+      "page": 542
+    },
+    {
+      "level": 1,
+      "title": "Building Your Personal Brand",
+      "page": 543
+    },
+    {
+      "level": 1,
+      "title": "What Do Marketers Do?",
+      "page": 543
+    },
+    {
+      "level": 1,
+      "title": "Closing Company Case",
+      "page": 543
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 545
+    },
+    {
+      "level": 0,
+      "title": "Chapter 16 Direct, Online, Social Media, and Mobile Marketing",
+      "page": 547
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 547
+    },
+    {
+      "level": 1,
+      "title": "In the Spotlight",
+      "page": 547
+    },
+    {
+      "level": 1,
+      "title": "16.1 Traditional Direct Marketing",
+      "page": 548
+    },
+    {
+      "level": 1,
+      "title": "16.2 Social Media and Mobile Marketing",
+      "page": 558
+    },
+    {
+      "level": 1,
+      "title": "16.3 Metrics Used to Evaluate the Success of Online Marketing",
+      "page": 567
+    },
+    {
+      "level": 1,
+      "title": "16.4 Ethical Issues in Digital Marketing and Social Media",
+      "page": 573
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 576
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 576
+    },
+    {
+      "level": 1,
+      "title": "Applied Marketing Knowledge: Discussion Questions",
+      "page": 577
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Exercises",
+      "page": 578
+    },
+    {
+      "level": 1,
+      "title": "Building Your Personal Brand",
+      "page": 578
+    },
+    {
+      "level": 1,
+      "title": "What Do Marketers Do?",
+      "page": 578
+    },
+    {
+      "level": 1,
+      "title": "Closing Company Case",
+      "page": 578
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 579
+    },
+    {
+      "level": 0,
+      "title": "Chapter 17 Distribution: Delivering Customer Value",
+      "page": 583
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 583
+    },
+    {
+      "level": 1,
+      "title": "In the Spotlight",
+      "page": 583
+    },
+    {
+      "level": 1,
+      "title": "17.1 The Use and Value of Marketing Channels",
+      "page": 584
+    },
+    {
+      "level": 1,
+      "title": "17.2 Types of Marketing Channels",
+      "page": 590
+    },
+    {
+      "level": 1,
+      "title": "17.3 Factors Influencing Channel Choice",
+      "page": 595
+    },
+    {
+      "level": 1,
+      "title": "17.4 Managing the Distribution Channel",
+      "page": 601
+    },
+    {
+      "level": 1,
+      "title": "17.5 The Supply Chain and Its Functions",
+      "page": 605
+    },
+    {
+      "level": 1,
+      "title": "17.6 Logistics and Its Functions",
+      "page": 607
+    },
+    {
+      "level": 1,
+      "title": "17.7 Ethical Issues in Supply Chain Management",
+      "page": 611
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 613
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 613
+    },
+    {
+      "level": 1,
+      "title": "Applied Marketing Knowledge: Discussion Questions",
+      "page": 615
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Exercises",
+      "page": 615
+    },
+    {
+      "level": 1,
+      "title": "Building Your Personal Brand",
+      "page": 616
+    },
+    {
+      "level": 1,
+      "title": "What Do Marketers Do?",
+      "page": 616
+    },
+    {
+      "level": 1,
+      "title": "Marketing Plan Exercise",
+      "page": 616
+    },
+    {
+      "level": 1,
+      "title": "Closing Company Case",
+      "page": 617
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 618
+    },
+    {
+      "level": 0,
+      "title": "Chapter 18 Retailing and Wholesaling",
+      "page": 619
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 619
+    },
+    {
+      "level": 1,
+      "title": "In the Spotlight",
+      "page": 619
+    },
+    {
+      "level": 1,
+      "title": "18.1 Retailing and the Role of Retailers in the Distribution Channel",
+      "page": 620
+    },
+    {
+      "level": 1,
+      "title": "18.2 Major Types of Retailers",
+      "page": 625
+    },
+    {
+      "level": 1,
+      "title": "18.3 Retailing Strategy Decisions",
+      "page": 633
+    },
+    {
+      "level": 1,
+      "title": "18.4 Recent Trends in Retailing",
+      "page": 640
+    },
+    {
+      "level": 1,
+      "title": "18.5 Wholesaling",
+      "page": 643
+    },
+    {
+      "level": 1,
+      "title": "18.6 Recent Trends in Wholesaling",
+      "page": 646
+    },
+    {
+      "level": 1,
+      "title": "18.7 Ethical Issues in Retailing and Wholesaling",
+      "page": 648
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 651
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 651
+    },
+    {
+      "level": 1,
+      "title": "Applied Marketing Knowledge: Discussion Questions",
+      "page": 652
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Exercises",
+      "page": 653
+    },
+    {
+      "level": 1,
+      "title": "Building Your Personal Brand",
+      "page": 653
+    },
+    {
+      "level": 1,
+      "title": "What Do Marketers Do?",
+      "page": 653
+    },
+    {
+      "level": 1,
+      "title": "Marketing Plan Exercise",
+      "page": 654
+    },
+    {
+      "level": 1,
+      "title": "Closing Company Case",
+      "page": 654
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 655
+    },
+    {
+      "level": 0,
+      "title": "Chapter 19 Sustainable Marketing: The New Paradigm",
+      "page": 659
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 659
+    },
+    {
+      "level": 1,
+      "title": "In the Spotlight",
+      "page": 659
+    },
+    {
+      "level": 1,
+      "title": "19.1 Sustainable Marketing",
+      "page": 660
+    },
+    {
+      "level": 1,
+      "title": "19.2 Traditional Marketing versus Sustainable Marketing",
+      "page": 663
+    },
+    {
+      "level": 1,
+      "title": "19.3 The Benefits of Sustainable Marketing",
+      "page": 664
+    },
+    {
+      "level": 1,
+      "title": "19.4 Sustainable Marketing Principles",
+      "page": 668
+    },
+    {
+      "level": 1,
+      "title": "19.5 Purpose-Driven Marketing",
+      "page": 670
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 673
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 673
+    },
+    {
+      "level": 1,
+      "title": "Applied Marketing Knowledge: Discussion Questions",
+      "page": 673
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Exercises",
+      "page": 674
+    },
+    {
+      "level": 1,
+      "title": "Building Your Personal Brand",
+      "page": 674
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 674
+    },
+    {
+      "level": 0,
+      "title": "Answer Key",
+      "page": 677
+    },
+    {
+      "level": 1,
+      "title": "Chapter 1",
+      "page": 677
+    },
+    {
+      "level": 1,
+      "title": "Chapter 2",
+      "page": 678
+    },
+    {
+      "level": 1,
+      "title": "Chapter 3",
+      "page": 679
+    },
+    {
+      "level": 1,
+      "title": "Chapter 4",
+      "page": 680
+    },
+    {
+      "level": 1,
+      "title": "Chapter 5",
+      "page": 681
+    },
+    {
+      "level": 1,
+      "title": "Chapter 6",
+      "page": 682
+    },
+    {
+      "level": 1,
+      "title": "Chapter 7",
+      "page": 683
+    },
+    {
+      "level": 1,
+      "title": "Chapter 8",
+      "page": 684
+    },
+    {
+      "level": 1,
+      "title": "Chapter 9",
+      "page": 685
+    },
+    {
+      "level": 1,
+      "title": "Chapter 10",
+      "page": 686
+    },
+    {
+      "level": 1,
+      "title": "Chapter 11",
+      "page": 687
+    },
+    {
+      "level": 1,
+      "title": "Chapter 12",
+      "page": 688
+    },
+    {
+      "level": 1,
+      "title": "Chapter 13",
+      "page": 689
+    },
+    {
+      "level": 1,
+      "title": "Chapter 14",
+      "page": 690
+    },
+    {
+      "level": 1,
+      "title": "Chapter 15",
+      "page": 691
+    },
+    {
+      "level": 1,
+      "title": "Chapter 16",
+      "page": 692
+    },
+    {
+      "level": 1,
+      "title": "Chapter 17",
+      "page": 693
+    },
+    {
+      "level": 1,
+      "title": "Chapter 18",
+      "page": 694
+    },
+    {
+      "level": 1,
+      "title": "Chapter 19",
+      "page": 695
+    },
+    {
+      "level": 0,
+      "title": "Index",
+      "page": 697
+    }
+  ],
+  "description": "Principles of Marketing is designed to meet the scope and sequence for a one-semester marketing course for undergraduate business majors and minors. Principles of Marketing provides a solid grounding in the core concepts and frameworks of marketing theory and analysis so that business students interested in a major or minor in marketing will also be prepared for more rigorous, upper-level elective courses. Concepts are further reinforced through detailed, diverse, and realistic company and organization scenarios and examples from various industries and geographical locations. To illuminate the meaningful applications and implications of marketing ideas, the book incorporates a modern approach providing connections between topics, solutions, and real-world problems. Principles of Marketing is modular, allowing flexibility for courses with varied learning outcomes and coverage.",
+  "toc_source": "pdf_outline"
+}

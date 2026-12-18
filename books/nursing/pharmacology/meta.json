@@ -1,0 +1,2554 @@
+{
+  "title": "Pharmacology for Nurses",
+  "slug": "pharmacology",
+  "openstax_id": 770,
+  "language": "en",
+  "authors": [
+    "Tina Barbour-Taylor",
+    "Leah Mueller (Sabato)",
+    "Donna Paris",
+    "Dorie Weaver",
+    "Stacey Amick",
+    "Patty Bartzak",
+    "Amy B. Britt",
+    "Brenda Brown",
+    "Jake Bush",
+    "Denise E. King",
+    "Jennifer Richter",
+    "Marjorie G. Webb",
+    "Adam Wood"
+  ],
+  "subjects": [
+    "Nursing"
+  ],
+  "primary_subject": "Nursing",
+  "k12_subjects": [
+    {
+      "category": "Career and Technical Education",
+      "name": "Health Science"
+    }
+  ],
+  "cte_pathways": [
+    "Health Science"
+  ],
+  "book_state": "live",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY-NC-SA 4.0",
+  "isbn_digital": "978-1-961584-37-2",
+  "isbn_print": "978-1-711472-79-9",
+  "official_web_url": "https://openstax.org/details/books/pharmacology",
+  "online_reader_url": "https://openstax.org/books/pharmacology/pages/1-introduction",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/Pharmacology-WEB.pdf",
+  "pdf_filename": "pharmacology.pdf",
+  "pdf_bytes": 47218206,
+  "page_count": 1229,
+  "word_count": 497506,
+  "text_paths": [
+    "books/nursing/pharmacology/text.txt"
+  ],
+  "markdown_paths": [
+    "books/nursing/pharmacology/book.md"
+  ],
+  "chapters": [
+    "Chapter 1 Introduction to Pharmacology",
+    "Chapter 2 Drug Administration",
+    "Chapter 3 Ethics, Legal Considerations, and Safety",
+    "Chapter 4 Introduction to Homeostasis",
+    "Chapter 5 Fluids and Electrolytes, Vitamins, Minerals, and Alternative Therapies",
+    "Chapter 6 Introduction to the Immune System and the Inflammatory Response",
+    "Chapter 7 Anti-infective Drugs",
+    "Chapter 8 Introduction to Cancer Therapy and Cancer Drugs",
+    "Chapter 9 Introduction to the Nervous System",
+    "Chapter 10 Drugs to Treat Myasthenia Gravis and Alzheimer’s Disease",
+    "Chapter 11 Drugs to Treat Parkinson’s Disease and Multiple Sclerosis",
+    "Chapter 12 Anticonvulsant Drugs and Drugs to Treat Epilepsy, Migraine Headaches, and Intracranial Emergencies",
+    "Chapter 13 Psychopharmacologic Drugs",
+    "Chapter 14 Pain Response Drugs",
+    "Chapter 15 Substance Use Disorder Treatment Drugs",
+    "Chapter 16 Introduction to the Cardiovascular System",
+    "Chapter 17 Antidysrhythmic Drugs",
+    "Chapter 18 Antihypertensive and Antianginal Drugs",
+    "Chapter 19 Heart Failure Drugs",
+    "Chapter 20 Anticoagulant, Antiplatelet, and Thrombolytic Drugs",
+    "Chapter 21 Lipid-Lowering Drugs",
+    "Chapter 22 Cardiac Emergency and Shock Drugs",
+    "Chapter 23 Introduction to the Respiratory System",
+    "Chapter 24 Upper Respiratory Disorder Drugs",
+    "Chapter 25 Lower Respiratory Disorder Drugs",
+    "Chapter 26 Hypothalamus, Pituitary, and Adrenal Disorder Drugs",
+    "Chapter 27 Thyroid and Parathyroid Disorder Drugs",
+    "Chapter 28 Diabetic Drugs",
+    "Chapter 29 Introduction to the Digestive System",
+    "Chapter 30 Gastrointestinal Disorder Drugs",
+    "Chapter 31 Hyperacidity and Antiulcer Drugs",
+    "Chapter 32 Weight Management Drugs",
+    "Chapter 33 Introduction to the Renal and Urinary Systems",
+    "Chapter 34 Diuretic Drugs",
+    "Chapter 35 Urinary and Bladder Disorder Drugs",
+    "Chapter 36 Reproductive Health Drugs",
+    "Chapter 37 Transgender and Nonbinary Drugs",
+    "Chapter 38 Ophthalmic Drugs",
+    "Chapter 39 Otic Drugs",
+    "Chapter 40 Dermatologic Disorder Drugs"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contents",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 19
+    },
+    {
+      "level": 1,
+      "title": "About OpenStax",
+      "page": 19
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1 Introduction to Pharmacology",
+      "page": 27
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 27
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 27
+    },
+    {
+      "level": 1,
+      "title": "1.1 Pharmacology, Interdisciplinary Teams, and Nursing Practice",
+      "page": 27
+    },
+    {
+      "level": 1,
+      "title": "1.2 Drug Sources, Forms, and Names",
+      "page": 30
+    },
+    {
+      "level": 1,
+      "title": "1.3 Drug Classifications and Prototypes",
+      "page": 41
+    },
+    {
+      "level": 1,
+      "title": "1.4 Special Considerations",
+      "page": 43
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 49
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 49
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 50
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2 Drug Administration",
+      "page": 53
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 53
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 53
+    },
+    {
+      "level": 1,
+      "title": "2.1 Drug Administration and the Nursing Process",
+      "page": 53
+    },
+    {
+      "level": 1,
+      "title": "2.2 Pharmacokinetics and Pharmacodynamics",
+      "page": 63
+    },
+    {
+      "level": 1,
+      "title": "2.3 Drug Administration Routes, Preparation, and Administration",
+      "page": 71
+    },
+    {
+      "level": 1,
+      "title": "2.4 Dosage Calculations",
+      "page": 92
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 103
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 103
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 104
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3 Ethics, Legal Considerations, and Safety",
+      "page": 107
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 107
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 107
+    },
+    {
+      "level": 1,
+      "title": "3.1 Legal Considerations",
+      "page": 107
+    },
+    {
+      "level": 1,
+      "title": "3.2 Drug Errors and Prevention",
+      "page": 112
+    },
+    {
+      "level": 1,
+      "title": "3.3 Documentation and Informatics",
+      "page": 121
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 127
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 127
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 127
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4 Introduction to Homeostasis",
+      "page": 131
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 131
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 131
+    },
+    {
+      "level": 1,
+      "title": "4.1 What Is Homeostasis?",
+      "page": 131
+    },
+    {
+      "level": 1,
+      "title": "4.2 Osmolality",
+      "page": 135
+    },
+    {
+      "level": 1,
+      "title": "4.3 Maintaining Homeostasis",
+      "page": 136
+    },
+    {
+      "level": 1,
+      "title": "4.4 Negative Feedback Loop",
+      "page": 137
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 140
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 140
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 141
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5 Fluids and Electrolytes, Vitamins, Minerals, and Alternative Therapies",
+      "page": 143
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 143
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 143
+    },
+    {
+      "level": 1,
+      "title": "5.1 Fluid Volume",
+      "page": 143
+    },
+    {
+      "level": 1,
+      "title": "5.2 Electrolytes",
+      "page": 147
+    },
+    {
+      "level": 1,
+      "title": "5.3 Intravenous Fluid Therapy, Total Parenteral Nutrition, and Blood Products",
+      "page": 155
+    },
+    {
+      "level": 1,
+      "title": "5.4 Vitamins, Minerals, and Complementary and Alternative Therapies",
+      "page": 160
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 168
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 168
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 169
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6 Introduction to the Immune System and the Inflammatory Response",
+      "page": 171
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 171
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 171
+    },
+    {
+      "level": 1,
+      "title": "6.1 Introduction to Immunity",
+      "page": 171
+    },
+    {
+      "level": 1,
+      "title": "6.2 Vaccine-Preventable Diseases, Vaccines, and Immunizations",
+      "page": 174
+    },
+    {
+      "level": 1,
+      "title": "6.3 Immunosuppressants, Biologics, Monoclonal Antibodies, and Biosimilar Drugs",
+      "page": 182
+    },
+    {
+      "level": 1,
+      "title": "6.4 Introduction to the Inflammatory Response and Anti-inflammatory Drugs",
+      "page": 190
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 203
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 203
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 204
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7 Anti-infective Drugs",
+      "page": 207
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 207
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 207
+    },
+    {
+      "level": 1,
+      "title": "7.1 Introduction to Bacterial, Viral/COVID-19, and Fungal Infections",
+      "page": 207
+    },
+    {
+      "level": 1,
+      "title": "7.2 Antibiotic, Antiviral/Anti–COVID-19, and Antifungal Drugs",
+      "page": 209
+    },
+    {
+      "level": 1,
+      "title": "7.3 Introduction to HIV, AIDS, and Antiretrovirals",
+      "page": 225
+    },
+    {
+      "level": 1,
+      "title": "7.4 Introduction to Sexually Transmitted Infections and Drugs to Treat Them",
+      "page": 231
+    },
+    {
+      "level": 1,
+      "title": "7.5 Introduction to Tuberculosis and Antitubercular Drugs",
+      "page": 236
+    },
+    {
+      "level": 1,
+      "title": "7.6 Antiparasitic and Anthelminthic Drugs",
+      "page": 241
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 245
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 245
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 245
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8 Introduction to Cancer Therapy and Cancer Drugs",
+      "page": 249
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 249
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 249
+    },
+    {
+      "level": 1,
+      "title": "8.1 Introduction to Cancer and Phases of Cancer Therapy",
+      "page": 250
+    },
+    {
+      "level": 1,
+      "title": "8.2 Chemotherapeutic Drugs",
+      "page": 252
+    },
+    {
+      "level": 1,
+      "title": "8.3 Hormonal Therapy",
+      "page": 272
+    },
+    {
+      "level": 1,
+      "title": "8.4 Biologic Response Modifiers",
+      "page": 275
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 279
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 279
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 279
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9 Introduction to the Nervous System",
+      "page": 283
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 283
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 283
+    },
+    {
+      "level": 1,
+      "title": "9.1 Introduction to the Nervous System",
+      "page": 284
+    },
+    {
+      "level": 1,
+      "title": "9.2 Structure and Function of the Nervous System",
+      "page": 285
+    },
+    {
+      "level": 1,
+      "title": "9.3 Characteristics of Drugs to Treat Nervous System Disorders",
+      "page": 288
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 292
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 292
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 292
+    },
+    {
+      "level": 0,
+      "title": "Chapter 10 Drugs to Treat Myasthenia Gravis and Alzheimer’s Disease",
+      "page": 295
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 295
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 295
+    },
+    {
+      "level": 1,
+      "title": "10.1 Introduction to Myasthenia Gravis",
+      "page": 297
+    },
+    {
+      "level": 1,
+      "title": "10.2 Cholinergic Drugs",
+      "page": 299
+    },
+    {
+      "level": 1,
+      "title": "10.3 Introduction to Alzheimer’s Disease",
+      "page": 304
+    },
+    {
+      "level": 1,
+      "title": "10.4 Alzheimer’s Drugs",
+      "page": 306
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 314
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 314
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 314
+    },
+    {
+      "level": 0,
+      "title": "Chapter 11 Drugs to Treat Parkinson’s Disease and Multiple Sclerosis",
+      "page": 317
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 317
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 317
+    },
+    {
+      "level": 1,
+      "title": "11.1 Introduction to Parkinson’s Disease",
+      "page": 317
+    },
+    {
+      "level": 1,
+      "title": "11.2 Anti-Parkinsonian Drugs",
+      "page": 321
+    },
+    {
+      "level": 1,
+      "title": "11.3 Introduction to Multiple Sclerosis",
+      "page": 343
+    },
+    {
+      "level": 1,
+      "title": "11.4 Drugs Used in the Treatment of Multiple Sclerosis",
+      "page": 346
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 365
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 365
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 366
+    },
+    {
+      "level": 0,
+      "title": "Chapter 12 Anticonvulsant Drugs and Drugs to Treat Epilepsy, Migraine Headaches, and Intracranial Emergencies",
+      "page": 369
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 369
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 369
+    },
+    {
+      "level": 1,
+      "title": "12.1 Epilepsy and Anticonvulsant Drugs",
+      "page": 370
+    },
+    {
+      "level": 1,
+      "title": "12.2 Migraine Headaches and Migraine Headache Drugs",
+      "page": 391
+    },
+    {
+      "level": 1,
+      "title": "12.3 Intracranial Emergencies and Intracranial Emergency Drugs",
+      "page": 398
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 404
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 404
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 405
+    },
+    {
+      "level": 0,
+      "title": "Chapter 13 Psychopharmacologic Drugs",
+      "page": 407
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 407
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 407
+    },
+    {
+      "level": 1,
+      "title": "13.1 Antidepressants",
+      "page": 408
+    },
+    {
+      "level": 1,
+      "title": "13.2 Antipsychotics",
+      "page": 420
+    },
+    {
+      "level": 1,
+      "title": "13.3 Mood Stabilizers",
+      "page": 429
+    },
+    {
+      "level": 1,
+      "title": "13.4 Anxiolytics and Sedative-Hypnotics",
+      "page": 432
+    },
+    {
+      "level": 1,
+      "title": "13.5 CNS Stimulants and Nonstimulants",
+      "page": 441
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 449
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 449
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 450
+    },
+    {
+      "level": 0,
+      "title": "Chapter 14 Pain Response Drugs",
+      "page": 453
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 453
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 453
+    },
+    {
+      "level": 1,
+      "title": "14.1 Introduction to Pain",
+      "page": 453
+    },
+    {
+      "level": 1,
+      "title": "14.2 Nonopioid Analgesics",
+      "page": 456
+    },
+    {
+      "level": 1,
+      "title": "14.3 Opioid Agonists and Antagonists",
+      "page": 461
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 470
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 470
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 470
+    },
+    {
+      "level": 0,
+      "title": "Chapter 15 Substance Use Disorder Treatment Drugs",
+      "page": 473
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 473
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 473
+    },
+    {
+      "level": 1,
+      "title": "15.1 Introduction to Substance Use Disorders",
+      "page": 473
+    },
+    {
+      "level": 1,
+      "title": "15.2 Opioid Use Disorder Drugs",
+      "page": 477
+    },
+    {
+      "level": 1,
+      "title": "15.3 Alcohol Use Disorder Drugs",
+      "page": 483
+    },
+    {
+      "level": 1,
+      "title": "15.4 Nicotine Use Disorder Drugs",
+      "page": 487
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 493
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 493
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 493
+    },
+    {
+      "level": 0,
+      "title": "Chapter 16 Introduction to the Cardiovascular System",
+      "page": 497
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 497
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 497
+    },
+    {
+      "level": 1,
+      "title": "16.1 Introduction to the Heart, Circulation, and Blood Flow",
+      "page": 498
+    },
+    {
+      "level": 1,
+      "title": "16.2 Pumping Action of the Heart",
+      "page": 501
+    },
+    {
+      "level": 1,
+      "title": "16.3 Conduction of Electrical Impulses",
+      "page": 504
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 508
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 508
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 509
+    },
+    {
+      "level": 0,
+      "title": "Chapter 17 Antidysrhythmic Drugs",
+      "page": 511
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 511
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 511
+    },
+    {
+      "level": 1,
+      "title": "17.1 Introduction to Dysrhythmias",
+      "page": 512
+    },
+    {
+      "level": 1,
+      "title": "17.2 Class I: Sodium Channel Blockers",
+      "page": 516
+    },
+    {
+      "level": 1,
+      "title": "17.3 Class II: Beta Adrenergic Blockers",
+      "page": 520
+    },
+    {
+      "level": 1,
+      "title": "17.4 Class III: Potassium Channel Blockers",
+      "page": 524
+    },
+    {
+      "level": 1,
+      "title": "17.5 Class IV: Calcium Channel Blockers",
+      "page": 529
+    },
+    {
+      "level": 1,
+      "title": "17.6 Unclassified Antidysrhythmics",
+      "page": 532
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 535
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 535
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 535
+    },
+    {
+      "level": 0,
+      "title": "Chapter 18 Antihypertensive and Antianginal Drugs",
+      "page": 537
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 537
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 537
+    },
+    {
+      "level": 1,
+      "title": "18.1 Hypertension and Angina",
+      "page": 537
+    },
+    {
+      "level": 1,
+      "title": "18.2 Angiotensin-Converting Enzyme (ACE) Inhibitors",
+      "page": 544
+    },
+    {
+      "level": 1,
+      "title": "18.3 Angiotensin II Receptor Blockers (ARBs)",
+      "page": 547
+    },
+    {
+      "level": 1,
+      "title": "18.4 Beta-Adrenergic Blockers",
+      "page": 550
+    },
+    {
+      "level": 1,
+      "title": "18.5 Calcium Channel Blockers",
+      "page": 553
+    },
+    {
+      "level": 1,
+      "title": "18.6 Diuretics",
+      "page": 556
+    },
+    {
+      "level": 1,
+      "title": "18.7 Nitrates",
+      "page": 559
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 564
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 564
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 564
+    },
+    {
+      "level": 0,
+      "title": "Chapter 19 Heart Failure Drugs",
+      "page": 567
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 567
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 567
+    },
+    {
+      "level": 1,
+      "title": "19.1 Heart Failure",
+      "page": 567
+    },
+    {
+      "level": 1,
+      "title": "19.2 Drugs Affecting the Renin-Angiotensin-Aldosterone System",
+      "page": 572
+    },
+    {
+      "level": 1,
+      "title": "19.3 Beta-Adrenergic Blockers",
+      "page": 580
+    },
+    {
+      "level": 1,
+      "title": "19.4 Sodium-Glucose Cotransporter 2 Inhibitors (SGLT2Is)",
+      "page": 584
+    },
+    {
+      "level": 1,
+      "title": "19.5 Diuretics",
+      "page": 586
+    },
+    {
+      "level": 1,
+      "title": "19.6 Adjunct Medications Used in Heart Failure",
+      "page": 590
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 596
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 596
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 597
+    },
+    {
+      "level": 0,
+      "title": "Chapter 20 Anticoagulant, Antiplatelet, and Thrombolytic Drugs",
+      "page": 599
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 599
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 599
+    },
+    {
+      "level": 1,
+      "title": "20.1 Introduction to Clotting and Coagulation",
+      "page": 600
+    },
+    {
+      "level": 1,
+      "title": "20.2 Anticoagulants",
+      "page": 605
+    },
+    {
+      "level": 1,
+      "title": "20.3 Antiplatelets",
+      "page": 614
+    },
+    {
+      "level": 1,
+      "title": "20.4 Thrombolytics",
+      "page": 618
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 622
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 622
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 622
+    },
+    {
+      "level": 0,
+      "title": "Chapter 21 Lipid-Lowering Drugs",
+      "page": 625
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 625
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 625
+    },
+    {
+      "level": 1,
+      "title": "21.1 Introduction to Lipoprotein and Apolipoproteins",
+      "page": 625
+    },
+    {
+      "level": 1,
+      "title": "21.2 Statins (HMG-CoA Reductase Inhibitors) and PCSK9 Inhibitors",
+      "page": 630
+    },
+    {
+      "level": 1,
+      "title": "21.3 Bile Acid Sequestrants, Fibrates, and Niacin",
+      "page": 635
+    },
+    {
+      "level": 1,
+      "title": "21.4 Cholesterol Absorption Inhibitors",
+      "page": 641
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 644
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 644
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 644
+    },
+    {
+      "level": 0,
+      "title": "Chapter 22 Cardiac Emergency and Shock Drugs",
+      "page": 647
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 647
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 647
+    },
+    {
+      "level": 1,
+      "title": "22.1 Introduction to Cardiac Emergencies and Shock",
+      "page": 647
+    },
+    {
+      "level": 1,
+      "title": "22.2 Cardiac Emergency Drugs",
+      "page": 653
+    },
+    {
+      "level": 1,
+      "title": "22.3 Shock Drugs",
+      "page": 677
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 681
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 681
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 681
+    },
+    {
+      "level": 0,
+      "title": "Chapter 23 Introduction to the Respiratory System",
+      "page": 685
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 685
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 685
+    },
+    {
+      "level": 1,
+      "title": "23.1 Introduction to the Upper Respiratory System",
+      "page": 686
+    },
+    {
+      "level": 1,
+      "title": "23.2 Introduction to the Lower Respiratory System",
+      "page": 688
+    },
+    {
+      "level": 1,
+      "title": "23.3 Oxygenation and Gas Exchange",
+      "page": 691
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 694
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 694
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 694
+    },
+    {
+      "level": 0,
+      "title": "Chapter 24 Upper Respiratory Disorder Drugs",
+      "page": 697
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 697
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 697
+    },
+    {
+      "level": 1,
+      "title": "24.1 Antihistamines and Decongestants",
+      "page": 697
+    },
+    {
+      "level": 1,
+      "title": "24.2 Antitussives",
+      "page": 707
+    },
+    {
+      "level": 1,
+      "title": "24.3 Expectorants and Mucolytics",
+      "page": 711
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 715
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 715
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 715
+    },
+    {
+      "level": 0,
+      "title": "Chapter 25 Lower Respiratory Disorder Drugs",
+      "page": 717
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 717
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 717
+    },
+    {
+      "level": 1,
+      "title": "25.1 Adrenergics and Anticholinergics",
+      "page": 718
+    },
+    {
+      "level": 1,
+      "title": "25.2 Corticosteroids",
+      "page": 725
+    },
+    {
+      "level": 1,
+      "title": "25.3 Xanthines, Leukotriene Modifiers, and Mast Cell Stabilizers",
+      "page": 728
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 734
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 734
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 734
+    },
+    {
+      "level": 0,
+      "title": "Chapter 26 Hypothalamus, Pituitary, and Adrenal Disorder Drugs",
+      "page": 737
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 737
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 737
+    },
+    {
+      "level": 1,
+      "title": "26.1 Introduction to the Adrenal Cortex, Pituitary, and Hypothalamus",
+      "page": 737
+    },
+    {
+      "level": 1,
+      "title": "26.2 Growth Hormones and Suppressants",
+      "page": 741
+    },
+    {
+      "level": 1,
+      "title": "26.3 Antidiuretic Hormones",
+      "page": 745
+    },
+    {
+      "level": 1,
+      "title": "26.4 Glucocorticoids and Mineralocorticoids",
+      "page": 748
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 754
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 754
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 754
+    },
+    {
+      "level": 0,
+      "title": "Chapter 27 Thyroid and Parathyroid Disorder Drugs",
+      "page": 757
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 757
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 757
+    },
+    {
+      "level": 1,
+      "title": "27.1 Introduction to the Thyroid and Parathyroid",
+      "page": 757
+    },
+    {
+      "level": 1,
+      "title": "27.2 Thyroid and Antithyroid Drugs",
+      "page": 762
+    },
+    {
+      "level": 1,
+      "title": "27.3 Calcium Preparations, Vitamin D, Bisphosphonates, Calcimimetics, and Peptide Hormones",
+      "page": 769
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 779
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 779
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 779
+    },
+    {
+      "level": 0,
+      "title": "Chapter 28 Diabetic Drugs",
+      "page": 783
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 783
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 783
+    },
+    {
+      "level": 1,
+      "title": "28.1 Introduction to Diabetes",
+      "page": 783
+    },
+    {
+      "level": 1,
+      "title": "28.2 Insulin and Non-Insulin Injectable Diabetes Drugs",
+      "page": 789
+    },
+    {
+      "level": 1,
+      "title": "28.3 Oral Antidiabetic Drugs",
+      "page": 797
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 806
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 806
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 806
+    },
+    {
+      "level": 0,
+      "title": "Chapter 29 Introduction to the Digestive System",
+      "page": 809
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 809
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 809
+    },
+    {
+      "level": 1,
+      "title": "29.1 Introduction to the Gastrointestinal System and Oral Cavity",
+      "page": 809
+    },
+    {
+      "level": 1,
+      "title": "29.2 Introduction to the Esophagus and Stomach",
+      "page": 813
+    },
+    {
+      "level": 1,
+      "title": "29.3 Introduction to the Small and Large Intestines",
+      "page": 815
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 819
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 819
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 819
+    },
+    {
+      "level": 0,
+      "title": "Chapter 30 Gastrointestinal Disorder Drugs",
+      "page": 823
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 823
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 823
+    },
+    {
+      "level": 1,
+      "title": "30.1 Antiemetics",
+      "page": 823
+    },
+    {
+      "level": 1,
+      "title": "30.2 Antidiarrheals",
+      "page": 830
+    },
+    {
+      "level": 1,
+      "title": "30.3 Laxatives and Stool Softeners",
+      "page": 834
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 841
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 841
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 841
+    },
+    {
+      "level": 0,
+      "title": "Chapter 31 Hyperacidity and Antiulcer Drugs",
+      "page": 843
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 843
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 843
+    },
+    {
+      "level": 1,
+      "title": "31.1 Antacids",
+      "page": 843
+    },
+    {
+      "level": 1,
+      "title": "31.2 Histamine Blockers and Proton-Pump Inhibitors",
+      "page": 847
+    },
+    {
+      "level": 1,
+      "title": "31.3 Pepsin Inhibitors and Prostaglandin Analogues",
+      "page": 853
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 857
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 857
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 857
+    },
+    {
+      "level": 0,
+      "title": "Chapter 32 Weight Management Drugs",
+      "page": 859
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 859
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 859
+    },
+    {
+      "level": 1,
+      "title": "32.1 Introduction to Weight Management",
+      "page": 860
+    },
+    {
+      "level": 1,
+      "title": "32.2 Anorexiants",
+      "page": 866
+    },
+    {
+      "level": 1,
+      "title": "32.3 Lipase Inhibitors",
+      "page": 870
+    },
+    {
+      "level": 1,
+      "title": "32.4 Other Drugs, Supplements, and Herbal Remedies",
+      "page": 873
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 882
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 882
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 883
+    },
+    {
+      "level": 0,
+      "title": "Chapter 33 Introduction to the Renal and Urinary Systems",
+      "page": 885
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 885
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 885
+    },
+    {
+      "level": 1,
+      "title": "33.1 Introduction to the Renal System",
+      "page": 885
+    },
+    {
+      "level": 1,
+      "title": "33.2 Renal-Associated Fluid Volume Excess",
+      "page": 892
+    },
+    {
+      "level": 1,
+      "title": "33.3 Introduction to the Urinary System",
+      "page": 894
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 898
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 898
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 898
+    },
+    {
+      "level": 0,
+      "title": "Chapter 34 Diuretic Drugs",
+      "page": 901
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 901
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 901
+    },
+    {
+      "level": 1,
+      "title": "34.1 Introduction to Diuretics",
+      "page": 901
+    },
+    {
+      "level": 1,
+      "title": "34.2 Loop Diuretics",
+      "page": 906
+    },
+    {
+      "level": 1,
+      "title": "34.3 Osmotic Diuretics",
+      "page": 911
+    },
+    {
+      "level": 1,
+      "title": "34.4 Potassium-Sparing Diuretics",
+      "page": 914
+    },
+    {
+      "level": 1,
+      "title": "34.5 Thiazide and Thiazide-Like Diuretics",
+      "page": 917
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 922
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 922
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 923
+    },
+    {
+      "level": 0,
+      "title": "Chapter 35 Urinary and Bladder Disorder Drugs",
+      "page": 925
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 925
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 925
+    },
+    {
+      "level": 1,
+      "title": "35.1 Urinary Anti-infectives",
+      "page": 925
+    },
+    {
+      "level": 1,
+      "title": "35.2 Urinary Antispasmodics, Antimuscarinics, and Anticholinergics",
+      "page": 929
+    },
+    {
+      "level": 1,
+      "title": "35.3 Urinary Analgesics",
+      "page": 933
+    },
+    {
+      "level": 1,
+      "title": "35.4 Urinary Stimulants",
+      "page": 935
+    },
+    {
+      "level": 1,
+      "title": "35.5 Phosphodiesterase 5 Inhibitors",
+      "page": 937
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 940
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 940
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 940
+    },
+    {
+      "level": 0,
+      "title": "Chapter 36 Reproductive Health Drugs",
+      "page": 943
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 943
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 943
+    },
+    {
+      "level": 1,
+      "title": "36.1 Review of the Female Reproductive System",
+      "page": 944
+    },
+    {
+      "level": 1,
+      "title": "36.2 Hormonal, Contraception, and Infertility Drugs",
+      "page": 948
+    },
+    {
+      "level": 1,
+      "title": "36.3 Uterine Motility Drugs and Lactation Considerations",
+      "page": 960
+    },
+    {
+      "level": 1,
+      "title": "36.4 Bisphosphonates, Calcium Preparations, Vitamin D, and Estrogen Receptor Modulators",
+      "page": 968
+    },
+    {
+      "level": 1,
+      "title": "36.5 Review of the Male Reproductive System",
+      "page": 973
+    },
+    {
+      "level": 1,
+      "title": "36.6 Androgens, Antiandrogens, and Anabolic Steroids",
+      "page": 975
+    },
+    {
+      "level": 1,
+      "title": "36.7 Phosphodiesterase 5 Inhibitors",
+      "page": 981
+    },
+    {
+      "level": 1,
+      "title": "36.8 Alpha Blockers and 5-Alpha-Reductase Inhibitors",
+      "page": 983
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 987
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 987
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 988
+    },
+    {
+      "level": 0,
+      "title": "Chapter 37 Transgender and Nonbinary Drugs",
+      "page": 991
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 991
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 991
+    },
+    {
+      "level": 1,
+      "title": "37.1 Overview of Transgender and Nonbinary Health",
+      "page": 991
+    },
+    {
+      "level": 1,
+      "title": "37.2 Feminizing Hormonal Therapy",
+      "page": 993
+    },
+    {
+      "level": 1,
+      "title": "37.3 Masculinizing Hormonal Therapy",
+      "page": 1002
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 1007
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1007
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 1007
+    },
+    {
+      "level": 0,
+      "title": "Chapter 38 Ophthalmic Drugs",
+      "page": 1011
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1011
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 1011
+    },
+    {
+      "level": 1,
+      "title": "38.1 Introduction to the Eyes",
+      "page": 1011
+    },
+    {
+      "level": 1,
+      "title": "38.2 Ocular Anti-inflammatories and Anti-infectives",
+      "page": 1018
+    },
+    {
+      "level": 1,
+      "title": "38.3 Ocular Anesthetics and Lubricants",
+      "page": 1030
+    },
+    {
+      "level": 1,
+      "title": "38.4 Antiglaucoma Drugs",
+      "page": 1034
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 1046
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1046
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 1046
+    },
+    {
+      "level": 0,
+      "title": "Chapter 39 Otic Drugs",
+      "page": 1049
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1049
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 1049
+    },
+    {
+      "level": 1,
+      "title": "39.1 Introduction to the Ears",
+      "page": 1049
+    },
+    {
+      "level": 1,
+      "title": "39.2 Otic Anti-inflammatories and Anti-infectives",
+      "page": 1053
+    },
+    {
+      "level": 1,
+      "title": "39.3 Otic Antihistamines, Decongestants, and Cerumenolytics",
+      "page": 1059
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 1065
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1065
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 1065
+    },
+    {
+      "level": 0,
+      "title": "Chapter 40 Dermatologic Disorder Drugs",
+      "page": 1069
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1069
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 1069
+    },
+    {
+      "level": 1,
+      "title": "40.1 Introduction to the Skin and Its Function",
+      "page": 1069
+    },
+    {
+      "level": 1,
+      "title": "40.2 Acne Drugs",
+      "page": 1071
+    },
+    {
+      "level": 1,
+      "title": "40.3 Psoriatic Drugs",
+      "page": 1076
+    },
+    {
+      "level": 1,
+      "title": "40.4 Other Dermatologic Condition Drugs and Topical Anti-infectives for Burns",
+      "page": 1082
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 1091
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1091
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 1091
+    },
+    {
+      "level": 0,
+      "title": "Appendix A International System of Units",
+      "page": 1093
+    },
+    {
+      "level": 1,
+      "title": "",
+      "page": 1093
+    },
+    {
+      "level": 0,
+      "title": "Appendix B Common Abbreviations and Lab Values",
+      "page": 1095
+    },
+    {
+      "level": 1,
+      "title": "",
+      "page": 1095
+    },
+    {
+      "level": 0,
+      "title": "Appendix C Drug Conversion Tables",
+      "page": 1099
+    },
+    {
+      "level": 1,
+      "title": "",
+      "page": 1099
+    },
+    {
+      "level": 0,
+      "title": "Answer Key",
+      "page": 1101
+    },
+    {
+      "level": 1,
+      "title": "Chapter 1",
+      "page": 1101
+    },
+    {
+      "level": 1,
+      "title": "Chapter 2",
+      "page": 1101
+    },
+    {
+      "level": 1,
+      "title": "Chapter 3",
+      "page": 1102
+    },
+    {
+      "level": 1,
+      "title": "Chapter 4",
+      "page": 1103
+    },
+    {
+      "level": 1,
+      "title": "Chapter 5",
+      "page": 1103
+    },
+    {
+      "level": 1,
+      "title": "Chapter 6",
+      "page": 1103
+    },
+    {
+      "level": 1,
+      "title": "Chapter 7",
+      "page": 1104
+    },
+    {
+      "level": 1,
+      "title": "Chapter 8",
+      "page": 1104
+    },
+    {
+      "level": 1,
+      "title": "Chapter 9",
+      "page": 1105
+    },
+    {
+      "level": 1,
+      "title": "Chapter 10",
+      "page": 1105
+    },
+    {
+      "level": 1,
+      "title": "Chapter 11",
+      "page": 1106
+    },
+    {
+      "level": 1,
+      "title": "Chapter 12",
+      "page": 1107
+    },
+    {
+      "level": 1,
+      "title": "Chapter 13",
+      "page": 1107
+    },
+    {
+      "level": 1,
+      "title": "Chapter 14",
+      "page": 1108
+    },
+    {
+      "level": 1,
+      "title": "Chapter 15",
+      "page": 1108
+    },
+    {
+      "level": 1,
+      "title": "Chapter 16",
+      "page": 1109
+    },
+    {
+      "level": 1,
+      "title": "Chapter 17",
+      "page": 1109
+    },
+    {
+      "level": 1,
+      "title": "Chapter 18",
+      "page": 1110
+    },
+    {
+      "level": 1,
+      "title": "Chapter 19",
+      "page": 1111
+    },
+    {
+      "level": 1,
+      "title": "Chapter 20",
+      "page": 1111
+    },
+    {
+      "level": 1,
+      "title": "Chapter 21",
+      "page": 1112
+    },
+    {
+      "level": 1,
+      "title": "Chapter 22",
+      "page": 1112
+    },
+    {
+      "level": 1,
+      "title": "Chapter 23",
+      "page": 1113
+    },
+    {
+      "level": 1,
+      "title": "Chapter 24",
+      "page": 1113
+    },
+    {
+      "level": 1,
+      "title": "Chapter 25",
+      "page": 1113
+    },
+    {
+      "level": 1,
+      "title": "Chapter 26",
+      "page": 1114
+    },
+    {
+      "level": 1,
+      "title": "Chapter 27",
+      "page": 1115
+    },
+    {
+      "level": 1,
+      "title": "Chapter 28",
+      "page": 1115
+    },
+    {
+      "level": 1,
+      "title": "Chapter 29",
+      "page": 1116
+    },
+    {
+      "level": 1,
+      "title": "Chapter 30",
+      "page": 1116
+    },
+    {
+      "level": 1,
+      "title": "Chapter 31",
+      "page": 1117
+    },
+    {
+      "level": 1,
+      "title": "Chapter 32",
+      "page": 1117
+    },
+    {
+      "level": 1,
+      "title": "Chapter 33",
+      "page": 1118
+    },
+    {
+      "level": 1,
+      "title": "Chapter 34",
+      "page": 1118
+    },
+    {
+      "level": 1,
+      "title": "Chapter 35",
+      "page": 1119
+    },
+    {
+      "level": 1,
+      "title": "Chapter 36",
+      "page": 1119
+    },
+    {
+      "level": 1,
+      "title": "Chapter 37",
+      "page": 1120
+    },
+    {
+      "level": 1,
+      "title": "Chapter 38",
+      "page": 1120
+    },
+    {
+      "level": 1,
+      "title": "Chapter 39",
+      "page": 1121
+    },
+    {
+      "level": 1,
+      "title": "Chapter 40",
+      "page": 1121
+    },
+    {
+      "level": 0,
+      "title": "References",
+      "page": 1123
+    },
+    {
+      "level": 1,
+      "title": "Chapter 1 Introduction to Pharmacology",
+      "page": 1123
+    },
+    {
+      "level": 1,
+      "title": "Chapter 2 Drug Administration",
+      "page": 1124
+    },
+    {
+      "level": 1,
+      "title": "Chapter 3 Ethics, Legal Considerations, and Safety",
+      "page": 1125
+    },
+    {
+      "level": 1,
+      "title": "Chapter 4 Introduction to Homeostasis",
+      "page": 1128
+    },
+    {
+      "level": 1,
+      "title": "Chapter 5 Fluids and Electrolytes, Vitamins, Minerals, and Alternative Therapies",
+      "page": 1128
+    },
+    {
+      "level": 1,
+      "title": "Chapter 6 Introduction to the Immune System and the Inflammatory Response",
+      "page": 1131
+    },
+    {
+      "level": 1,
+      "title": "Chapter 7 Anti-infective Drugs",
+      "page": 1134
+    },
+    {
+      "level": 1,
+      "title": "Chapter 8 Introduction to Cancer Therapy and Cancer Drugs",
+      "page": 1137
+    },
+    {
+      "level": 1,
+      "title": "Chapter 9 Introduction to the Nervous System",
+      "page": 1140
+    },
+    {
+      "level": 1,
+      "title": "Chapter 10 Drugs to Treat Myasthenia Gravis and Alzheimer’s Disease",
+      "page": 1141
+    },
+    {
+      "level": 1,
+      "title": "Chapter 11 Drugs to Treat Parkinson’s Disease and Multiple Sclerosis",
+      "page": 1142
+    },
+    {
+      "level": 1,
+      "title": "Chapter 12 Anticonvulsant Drugs and Drugs to Treat Epilepsy, Migraine Headaches, and Intracranial Emergencies",
+      "page": 1145
+    },
+    {
+      "level": 1,
+      "title": "Chapter 13 Psychopharmacologic Drugs",
+      "page": 1147
+    },
+    {
+      "level": 1,
+      "title": "Chapter 14 Pain Response Drugs",
+      "page": 1152
+    },
+    {
+      "level": 1,
+      "title": "Chapter 15 Substance Use Disorder Treatment Drugs",
+      "page": 1154
+    },
+    {
+      "level": 1,
+      "title": "Chapter 16 Introduction to the Cardiovascular System",
+      "page": 1155
+    },
+    {
+      "level": 1,
+      "title": "Chapter 17 Antidysrhythmic Drugs",
+      "page": 1156
+    },
+    {
+      "level": 1,
+      "title": "Chapter 18 Antihypertensive and Antianginal Drugs",
+      "page": 1159
+    },
+    {
+      "level": 1,
+      "title": "Chapter 19 Heart Failure Drugs",
+      "page": 1162
+    },
+    {
+      "level": 1,
+      "title": "Chapter 20 Anticoagulant, Antiplatelet, and Thrombolytic Drugs",
+      "page": 1164
+    },
+    {
+      "level": 1,
+      "title": "Chapter 21 Lipid-Lowering Drugs",
+      "page": 1166
+    },
+    {
+      "level": 1,
+      "title": "Chapter 22 Cardiac Emergency and Shock Drugs",
+      "page": 1168
+    },
+    {
+      "level": 1,
+      "title": "Chapter 23 Introduction to the Respiratory System",
+      "page": 1169
+    },
+    {
+      "level": 1,
+      "title": "Chapter 24 Upper Respiratory Disorder Drugs",
+      "page": 1170
+    },
+    {
+      "level": 1,
+      "title": "Chapter 25 Lower Respiratory Disorder Drugs",
+      "page": 1171
+    },
+    {
+      "level": 1,
+      "title": "Chapter 26 Hypothalamus, Pituitary, and Adrenal Disorder Drugs",
+      "page": 1173
+    },
+    {
+      "level": 1,
+      "title": "Chapter 27 Thyroid and Parathyroid Disorder Drugs",
+      "page": 1174
+    },
+    {
+      "level": 1,
+      "title": "Chapter 28 Diabetic Drugs",
+      "page": 1176
+    },
+    {
+      "level": 1,
+      "title": "Chapter 29 Introduction to the Digestive System",
+      "page": 1180
+    },
+    {
+      "level": 1,
+      "title": "Chapter 30 Gastrointestinal Disorder Drugs",
+      "page": 1180
+    },
+    {
+      "level": 1,
+      "title": "Chapter 31 Hyperacidity and Antiulcer Drugs",
+      "page": 1183
+    },
+    {
+      "level": 1,
+      "title": "Chapter 32 Weight Management Drugs",
+      "page": 1184
+    },
+    {
+      "level": 1,
+      "title": "Chapter 33 Introduction to the Renal and Urinary Systems",
+      "page": 1187
+    },
+    {
+      "level": 1,
+      "title": "Chapter 34 Diuretic Drugs",
+      "page": 1188
+    },
+    {
+      "level": 1,
+      "title": "Chapter 35 Urinary and Bladder Disorder Drugs",
+      "page": 1190
+    },
+    {
+      "level": 1,
+      "title": "Chapter 36 Reproductive Health Drugs",
+      "page": 1191
+    },
+    {
+      "level": 1,
+      "title": "Chapter 37 Transgender and Nonbinary Drugs",
+      "page": 1196
+    },
+    {
+      "level": 1,
+      "title": "Chapter 38 Ophthalmic Drugs",
+      "page": 1198
+    },
+    {
+      "level": 1,
+      "title": "Chapter 39 Otic Drugs",
+      "page": 1202
+    },
+    {
+      "level": 1,
+      "title": "Chapter 40 Dermatologic Disorder Drugs",
+      "page": 1204
+    },
+    {
+      "level": 0,
+      "title": "Index",
+      "page": 1207
+    }
+  ],
+  "description": "Pharmacology for Nurses is intended for nursing students in an introductory program. It provides a fundamental understanding of the therapeutic use of drugs, so the nurse can provide safe and effective care to the client. Along with a discussion of each body system, the text also reviews the pathophysiology of various disease processes and medications used in treatment. The table of contents presents 40 chapter topics, organized into 11 units. The first unit, consisting of 3 chapters, provides a broad overview of pharmacology, with the following 10 units focused on specific body systems.Pharmacology for Nurses helps students prepare for the licensing exam and their careers by offering applicable, real-life content in short, manageable sections. The material focuses on common client conditions that nurses will encounter throughout their career and embraces a skills orientation (what does a nurse do). The text presents information in a holistic manner that ties the disease process to its",
+  "toc_source": "pdf_outline"
+}

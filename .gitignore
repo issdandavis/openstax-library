@@ -1,0 +1,10 @@
+pdfs/
+*.part
+tools/.venv/
+cms_books.json
+cte.html
+subjects.html
+sizes.json
+summary.txt
+logs/
+download.py

@@ -1,0 +1,2249 @@
+{
+  "title": "Anatomy and Physiology 2e",
+  "slug": "anatomy-and-physiology-2e",
+  "openstax_id": 585,
+  "language": "en",
+  "authors": [
+    "J. Gordon Betts",
+    "Kelly A. Young",
+    "James A. Wise",
+    "Eddie Johnson",
+    "Brandon Poe",
+    "Dean H. Kruse",
+    "Oksana Korol",
+    "Jody E. Johnson",
+    "Mark Womble",
+    "Peter DeSaix",
+    "William Blaker",
+    "Julie Bowers",
+    "Matthew Barlow",
+    "Michael Hortsch",
+    "Emily Bradshaw",
+    "Kathleen Tallman",
+    "Boyd Campbell",
+    "Rohinton Tarapore",
+    "Branko Jablanovic",
+    "Pamela Dobbins",
+    "Brian Shmaefsky",
+    "Barbara Christie-Pope",
+    "Douglas Sizemore",
+    "Maurice Culver",
+    "Debra McLaughlin",
+    "Bruce Maring",
+    "Peter Dukehart",
+    "Susan Dentel",
+    "Elizabeth Tattersall",
+    "Margaret Weck",
+    "Neil Westergaard",
+    "Marnie Chapman",
+    "William Kleinelp",
+    "Brenda Leady",
+    "Susanna Heinze",
+    "Julie May",
+    "Ann Caplea",
+    "Kim Aaronson",
+    "Lopamudra Agarwal",
+    "Gary Allen",
+    "Nishi Bryska",
+    "Susan Caley Opsal",
+    "Norman Johnson",
+    "Sarah Leupen",
+    "Robert Mallet",
+    "Kenneth Crane",
+    "Heather Cushman",
+    "Chaya Gopalan",
+    "Mark Hubley",
+    "Dale Horeth",
+    "Kathleen Weiss",
+    "Sharon Ellerton",
+    "Janis Thompson",
+    "Rita Thrasher",
+    "Nicholas Mitchell",
+    "David Van Wylen",
+    "Elisabeth Martin",
+    "Ivan Paul",
+    "Lihua Liang",
+    "David Wortham",
+    "Shobhana Natarajan",
+    "Betsy Ott",
+    "Sondra Dubowsky",
+    "Mary Jane Niles",
+    "Mark Thomas",
+    "Mike Pyle",
+    "Umesh Yadav",
+    "Ann Henninger",
+    "Elizabeth DuPriest",
+    "Timothy Ballard",
+    "Phillip Nicotera",
+    "Michael Giangrande",
+    "Natalie Maxwell",
+    "Cameron Perkins",
+    "Robert Rawding",
+    "Lynn Gargan",
+    "Jeff Keyte",
+    "Victor Greco",
+    "Robert Allison",
+    "Heather Armbruster",
+    "Lynn Wandrey",
+    "David Pfeiffer",
+    "Mark Jonasson",
+    "Susan Spencer",
+    "Leigh Kleinert",
+    "Jason Schreer",
+    "Thomas Pilat",
+    "Ikemefuna Nwosu",
+    "Patty Dolan",
+    "Ellen DuPré",
+    "John Lepri",
+    "Carla Endres",
+    "Eileen Preston",
+    "Eric Sun",
+    "Tom Swenson",
+    "Tony Yates",
+    "Justin York",
+    "Cheri Zao",
+    "Elena Zoubina",
+    "Noelle Cutter",
+    "Lynnette Danzl-Tauer",
+    "Myriam Feldman",
+    "Jane Davis",
+    "Rosemary Hubbard",
+    "Aaron Payette",
+    "Greg Fitch",
+    "Robert Sullivan",
+    "AnnMarie DelliPizzi",
+    "Cynthia Standley",
+    "Shobhana Natarajan",
+    "Scott Payne",
+    "Laird Sheldahl",
+    "Pam Elf"
+  ],
+  "subjects": [
+    "Science"
+  ],
+  "primary_subject": "Science",
+  "k12_subjects": [
+    {
+      "category": "Science",
+      "name": "Anatomy & Physiology"
+    },
+    {
+      "category": "Career and Technical Education",
+      "name": "Health Science"
+    },
+    {
+      "category": "Science",
+      "name": "Biology"
+    },
+    {
+      "category": "Science",
+      "name": "Science"
+    },
+    {
+      "category": "Career and Technical Education",
+      "name": "Career & Technical Education"
+    }
+  ],
+  "cte_pathways": [
+    "Career & Technical Education",
+    "Health Science"
+  ],
+  "book_state": "live",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY-NC-SA 4.0",
+  "isbn_digital": "978-1-951693-42-8",
+  "isbn_print": "978-1-711494-06-7",
+  "official_web_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+  "online_reader_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-introduction",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/anatomy-and-physiology-2e_-_WEB.pdf",
+  "pdf_filename": "anatomy-and-physiology-2e.pdf",
+  "pdf_bytes": 476335014,
+  "page_count": 1347,
+  "word_count": 580850,
+  "text_paths": [
+    "books/science/anatomy-and-physiology-2e/text.txt"
+  ],
+  "markdown_paths": [
+    "books/science/anatomy-and-physiology-2e/book.md"
+  ],
+  "chapters": [
+    "Chapter 1 An Introduction to the Human Body",
+    "Chapter 2 The Chemical Level of Organization",
+    "Chapter 3 The Cellular Level of Organization",
+    "Chapter 4 The Tissue Level of Organization",
+    "Chapter 5 The Integumentary System",
+    "Chapter 6 Bone Tissue and the Skeletal System",
+    "Chapter 7 Axial Skeleton",
+    "Chapter 8 The Appendicular Skeleton",
+    "Chapter 9 Joints",
+    "Chapter 10 Muscle Tissue",
+    "Chapter 11 The Muscular System",
+    "Chapter 12 The Nervous System and Nervous Tissue",
+    "Chapter 13 Anatomy of the Nervous System",
+    "Chapter 14 The Somatic Nervous System",
+    "Chapter 15 The Autonomic Nervous System",
+    "Chapter 16 The Neurological Exam",
+    "Chapter 17 The Endocrine System",
+    "Chapter 18 The Cardiovascular System: Blood",
+    "Chapter 19 The Cardiovascular System: The Heart",
+    "Chapter 20 The Cardiovascular System: Blood Vessels and Circulation",
+    "Chapter 21 The Lymphatic and Immune System",
+    "Chapter 22 The Respiratory System",
+    "Chapter 23 The Digestive System",
+    "Chapter 24 Metabolism and Nutrition",
+    "Chapter 25 The Urinary System",
+    "Chapter 26 Fluid, Electrolyte, and Acid-Base Balance",
+    "Chapter 27 The Reproductive System",
+    "Chapter 28 Development and Inheritance"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contents",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "About OpenStax",
+      "page": 17
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1 An Introduction to the Human Body",
+      "page": 23
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 23
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 23
+    },
+    {
+      "level": 1,
+      "title": "1.1 Overview of Anatomy and Physiology",
+      "page": 24
+    },
+    {
+      "level": 1,
+      "title": "1.2 Structural Organization of the Human Body",
+      "page": 25
+    },
+    {
+      "level": 1,
+      "title": "1.3 Functions of Human Life",
+      "page": 30
+    },
+    {
+      "level": 1,
+      "title": "1.4 Requirements for Human Life",
+      "page": 32
+    },
+    {
+      "level": 1,
+      "title": "1.5 Homeostasis",
+      "page": 36
+    },
+    {
+      "level": 1,
+      "title": "1.6 Anatomical Terminology",
+      "page": 39
+    },
+    {
+      "level": 1,
+      "title": "1.7 Medical Imaging",
+      "page": 45
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 49
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 50
+    },
+    {
+      "level": 1,
+      "title": "Interactive Link Questions",
+      "page": 51
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 52
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 54
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2 The Chemical Level of Organization",
+      "page": 57
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 57
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 57
+    },
+    {
+      "level": 1,
+      "title": "2.1 Elements and Atoms: The Building Blocks of Matter",
+      "page": 58
+    },
+    {
+      "level": 1,
+      "title": "2.2 Chemical Bonds",
+      "page": 65
+    },
+    {
+      "level": 1,
+      "title": "2.3 Chemical Reactions",
+      "page": 69
+    },
+    {
+      "level": 1,
+      "title": "2.4 Inorganic Compounds Essential to Human Functioning",
+      "page": 72
+    },
+    {
+      "level": 1,
+      "title": "2.5 Organic Compounds Essential to Human Functioning",
+      "page": 79
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 93
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 94
+    },
+    {
+      "level": 1,
+      "title": "Interactive Link Questions",
+      "page": 96
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 96
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 99
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3 The Cellular Level of Organization",
+      "page": 101
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 101
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 101
+    },
+    {
+      "level": 1,
+      "title": "3.1 The Cell Membrane",
+      "page": 102
+    },
+    {
+      "level": 1,
+      "title": "3.2 The Cytoplasm and Cellular Organelles",
+      "page": 111
+    },
+    {
+      "level": 1,
+      "title": "3.3 The Nucleus and DNA Replication",
+      "page": 118
+    },
+    {
+      "level": 1,
+      "title": "3.4 Protein Synthesis",
+      "page": 123
+    },
+    {
+      "level": 1,
+      "title": "3.5 Cell Growth and Division",
+      "page": 127
+    },
+    {
+      "level": 1,
+      "title": "3.6 Cellular Differentiation",
+      "page": 132
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 136
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 138
+    },
+    {
+      "level": 1,
+      "title": "Interactive Link Questions",
+      "page": 140
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 140
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 143
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4 The Tissue Level of Organization",
+      "page": 145
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 145
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 145
+    },
+    {
+      "level": 1,
+      "title": "4.1 Types of Tissues",
+      "page": 146
+    },
+    {
+      "level": 1,
+      "title": "4.2 Epithelial Tissue",
+      "page": 150
+    },
+    {
+      "level": 1,
+      "title": "4.3 Connective Tissue Supports and Protects",
+      "page": 160
+    },
+    {
+      "level": 1,
+      "title": "4.4 Muscle Tissue and Motion",
+      "page": 167
+    },
+    {
+      "level": 1,
+      "title": "4.5 Nervous Tissue Mediates Perception and Response",
+      "page": 169
+    },
+    {
+      "level": 1,
+      "title": "4.6 Tissue Injury and Aging",
+      "page": 171
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 175
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 177
+    },
+    {
+      "level": 1,
+      "title": "Interactive Link Questions",
+      "page": 178
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 179
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 182
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5 The Integumentary System",
+      "page": 183
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 183
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 183
+    },
+    {
+      "level": 1,
+      "title": "5.1 Layers of the Skin",
+      "page": 183
+    },
+    {
+      "level": 1,
+      "title": "5.2 Accessory Structures of the Skin",
+      "page": 192
+    },
+    {
+      "level": 1,
+      "title": "5.3 Functions of the Integumentary System",
+      "page": 196
+    },
+    {
+      "level": 1,
+      "title": "5.4 Diseases, Disorders, and Injuries of the Integumentary System",
+      "page": 200
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 206
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 207
+    },
+    {
+      "level": 1,
+      "title": "Interactive Link Questions",
+      "page": 208
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 208
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 211
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6 Bone Tissue and the Skeletal System",
+      "page": 213
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 213
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 213
+    },
+    {
+      "level": 1,
+      "title": "6.1 The Functions of the Skeletal System",
+      "page": 213
+    },
+    {
+      "level": 1,
+      "title": "6.2 Bone Classification",
+      "page": 216
+    },
+    {
+      "level": 1,
+      "title": "6.3 Bone Structure",
+      "page": 218
+    },
+    {
+      "level": 1,
+      "title": "6.4 Bone Formation and Development",
+      "page": 228
+    },
+    {
+      "level": 1,
+      "title": "6.5 Fractures: Bone Repair",
+      "page": 234
+    },
+    {
+      "level": 1,
+      "title": "6.6 Exercise, Nutrition, Hormones, and Bone Tissue",
+      "page": 237
+    },
+    {
+      "level": 1,
+      "title": "6.7 Calcium Homeostasis: Interactions of the Skeletal System and Other Organ Systems",
+      "page": 241
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 243
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 244
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 245
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 250
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7 Axial Skeleton",
+      "page": 251
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 251
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 251
+    },
+    {
+      "level": 1,
+      "title": "7.1 Divisions of the Skeletal System",
+      "page": 252
+    },
+    {
+      "level": 1,
+      "title": "7.2 The Skull",
+      "page": 253
+    },
+    {
+      "level": 1,
+      "title": "7.3 The Vertebral Column",
+      "page": 272
+    },
+    {
+      "level": 1,
+      "title": "7.4 The Thoracic Cage",
+      "page": 283
+    },
+    {
+      "level": 1,
+      "title": "7.5 Embryonic Development of the Axial Skeleton",
+      "page": 284
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 287
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 291
+    },
+    {
+      "level": 1,
+      "title": "Interactive Link Questions",
+      "page": 294
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 294
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 296
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8 The Appendicular Skeleton",
+      "page": 299
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 299
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 299
+    },
+    {
+      "level": 1,
+      "title": "8.1 The Pectoral Girdle",
+      "page": 299
+    },
+    {
+      "level": 1,
+      "title": "8.2 Bones of the Upper Limb",
+      "page": 303
+    },
+    {
+      "level": 1,
+      "title": "8.3 The Pelvic Girdle and Pelvis",
+      "page": 311
+    },
+    {
+      "level": 1,
+      "title": "8.4 Bones of the Lower Limb",
+      "page": 316
+    },
+    {
+      "level": 1,
+      "title": "8.5 Development of the Appendicular Skeleton",
+      "page": 323
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 327
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 332
+    },
+    {
+      "level": 1,
+      "title": "Interactive Link Questions",
+      "page": 335
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 335
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 338
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9 Joints",
+      "page": 339
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 339
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 339
+    },
+    {
+      "level": 1,
+      "title": "9.1 Classification of Joints",
+      "page": 340
+    },
+    {
+      "level": 1,
+      "title": "9.2 Fibrous Joints",
+      "page": 342
+    },
+    {
+      "level": 1,
+      "title": "9.3 Cartilaginous Joints",
+      "page": 345
+    },
+    {
+      "level": 1,
+      "title": "9.4 Synovial Joints",
+      "page": 346
+    },
+    {
+      "level": 1,
+      "title": "9.5 Types of Body Movements",
+      "page": 353
+    },
+    {
+      "level": 1,
+      "title": "9.6 Anatomy of Selected Synovial Joints",
+      "page": 358
+    },
+    {
+      "level": 1,
+      "title": "9.7 Development of Joints",
+      "page": 370
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 372
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 375
+    },
+    {
+      "level": 1,
+      "title": "Interactive Link Questions",
+      "page": 378
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 380
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 383
+    },
+    {
+      "level": 0,
+      "title": "Chapter 10 Muscle Tissue",
+      "page": 385
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 385
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 385
+    },
+    {
+      "level": 1,
+      "title": "10.1 Overview of Muscle Tissues",
+      "page": 385
+    },
+    {
+      "level": 1,
+      "title": "10.2 Skeletal Muscle",
+      "page": 387
+    },
+    {
+      "level": 1,
+      "title": "10.3 Muscle Fiber Contraction and Relaxation",
+      "page": 392
+    },
+    {
+      "level": 1,
+      "title": "10.4 Nervous System Control of Muscle Tension",
+      "page": 400
+    },
+    {
+      "level": 1,
+      "title": "10.5 Types of Muscle Fibers",
+      "page": 405
+    },
+    {
+      "level": 1,
+      "title": "10.6 Exercise and Muscle Performance",
+      "page": 406
+    },
+    {
+      "level": 1,
+      "title": "10.7 Cardiac Muscle Tissue",
+      "page": 409
+    },
+    {
+      "level": 1,
+      "title": "10.8 Smooth Muscle",
+      "page": 411
+    },
+    {
+      "level": 1,
+      "title": "10.9 Development and Regeneration of Muscle Tissue",
+      "page": 414
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 416
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 417
+    },
+    {
+      "level": 1,
+      "title": "Interactive Link Questions",
+      "page": 419
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 419
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 422
+    },
+    {
+      "level": 0,
+      "title": "Chapter 11 The Muscular System",
+      "page": 425
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 425
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 425
+    },
+    {
+      "level": 1,
+      "title": "11.1 Interactions of Skeletal Muscles, Their Fascicle Arrangement, and Their Lever Systems",
+      "page": 425
+    },
+    {
+      "level": 1,
+      "title": "11.2 Naming Skeletal Muscles",
+      "page": 430
+    },
+    {
+      "level": 1,
+      "title": "11.3 Axial Muscles of the Head, Neck, and Back",
+      "page": 433
+    },
+    {
+      "level": 1,
+      "title": "11.4 Axial Muscles of the Abdominal Wall, and Thorax",
+      "page": 444
+    },
+    {
+      "level": 1,
+      "title": "11.5 Muscles of the Pectoral Girdle and Upper Limbs",
+      "page": 451
+    },
+    {
+      "level": 1,
+      "title": "11.6 Appendicular Muscles of the Pelvic Girdle and Lower Limbs",
+      "page": 462
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 471
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 475
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 477
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 480
+    },
+    {
+      "level": 0,
+      "title": "Chapter 12 The Nervous System and Nervous Tissue",
+      "page": 483
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 483
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 483
+    },
+    {
+      "level": 1,
+      "title": "12.1 Basic Structure and Function of the Nervous System",
+      "page": 484
+    },
+    {
+      "level": 1,
+      "title": "12.2 Nervous Tissue",
+      "page": 490
+    },
+    {
+      "level": 1,
+      "title": "12.3 The Function of Nervous Tissue",
+      "page": 497
+    },
+    {
+      "level": 1,
+      "title": "12.4 The Action Potential",
+      "page": 500
+    },
+    {
+      "level": 1,
+      "title": "12.5 Communication Between Neurons",
+      "page": 508
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 515
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 518
+    },
+    {
+      "level": 1,
+      "title": "Interactive Link Questions",
+      "page": 519
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 521
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 524
+    },
+    {
+      "level": 0,
+      "title": "Chapter 13 Anatomy of the Nervous System",
+      "page": 525
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 525
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 525
+    },
+    {
+      "level": 1,
+      "title": "13.1 The Embryologic Perspective",
+      "page": 526
+    },
+    {
+      "level": 1,
+      "title": "13.2 The Central Nervous System",
+      "page": 531
+    },
+    {
+      "level": 1,
+      "title": "13.3 Circulation and the Central Nervous System",
+      "page": 543
+    },
+    {
+      "level": 1,
+      "title": "13.4 The Peripheral Nervous System",
+      "page": 551
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 560
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 564
+    },
+    {
+      "level": 1,
+      "title": "Interactive Link Questions",
+      "page": 566
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 567
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 569
+    },
+    {
+      "level": 0,
+      "title": "Chapter 14 The Somatic Nervous System",
+      "page": 571
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 571
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 571
+    },
+    {
+      "level": 1,
+      "title": "14.1 Sensory Perception",
+      "page": 572
+    },
+    {
+      "level": 1,
+      "title": "14.2 Central Processing",
+      "page": 591
+    },
+    {
+      "level": 1,
+      "title": "14.3 Motor Responses",
+      "page": 603
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 611
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 615
+    },
+    {
+      "level": 1,
+      "title": "Interactive Link Questions",
+      "page": 617
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 618
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 620
+    },
+    {
+      "level": 0,
+      "title": "Chapter 15 The Autonomic Nervous System",
+      "page": 621
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 621
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 621
+    },
+    {
+      "level": 1,
+      "title": "15.1 Divisions of the Autonomic Nervous System",
+      "page": 622
+    },
+    {
+      "level": 1,
+      "title": "15.2 Autonomic Reflexes and Homeostasis",
+      "page": 631
+    },
+    {
+      "level": 1,
+      "title": "15.3 Central Control",
+      "page": 639
+    },
+    {
+      "level": 1,
+      "title": "15.4 Drugs that Affect the Autonomic System",
+      "page": 642
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 648
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 650
+    },
+    {
+      "level": 1,
+      "title": "Interactive Link Questions",
+      "page": 652
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 653
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 655
+    },
+    {
+      "level": 0,
+      "title": "Chapter 16 The Neurological Exam",
+      "page": 657
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 657
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 657
+    },
+    {
+      "level": 1,
+      "title": "16.1 Overview of the Neurological Exam",
+      "page": 658
+    },
+    {
+      "level": 1,
+      "title": "16.2 The Mental Status Exam",
+      "page": 661
+    },
+    {
+      "level": 1,
+      "title": "16.3 The Cranial Nerve Exam",
+      "page": 667
+    },
+    {
+      "level": 1,
+      "title": "16.4 The Sensory and Motor Exams",
+      "page": 676
+    },
+    {
+      "level": 1,
+      "title": "16.5 The Coordination and Gait Exams",
+      "page": 681
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 686
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 688
+    },
+    {
+      "level": 1,
+      "title": "Interactive Link Questions",
+      "page": 690
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 691
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 694
+    },
+    {
+      "level": 0,
+      "title": "Chapter 17 The Endocrine System",
+      "page": 695
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 695
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 695
+    },
+    {
+      "level": 1,
+      "title": "17.1 An Overview of the Endocrine System",
+      "page": 695
+    },
+    {
+      "level": 1,
+      "title": "17.2 Hormones",
+      "page": 698
+    },
+    {
+      "level": 1,
+      "title": "17.3 The Pituitary Gland and Hypothalamus",
+      "page": 707
+    },
+    {
+      "level": 1,
+      "title": "17.4 The Thyroid Gland",
+      "page": 714
+    },
+    {
+      "level": 1,
+      "title": "17.5 The Parathyroid Glands",
+      "page": 719
+    },
+    {
+      "level": 1,
+      "title": "17.6 The Adrenal Glands",
+      "page": 722
+    },
+    {
+      "level": 1,
+      "title": "17.7 The Pineal Gland",
+      "page": 725
+    },
+    {
+      "level": 1,
+      "title": "17.8 Gonadal and Placental Hormones",
+      "page": 726
+    },
+    {
+      "level": 1,
+      "title": "17.9 The Endocrine Pancreas",
+      "page": 727
+    },
+    {
+      "level": 1,
+      "title": "17.10 Organs with Secondary Endocrine Functions",
+      "page": 731
+    },
+    {
+      "level": 1,
+      "title": "17.11 Development and Aging of the Endocrine System",
+      "page": 734
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 736
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 738
+    },
+    {
+      "level": 1,
+      "title": "Interactive Link Questions",
+      "page": 740
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 740
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 744
+    },
+    {
+      "level": 0,
+      "title": "Chapter 18 The Cardiovascular System: Blood",
+      "page": 747
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 747
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 747
+    },
+    {
+      "level": 1,
+      "title": "18.1 An Overview of Blood",
+      "page": 747
+    },
+    {
+      "level": 1,
+      "title": "18.2 Production of the Formed Elements",
+      "page": 752
+    },
+    {
+      "level": 1,
+      "title": "18.3 Erythrocytes",
+      "page": 755
+    },
+    {
+      "level": 1,
+      "title": "18.4 Leukocytes and Platelets",
+      "page": 763
+    },
+    {
+      "level": 1,
+      "title": "18.5 Hemostasis",
+      "page": 769
+    },
+    {
+      "level": 1,
+      "title": "18.6 Blood Typing",
+      "page": 775
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 780
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 782
+    },
+    {
+      "level": 1,
+      "title": "Interactive Link Questions",
+      "page": 783
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 784
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 786
+    },
+    {
+      "level": 0,
+      "title": "Chapter 19 The Cardiovascular System: The Heart",
+      "page": 789
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 789
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 789
+    },
+    {
+      "level": 1,
+      "title": "19.1 Heart Anatomy",
+      "page": 790
+    },
+    {
+      "level": 1,
+      "title": "19.2 Cardiac Muscle and Electrical Activity",
+      "page": 810
+    },
+    {
+      "level": 1,
+      "title": "19.3 Cardiac Cycle",
+      "page": 822
+    },
+    {
+      "level": 1,
+      "title": "19.4 Cardiac Physiology",
+      "page": 826
+    },
+    {
+      "level": 1,
+      "title": "19.5 Development of the Heart",
+      "page": 837
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 839
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 843
+    },
+    {
+      "level": 1,
+      "title": "Interactive Link Questions",
+      "page": 844
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 844
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 847
+    },
+    {
+      "level": 0,
+      "title": "Chapter 20 The Cardiovascular System: Blood Vessels and Circulation",
+      "page": 849
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 849
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 849
+    },
+    {
+      "level": 1,
+      "title": "20.1 Structure and Function of Blood Vessels",
+      "page": 850
+    },
+    {
+      "level": 1,
+      "title": "20.2 Blood Flow, Blood Pressure, and Resistance",
+      "page": 861
+    },
+    {
+      "level": 1,
+      "title": "20.3 Capillary Exchange",
+      "page": 870
+    },
+    {
+      "level": 1,
+      "title": "20.4 Homeostatic Regulation of the Vascular System",
+      "page": 872
+    },
+    {
+      "level": 1,
+      "title": "20.5 Circulatory Pathways",
+      "page": 882
+    },
+    {
+      "level": 1,
+      "title": "20.6 Development of Blood Vessels and Fetal Circulation",
+      "page": 918
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 921
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 927
+    },
+    {
+      "level": 1,
+      "title": "Interactive Link Questions",
+      "page": 929
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 929
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 932
+    },
+    {
+      "level": 0,
+      "title": "Chapter 21 The Lymphatic and Immune System",
+      "page": 933
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 933
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 933
+    },
+    {
+      "level": 1,
+      "title": "21.1 Anatomy of the Lymphatic and Immune Systems",
+      "page": 934
+    },
+    {
+      "level": 1,
+      "title": "21.2 Barrier Defenses and the Innate Immune Response",
+      "page": 945
+    },
+    {
+      "level": 1,
+      "title": "21.3 The Adaptive Immune Response: T lymphocytes and Their Functional Types",
+      "page": 952
+    },
+    {
+      "level": 1,
+      "title": "21.4 The Adaptive Immune Response: B-lymphocytes and Antibodies",
+      "page": 960
+    },
+    {
+      "level": 1,
+      "title": "21.5 The Immune Response against Pathogens",
+      "page": 966
+    },
+    {
+      "level": 1,
+      "title": "21.6 Diseases Associated with Depressed or Overactive Immune Responses",
+      "page": 970
+    },
+    {
+      "level": 1,
+      "title": "21.7 Transplantation and Cancer Immunology",
+      "page": 974
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 980
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 982
+    },
+    {
+      "level": 1,
+      "title": "Interactive Link Questions",
+      "page": 983
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 984
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 988
+    },
+    {
+      "level": 0,
+      "title": "Chapter 22 The Respiratory System",
+      "page": 989
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 989
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 989
+    },
+    {
+      "level": 1,
+      "title": "22.1 Organs and Structures of the Respiratory System",
+      "page": 990
+    },
+    {
+      "level": 1,
+      "title": "22.2 The Lungs",
+      "page": 1001
+    },
+    {
+      "level": 1,
+      "title": "22.3 The Process of Breathing",
+      "page": 1003
+    },
+    {
+      "level": 1,
+      "title": "22.4 Gas Exchange",
+      "page": 1012
+    },
+    {
+      "level": 1,
+      "title": "22.5 Transport of Gases",
+      "page": 1017
+    },
+    {
+      "level": 1,
+      "title": "22.6 Modifications in Respiratory Functions",
+      "page": 1023
+    },
+    {
+      "level": 1,
+      "title": "22.7 Embryonic Development of the Respiratory System",
+      "page": 1025
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1028
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 1030
+    },
+    {
+      "level": 1,
+      "title": "Interactive Link Questions",
+      "page": 1033
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 1034
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 1037
+    },
+    {
+      "level": 0,
+      "title": "Chapter 23 The Digestive System",
+      "page": 1039
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 1039
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 1039
+    },
+    {
+      "level": 1,
+      "title": "23.1 Overview of the Digestive System",
+      "page": 1039
+    },
+    {
+      "level": 1,
+      "title": "23.2 Digestive System Processes and Regulation",
+      "page": 1045
+    },
+    {
+      "level": 1,
+      "title": "23.3 The Mouth, Pharynx, and Esophagus",
+      "page": 1050
+    },
+    {
+      "level": 1,
+      "title": "23.4 The Stomach",
+      "page": 1060
+    },
+    {
+      "level": 1,
+      "title": "23.5 The Small and Large Intestines",
+      "page": 1066
+    },
+    {
+      "level": 1,
+      "title": "23.6 Accessory Organs in Digestion: The Liver, Pancreas, and Gallbladder",
+      "page": 1076
+    },
+    {
+      "level": 1,
+      "title": "23.7 Chemical Digestion and Absorption: A Closer Look",
+      "page": 1081
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1092
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 1095
+    },
+    {
+      "level": 1,
+      "title": "Interactive Link Questions",
+      "page": 1096
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 1097
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 1100
+    },
+    {
+      "level": 0,
+      "title": "Chapter 24 Metabolism and Nutrition",
+      "page": 1101
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 1101
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 1101
+    },
+    {
+      "level": 1,
+      "title": "24.1 Overview of Metabolic Reactions",
+      "page": 1102
+    },
+    {
+      "level": 1,
+      "title": "24.2 Carbohydrate Metabolism",
+      "page": 1107
+    },
+    {
+      "level": 1,
+      "title": "24.3 Lipid Metabolism",
+      "page": 1119
+    },
+    {
+      "level": 1,
+      "title": "24.4 Protein Metabolism",
+      "page": 1125
+    },
+    {
+      "level": 1,
+      "title": "24.5 Metabolic States of the Body",
+      "page": 1131
+    },
+    {
+      "level": 1,
+      "title": "24.6 Energy and Heat Balance",
+      "page": 1135
+    },
+    {
+      "level": 1,
+      "title": "24.7 Nutrition and Diet",
+      "page": 1137
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1145
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 1146
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 1148
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 1152
+    },
+    {
+      "level": 0,
+      "title": "Chapter 25 The Urinary System",
+      "page": 1153
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 1153
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 1153
+    },
+    {
+      "level": 1,
+      "title": "25.1 Physical Characteristics of Urine",
+      "page": 1154
+    },
+    {
+      "level": 1,
+      "title": "25.2 Gross Anatomy of Urine Transport",
+      "page": 1157
+    },
+    {
+      "level": 1,
+      "title": "25.3 Gross Anatomy of the Kidney",
+      "page": 1161
+    },
+    {
+      "level": 1,
+      "title": "25.4 Microscopic Anatomy of the Kidney",
+      "page": 1165
+    },
+    {
+      "level": 1,
+      "title": "25.5 Physiology of Urine Formation",
+      "page": 1169
+    },
+    {
+      "level": 1,
+      "title": "25.6 Tubular Reabsorption",
+      "page": 1172
+    },
+    {
+      "level": 1,
+      "title": "25.7 Regulation of Renal Blood Flow",
+      "page": 1181
+    },
+    {
+      "level": 1,
+      "title": "25.8 Endocrine Regulation of Kidney Function",
+      "page": 1183
+    },
+    {
+      "level": 1,
+      "title": "25.9 Regulation of Fluid Volume and Composition",
+      "page": 1185
+    },
+    {
+      "level": 1,
+      "title": "25.10 The Urinary System and Homeostasis",
+      "page": 1187
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1191
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 1193
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 1195
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 1198
+    },
+    {
+      "level": 0,
+      "title": "Chapter 26 Fluid, Electrolyte, and Acid-Base Balance",
+      "page": 1201
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 1201
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 1201
+    },
+    {
+      "level": 1,
+      "title": "26.1 Body Fluids and Fluid Compartments",
+      "page": 1201
+    },
+    {
+      "level": 1,
+      "title": "26.2 Water Balance",
+      "page": 1209
+    },
+    {
+      "level": 1,
+      "title": "26.3 Electrolyte Balance",
+      "page": 1212
+    },
+    {
+      "level": 1,
+      "title": "26.4 Acid-Base Balance",
+      "page": 1217
+    },
+    {
+      "level": 1,
+      "title": "26.5 Disorders of Acid-Base Balance",
+      "page": 1222
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1226
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 1226
+    },
+    {
+      "level": 1,
+      "title": "Interactive Link Questions",
+      "page": 1227
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 1227
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 1230
+    },
+    {
+      "level": 0,
+      "title": "Chapter 27 The Reproductive System",
+      "page": 1231
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 1231
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 1231
+    },
+    {
+      "level": 1,
+      "title": "27.1 Anatomy and Physiology of the Testicular Reproductive System",
+      "page": 1232
+    },
+    {
+      "level": 1,
+      "title": "27.2 Anatomy and Physiology of the Ovarian Reproductive System",
+      "page": 1242
+    },
+    {
+      "level": 1,
+      "title": "27.3 Development of the Male and Female Reproductive Systems",
+      "page": 1258
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1262
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 1264
+    },
+    {
+      "level": 1,
+      "title": "Interactive Link Questions",
+      "page": 1265
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 1265
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 1267
+    },
+    {
+      "level": 0,
+      "title": "Chapter 28 Development and Inheritance",
+      "page": 1269
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 1269
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 1269
+    },
+    {
+      "level": 1,
+      "title": "28.1 Fertilization",
+      "page": 1269
+    },
+    {
+      "level": 1,
+      "title": "28.2 Embryonic Development",
+      "page": 1274
+    },
+    {
+      "level": 1,
+      "title": "28.3 Fetal Development",
+      "page": 1285
+    },
+    {
+      "level": 1,
+      "title": "28.4 Changes During Pregnancy, Labor, and Birth",
+      "page": 1289
+    },
+    {
+      "level": 1,
+      "title": "28.5 Adjustments of the Infant at Birth and Postnatal Stages",
+      "page": 1296
+    },
+    {
+      "level": 1,
+      "title": "28.6 Lactation",
+      "page": 1298
+    },
+    {
+      "level": 1,
+      "title": "28.7 Patterns of Inheritance",
+      "page": 1302
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1312
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 1314
+    },
+    {
+      "level": 1,
+      "title": "Interactive Link Questions",
+      "page": 1316
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 1316
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 1319
+    },
+    {
+      "level": 0,
+      "title": "References",
+      "page": 1321
+    },
+    {
+      "level": 1,
+      "title": "3.2 The Cytoplasm and Cellular Organelles",
+      "page": 1321
+    },
+    {
+      "level": 1,
+      "title": "4.5 Nervous Tissue Mediates Perception and Response",
+      "page": 1321
+    },
+    {
+      "level": 1,
+      "title": "4.6 Tissue Injury and Aging",
+      "page": 1321
+    },
+    {
+      "level": 1,
+      "title": "5.3 Functions of the Integumentary System",
+      "page": 1321
+    },
+    {
+      "level": 1,
+      "title": "5.4 Diseases, Disorders, and Injuries of the Integumentary System",
+      "page": 1321
+    },
+    {
+      "level": 1,
+      "title": "7.2 The Skull",
+      "page": 1321
+    },
+    {
+      "level": 1,
+      "title": "12.1 Basic Structure and Function of the Nervous System",
+      "page": 1321
+    },
+    {
+      "level": 1,
+      "title": "18.6 Blood Typing",
+      "page": 1322
+    },
+    {
+      "level": 1,
+      "title": "19.4 Cardiac Physiology",
+      "page": 1322
+    },
+    {
+      "level": 1,
+      "title": "20.4 Homeostatic Regulation of the Vascular System",
+      "page": 1322
+    },
+    {
+      "level": 1,
+      "title": "21.7 Transplantation and Cancer Immunology",
+      "page": 1322
+    },
+    {
+      "level": 1,
+      "title": "22.1 Organs and Structures of the Respiratory System",
+      "page": 1322
+    },
+    {
+      "level": 1,
+      "title": "23.3 The Mouth, Pharynx, and Esophagus",
+      "page": 1322
+    },
+    {
+      "level": 1,
+      "title": "23.5 The Small and Large Intestines",
+      "page": 1322
+    },
+    {
+      "level": 1,
+      "title": "25.10 The Urinary System and Homeostasis",
+      "page": 1323
+    },
+    {
+      "level": 0,
+      "title": "Index",
+      "page": 1325
+    }
+  ],
+  "description": "Anatomy and Physiology 2e is developed to meet the scope and sequence for a two-semester human anatomy and physiology course for life science and allied health majors. The book is organized by body systems. The revision focuses on inclusive and equitable instruction and includes new student support. Illustrations have been extensively revised to be clearer and more inclusive. The web-based version of Anatomy and Physiology 2e also features links to surgical videos, histology, and interactive diagrams. Please learn more about the changes by previewing the preface.The first edition of Anatomy and Physiology by OpenStax is available in web view here.If you have encountered a white screen while accessing your OpenStax textbook, our developers suggest closing all of your OpenStax.org tabs and then loading the book again.",
+  "toc_source": "pdf_outline"
+}

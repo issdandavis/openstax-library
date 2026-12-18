@@ -1,0 +1,26 @@
+OpenStax Library — license notice
+
+The textbooks in this repository are published by OpenStax, Rice University, and are
+provided under Creative Commons licenses. Each book keeps its own license:
+
+  * Creative Commons Attribution 4.0 International (CC BY 4.0)
+    https://creativecommons.org/licenses/by/4.0/
+  * Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)
+    https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+See ATTRIBUTION.md and the "license" field of each book in catalog.json for which
+license applies to which book. Books under CC BY-NC-SA 4.0 may be shared and adapted
+for NONCOMMERCIAL purposes only, with attribution, and adaptations must be shared
+under the same license.
+
+Required attribution for redistributed content: "Access for free at https://openstax.org".
+
+The extracted text (text.txt) and Markdown (book.md) files are copies of the textbook
+content and are covered by the same license as their source book.
+
+The catalog metadata and repository scripts compiled for this collection (catalog.json,
+meta.json, README.md) are provided for personal and educational use alongside the books.
+
+The OpenStax name, OpenStax logo, OpenStax book covers, and the Rice University name and
+logo are trademarks of Rice University and are not subject to the Creative Commons licenses.
+This repository is not endorsed by or affiliated with OpenStax or Rice University.

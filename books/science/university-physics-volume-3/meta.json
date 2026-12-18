@@ -1,0 +1,811 @@
+{
+  "title": "University Physics Volume 3",
+  "slug": "university-physics-volume-3",
+  "openstax_id": 95,
+  "language": "en",
+  "authors": [
+    "Stephen D. Druger",
+    "Alice Kolakowska",
+    "Samuel J. Ling",
+    "David Anderson",
+    "Daniel Bowman",
+    "Jeff Sanny",
+    "Dedra Demaree",
+    "Edw. S. Ginsberg",
+    "Joseph Trout",
+    "Gerald Friedman",
+    "Lev Gasparov",
+    "Lee LaRue",
+    "Mark Lattery",
+    "Richard Ludlow",
+    "Patrick Motl",
+    "Tao Pang",
+    "Kenneth Podolak",
+    "William Moebs",
+    "Kevin Wheelock",
+    "David Smith",
+    "Takashi Sato"
+  ],
+  "subjects": [
+    "Science"
+  ],
+  "primary_subject": "Science",
+  "k12_subjects": [
+    {
+      "category": "Science",
+      "name": "Physics"
+    },
+    {
+      "category": "Science",
+      "name": "Science"
+    },
+    {
+      "category": "Career and Technical Education",
+      "name": "Career & Technical Education"
+    }
+  ],
+  "cte_pathways": [
+    "Career & Technical Education"
+  ],
+  "book_state": "live",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY-NC-SA 4.0",
+  "isbn_digital": "978-1-947172-22-7",
+  "isbn_print": "978-1-938168-18-5",
+  "official_web_url": "https://openstax.org/details/books/university-physics-volume-3",
+  "online_reader_url": "https://openstax.org/books/university-physics-volume-3/pages/1-introduction",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/university-physics-volume-3_-_WEB.pdf",
+  "pdf_filename": "university-physics-volume-3.pdf",
+  "pdf_bytes": 53457236,
+  "page_count": 597,
+  "word_count": 225335,
+  "text_paths": [
+    "books/science/university-physics-volume-3/text.txt"
+  ],
+  "markdown_paths": [
+    "books/science/university-physics-volume-3/book.md"
+  ],
+  "chapters": [
+    "Chapter 1 The Nature of Light",
+    "Chapter 2 Geometric Optics and Image Formation",
+    "Chapter 3 Interference",
+    "Chapter 4 Diffraction",
+    "Chapter 5 Relativity",
+    "Chapter 6 Photons and Matter Waves",
+    "Chapter 7 Quantum Mechanics",
+    "Chapter 8 Atomic Structure",
+    "Chapter 9 Condensed Matter Physics",
+    "Chapter 10 Nuclear Physics",
+    "Chapter 11 Particle Physics and Cosmology"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contents",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 11
+    },
+    {
+      "level": 1,
+      "title": "About OpenStax",
+      "page": 11
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1 The Nature of Light",
+      "page": 15
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 15
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 15
+    },
+    {
+      "level": 1,
+      "title": "1.1 The Propagation of Light",
+      "page": 16
+    },
+    {
+      "level": 1,
+      "title": "1.2 The Law of Reflection",
+      "page": 20
+    },
+    {
+      "level": 1,
+      "title": "1.3 Refraction",
+      "page": 23
+    },
+    {
+      "level": 1,
+      "title": "1.4 Total Internal Reflection",
+      "page": 26
+    },
+    {
+      "level": 1,
+      "title": "1.5 Dispersion",
+      "page": 32
+    },
+    {
+      "level": 1,
+      "title": "1.6 Huygens’s Principle",
+      "page": 36
+    },
+    {
+      "level": 1,
+      "title": "1.7 Polarization",
+      "page": 40
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 50
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2 Geometric Optics and Image Formation",
+      "page": 59
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 59
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 59
+    },
+    {
+      "level": 1,
+      "title": "2.1 Images Formed by Plane Mirrors",
+      "page": 59
+    },
+    {
+      "level": 1,
+      "title": "2.2 Spherical Mirrors",
+      "page": 61
+    },
+    {
+      "level": 1,
+      "title": "2.3 Images Formed by Refraction",
+      "page": 72
+    },
+    {
+      "level": 1,
+      "title": "2.4 Thin Lenses",
+      "page": 75
+    },
+    {
+      "level": 1,
+      "title": "2.5 The Eye",
+      "page": 86
+    },
+    {
+      "level": 1,
+      "title": "2.6 The Camera",
+      "page": 93
+    },
+    {
+      "level": 1,
+      "title": "2.7 The Simple Magnifier",
+      "page": 95
+    },
+    {
+      "level": 1,
+      "title": "2.8 Microscopes and Telescopes",
+      "page": 98
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 107
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3 Interference",
+      "page": 119
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 119
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 119
+    },
+    {
+      "level": 1,
+      "title": "3.1 Young's Double-Slit Interference",
+      "page": 119
+    },
+    {
+      "level": 1,
+      "title": "3.2 Mathematics of Interference",
+      "page": 123
+    },
+    {
+      "level": 1,
+      "title": "3.3 Multiple-Slit Interference",
+      "page": 125
+    },
+    {
+      "level": 1,
+      "title": "3.4 Interference in Thin Films",
+      "page": 127
+    },
+    {
+      "level": 1,
+      "title": "3.5 The Michelson Interferometer",
+      "page": 133
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 138
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4 Diffraction",
+      "page": 145
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 145
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 145
+    },
+    {
+      "level": 1,
+      "title": "4.1 Single-Slit Diffraction",
+      "page": 146
+    },
+    {
+      "level": 1,
+      "title": "4.2 Intensity in Single-Slit Diffraction",
+      "page": 150
+    },
+    {
+      "level": 1,
+      "title": "4.3 Double-Slit Diffraction",
+      "page": 155
+    },
+    {
+      "level": 1,
+      "title": "4.4 Diffraction Gratings",
+      "page": 157
+    },
+    {
+      "level": 1,
+      "title": "4.5 Circular Apertures and Resolution",
+      "page": 162
+    },
+    {
+      "level": 1,
+      "title": "4.6 X-Ray Diffraction",
+      "page": 168
+    },
+    {
+      "level": 1,
+      "title": "4.7 Holography",
+      "page": 170
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 173
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5 Relativity",
+      "page": 183
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 183
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 183
+    },
+    {
+      "level": 1,
+      "title": "5.1 Invariance of Physical Laws",
+      "page": 184
+    },
+    {
+      "level": 1,
+      "title": "5.2 Relativity of Simultaneity",
+      "page": 186
+    },
+    {
+      "level": 1,
+      "title": "5.3 Time Dilation",
+      "page": 189
+    },
+    {
+      "level": 1,
+      "title": "5.4 Length Contraction",
+      "page": 198
+    },
+    {
+      "level": 1,
+      "title": "5.5 The Lorentz Transformation",
+      "page": 203
+    },
+    {
+      "level": 1,
+      "title": "5.6 Relativistic Velocity Transformation",
+      "page": 213
+    },
+    {
+      "level": 1,
+      "title": "5.7 Doppler Effect for Light",
+      "page": 216
+    },
+    {
+      "level": 1,
+      "title": "5.8 Relativistic Momentum",
+      "page": 219
+    },
+    {
+      "level": 1,
+      "title": "5.9 Relativistic Energy",
+      "page": 221
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 230
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6 Photons and Matter Waves",
+      "page": 241
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 241
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 241
+    },
+    {
+      "level": 1,
+      "title": "6.1 Blackbody Radiation",
+      "page": 242
+    },
+    {
+      "level": 1,
+      "title": "6.2 Photoelectric Effect",
+      "page": 250
+    },
+    {
+      "level": 1,
+      "title": "6.3 The Compton Effect",
+      "page": 256
+    },
+    {
+      "level": 1,
+      "title": "6.4 Bohr’s Model of the Hydrogen Atom",
+      "page": 260
+    },
+    {
+      "level": 1,
+      "title": "6.5 De Broglie’s Matter Waves",
+      "page": 269
+    },
+    {
+      "level": 1,
+      "title": "6.6 Wave-Particle Duality",
+      "page": 276
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 282
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7 Quantum Mechanics",
+      "page": 295
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 295
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 295
+    },
+    {
+      "level": 1,
+      "title": "7.1 Wave Functions",
+      "page": 295
+    },
+    {
+      "level": 1,
+      "title": "7.2 The Heisenberg Uncertainty Principle",
+      "page": 307
+    },
+    {
+      "level": 1,
+      "title": "7.3 The Schrӧdinger Equation",
+      "page": 311
+    },
+    {
+      "level": 1,
+      "title": "7.4 The Quantum Particle in a Box",
+      "page": 314
+    },
+    {
+      "level": 1,
+      "title": "7.5 The Quantum Harmonic Oscillator",
+      "page": 320
+    },
+    {
+      "level": 1,
+      "title": "7.6 The Quantum Tunneling of Particles through Potential Barriers",
+      "page": 326
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 337
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8 Atomic Structure",
+      "page": 347
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 347
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 347
+    },
+    {
+      "level": 1,
+      "title": "8.1 The Hydrogen Atom",
+      "page": 348
+    },
+    {
+      "level": 1,
+      "title": "8.2 Orbital Magnetic Dipole Moment of the Electron",
+      "page": 357
+    },
+    {
+      "level": 1,
+      "title": "8.3 Electron Spin",
+      "page": 361
+    },
+    {
+      "level": 1,
+      "title": "8.4 The Exclusion Principle and the Periodic Table",
+      "page": 365
+    },
+    {
+      "level": 1,
+      "title": "8.5 Atomic Spectra and X-rays",
+      "page": 371
+    },
+    {
+      "level": 1,
+      "title": "8.6 Lasers",
+      "page": 381
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 385
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9 Condensed Matter Physics",
+      "page": 393
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 393
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 393
+    },
+    {
+      "level": 1,
+      "title": "9.1 Types of Molecular Bonds",
+      "page": 393
+    },
+    {
+      "level": 1,
+      "title": "9.2 Molecular Spectra",
+      "page": 399
+    },
+    {
+      "level": 1,
+      "title": "9.3 Bonding in Crystalline Solids",
+      "page": 402
+    },
+    {
+      "level": 1,
+      "title": "9.4 Free Electron Model of Metals",
+      "page": 409
+    },
+    {
+      "level": 1,
+      "title": "9.5 Band Theory of Solids",
+      "page": 413
+    },
+    {
+      "level": 1,
+      "title": "9.6 Semiconductors and Doping",
+      "page": 417
+    },
+    {
+      "level": 1,
+      "title": "9.7 Semiconductor Devices",
+      "page": 420
+    },
+    {
+      "level": 1,
+      "title": "9.8 Superconductivity",
+      "page": 426
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 433
+    },
+    {
+      "level": 0,
+      "title": "Chapter 10 Nuclear Physics",
+      "page": 441
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 441
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 441
+    },
+    {
+      "level": 1,
+      "title": "10.1 Properties of Nuclei",
+      "page": 442
+    },
+    {
+      "level": 1,
+      "title": "10.2 Nuclear Binding Energy",
+      "page": 447
+    },
+    {
+      "level": 1,
+      "title": "10.3 Radioactive Decay",
+      "page": 450
+    },
+    {
+      "level": 1,
+      "title": "10.4 Nuclear Reactions",
+      "page": 455
+    },
+    {
+      "level": 1,
+      "title": "10.5 Fission",
+      "page": 464
+    },
+    {
+      "level": 1,
+      "title": "10.6 Nuclear Fusion",
+      "page": 470
+    },
+    {
+      "level": 1,
+      "title": "10.7 Medical Applications and Biological Effects of Nuclear Radiation",
+      "page": 475
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 484
+    },
+    {
+      "level": 0,
+      "title": "Chapter 11 Particle Physics and Cosmology",
+      "page": 493
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 493
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 493
+    },
+    {
+      "level": 1,
+      "title": "11.1 Introduction to Particle Physics",
+      "page": 494
+    },
+    {
+      "level": 1,
+      "title": "11.2 Particle Conservation Laws",
+      "page": 499
+    },
+    {
+      "level": 1,
+      "title": "11.3 Quarks",
+      "page": 504
+    },
+    {
+      "level": 1,
+      "title": "11.4 Particle Accelerators and Detectors",
+      "page": 508
+    },
+    {
+      "level": 1,
+      "title": "11.5 The Standard Model",
+      "page": 516
+    },
+    {
+      "level": 1,
+      "title": "11.6 The Big Bang",
+      "page": 521
+    },
+    {
+      "level": 1,
+      "title": "11.7 Evolution of the Early Universe",
+      "page": 526
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 533
+    },
+    {
+      "level": 0,
+      "title": "Appendix A Units",
+      "page": 541
+    },
+    {
+      "level": 0,
+      "title": "Appendix B Conversion Factors",
+      "page": 545
+    },
+    {
+      "level": 0,
+      "title": "Appendix C Fundamental Constants",
+      "page": 549
+    },
+    {
+      "level": 0,
+      "title": "Appendix D Astronomical Data",
+      "page": 551
+    },
+    {
+      "level": 0,
+      "title": "Appendix E Mathematical Formulas",
+      "page": 553
+    },
+    {
+      "level": 0,
+      "title": "Appendix F Chemistry",
+      "page": 557
+    },
+    {
+      "level": 0,
+      "title": "Appendix G The Greek Alphabet",
+      "page": 559
+    },
+    {
+      "level": 0,
+      "title": "Answer Key",
+      "page": 561
+    },
+    {
+      "level": 1,
+      "title": "Chapter 1",
+      "page": 561
+    },
+    {
+      "level": 1,
+      "title": "Chapter 2",
+      "page": 563
+    },
+    {
+      "level": 1,
+      "title": "Chapter 3",
+      "page": 569
+    },
+    {
+      "level": 1,
+      "title": "Chapter 4",
+      "page": 570
+    },
+    {
+      "level": 1,
+      "title": "Chapter 5",
+      "page": 572
+    },
+    {
+      "level": 1,
+      "title": "Chapter 6",
+      "page": 576
+    },
+    {
+      "level": 1,
+      "title": "Chapter 7",
+      "page": 578
+    },
+    {
+      "level": 1,
+      "title": "Chapter 8",
+      "page": 580
+    },
+    {
+      "level": 1,
+      "title": "Chapter 9",
+      "page": 583
+    },
+    {
+      "level": 1,
+      "title": "Chapter 10",
+      "page": 586
+    },
+    {
+      "level": 1,
+      "title": "Chapter 11",
+      "page": 589
+    },
+    {
+      "level": 0,
+      "title": "Index",
+      "page": 593
+    },
+    {
+      "level": 0,
+      "title": "UniversityPhysicsVolume3.pdf",
+      "page": 1
+    },
+    {
+      "level": 1,
+      "title": "Blank Page",
+      "page": 2
+    }
+  ],
+  "description": "University Physics is a three-volume collection that meets the scope and sequence requirements for two- and three-semester calculus-based physics courses. Volume 1 covers mechanics, sound, oscillations, and waves. Volume 2 covers thermodynamics, electricity, and magnetism, and Volume 3 covers optics and modern physics. This textbook emphasizes connections between theory and application, making physics concepts interesting and accessible to students while maintaining the mathematical rigor inherent in the subject. Frequent, strong examples focus on how to approach a problem, how to work with the equations, and how to check and generalize the result.",
+  "toc_source": "pdf_outline"
+}

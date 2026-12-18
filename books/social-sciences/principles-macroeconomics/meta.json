@@ -1,0 +1,991 @@
+{
+  "title": "Principles of Macroeconomics",
+  "slug": "principles-macroeconomics",
+  "openstax_id": 41,
+  "language": "en",
+  "authors": [
+    "David Shapiro",
+    "Ralph Sonenshine",
+    "Craig Richardson",
+    "Steven A. Greenlaw",
+    "Timothy Taylor",
+    "Eric Dodge",
+    "Cynthia Gamez",
+    "Andres Jauregui",
+    "Diane Keenan",
+    "Dan MacDonald",
+    "Amyaz Moledina"
+  ],
+  "subjects": [
+    "Social Sciences"
+  ],
+  "primary_subject": "Social Sciences",
+  "k12_subjects": [],
+  "cte_pathways": [],
+  "book_state": "retired",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_from_pdf": "CC BY 4.0",
+  "isbn_digital": "978-1-947172-30-2",
+  "isbn_print": "978-1-938168-25-3",
+  "official_web_url": "https://openstax.org/details/books/principles-macroeconomics",
+  "online_reader_url": "",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/PrinciplesofMacroeconomics-OP.pdf",
+  "pdf_filename": "principles-macroeconomics.pdf",
+  "pdf_bytes": 82687108,
+  "page_count": 610,
+  "word_count": 295700,
+  "text_paths": [
+    "books/social-sciences/principles-macroeconomics/text.txt"
+  ],
+  "markdown_paths": [
+    "books/social-sciences/principles-macroeconomics/book.md"
+  ],
+  "chapters": [
+    "Chapter 1. Welcome to Economics!",
+    "Chapter 2. Choice in a World of Scarcity",
+    "Chapter 3. Demand and Supply",
+    "Chapter 4. Labor and Financial Markets",
+    "Chapter 5. Elasticity",
+    "Chapter 6. The Macroeconomic Perspective",
+    "Chapter 7. Economic Growth",
+    "Chapter 8. Unemployment",
+    "Chapter 9. Inflation",
+    "Chapter 10. The International Trade and Capital Flows",
+    "Chapter 11. The Aggregate Demand/Aggregate Supply Model",
+    "Chapter 12. The Keynesian Perspective",
+    "Chapter 13. The Neoclassical Perspective",
+    "Chapter 14. Money and Banking",
+    "Chapter 15. Monetary Policy and Bank Regulation",
+    "Chapter 16. Exchange Rates and International Capital Flows",
+    "Chapter 17. Government Budgets and Fiscal Policy",
+    "Chapter 18. The Impacts of Government Borrowing",
+    "Chapter 19. Macroeconomic Policy Around the World",
+    "Chapter 20. International Trade",
+    "Chapter 21. Globalization and Protectionism"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 11
+    },
+    {
+      "level": 1,
+      "title": "1. About OpenStax",
+      "page": 11
+    },
+    {
+      "level": 1,
+      "title": "2. About OpenStax’s Resources",
+      "page": 11
+    },
+    {
+      "level": 1,
+      "title": "3. About Principles of Macroeconomics",
+      "page": 11
+    },
+    {
+      "level": 1,
+      "title": "4. About Our Team",
+      "page": 14
+    },
+    {
+      "level": 1,
+      "title": "5. Ancillaries",
+      "page": 16
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1. Welcome to Economics!",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "1.1. What Economics Is and Why It's Important*",
+      "page": 18
+    },
+    {
+      "level": 1,
+      "title": "1.2. Microeconomics and Macroeconomics*",
+      "page": 22
+    },
+    {
+      "level": 1,
+      "title": "1.3. How Economists Use Theories and Models to Understand Economic Issues*",
+      "page": 23
+    },
+    {
+      "level": 1,
+      "title": "1.4. How Economies Can Be Organized: An Overview of Economic Systems*",
+      "page": 25
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 31
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2. Choice in a World of Scarcity",
+      "page": 35
+    },
+    {
+      "level": 1,
+      "title": "2.1. How Individuals Make Choices Based on Their Budget Constraint*",
+      "page": 36
+    },
+    {
+      "level": 1,
+      "title": "2.2. The Production Possibilities Frontier and Social Choices*",
+      "page": 41
+    },
+    {
+      "level": 1,
+      "title": "2.3. Confronting Objections to the Economic Approach*",
+      "page": 46
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 50
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3. Demand and Supply",
+      "page": 53
+    },
+    {
+      "level": 1,
+      "title": "3.1. Demand, Supply, and Equilibrium in Markets for Goods and Services*",
+      "page": 54
+    },
+    {
+      "level": 1,
+      "title": "3.2. Shifts in Demand and Supply for Goods and Services*",
+      "page": 59
+    },
+    {
+      "level": 1,
+      "title": "3.3. Changes in Equilibrium Price and Quantity: The Four-Step Process*",
+      "page": 69
+    },
+    {
+      "level": 1,
+      "title": "3.4. Price Ceilings and Price Floors*",
+      "page": 75
+    },
+    {
+      "level": 1,
+      "title": "3.5. Demand, Supply, and Efficiency*",
+      "page": 78
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 82
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4. Labor and Financial Markets",
+      "page": 89
+    },
+    {
+      "level": 1,
+      "title": "4.1. Demand and Supply at Work in Labor Markets*",
+      "page": 90
+    },
+    {
+      "level": 1,
+      "title": "4.2. Demand and Supply in Financial Markets*",
+      "page": 99
+    },
+    {
+      "level": 1,
+      "title": "4.3. The Market System as an Efficient Mechanism for Information*",
+      "page": 104
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 109
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5. Elasticity",
+      "page": 113
+    },
+    {
+      "level": 1,
+      "title": "5.1. Price Elasticity of Demand and Price Elasticity of Supply*",
+      "page": 114
+    },
+    {
+      "level": 1,
+      "title": "5.2. Polar Cases of Elasticity and Constant Elasticity*",
+      "page": 119
+    },
+    {
+      "level": 1,
+      "title": "5.3. Elasticity and Pricing*",
+      "page": 121
+    },
+    {
+      "level": 1,
+      "title": "5.4. Elasticity in Areas Other Than Price*",
+      "page": 129
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 132
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6. The Macroeconomic Perspective",
+      "page": 137
+    },
+    {
+      "level": 1,
+      "title": "6.1. Measuring the Size of the Economy: Gross Domestic Product*",
+      "page": 139
+    },
+    {
+      "level": 1,
+      "title": "6.2. Adjusting Nominal Values to Real Values*",
+      "page": 147
+    },
+    {
+      "level": 1,
+      "title": "6.3. Tracking Real GDP over Time*",
+      "page": 152
+    },
+    {
+      "level": 1,
+      "title": "6.4. Comparing GDP among Countries*",
+      "page": 154
+    },
+    {
+      "level": 1,
+      "title": "6.5. How Well GDP Measures the Well-Being of Society*",
+      "page": 157
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 160
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7. Economic Growth",
+      "page": 165
+    },
+    {
+      "level": 1,
+      "title": "7.1. The Relatively Recent Arrival of Economic Growth*",
+      "page": 166
+    },
+    {
+      "level": 1,
+      "title": "7.2. Labor Productivity and Economic Growth*",
+      "page": 169
+    },
+    {
+      "level": 1,
+      "title": "7.3. Components of Economic Growth*",
+      "page": 175
+    },
+    {
+      "level": 1,
+      "title": "7.4. Economic Convergence*",
+      "page": 179
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 185
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8. Unemployment",
+      "page": 189
+    },
+    {
+      "level": 1,
+      "title": "8.1. How the Unemployment Rate is Defined and Computed*",
+      "page": 190
+    },
+    {
+      "level": 1,
+      "title": "8.2. Patterns of Unemployment*",
+      "page": 195
+    },
+    {
+      "level": 1,
+      "title": "8.3. What Causes Changes in Unemployment over the Short Run*",
+      "page": 199
+    },
+    {
+      "level": 1,
+      "title": "8.4. What Causes Changes in Unemployment over the Long Run*",
+      "page": 203
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 211
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9. Inflation",
+      "page": 215
+    },
+    {
+      "level": 1,
+      "title": "9.1. Tracking Inflation*",
+      "page": 216
+    },
+    {
+      "level": 1,
+      "title": "9.2. How Changes in the Cost of Living are Measured*",
+      "page": 220
+    },
+    {
+      "level": 1,
+      "title": "9.3. How the U.S. and Other Countries Experience Inflation*",
+      "page": 224
+    },
+    {
+      "level": 1,
+      "title": "9.4. The Confusion Over Inflation*",
+      "page": 229
+    },
+    {
+      "level": 1,
+      "title": "9.5. Indexing and Its Limitations*",
+      "page": 234
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 237
+    },
+    {
+      "level": 0,
+      "title": "Chapter 10. The International Trade and Capital Flows",
+      "page": 243
+    },
+    {
+      "level": 1,
+      "title": "10.1. Measuring Trade Balances*",
+      "page": 244
+    },
+    {
+      "level": 1,
+      "title": "10.2. Trade Balances in Historical and International Context*",
+      "page": 248
+    },
+    {
+      "level": 1,
+      "title": "10.3. Trade Balances and Flows of Financial Capital*",
+      "page": 250
+    },
+    {
+      "level": 1,
+      "title": "10.4. The National Saving and Investment Identity*",
+      "page": 253
+    },
+    {
+      "level": 1,
+      "title": "10.5. The Pros and Cons of Trade Deficits and Surpluses*",
+      "page": 257
+    },
+    {
+      "level": 1,
+      "title": "10.6. The Difference between Level of Trade and the Trade Balance*",
+      "page": 259
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 262
+    },
+    {
+      "level": 0,
+      "title": "Chapter 11. The Aggregate Demand/Aggregate Supply Model",
+      "page": 267
+    },
+    {
+      "level": 1,
+      "title": "11.1. Macroeconomic Perspectives on Demand and Supply*",
+      "page": 269
+    },
+    {
+      "level": 1,
+      "title": "11.2. Building a Model of Aggregate Demand and Aggregate Supply*",
+      "page": 270
+    },
+    {
+      "level": 1,
+      "title": "11.3. Shifts in Aggregate Supply*",
+      "page": 276
+    },
+    {
+      "level": 1,
+      "title": "11.4. Shifts in Aggregate Demand*",
+      "page": 278
+    },
+    {
+      "level": 1,
+      "title": "11.5. How the AD/AS Model Incorporates Growth, Unemployment, and Inflation*",
+      "page": 282
+    },
+    {
+      "level": 1,
+      "title": "11.6. Keynes’ Law and Say’s Law in the AD/AS Model*",
+      "page": 285
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 288
+    },
+    {
+      "level": 0,
+      "title": "Chapter 12. The Keynesian Perspective",
+      "page": 295
+    },
+    {
+      "level": 1,
+      "title": "12.1. Aggregate Demand in Keynesian Analysis*",
+      "page": 296
+    },
+    {
+      "level": 1,
+      "title": "12.2. The Building Blocks of Keynesian Analysis*",
+      "page": 300
+    },
+    {
+      "level": 1,
+      "title": "12.3. The Phillips Curve*",
+      "page": 303
+    },
+    {
+      "level": 1,
+      "title": "12.4. The Keynesian Perspective on Market Forces*",
+      "page": 307
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 309
+    },
+    {
+      "level": 0,
+      "title": "Chapter 13. The Neoclassical Perspective",
+      "page": 313
+    },
+    {
+      "level": 1,
+      "title": "13.1. The Building Blocks of Neoclassical Analysis*",
+      "page": 315
+    },
+    {
+      "level": 1,
+      "title": "13.2. The Policy Implications of the Neoclassical Perspective*",
+      "page": 320
+    },
+    {
+      "level": 1,
+      "title": "13.3. Balancing Keynesian and Neoclassical Models*",
+      "page": 327
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 329
+    },
+    {
+      "level": 0,
+      "title": "Chapter 14. Money and Banking",
+      "page": 333
+    },
+    {
+      "level": 1,
+      "title": "14.1. Defining Money by Its Functions*",
+      "page": 334
+    },
+    {
+      "level": 1,
+      "title": "14.2. Measuring Money: Currency, M1, and M2*",
+      "page": 336
+    },
+    {
+      "level": 1,
+      "title": "14.3. The Role of Banks*",
+      "page": 339
+    },
+    {
+      "level": 1,
+      "title": "14.4. How Banks Create Money*",
+      "page": 344
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 348
+    },
+    {
+      "level": 0,
+      "title": "Chapter 15. Monetary Policy and Bank Regulation",
+      "page": 353
+    },
+    {
+      "level": 1,
+      "title": "15.1. The Federal Reserve Banking System and Central Banks*",
+      "page": 354
+    },
+    {
+      "level": 1,
+      "title": "15.2. Bank Regulation*",
+      "page": 357
+    },
+    {
+      "level": 1,
+      "title": "15.3. How a Central Bank Executes Monetary Policy*",
+      "page": 360
+    },
+    {
+      "level": 1,
+      "title": "15.4. Monetary Policy and Economic Outcomes*",
+      "page": 363
+    },
+    {
+      "level": 1,
+      "title": "15.5. Pitfalls for Monetary Policy*",
+      "page": 368
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 375
+    },
+    {
+      "level": 0,
+      "title": "Chapter 16. Exchange Rates and International Capital Flows",
+      "page": 379
+    },
+    {
+      "level": 1,
+      "title": "16.1. How the Foreign Exchange Market Works*",
+      "page": 380
+    },
+    {
+      "level": 1,
+      "title": "16.2. Demand and Supply Shifts in Foreign Exchange Markets*",
+      "page": 388
+    },
+    {
+      "level": 1,
+      "title": "16.3. Macroeconomic Effects of Exchange Rates*",
+      "page": 392
+    },
+    {
+      "level": 1,
+      "title": "16.4. Exchange Rate Policies*",
+      "page": 395
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 402
+    },
+    {
+      "level": 0,
+      "title": "Chapter 17. Government Budgets and Fiscal Policy",
+      "page": 407
+    },
+    {
+      "level": 1,
+      "title": "17.1. Government Spending*",
+      "page": 408
+    },
+    {
+      "level": 1,
+      "title": "17.2. Taxation*",
+      "page": 411
+    },
+    {
+      "level": 1,
+      "title": "17.3. Federal Deficits and the National Debt*",
+      "page": 413
+    },
+    {
+      "level": 1,
+      "title": "17.4. Using Fiscal Policy to Fight Recession, Unemployment, and Inflation*",
+      "page": 416
+    },
+    {
+      "level": 1,
+      "title": "17.5. Automatic Stabilizers*",
+      "page": 419
+    },
+    {
+      "level": 1,
+      "title": "17.6. Practical Problems with Discretionary Fiscal Policy*",
+      "page": 421
+    },
+    {
+      "level": 1,
+      "title": "17.7. The Question of a Balanced Budget*",
+      "page": 425
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 427
+    },
+    {
+      "level": 0,
+      "title": "Chapter 18. The Impacts of Government Borrowing",
+      "page": 433
+    },
+    {
+      "level": 1,
+      "title": "18.1. How Government Borrowing Affects Investment and the Trade Balance*",
+      "page": 434
+    },
+    {
+      "level": 1,
+      "title": "18.2. Fiscal Policy, Investment, and Economic Growth*",
+      "page": 437
+    },
+    {
+      "level": 1,
+      "title": "18.3. How Government Borrowing Affects Private Saving*",
+      "page": 442
+    },
+    {
+      "level": 1,
+      "title": "18.4. Fiscal Policy and the Trade Balance*",
+      "page": 443
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 448
+    },
+    {
+      "level": 0,
+      "title": "Chapter 19. Macroeconomic Policy Around the World",
+      "page": 451
+    },
+    {
+      "level": 1,
+      "title": "19.1. The Diversity of Countries and Economies across the World*",
+      "page": 453
+    },
+    {
+      "level": 1,
+      "title": "19.2. Improving Countries’ Standards of Living*",
+      "page": 456
+    },
+    {
+      "level": 1,
+      "title": "19.3. Causes of Unemployment around the World*",
+      "page": 461
+    },
+    {
+      "level": 1,
+      "title": "19.4. Causes of Inflation in Various Countries and Regions*",
+      "page": 462
+    },
+    {
+      "level": 1,
+      "title": "19.5. Balance of Trade Concerns*",
+      "page": 463
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 468
+    },
+    {
+      "level": 0,
+      "title": "Chapter 20. International Trade",
+      "page": 473
+    },
+    {
+      "level": 1,
+      "title": "20.1. Absolute and Comparative Advantage*",
+      "page": 474
+    },
+    {
+      "level": 1,
+      "title": "20.2. What Happens When a Country Has an Absolute Advantage in All Goods*",
+      "page": 480
+    },
+    {
+      "level": 1,
+      "title": "20.3. Intra-industry Trade between Similar Economies*",
+      "page": 484
+    },
+    {
+      "level": 1,
+      "title": "20.4. The Benefits of Reducing Barriers to International Trade*",
+      "page": 488
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 490
+    },
+    {
+      "level": 0,
+      "title": "Chapter 21. Globalization and Protectionism",
+      "page": 495
+    },
+    {
+      "level": 1,
+      "title": "21.1. Protectionism: An Indirect Subsidy from Consumers to Producers*",
+      "page": 496
+    },
+    {
+      "level": 1,
+      "title": "21.2. International Trade and Its Effects on Jobs, Wages, and Working Conditions*",
+      "page": 503
+    },
+    {
+      "level": 1,
+      "title": "21.3. Arguments in Support of Restricting Imports*",
+      "page": 506
+    },
+    {
+      "level": 1,
+      "title": "21.4. How Trade Policy Is Enacted: Globally, Regionally, and Nationally*",
+      "page": 513
+    },
+    {
+      "level": 1,
+      "title": "21.5. The Tradeoffs of Trade Policy*",
+      "page": 516
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 519
+    },
+    {
+      "level": 0,
+      "title": "Appendix A. The Use of Mathematics in Principles of Economics*",
+      "page": 525
+    },
+    {
+      "level": 1,
+      "title": "A.1. Algebraic Models",
+      "page": 525
+    },
+    {
+      "level": 1,
+      "title": "A.2. Growth Rates",
+      "page": 529
+    },
+    {
+      "level": 1,
+      "title": "A.3. Displaying Data Graphically and Interpreting the Graph",
+      "page": 530
+    },
+    {
+      "level": 1,
+      "title": "A.4. Key Concepts and Summary",
+      "page": 541
+    },
+    {
+      "level": 1,
+      "title": "A.5. Review Questions",
+      "page": 541
+    },
+    {
+      "level": 0,
+      "title": "Appendix B. The Expenditure-Output Model*",
+      "page": 543
+    },
+    {
+      "level": 1,
+      "title": "B.1. The Axes of the Expenditure-Output Diagram",
+      "page": 543
+    },
+    {
+      "level": 1,
+      "title": "B.2. Building the Aggregate Expenditure Schedule",
+      "page": 544
+    },
+    {
+      "level": 1,
+      "title": "B.3. Equilibrium in the Keynesian Cross Model",
+      "page": 552
+    },
+    {
+      "level": 1,
+      "title": "B.4. The Multiplier Effect",
+      "page": 557
+    },
+    {
+      "level": 1,
+      "title": "B.5. Key Concepts and Summary",
+      "page": 560
+    },
+    {
+      "level": 1,
+      "title": "B.6. Self-Check Questions",
+      "page": 561
+    },
+    {
+      "level": 1,
+      "title": "B.7. Review Questions",
+      "page": 564
+    },
+    {
+      "level": 1,
+      "title": "B.8. Critical Thinking Questions",
+      "page": 565
+    },
+    {
+      "level": 1,
+      "title": "B.9. References",
+      "page": 566
+    },
+    {
+      "level": 0,
+      "title": "Solutions",
+      "page": 567
+    },
+    {
+      "level": 1,
+      "title": "Chapter 1",
+      "page": 567
+    },
+    {
+      "level": 1,
+      "title": "Chapter 2",
+      "page": 567
+    },
+    {
+      "level": 1,
+      "title": "Chapter 3",
+      "page": 568
+    },
+    {
+      "level": 1,
+      "title": "Chapter 4",
+      "page": 570
+    },
+    {
+      "level": 1,
+      "title": "Chapter 5",
+      "page": 573
+    },
+    {
+      "level": 1,
+      "title": "Chapter 6",
+      "page": 575
+    },
+    {
+      "level": 1,
+      "title": "Chapter 7",
+      "page": 576
+    },
+    {
+      "level": 1,
+      "title": "Chapter 8",
+      "page": 577
+    },
+    {
+      "level": 1,
+      "title": "Chapter 9",
+      "page": 578
+    },
+    {
+      "level": 1,
+      "title": "Chapter 10",
+      "page": 580
+    },
+    {
+      "level": 1,
+      "title": "Chapter 11",
+      "page": 582
+    },
+    {
+      "level": 1,
+      "title": "Chapter 12",
+      "page": 583
+    },
+    {
+      "level": 1,
+      "title": "Chapter 13",
+      "page": 583
+    },
+    {
+      "level": 1,
+      "title": "Chapter 14",
+      "page": 584
+    },
+    {
+      "level": 1,
+      "title": "Chapter 15",
+      "page": 585
+    },
+    {
+      "level": 1,
+      "title": "Chapter 16",
+      "page": 585
+    },
+    {
+      "level": 1,
+      "title": "Chapter 17",
+      "page": 586
+    },
+    {
+      "level": 1,
+      "title": "Chapter 18",
+      "page": 587
+    },
+    {
+      "level": 1,
+      "title": "Chapter 19",
+      "page": 588
+    },
+    {
+      "level": 1,
+      "title": "Chapter 20",
+      "page": 591
+    },
+    {
+      "level": 1,
+      "title": "Chapter 21",
+      "page": 593
+    },
+    {
+      "level": 0,
+      "title": "References",
+      "page": 595
+    },
+    {
+      "level": 1,
+      "title": "Index",
+      "page": 605
+    },
+    {
+      "level": 0,
+      "title": "Macroeconomics.pdf",
+      "page": null
+    },
+    {
+      "level": 1,
+      "title": "Blank Page",
+      "page": 2
+    }
+  ],
+  "description": "Principles of Macroeconomics covers the scope and sequence requirements of most introductory macroeconomics courses. The text also includes many current examples, which are handled in a politically equitable way. The outcome is a balanced approach to both Keynesian and classical views, and to the theory and application of economics concepts.Principles of Macroeconomics PDF and web view versions have been updated to include current FRED (Federal Reserve Economic) data.",
+  "toc_source": "pdf_outline"
+}

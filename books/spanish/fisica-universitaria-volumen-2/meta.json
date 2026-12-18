@@ -1,0 +1,931 @@
+{
+  "title": "Física universitaria volumen 2",
+  "slug": "fisica-universitaria-volumen-2",
+  "openstax_id": 547,
+  "language": "es",
+  "authors": [
+    "Stephen D. Druger",
+    "William Moebs",
+    "Samuel J. Ling",
+    "Jeff Sanny",
+    "David Anderson",
+    "Daniel Bowman",
+    "Gerald Friedman",
+    "Edw. S. Ginsberg",
+    "Kenneth Podolak",
+    "Takashi Sato",
+    "David Smith",
+    "Joseph Trout",
+    "Kevin Wheelock",
+    "Dedra Demaree",
+    "Richard Ludlow",
+    "Patrick Motl",
+    "Lev Gasparov",
+    "Lee LaRue",
+    "Mark Lattery",
+    "Tao Pang",
+    "Alice Kolakowska"
+  ],
+  "subjects": [
+    "Science"
+  ],
+  "primary_subject": "Spanish",
+  "k12_subjects": [],
+  "cte_pathways": [],
+  "book_state": "live",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_from_pdf": "CC BY 4.0",
+  "isbn_digital": "978-1-951693-44-2",
+  "isbn_print": null,
+  "official_web_url": "https://openstax.org/details/books/física-universitaria-volumen-2",
+  "online_reader_url": "https://openstax.org/books/f%C3%ADsica-universitaria-volumen-2/pages/1-introduccion",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/FisicaUniversitariaVolumen2-WEB.pdf",
+  "pdf_filename": "fisica-universitaria-volumen-2.pdf",
+  "pdf_bytes": 56132268,
+  "page_count": 831,
+  "word_count": 311786,
+  "text_paths": [
+    "books/spanish/fisica-universitaria-volumen-2/text.txt"
+  ],
+  "markdown_paths": [
+    "books/spanish/fisica-universitaria-volumen-2/book.md"
+  ],
+  "chapters": [
+    "Capítulo 1 Temperatura y calor",
+    "Capítulo 2 Teoría cinética de los gases",
+    "Capítulo 3 Primera ley de la termodinámica",
+    "Capítulo 4 Segunda ley de la termodinámica",
+    "Capítulo 5 Cargas y campos eléctricos",
+    "Capítulo 6 Ley de Gauss",
+    "Capítulo 7 Potencial eléctrico",
+    "Capítulo 8 Capacitancia",
+    "Capítulo 9 Corriente y resistencia",
+    "Capítulo 10 Circuitos de corriente directa",
+    "Capítulo 11 Fuerzas y campos magnéticos",
+    "Capítulo 12 Fuentes de campos magnéticos",
+    "Capítulo 13 Inducción electromagnética",
+    "Capítulo 14 Inductancia",
+    "Capítulo 15 Circuitos de corriente alterna",
+    "Capítulo 16 Ondas electromagnéticas"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contenido",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Prefacio",
+      "page": 13
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 1 Temperatura y calor",
+      "page": 19
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 19
+    },
+    {
+      "level": 1,
+      "title": "1.1 Temperatura y equilibrio térmico",
+      "page": 20
+    },
+    {
+      "level": 1,
+      "title": "1.2 Termómetros y escalas de temperatura",
+      "page": 21
+    },
+    {
+      "level": 1,
+      "title": "1.3 Dilatación térmica",
+      "page": 25
+    },
+    {
+      "level": 1,
+      "title": "1.4 Transferencia de calor, calor específico y calorimetría",
+      "page": 31
+    },
+    {
+      "level": 1,
+      "title": "1.5 Cambios de fase",
+      "page": 39
+    },
+    {
+      "level": 1,
+      "title": "1.6 Mecanismos de transferencia de calor",
+      "page": 48
+    },
+    {
+      "level": 1,
+      "title": "Revisión Del Capítulo",
+      "page": 66
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 2 Teoría cinética de los gases",
+      "page": 81
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 81
+    },
+    {
+      "level": 1,
+      "title": "2.1 Modelo molecular de un gas ideal",
+      "page": 82
+    },
+    {
+      "level": 1,
+      "title": "2.2 Presión, temperatura y velocidad media cuadrática (rms)",
+      "page": 92
+    },
+    {
+      "level": 1,
+      "title": "2.3 Capacidad calorífica y equipartición de energía",
+      "page": 103
+    },
+    {
+      "level": 1,
+      "title": "2.4 Distribución de las velocidades moleculares",
+      "page": 108
+    },
+    {
+      "level": 1,
+      "title": "Revisión Del Capítulo",
+      "page": 113
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 3 Primera ley de la termodinámica",
+      "page": 123
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 123
+    },
+    {
+      "level": 1,
+      "title": "3.1 Sistemas termodinámicos",
+      "page": 124
+    },
+    {
+      "level": 1,
+      "title": "3.2 Trabajo, calor y energía interna",
+      "page": 126
+    },
+    {
+      "level": 1,
+      "title": "3.3 Primera ley de la termodinámica",
+      "page": 130
+    },
+    {
+      "level": 1,
+      "title": "3.4 Procesos termodinámicos",
+      "page": 136
+    },
+    {
+      "level": 1,
+      "title": "3.5 Capacidades térmicas de un gas ideal",
+      "page": 140
+    },
+    {
+      "level": 1,
+      "title": "3.6 Procesos adiabáticos para un gas ideal",
+      "page": 141
+    },
+    {
+      "level": 1,
+      "title": "Revisión Del Capítulo",
+      "page": 146
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 4 Segunda ley de la termodinámica",
+      "page": 157
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 157
+    },
+    {
+      "level": 1,
+      "title": "4.1 Procesos reversibles e irreversibles",
+      "page": 158
+    },
+    {
+      "level": 1,
+      "title": "4.2 Máquinas térmicas",
+      "page": 160
+    },
+    {
+      "level": 1,
+      "title": "4.3 Refrigeradores y bombas de calor",
+      "page": 162
+    },
+    {
+      "level": 1,
+      "title": "4.4 Enunciados de la segunda ley de la termodinámica",
+      "page": 164
+    },
+    {
+      "level": 1,
+      "title": "4.5 El ciclo de Carnot",
+      "page": 167
+    },
+    {
+      "level": 1,
+      "title": "4.6 Entropía",
+      "page": 172
+    },
+    {
+      "level": 1,
+      "title": "4.7 Entropía a escala microscópica",
+      "page": 178
+    },
+    {
+      "level": 1,
+      "title": "Revisión Del Capítulo",
+      "page": 183
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 5 Cargas y campos eléctricos",
+      "page": 193
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 193
+    },
+    {
+      "level": 1,
+      "title": "5.1 Carga eléctrica",
+      "page": 194
+    },
+    {
+      "level": 1,
+      "title": "5.2 Conductores, aislantes y carga por inducción",
+      "page": 200
+    },
+    {
+      "level": 1,
+      "title": "5.3 Ley de Coulomb",
+      "page": 204
+    },
+    {
+      "level": 1,
+      "title": "5.4 Campo eléctrico",
+      "page": 209
+    },
+    {
+      "level": 1,
+      "title": "5.5 Cálculo de los campos eléctricos de las distribuciones de carga",
+      "page": 216
+    },
+    {
+      "level": 1,
+      "title": "5.6 Líneas de campo eléctrico",
+      "page": 224
+    },
+    {
+      "level": 1,
+      "title": "5.7 Dipolos eléctricos",
+      "page": 229
+    },
+    {
+      "level": 1,
+      "title": "Revisión Del Capítulo",
+      "page": 232
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 6 Ley de Gauss",
+      "page": 247
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 247
+    },
+    {
+      "level": 1,
+      "title": "6.1 Flujo eléctrico",
+      "page": 248
+    },
+    {
+      "level": 1,
+      "title": "6.2 Explicar la ley de Gauss",
+      "page": 256
+    },
+    {
+      "level": 1,
+      "title": "6.3 Aplicación de la ley de Gauss",
+      "page": 263
+    },
+    {
+      "level": 1,
+      "title": "6.4 Conductores en equilibrio electrostático",
+      "page": 276
+    },
+    {
+      "level": 1,
+      "title": "Revisión Del Capítulo",
+      "page": 285
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 7 Potencial eléctrico",
+      "page": 297
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 297
+    },
+    {
+      "level": 1,
+      "title": "7.1 Energía potencial eléctrica",
+      "page": 298
+    },
+    {
+      "level": 1,
+      "title": "7.2 Potencial eléctrico y diferencia de potencial",
+      "page": 305
+    },
+    {
+      "level": 1,
+      "title": "7.3 Cálculo del potencial eléctrico",
+      "page": 317
+    },
+    {
+      "level": 1,
+      "title": "7.4 Determinación del campo a partir del potencial",
+      "page": 328
+    },
+    {
+      "level": 1,
+      "title": "7.5 Equipotential Surfaces and Conductors",
+      "page": 331
+    },
+    {
+      "level": 1,
+      "title": "7.6 Aplicaciones de la electrostática",
+      "page": 340
+    },
+    {
+      "level": 1,
+      "title": "Revisión Del Capítulo",
+      "page": 345
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 8 Capacitancia",
+      "page": 357
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 357
+    },
+    {
+      "level": 1,
+      "title": "8.1 Condensadores y capacitancia",
+      "page": 357
+    },
+    {
+      "level": 1,
+      "title": "8.2 Condensadores en serie y en paralelo",
+      "page": 367
+    },
+    {
+      "level": 1,
+      "title": "8.3 Energía almacenada en un condensador",
+      "page": 373
+    },
+    {
+      "level": 1,
+      "title": "8.4 Condensador con dieléctrico",
+      "page": 377
+    },
+    {
+      "level": 1,
+      "title": "8.5 Modelo molecular de un dieléctrico",
+      "page": 379
+    },
+    {
+      "level": 1,
+      "title": "Revisión Del Capítulo",
+      "page": 387
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 9 Corriente y resistencia",
+      "page": 397
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 397
+    },
+    {
+      "level": 1,
+      "title": "9.1 Corriente eléctrica",
+      "page": 398
+    },
+    {
+      "level": 1,
+      "title": "9.2 Modelo de conducción en metales",
+      "page": 403
+    },
+    {
+      "level": 1,
+      "title": "9.3 Resistividad y resistencia",
+      "page": 409
+    },
+    {
+      "level": 1,
+      "title": "9.4 Ley de Ohm",
+      "page": 418
+    },
+    {
+      "level": 1,
+      "title": "9.5 Energía eléctrica y potencia",
+      "page": 422
+    },
+    {
+      "level": 1,
+      "title": "9.6 Superconductores",
+      "page": 429
+    },
+    {
+      "level": 1,
+      "title": "Revisión Del Capítulo",
+      "page": 435
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 10 Circuitos de corriente directa",
+      "page": 445
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 445
+    },
+    {
+      "level": 1,
+      "title": "10.1 Fuerza electromotriz",
+      "page": 446
+    },
+    {
+      "level": 1,
+      "title": "10.2 Resistores en serie y en paralelo",
+      "page": 453
+    },
+    {
+      "level": 1,
+      "title": "10.3 Reglas de Kirchhoff",
+      "page": 467
+    },
+    {
+      "level": 1,
+      "title": "10.4 Instrumentos de medición eléctrica",
+      "page": 479
+    },
+    {
+      "level": 1,
+      "title": "10.5 Circuitos RC",
+      "page": 482
+    },
+    {
+      "level": 1,
+      "title": "10.6 Cableado doméstico y seguridad eléctrica",
+      "page": 489
+    },
+    {
+      "level": 1,
+      "title": "Revisión Del Capítulo",
+      "page": 494
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 11 Fuerzas y campos magnéticos",
+      "page": 509
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 509
+    },
+    {
+      "level": 1,
+      "title": "11.1 El magnetismo y sus descubrimientos históricos",
+      "page": 510
+    },
+    {
+      "level": 1,
+      "title": "11.2 Campos y líneas magnéticas",
+      "page": 512
+    },
+    {
+      "level": 1,
+      "title": "11.3 Movimiento de una partícula cargada en un campo magnético",
+      "page": 517
+    },
+    {
+      "level": 1,
+      "title": "11.4 Fuerza magnética sobre un conductor portador de corriente",
+      "page": 522
+    },
+    {
+      "level": 1,
+      "title": "11.5 Fuerza y torque en un bucle de corriente",
+      "page": 527
+    },
+    {
+      "level": 1,
+      "title": "11.6 El efecto Hall",
+      "page": 530
+    },
+    {
+      "level": 1,
+      "title": "11.7 Aplicaciones de las fuerzas y campos magnéticos",
+      "page": 533
+    },
+    {
+      "level": 1,
+      "title": "Revisión Del Capítulo",
+      "page": 538
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 12 Fuentes de campos magnéticos",
+      "page": 551
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 551
+    },
+    {
+      "level": 1,
+      "title": "12.1 La ley de Biot-Savart",
+      "page": 552
+    },
+    {
+      "level": 1,
+      "title": "12.2 Campo magnético debido a un cable recto delgado",
+      "page": 556
+    },
+    {
+      "level": 1,
+      "title": "12.3 Fuerza magnética entre dos corrientes paralelas",
+      "page": 559
+    },
+    {
+      "level": 1,
+      "title": "12.4 Campo magnético de un bucle de corriente",
+      "page": 562
+    },
+    {
+      "level": 1,
+      "title": "12.5 Ley de Ampère",
+      "page": 565
+    },
+    {
+      "level": 1,
+      "title": "12.6 Solenoides y toroides",
+      "page": 571
+    },
+    {
+      "level": 1,
+      "title": "12.7 El magnetismo en la materia",
+      "page": 576
+    },
+    {
+      "level": 1,
+      "title": "Revisión Del Capítulo",
+      "page": 584
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 13 Inducción electromagnética",
+      "page": 597
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 597
+    },
+    {
+      "level": 1,
+      "title": "13.1 Ley de Faraday",
+      "page": 598
+    },
+    {
+      "level": 1,
+      "title": "13.2 Ley de Lenz",
+      "page": 602
+    },
+    {
+      "level": 1,
+      "title": "13.3 Fuerza electromotriz (emf) de movimiento",
+      "page": 607
+    },
+    {
+      "level": 1,
+      "title": "13.4 Campos eléctricos inducidos",
+      "page": 615
+    },
+    {
+      "level": 1,
+      "title": "13.5 Corrientes de Foucault",
+      "page": 619
+    },
+    {
+      "level": 1,
+      "title": "13.6 Generadores eléctricos y fuerza contraelectromotriz",
+      "page": 624
+    },
+    {
+      "level": 1,
+      "title": "13.7 Aplicaciones de la inducción electromagnética",
+      "page": 631
+    },
+    {
+      "level": 1,
+      "title": "Revisión Del Capítulo",
+      "page": 633
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 14 Inductancia",
+      "page": 647
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 648
+    },
+    {
+      "level": 1,
+      "title": "14.1 Inductancia mutua",
+      "page": 648
+    },
+    {
+      "level": 1,
+      "title": "14.2 Autoinducción e inductores",
+      "page": 651
+    },
+    {
+      "level": 1,
+      "title": "14.3 Energía en un campo magnético",
+      "page": 657
+    },
+    {
+      "level": 1,
+      "title": "14.4 Circuitos RL",
+      "page": 659
+    },
+    {
+      "level": 1,
+      "title": "14.5 Oscilaciones en un circuito LC",
+      "page": 664
+    },
+    {
+      "level": 1,
+      "title": "14.6 Circuitos RLC en serie",
+      "page": 668
+    },
+    {
+      "level": 1,
+      "title": "Revisión Del Capítulo",
+      "page": 670
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 15 Circuitos de corriente alterna",
+      "page": 679
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 679
+    },
+    {
+      "level": 1,
+      "title": "15.1 Fuentes de ac",
+      "page": 680
+    },
+    {
+      "level": 1,
+      "title": "15.2 Circuitos simples de ac",
+      "page": 681
+    },
+    {
+      "level": 1,
+      "title": "15.3 Circuitos en serie RLC con ac",
+      "page": 687
+    },
+    {
+      "level": 1,
+      "title": "15.4 Potencia en un circuito de ac",
+      "page": 692
+    },
+    {
+      "level": 1,
+      "title": "15.5 Resonancia en un circuito de ac",
+      "page": 696
+    },
+    {
+      "level": 1,
+      "title": "15.6 Transformadores",
+      "page": 701
+    },
+    {
+      "level": 1,
+      "title": "Revisión Del Capítulo",
+      "page": 706
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 16 Ondas electromagnéticas",
+      "page": 715
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 715
+    },
+    {
+      "level": 1,
+      "title": "16.1 Ecuaciones de Maxwell y ondas electromagnéticas",
+      "page": 716
+    },
+    {
+      "level": 1,
+      "title": "16.2 Ondas electromagnéticas planas",
+      "page": 722
+    },
+    {
+      "level": 1,
+      "title": "16.3 Energía transportada por las ondas electromagnéticas",
+      "page": 729
+    },
+    {
+      "level": 1,
+      "title": "16.4 Momento y presión de radiación",
+      "page": 734
+    },
+    {
+      "level": 1,
+      "title": "16.5 El espectro electromagnético",
+      "page": 739
+    },
+    {
+      "level": 1,
+      "title": "Revisión Del Capítulo",
+      "page": 747
+    },
+    {
+      "level": 0,
+      "title": "Apéndice A Unidades",
+      "page": 759
+    },
+    {
+      "level": 0,
+      "title": "Apéndice B Factores de conversión",
+      "page": 763
+    },
+    {
+      "level": 0,
+      "title": "Apéndice C Constantes fundamentales",
+      "page": 767
+    },
+    {
+      "level": 0,
+      "title": "Apéndice D Datos astronómicos",
+      "page": 769
+    },
+    {
+      "level": 0,
+      "title": "Apéndice E Fórmulas matemáticas",
+      "page": 771
+    },
+    {
+      "level": 0,
+      "title": "Apéndice F Química",
+      "page": 775
+    },
+    {
+      "level": 0,
+      "title": "Apéndice G El alfabeto griego",
+      "page": 777
+    },
+    {
+      "level": 0,
+      "title": "Clave de Respuestas",
+      "page": 779
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 1",
+      "page": 779
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 2",
+      "page": 782
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 3",
+      "page": 785
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 4",
+      "page": 788
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 5",
+      "page": 790
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 6",
+      "page": 795
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 7",
+      "page": 799
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 8",
+      "page": 802
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 9",
+      "page": 804
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 10",
+      "page": 809
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 11",
+      "page": 812
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 12",
+      "page": 814
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 13",
+      "page": 816
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 14",
+      "page": 820
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 15",
+      "page": 821
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 16",
+      "page": 823
+    },
+    {
+      "level": 0,
+      "title": "Índice",
+      "page": 827
+    },
+    {
+      "level": 0,
+      "title": "Blank Page",
+      "page": 2
+    }
+  ],
+  "description": "Física universitaria es una colección de tres volúmenes que cumple con los requisitos de alcance y secuencia para los cursos de física de dos y tres semestres con base en el cálculo. El volumen 1 abarca la mecánica, el sonido, las oscilaciones y las ondas. El volumen 2 abarca la termodinámica, la electricidad y el magnetismo, y el volumen 3 abarca la óptica y la física moderna. Este libro de texto hace hincapié en la conexión entre la teoría y la práctica, por lo que los conceptos de la física se tornan interesantes y accesibles para los estudiantes. Al mismo tiempo, se mantiene el rigor matemático propio de la materia. Los ejemplos frecuentes y categóricos se centran en cómo abordar un problema, cómo trabajar con las ecuaciones y cómo comprobar y generalizar el resultado.Física universitaria fue traducido de su versión original en inglés después de varios años de uso por cientos de colegios y universidades. La traducción fue realizada por especialistas e incluye el texto en español, e",
+  "toc_source": "pdf_outline"
+}

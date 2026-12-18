@@ -1,0 +1,1680 @@
+{
+  "title": "Principles of Microeconomics 3e",
+  "slug": "principles-microeconomics-3e",
+  "openstax_id": 621,
+  "language": "en",
+  "authors": [
+    "David Shapiro",
+    "Daniel MacDonald",
+    "Steven A. Greenlaw",
+    "Eric Dodge",
+    "Cynthia Gamez",
+    "Andres Jauregui",
+    "Diane Keenan",
+    "Amyaz Moledina",
+    "Craig Richardson",
+    "Ralph Sonenshine"
+  ],
+  "subjects": [
+    "Social Sciences",
+    "Business"
+  ],
+  "primary_subject": "Social Sciences",
+  "k12_subjects": [
+    {
+      "category": "Social Studies",
+      "name": "Economics"
+    },
+    {
+      "category": "Social Studies",
+      "name": "Social Studies"
+    },
+    {
+      "category": "Career and Technical Education",
+      "name": "Career & Technical Education"
+    }
+  ],
+  "cte_pathways": [
+    "Career & Technical Education"
+  ],
+  "book_state": "live",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY-NC-SA 4.0",
+  "isbn_digital": "978-1-951693-65-7",
+  "isbn_print": "978-1-711471-49-5",
+  "official_web_url": "https://openstax.org/details/books/principles-microeconomics-3e",
+  "online_reader_url": "https://openstax.org/books/principles-microeconomics-3e/pages/1-introduction",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/principles-microeconomics-3e_-_WEB.pdf",
+  "pdf_filename": "principles-microeconomics-3e.pdf",
+  "pdf_bytes": 29247593,
+  "page_count": 595,
+  "word_count": 276322,
+  "text_paths": [
+    "books/social-sciences/principles-microeconomics-3e/text.txt"
+  ],
+  "markdown_paths": [
+    "books/social-sciences/principles-microeconomics-3e/book.md"
+  ],
+  "chapters": [
+    "Chapter 1 Welcome to Economics!",
+    "Chapter 2 Choice in a World of Scarcity",
+    "Chapter 3 Demand and Supply",
+    "Chapter 4 Labor and Financial Markets",
+    "Chapter 5 Elasticity",
+    "Chapter 6 Consumer Choices",
+    "Chapter 7 Production, Costs, and Industry Structure",
+    "Chapter 8 Perfect Competition",
+    "Chapter 9 Monopoly",
+    "Chapter 10 Monopolistic Competition and Oligopoly",
+    "Chapter 11 Monopoly and Antitrust Policy",
+    "Chapter 12 Environmental Protection and Negative Externalities",
+    "Chapter 13 Positive Externalities and Public Goods",
+    "Chapter 14 Labor Markets and Income",
+    "Chapter 15 Poverty and Economic Inequality",
+    "Chapter 16 Information, Risk, and Insurance",
+    "Chapter 17 Financial Markets",
+    "Chapter 18 Public Economy",
+    "Chapter 19 International Trade",
+    "Chapter 20 Globalization and Protectionism"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contents",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 13
+    },
+    {
+      "level": 1,
+      "title": "About OpenStax",
+      "page": 13
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1 Welcome to Economics!",
+      "page": 21
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 21
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 21
+    },
+    {
+      "level": 1,
+      "title": "1.1 What Is Economics, and Why Is It Important?",
+      "page": 22
+    },
+    {
+      "level": 1,
+      "title": "1.2 Microeconomics and Macroeconomics",
+      "page": 27
+    },
+    {
+      "level": 1,
+      "title": "1.3 How Economists Use Theories and Models to Understand Economic Issues",
+      "page": 28
+    },
+    {
+      "level": 1,
+      "title": "1.4 How To Organize Economies: An Overview of Economic Systems",
+      "page": 30
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 36
+    },
+    {
+      "level": 1,
+      "title": "Key Concepts and Summary",
+      "page": 36
+    },
+    {
+      "level": 1,
+      "title": "Self-Check Questions",
+      "page": 37
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 37
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 38
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2 Choice in a World of Scarcity",
+      "page": 39
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 39
+    },
+    {
+      "level": 1,
+      "title": "Introduction to Choice in a World of Scarcity",
+      "page": 39
+    },
+    {
+      "level": 1,
+      "title": "2.1 How Individuals Make Choices Based on Their Budget Constraint",
+      "page": 40
+    },
+    {
+      "level": 1,
+      "title": "2.2 The Production Possibilities Frontier and Social Choices",
+      "page": 46
+    },
+    {
+      "level": 1,
+      "title": "2.3 Confronting Objections to the Economic Approach",
+      "page": 51
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 55
+    },
+    {
+      "level": 1,
+      "title": "Key Concepts and Summary",
+      "page": 55
+    },
+    {
+      "level": 1,
+      "title": "Self-Check Questions",
+      "page": 56
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 56
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 57
+    },
+    {
+      "level": 1,
+      "title": "Problems",
+      "page": 57
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3 Demand and Supply",
+      "page": 59
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 59
+    },
+    {
+      "level": 1,
+      "title": "Introduction to Demand and Supply",
+      "page": 59
+    },
+    {
+      "level": 1,
+      "title": "3.1 Demand, Supply, and Equilibrium in Markets for Goods and Services",
+      "page": 60
+    },
+    {
+      "level": 1,
+      "title": "3.2 Shifts in Demand and Supply for Goods and Services",
+      "page": 66
+    },
+    {
+      "level": 1,
+      "title": "3.3 Changes in Equilibrium Price and Quantity: The Four-Step Process",
+      "page": 76
+    },
+    {
+      "level": 1,
+      "title": "3.4 Price Ceilings and Price Floors",
+      "page": 82
+    },
+    {
+      "level": 1,
+      "title": "3.5 Demand, Supply, and Efficiency",
+      "page": 86
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 90
+    },
+    {
+      "level": 1,
+      "title": "Key Concepts and Summary",
+      "page": 91
+    },
+    {
+      "level": 1,
+      "title": "Self-Check Questions",
+      "page": 92
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 93
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 93
+    },
+    {
+      "level": 1,
+      "title": "Problems",
+      "page": 94
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4 Labor and Financial Markets",
+      "page": 97
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 97
+    },
+    {
+      "level": 1,
+      "title": "Introduction to Labor and Financial Markets",
+      "page": 97
+    },
+    {
+      "level": 1,
+      "title": "4.1 Demand and Supply at Work in Labor Markets",
+      "page": 98
+    },
+    {
+      "level": 1,
+      "title": "4.2 Demand and Supply in Financial Markets",
+      "page": 106
+    },
+    {
+      "level": 1,
+      "title": "4.3 The Market System as an Efficient Mechanism for Information",
+      "page": 112
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 116
+    },
+    {
+      "level": 1,
+      "title": "Key Concepts and Summary",
+      "page": 116
+    },
+    {
+      "level": 1,
+      "title": "Self-Check Questions",
+      "page": 116
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 118
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 118
+    },
+    {
+      "level": 1,
+      "title": "Problems",
+      "page": 118
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5 Elasticity",
+      "page": 121
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 121
+    },
+    {
+      "level": 1,
+      "title": "Introduction to Elasticity",
+      "page": 121
+    },
+    {
+      "level": 1,
+      "title": "5.1 Price Elasticity of Demand and Price Elasticity of Supply",
+      "page": 122
+    },
+    {
+      "level": 1,
+      "title": "5.2 Polar Cases of Elasticity and Constant Elasticity",
+      "page": 127
+    },
+    {
+      "level": 1,
+      "title": "5.3 Elasticity and Pricing",
+      "page": 130
+    },
+    {
+      "level": 1,
+      "title": "5.4 Elasticity in Areas Other Than Price",
+      "page": 138
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 142
+    },
+    {
+      "level": 1,
+      "title": "Key Concepts and Summary",
+      "page": 142
+    },
+    {
+      "level": 1,
+      "title": "Self-Check Questions",
+      "page": 143
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 144
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 145
+    },
+    {
+      "level": 1,
+      "title": "Problems",
+      "page": 145
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6 Consumer Choices",
+      "page": 147
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 147
+    },
+    {
+      "level": 1,
+      "title": "Introduction to Consumer Choices",
+      "page": 147
+    },
+    {
+      "level": 1,
+      "title": "6.1 Consumption Choices",
+      "page": 148
+    },
+    {
+      "level": 1,
+      "title": "6.2 How Changes in Income and Prices Affect Consumption Choices",
+      "page": 155
+    },
+    {
+      "level": 1,
+      "title": "6.3 Behavioral Economics: An Alternative Framework for Consumer Choice",
+      "page": 161
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 164
+    },
+    {
+      "level": 1,
+      "title": "Key Concepts and Summary",
+      "page": 164
+    },
+    {
+      "level": 1,
+      "title": "Self-Check Questions",
+      "page": 165
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 165
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 166
+    },
+    {
+      "level": 1,
+      "title": "Problems",
+      "page": 166
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7 Production, Costs, and Industry Structure",
+      "page": 167
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 167
+    },
+    {
+      "level": 1,
+      "title": "Introduction to Production, Costs, and Industry Structure",
+      "page": 167
+    },
+    {
+      "level": 1,
+      "title": "7.1 Explicit and Implicit Costs, and Accounting and Economic Profit",
+      "page": 169
+    },
+    {
+      "level": 1,
+      "title": "7.2 Production in the Short Run",
+      "page": 171
+    },
+    {
+      "level": 1,
+      "title": "7.3 Costs in the Short Run",
+      "page": 175
+    },
+    {
+      "level": 1,
+      "title": "7.4 Production in the Long Run",
+      "page": 183
+    },
+    {
+      "level": 1,
+      "title": "7.5 Costs in the Long Run",
+      "page": 184
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 193
+    },
+    {
+      "level": 1,
+      "title": "Key Concepts and Summary",
+      "page": 193
+    },
+    {
+      "level": 1,
+      "title": "Self-Check Questions",
+      "page": 195
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 196
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 196
+    },
+    {
+      "level": 1,
+      "title": "Problems",
+      "page": 197
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8 Perfect Competition",
+      "page": 199
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 199
+    },
+    {
+      "level": 1,
+      "title": "Introduction to Perfect Competition",
+      "page": 199
+    },
+    {
+      "level": 1,
+      "title": "8.1 Perfect Competition and Why It Matters",
+      "page": 200
+    },
+    {
+      "level": 1,
+      "title": "8.2 How Perfectly Competitive Firms Make Output Decisions",
+      "page": 201
+    },
+    {
+      "level": 1,
+      "title": "8.3 Entry and Exit Decisions in the Long Run",
+      "page": 216
+    },
+    {
+      "level": 1,
+      "title": "8.4 Efficiency in Perfectly Competitive Markets",
+      "page": 218
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 221
+    },
+    {
+      "level": 1,
+      "title": "Key Concepts and Summary",
+      "page": 221
+    },
+    {
+      "level": 1,
+      "title": "Self-Check Questions",
+      "page": 222
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 223
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 224
+    },
+    {
+      "level": 1,
+      "title": "Problems",
+      "page": 225
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9 Monopoly",
+      "page": 227
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 227
+    },
+    {
+      "level": 1,
+      "title": "Introduction to a Monopoly",
+      "page": 227
+    },
+    {
+      "level": 1,
+      "title": "9.1 How Monopolies Form: Barriers to Entry",
+      "page": 229
+    },
+    {
+      "level": 1,
+      "title": "9.2 How a Profit-Maximizing Monopoly Chooses Output and Price",
+      "page": 233
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 244
+    },
+    {
+      "level": 1,
+      "title": "Key Concepts and Summary",
+      "page": 244
+    },
+    {
+      "level": 1,
+      "title": "Self-Check Questions",
+      "page": 245
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 245
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 246
+    },
+    {
+      "level": 1,
+      "title": "Problems",
+      "page": 246
+    },
+    {
+      "level": 0,
+      "title": "Chapter 10 Monopolistic Competition and Oligopoly",
+      "page": 249
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 249
+    },
+    {
+      "level": 1,
+      "title": "Introduction to Monopolistic Competition and Oligopoly",
+      "page": 249
+    },
+    {
+      "level": 1,
+      "title": "10.1 Monopolistic Competition",
+      "page": 250
+    },
+    {
+      "level": 1,
+      "title": "10.2 Oligopoly",
+      "page": 258
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 265
+    },
+    {
+      "level": 1,
+      "title": "Key Concepts and Summary",
+      "page": 265
+    },
+    {
+      "level": 1,
+      "title": "Self-Check Questions",
+      "page": 266
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 267
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 267
+    },
+    {
+      "level": 1,
+      "title": "Problems",
+      "page": 267
+    },
+    {
+      "level": 0,
+      "title": "Chapter 11 Monopoly and Antitrust Policy",
+      "page": 271
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 271
+    },
+    {
+      "level": 1,
+      "title": "Introduction to Monopoly and Antitrust Policy",
+      "page": 271
+    },
+    {
+      "level": 1,
+      "title": "11.1 Corporate Mergers",
+      "page": 272
+    },
+    {
+      "level": 1,
+      "title": "11.2 Regulating Anticompetitive Behavior",
+      "page": 278
+    },
+    {
+      "level": 1,
+      "title": "11.3 Regulating Natural Monopolies",
+      "page": 280
+    },
+    {
+      "level": 1,
+      "title": "11.4 The Great Deregulation Experiment",
+      "page": 283
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 286
+    },
+    {
+      "level": 1,
+      "title": "Key Concepts and Summary",
+      "page": 286
+    },
+    {
+      "level": 1,
+      "title": "Self-Check Questions",
+      "page": 287
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 288
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 288
+    },
+    {
+      "level": 1,
+      "title": "Problems",
+      "page": 289
+    },
+    {
+      "level": 0,
+      "title": "Chapter 12 Environmental Protection and Negative Externalities",
+      "page": 291
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 291
+    },
+    {
+      "level": 1,
+      "title": "Introduction to Environmental Protection and Negative Externalities",
+      "page": 291
+    },
+    {
+      "level": 1,
+      "title": "12.1 The Economics of Pollution",
+      "page": 292
+    },
+    {
+      "level": 1,
+      "title": "12.2 Command-and-Control Regulation",
+      "page": 296
+    },
+    {
+      "level": 1,
+      "title": "12.3 Market-Oriented Environmental Tools",
+      "page": 297
+    },
+    {
+      "level": 1,
+      "title": "12.4 The Benefits and Costs of U.S. Environmental Laws",
+      "page": 300
+    },
+    {
+      "level": 1,
+      "title": "12.5 International Environmental Issues",
+      "page": 303
+    },
+    {
+      "level": 1,
+      "title": "12.6 The Tradeoff between Economic Output and Environmental Protection",
+      "page": 304
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 307
+    },
+    {
+      "level": 1,
+      "title": "Key Concepts and Summary",
+      "page": 307
+    },
+    {
+      "level": 1,
+      "title": "Self-Check Questions",
+      "page": 308
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 312
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 313
+    },
+    {
+      "level": 1,
+      "title": "Problems",
+      "page": 313
+    },
+    {
+      "level": 0,
+      "title": "Chapter 13 Positive Externalities and Public Goods",
+      "page": 317
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 317
+    },
+    {
+      "level": 1,
+      "title": "Introduction to Positive Externalities and Public Goods",
+      "page": 317
+    },
+    {
+      "level": 1,
+      "title": "13.1 Investments in Innovation",
+      "page": 318
+    },
+    {
+      "level": 1,
+      "title": "13.2 How Governments Can Encourage Innovation",
+      "page": 323
+    },
+    {
+      "level": 1,
+      "title": "13.3 Public Goods",
+      "page": 326
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 331
+    },
+    {
+      "level": 1,
+      "title": "Key Concepts and Summary",
+      "page": 331
+    },
+    {
+      "level": 1,
+      "title": "Self-Check Questions",
+      "page": 331
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 333
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 333
+    },
+    {
+      "level": 1,
+      "title": "Problems",
+      "page": 333
+    },
+    {
+      "level": 0,
+      "title": "Chapter 14 Labor Markets and Income",
+      "page": 335
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 335
+    },
+    {
+      "level": 1,
+      "title": "Introduction to Labor Markets and Income",
+      "page": 335
+    },
+    {
+      "level": 1,
+      "title": "14.1 The Theory of Labor Markets",
+      "page": 336
+    },
+    {
+      "level": 1,
+      "title": "14.2 Wages and Employment in an Imperfectly Competitive Labor Market",
+      "page": 341
+    },
+    {
+      "level": 1,
+      "title": "14.3 Market Power on the Supply Side of Labor Markets: Unions",
+      "page": 345
+    },
+    {
+      "level": 1,
+      "title": "14.4 Bilateral Monopoly",
+      "page": 352
+    },
+    {
+      "level": 1,
+      "title": "14.5 Employment Discrimination",
+      "page": 353
+    },
+    {
+      "level": 1,
+      "title": "14.6 Immigration",
+      "page": 360
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 363
+    },
+    {
+      "level": 1,
+      "title": "Key Concepts and Summary",
+      "page": 363
+    },
+    {
+      "level": 1,
+      "title": "Self-Check Questions",
+      "page": 364
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 366
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 367
+    },
+    {
+      "level": 0,
+      "title": "Chapter 15 Poverty and Economic Inequality",
+      "page": 369
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 369
+    },
+    {
+      "level": 1,
+      "title": "Introduction to Poverty and Economic Inequality",
+      "page": 369
+    },
+    {
+      "level": 1,
+      "title": "15.1 Drawing the Poverty Line",
+      "page": 370
+    },
+    {
+      "level": 1,
+      "title": "15.2 The Poverty Trap",
+      "page": 373
+    },
+    {
+      "level": 1,
+      "title": "15.3 The Safety Net",
+      "page": 376
+    },
+    {
+      "level": 1,
+      "title": "15.4 Income Inequality: Measurement and Causes",
+      "page": 380
+    },
+    {
+      "level": 1,
+      "title": "15.5 Government Policies to Reduce Income Inequality",
+      "page": 386
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 391
+    },
+    {
+      "level": 1,
+      "title": "Key Concepts and Summary",
+      "page": 391
+    },
+    {
+      "level": 1,
+      "title": "Self-Check Questions",
+      "page": 392
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 393
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 394
+    },
+    {
+      "level": 1,
+      "title": "Problems",
+      "page": 395
+    },
+    {
+      "level": 0,
+      "title": "Chapter 16 Information, Risk, and Insurance",
+      "page": 397
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 397
+    },
+    {
+      "level": 1,
+      "title": "Introduction to Information, Risk, and Insurance",
+      "page": 397
+    },
+    {
+      "level": 1,
+      "title": "16.1 The Problem of Imperfect Information and Asymmetric Information",
+      "page": 398
+    },
+    {
+      "level": 1,
+      "title": "16.2 Insurance and Imperfect Information",
+      "page": 404
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 413
+    },
+    {
+      "level": 1,
+      "title": "Key Concepts and Summary",
+      "page": 413
+    },
+    {
+      "level": 1,
+      "title": "Self-Check Questions",
+      "page": 414
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 414
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 415
+    },
+    {
+      "level": 1,
+      "title": "Problems",
+      "page": 415
+    },
+    {
+      "level": 0,
+      "title": "Chapter 17 Financial Markets",
+      "page": 417
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 417
+    },
+    {
+      "level": 1,
+      "title": "Introduction to Financial Markets",
+      "page": 417
+    },
+    {
+      "level": 1,
+      "title": "17.1 How Businesses Raise Financial Capital",
+      "page": 419
+    },
+    {
+      "level": 1,
+      "title": "17.2 How Households Supply Financial Capital",
+      "page": 423
+    },
+    {
+      "level": 1,
+      "title": "17.3 How to Accumulate Personal Wealth",
+      "page": 434
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 439
+    },
+    {
+      "level": 1,
+      "title": "Key Concepts and Summary",
+      "page": 440
+    },
+    {
+      "level": 1,
+      "title": "Self-Check Questions",
+      "page": 441
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 441
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 442
+    },
+    {
+      "level": 1,
+      "title": "Problems",
+      "page": 442
+    },
+    {
+      "level": 0,
+      "title": "Chapter 18 Public Economy",
+      "page": 445
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 445
+    },
+    {
+      "level": 1,
+      "title": "Introduction to Public Economy",
+      "page": 445
+    },
+    {
+      "level": 1,
+      "title": "18.1 Voter Participation and Costs of Elections",
+      "page": 446
+    },
+    {
+      "level": 1,
+      "title": "18.2 Special Interest Politics",
+      "page": 448
+    },
+    {
+      "level": 1,
+      "title": "18.3 Flaws in the Democratic System of Government",
+      "page": 452
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 456
+    },
+    {
+      "level": 1,
+      "title": "Key Concepts and Summary",
+      "page": 456
+    },
+    {
+      "level": 1,
+      "title": "Self-Check Questions",
+      "page": 456
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 457
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 457
+    },
+    {
+      "level": 1,
+      "title": "Problems",
+      "page": 458
+    },
+    {
+      "level": 0,
+      "title": "Chapter 19 International Trade",
+      "page": 459
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 459
+    },
+    {
+      "level": 1,
+      "title": "Introduction to International Trade",
+      "page": 459
+    },
+    {
+      "level": 1,
+      "title": "19.1 Absolute and Comparative Advantage",
+      "page": 460
+    },
+    {
+      "level": 1,
+      "title": "19.2 What Happens When a Country Has an Absolute Advantage in All Goods",
+      "page": 466
+    },
+    {
+      "level": 1,
+      "title": "19.3 Intra-Industry Trade between Similar Economies",
+      "page": 471
+    },
+    {
+      "level": 1,
+      "title": "19.4 The Benefits of Reducing Barriers to International Trade",
+      "page": 474
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 476
+    },
+    {
+      "level": 1,
+      "title": "Key Concepts and Summary",
+      "page": 476
+    },
+    {
+      "level": 1,
+      "title": "Self-Check Questions",
+      "page": 476
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 477
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 478
+    },
+    {
+      "level": 1,
+      "title": "Problems",
+      "page": 478
+    },
+    {
+      "level": 0,
+      "title": "Chapter 20 Globalization and Protectionism",
+      "page": 481
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 481
+    },
+    {
+      "level": 1,
+      "title": "Introduction to Globalization and Protectionism",
+      "page": 481
+    },
+    {
+      "level": 1,
+      "title": "20.1 Protectionism: An Indirect Subsidy from Consumers to Producers",
+      "page": 482
+    },
+    {
+      "level": 1,
+      "title": "20.2 International Trade and Its Effects on Jobs, Wages, and Working Conditions",
+      "page": 489
+    },
+    {
+      "level": 1,
+      "title": "20.3 Arguments in Support of Restricting Imports",
+      "page": 492
+    },
+    {
+      "level": 1,
+      "title": "20.4 How Governments Enact Trade Policy: Globally, Regionally, and Nationally",
+      "page": 498
+    },
+    {
+      "level": 1,
+      "title": "20.5 The Tradeoffs of Trade Policy",
+      "page": 502
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 505
+    },
+    {
+      "level": 1,
+      "title": "Key Concepts and Summary",
+      "page": 505
+    },
+    {
+      "level": 1,
+      "title": "Self-Check Questions",
+      "page": 506
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 507
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 508
+    },
+    {
+      "level": 1,
+      "title": "Problems",
+      "page": 509
+    },
+    {
+      "level": 0,
+      "title": "Appendix A The Use of Mathematics in Principles of Economics",
+      "page": 511
+    },
+    {
+      "level": 1,
+      "title": "Algebraic Models",
+      "page": 511
+    },
+    {
+      "level": 1,
+      "title": "Growth Rates",
+      "page": 515
+    },
+    {
+      "level": 1,
+      "title": "Displaying Data Graphically and Interpreting the Graph",
+      "page": 516
+    },
+    {
+      "level": 1,
+      "title": "Key Concepts and Summary",
+      "page": 527
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 527
+    },
+    {
+      "level": 0,
+      "title": "Appendix B Indifference Curves",
+      "page": 529
+    },
+    {
+      "level": 1,
+      "title": "What Is an Indifference Curve?",
+      "page": 529
+    },
+    {
+      "level": 1,
+      "title": "Utility-Maximizing with Indifference Curves",
+      "page": 531
+    },
+    {
+      "level": 1,
+      "title": "Changes in Income",
+      "page": 532
+    },
+    {
+      "level": 1,
+      "title": "Responses to Price Changes: Substitution and Income Effects",
+      "page": 533
+    },
+    {
+      "level": 1,
+      "title": "Indifference Curves with Labor-Leisure and Intertemporal Choices",
+      "page": 535
+    },
+    {
+      "level": 1,
+      "title": "Sketching Substitution and Income Effects",
+      "page": 538
+    },
+    {
+      "level": 1,
+      "title": "Key Concepts and Summary",
+      "page": 541
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 542
+    },
+    {
+      "level": 0,
+      "title": "Appendix C Present Discounted Value",
+      "page": 543
+    },
+    {
+      "level": 1,
+      "title": "Applying Present Discounted Value to a Stock",
+      "page": 543
+    },
+    {
+      "level": 1,
+      "title": "Applying Present Discounted Value to a Bond",
+      "page": 544
+    },
+    {
+      "level": 1,
+      "title": "Other Applications",
+      "page": 545
+    },
+    {
+      "level": 0,
+      "title": "Answer Key",
+      "page": 547
+    },
+    {
+      "level": 1,
+      "title": "Chapter 1",
+      "page": 547
+    },
+    {
+      "level": 1,
+      "title": "Chapter 2",
+      "page": 547
+    },
+    {
+      "level": 1,
+      "title": "Chapter 3",
+      "page": 548
+    },
+    {
+      "level": 1,
+      "title": "Chapter 4",
+      "page": 550
+    },
+    {
+      "level": 1,
+      "title": "Chapter 5",
+      "page": 552
+    },
+    {
+      "level": 1,
+      "title": "Chapter 6",
+      "page": 555
+    },
+    {
+      "level": 1,
+      "title": "Chapter 7",
+      "page": 557
+    },
+    {
+      "level": 1,
+      "title": "Chapter 8",
+      "page": 558
+    },
+    {
+      "level": 1,
+      "title": "Chapter 9",
+      "page": 559
+    },
+    {
+      "level": 1,
+      "title": "Chapter 10",
+      "page": 559
+    },
+    {
+      "level": 1,
+      "title": "Chapter 11",
+      "page": 561
+    },
+    {
+      "level": 1,
+      "title": "Chapter 12",
+      "page": 562
+    },
+    {
+      "level": 1,
+      "title": "Chapter 13",
+      "page": 565
+    },
+    {
+      "level": 1,
+      "title": "Chapter 14",
+      "page": 566
+    },
+    {
+      "level": 1,
+      "title": "Chapter 15",
+      "page": 567
+    },
+    {
+      "level": 1,
+      "title": "Chapter 16",
+      "page": 571
+    },
+    {
+      "level": 1,
+      "title": "Chapter 17",
+      "page": 572
+    },
+    {
+      "level": 1,
+      "title": "Chapter 18",
+      "page": 572
+    },
+    {
+      "level": 1,
+      "title": "Chapter 19",
+      "page": 573
+    },
+    {
+      "level": 1,
+      "title": "Chapter 20",
+      "page": 575
+    },
+    {
+      "level": 0,
+      "title": "References",
+      "page": 577
+    },
+    {
+      "level": 1,
+      "title": "Welcome to Economics!",
+      "page": 577
+    },
+    {
+      "level": 1,
+      "title": "Choice in a World of Scarcity",
+      "page": 577
+    },
+    {
+      "level": 1,
+      "title": "Demand and Supply",
+      "page": 577
+    },
+    {
+      "level": 1,
+      "title": "Labor and Financial Markets",
+      "page": 578
+    },
+    {
+      "level": 1,
+      "title": "Elasticity",
+      "page": 578
+    },
+    {
+      "level": 1,
+      "title": "Consumer Choices",
+      "page": 579
+    },
+    {
+      "level": 1,
+      "title": "Production, Costs, and Industry Structure",
+      "page": 579
+    },
+    {
+      "level": 1,
+      "title": "Perfect Competition",
+      "page": 579
+    },
+    {
+      "level": 1,
+      "title": "Monopoly",
+      "page": 580
+    },
+    {
+      "level": 1,
+      "title": "Monopolistic Competition and Oligopoly",
+      "page": 580
+    },
+    {
+      "level": 1,
+      "title": "Monopoly and Antitrust Policy",
+      "page": 580
+    },
+    {
+      "level": 1,
+      "title": "Environmental Protection and Negative Externalities",
+      "page": 581
+    },
+    {
+      "level": 1,
+      "title": "Positive Externalities and Public Goods",
+      "page": 581
+    },
+    {
+      "level": 1,
+      "title": "Labor Markets and Income",
+      "page": 582
+    },
+    {
+      "level": 1,
+      "title": "Poverty and Economic Inequality",
+      "page": 584
+    },
+    {
+      "level": 1,
+      "title": "Information, Risk, and Insurance",
+      "page": 586
+    },
+    {
+      "level": 1,
+      "title": "Financial Markets",
+      "page": 586
+    },
+    {
+      "level": 1,
+      "title": "Public Economy",
+      "page": 587
+    },
+    {
+      "level": 1,
+      "title": "International Trade",
+      "page": 588
+    },
+    {
+      "level": 1,
+      "title": "Globalization and Protectionism",
+      "page": 588
+    },
+    {
+      "level": 0,
+      "title": "Index",
+      "page": 591
+    }
+  ],
+  "description": "Principles of Microeconomics 3e covers the scope and sequence of most one semester introductory microeconomics courses. The third edition takes a balanced approach to the theory and application of microeconomics concepts. The text uses conversational language and ample illustrations to explore economic theories, and provides a wide array of examples using both fictional and real-world applications. The third edition has been carefully and thoroughly updated to reflect recent developments, as well as to provide a deeper background in diverse contributors and their impacts on economic thought and analysis. For example, the third edition highlights the research and views of a broader group of economists.A fuller list of changes made in Principles of Microeconomics 3e are described in the preface and the transition guide to help instructors transition to the third edition.The second edition of Principles of Microeconomics by OpenStax is available in web view here.OpenStax is retiring Princ",
+  "toc_source": "pdf_outline"
+}

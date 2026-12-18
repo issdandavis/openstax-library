@@ -1,0 +1,1903 @@
+{
+  "title": "Biology",
+  "slug": "biology",
+  "openstax_id": 121,
+  "language": "en",
+  "authors": [
+    "Shobhana Natarajan",
+    "Andrea Hazard",
+    "Norman Johnson",
+    "Sangha Saha",
+    "Graciela Brelles-Marino",
+    "Lisa Bonneau",
+    "Summer Allen",
+    "Connie Rye",
+    "Robert Wise",
+    "Vladimir Jurukovski",
+    "Jean DeSaix",
+    "Jung Choi",
+    "Yael Avissar",
+    "Allison van de Meene",
+    "Myriam Feldman",
+    "Bob Sullivan",
+    "Linda Flora"
+  ],
+  "subjects": [
+    "Science"
+  ],
+  "primary_subject": "Science",
+  "k12_subjects": [],
+  "cte_pathways": [],
+  "book_state": "retired",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_from_pdf": "CC BY 4.0",
+  "isbn_digital": "978-1-947172-02-9",
+  "isbn_print": "978-1-938168-09-3",
+  "official_web_url": "https://openstax.org/details/books/biology",
+  "online_reader_url": "https://openstax.org/books/biology/pages/1-introduction",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/Biology-OP_xQoZM8Z.pdf",
+  "pdf_filename": "biology.pdf",
+  "pdf_bytes": 279388465,
+  "page_count": 1480,
+  "word_count": 604892,
+  "text_paths": [
+    "books/science/biology/text.txt"
+  ],
+  "markdown_paths": [
+    "books/science/biology/book.md"
+  ],
+  "chapters": [
+    "Chapter 1. The Study of Life",
+    "Chapter 2. The Chemical Foundation of Life",
+    "Chapter 3. Biological Macromolecules",
+    "Chapter 4. Cell Structure",
+    "Chapter 5. Structure and Function of Plasma Membranes",
+    "Chapter 6. Metabolism",
+    "Chapter 7. Cellular Respiration",
+    "Chapter 8. Photosynthesis",
+    "Chapter 9. Cell Communication",
+    "Chapter 10. Cell Reproduction",
+    "Chapter 11. Meiosis and Sexual Reproduction",
+    "Chapter 12. Mendel's Experiments and Heredity",
+    "Chapter 13. Modern Understandings of Inheritance",
+    "Chapter 14. DNA Structure and Function",
+    "Chapter 15. Genes and Proteins",
+    "Chapter 16. Gene Expression",
+    "Chapter 17. Biotechnology and Genomics",
+    "Chapter 18. Evolution and the Origin of Species",
+    "Chapter 19. The Evolution of Populations",
+    "Chapter 20. Phylogenies and the History of Life",
+    "Chapter 21. Viruses",
+    "Chapter 22. Prokaryotes: Bacteria and Archaea",
+    "Chapter 23. Protists",
+    "Chapter 24. Fungi",
+    "Chapter 25. Seedless Plants",
+    "Chapter 26. Seed Plants",
+    "Chapter 27. Introduction to Animal Diversity",
+    "Chapter 28. Invertebrates",
+    "Chapter 29. Vertebrates",
+    "Chapter 30. Plant Form and Physiology",
+    "Chapter 31. Soil and Plant Nutrition",
+    "Chapter 32. Plant Reproduction",
+    "Chapter 33. The Animal Body: Basic Form and Function",
+    "Chapter 34. Animal Nutrition and the Digestive System",
+    "Chapter 35. The Nervous System",
+    "Chapter 36. Sensory Systems",
+    "Chapter 37. The Endocrine System",
+    "Chapter 38. The Musculoskeletal System",
+    "Chapter 39. The Respiratory System",
+    "Chapter 40. The Circulatory System",
+    "Chapter 41. Osmotic Regulation and Excretion",
+    "Chapter 42. The Immune System",
+    "Chapter 43. Animal Reproduction and Development",
+    "Chapter 44. Ecology and the Biosphere",
+    "Chapter 45. Population and Community Ecology",
+    "Chapter 46. Ecosystems",
+    "Chapter 47. Conservation Biology and Biodiversity"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Preface to Biology",
+      "page": 13
+    },
+    {
+      "level": 1,
+      "title": "1. About OpenStax",
+      "page": 13
+    },
+    {
+      "level": 1,
+      "title": "2. About OpenStax’s Resources",
+      "page": 13
+    },
+    {
+      "level": 1,
+      "title": "3. About Biology",
+      "page": 13
+    },
+    {
+      "level": 1,
+      "title": "4. Coverage and Scope",
+      "page": 14
+    },
+    {
+      "level": 1,
+      "title": "5. About Our Team",
+      "page": 15
+    },
+    {
+      "level": 1,
+      "title": "6. Learning Resources",
+      "page": 17
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1. The Study of Life",
+      "page": 19
+    },
+    {
+      "level": 1,
+      "title": "1.1. The Science of Biology*",
+      "page": 19
+    },
+    {
+      "level": 1,
+      "title": "1.2. Themes and Concepts of Biology*",
+      "page": 29
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 40
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2. The Chemical Foundation of Life",
+      "page": 45
+    },
+    {
+      "level": 1,
+      "title": "2.1. Atoms, Isotopes, Ions, and Molecules: The Building Blocks*",
+      "page": 46
+    },
+    {
+      "level": 1,
+      "title": "2.2. Water*",
+      "page": 58
+    },
+    {
+      "level": 1,
+      "title": "2.3. Carbon*",
+      "page": 65
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 72
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3. Biological Macromolecules",
+      "page": 77
+    },
+    {
+      "level": 1,
+      "title": "3.1. Synthesis of Biological Macromolecules*",
+      "page": 78
+    },
+    {
+      "level": 1,
+      "title": "3.2. Carbohydrates*",
+      "page": 79
+    },
+    {
+      "level": 1,
+      "title": "3.3. Lipids*",
+      "page": 88
+    },
+    {
+      "level": 1,
+      "title": "3.4. Proteins*",
+      "page": 95
+    },
+    {
+      "level": 1,
+      "title": "3.5. Nucleic Acids*",
+      "page": 104
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 109
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4. Cell Structure",
+      "page": 115
+    },
+    {
+      "level": 1,
+      "title": "4.1. Studying Cells*",
+      "page": 115
+    },
+    {
+      "level": 1,
+      "title": "4.2. Prokaryotic Cells*",
+      "page": 118
+    },
+    {
+      "level": 1,
+      "title": "4.3. Eukaryotic Cells*",
+      "page": 121
+    },
+    {
+      "level": 1,
+      "title": "4.4. The Endomembrane System and Proteins*",
+      "page": 129
+    },
+    {
+      "level": 1,
+      "title": "4.5. The Cytoskeleton*",
+      "page": 134
+    },
+    {
+      "level": 1,
+      "title": "4.6. Connections between Cells and Cellular Activities*",
+      "page": 138
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 142
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5. Structure and Function of Plasma Membranes",
+      "page": 147
+    },
+    {
+      "level": 1,
+      "title": "5.1. Components and Structure*",
+      "page": 148
+    },
+    {
+      "level": 1,
+      "title": "5.2. Passive Transport*",
+      "page": 155
+    },
+    {
+      "level": 1,
+      "title": "5.3. Active Transport*",
+      "page": 163
+    },
+    {
+      "level": 1,
+      "title": "5.4. Bulk Transport*",
+      "page": 167
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 172
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6. Metabolism",
+      "page": 177
+    },
+    {
+      "level": 1,
+      "title": "6.1. Energy and Metabolism*",
+      "page": 178
+    },
+    {
+      "level": 1,
+      "title": "6.2. Potential, Kinetic, Free, and Activation Energy*",
+      "page": 181
+    },
+    {
+      "level": 1,
+      "title": "6.3. The Laws of Thermodynamics*",
+      "page": 186
+    },
+    {
+      "level": 1,
+      "title": "6.4. ATP: Adenosine Triphosphate*",
+      "page": 189
+    },
+    {
+      "level": 1,
+      "title": "6.5. Enzymes*",
+      "page": 192
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 199
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7. Cellular Respiration",
+      "page": 203
+    },
+    {
+      "level": 1,
+      "title": "7.1. Energy in Living Systems*",
+      "page": 204
+    },
+    {
+      "level": 1,
+      "title": "7.2. Glycolysis*",
+      "page": 208
+    },
+    {
+      "level": 1,
+      "title": "7.3. Oxidation of Pyruvate and the Citric Acid Cycle*",
+      "page": 210
+    },
+    {
+      "level": 1,
+      "title": "7.4. Oxidative Phosphorylation*",
+      "page": 213
+    },
+    {
+      "level": 1,
+      "title": "7.5. Metabolism without Oxygen*",
+      "page": 217
+    },
+    {
+      "level": 1,
+      "title": "7.6. Connections of Carbohydrate, Protein, and Lipid Metabolic Pathways*",
+      "page": 220
+    },
+    {
+      "level": 1,
+      "title": "7.7. Regulation of Cellular Respiration*",
+      "page": 222
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 226
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8. Photosynthesis",
+      "page": 231
+    },
+    {
+      "level": 1,
+      "title": "8.1. Overview of Photosynthesis*",
+      "page": 231
+    },
+    {
+      "level": 1,
+      "title": "8.2. The Light-Dependent Reactions of Photosynthesis*",
+      "page": 236
+    },
+    {
+      "level": 1,
+      "title": "8.3. Using Light Energy to Make Organic Molecules*",
+      "page": 243
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 249
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9. Cell Communication",
+      "page": 253
+    },
+    {
+      "level": 1,
+      "title": "9.1. Signaling Molecules and Cellular Receptors*",
+      "page": 254
+    },
+    {
+      "level": 1,
+      "title": "9.2. Propagation of the Signal*",
+      "page": 263
+    },
+    {
+      "level": 1,
+      "title": "9.3. Response to the Signal*",
+      "page": 267
+    },
+    {
+      "level": 1,
+      "title": "9.4. Signaling in Single-Celled Organisms*",
+      "page": 270
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 275
+    },
+    {
+      "level": 0,
+      "title": "Chapter 10. Cell Reproduction",
+      "page": 281
+    },
+    {
+      "level": 1,
+      "title": "10.1. Cell Division*",
+      "page": 281
+    },
+    {
+      "level": 1,
+      "title": "10.2. The Cell Cycle*",
+      "page": 285
+    },
+    {
+      "level": 1,
+      "title": "10.3. Control of the Cell Cycle*",
+      "page": 291
+    },
+    {
+      "level": 1,
+      "title": "10.4. Cancer and the Cell Cycle*",
+      "page": 297
+    },
+    {
+      "level": 1,
+      "title": "10.5. Prokaryotic Cell Division*",
+      "page": 299
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 302
+    },
+    {
+      "level": 0,
+      "title": "Chapter 11. Meiosis and Sexual Reproduction",
+      "page": 307
+    },
+    {
+      "level": 1,
+      "title": "11.1. The Process of Meiosis*",
+      "page": 307
+    },
+    {
+      "level": 1,
+      "title": "11.2. Sexual Reproduction*",
+      "page": 317
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 321
+    },
+    {
+      "level": 0,
+      "title": "Chapter 12. Mendel's Experiments and Heredity",
+      "page": 325
+    },
+    {
+      "level": 1,
+      "title": "12.1. Mendel’s Experiments and the Laws of Probability*",
+      "page": 326
+    },
+    {
+      "level": 1,
+      "title": "12.2. Characteristics and Traits*",
+      "page": 331
+    },
+    {
+      "level": 1,
+      "title": "12.3. Laws of Inheritance*",
+      "page": 342
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 352
+    },
+    {
+      "level": 0,
+      "title": "Chapter 13. Modern Understandings of Inheritance",
+      "page": 357
+    },
+    {
+      "level": 1,
+      "title": "13.1. Chromosomal Theory and Genetic Linkage*",
+      "page": 358
+    },
+    {
+      "level": 1,
+      "title": "13.2. Chromosomal Basis of Inherited Disorders*",
+      "page": 362
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 371
+    },
+    {
+      "level": 0,
+      "title": "Chapter 14. DNA Structure and Function",
+      "page": 375
+    },
+    {
+      "level": 1,
+      "title": "14.1. Historical Basis of Modern Understanding*",
+      "page": 376
+    },
+    {
+      "level": 1,
+      "title": "14.2. DNA Structure and Sequencing*",
+      "page": 378
+    },
+    {
+      "level": 1,
+      "title": "14.3. Basics of DNA Replication*",
+      "page": 385
+    },
+    {
+      "level": 1,
+      "title": "14.4. DNA Replication in Prokaryotes*",
+      "page": 388
+    },
+    {
+      "level": 1,
+      "title": "14.5. DNA Replication in Eukaryotes*",
+      "page": 390
+    },
+    {
+      "level": 1,
+      "title": "14.6. DNA Repair*",
+      "page": 393
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 397
+    },
+    {
+      "level": 0,
+      "title": "Chapter 15. Genes and Proteins",
+      "page": 401
+    },
+    {
+      "level": 1,
+      "title": "15.1. The Genetic Code*",
+      "page": 401
+    },
+    {
+      "level": 1,
+      "title": "15.2. Prokaryotic Transcription*",
+      "page": 406
+    },
+    {
+      "level": 1,
+      "title": "15.3. Eukaryotic Transcription*",
+      "page": 409
+    },
+    {
+      "level": 1,
+      "title": "15.4. RNA Processing in Eukaryotes*",
+      "page": 413
+    },
+    {
+      "level": 1,
+      "title": "15.5. Ribosomes and Protein Synthesis*",
+      "page": 417
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 423
+    },
+    {
+      "level": 0,
+      "title": "Chapter 16. Gene Expression",
+      "page": 427
+    },
+    {
+      "level": 1,
+      "title": "16.1. Regulation of Gene Expression*",
+      "page": 428
+    },
+    {
+      "level": 1,
+      "title": "16.2. Prokaryotic Gene Regulation*",
+      "page": 430
+    },
+    {
+      "level": 1,
+      "title": "16.3. Eukaryotic Epigenetic Gene Regulation*",
+      "page": 434
+    },
+    {
+      "level": 1,
+      "title": "16.4. Eukaryotic Transcription Gene Regulation*",
+      "page": 437
+    },
+    {
+      "level": 1,
+      "title": "16.5. Eukaryotic Post-transcriptional Gene Regulation*",
+      "page": 439
+    },
+    {
+      "level": 1,
+      "title": "16.6. Eukaryotic Translational and Post-translational Gene Regulation*",
+      "page": 442
+    },
+    {
+      "level": 1,
+      "title": "16.7. Cancer and Gene Regulation*",
+      "page": 443
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 446
+    },
+    {
+      "level": 0,
+      "title": "Chapter 17. Biotechnology and Genomics",
+      "page": 451
+    },
+    {
+      "level": 1,
+      "title": "17.1. Biotechnology*",
+      "page": 451
+    },
+    {
+      "level": 1,
+      "title": "17.2. Mapping Genomes*",
+      "page": 462
+    },
+    {
+      "level": 1,
+      "title": "17.3. Whole-Genome Sequencing*",
+      "page": 465
+    },
+    {
+      "level": 1,
+      "title": "17.4. Applying Genomics*",
+      "page": 468
+    },
+    {
+      "level": 1,
+      "title": "17.5. Genomics and Proteomics*",
+      "page": 471
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 473
+    },
+    {
+      "level": 0,
+      "title": "Chapter 18. Evolution and the Origin of Species",
+      "page": 479
+    },
+    {
+      "level": 1,
+      "title": "18.1. Understanding Evolution*",
+      "page": 480
+    },
+    {
+      "level": 1,
+      "title": "18.2. Formation of New Species*",
+      "page": 488
+    },
+    {
+      "level": 1,
+      "title": "18.3. Reconnection and Rates of Speciation*",
+      "page": 496
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 499
+    },
+    {
+      "level": 0,
+      "title": "Chapter 19. The Evolution of Populations",
+      "page": 503
+    },
+    {
+      "level": 1,
+      "title": "19.1. Population Evolution*",
+      "page": 504
+    },
+    {
+      "level": 1,
+      "title": "19.2. Population Genetics*",
+      "page": 507
+    },
+    {
+      "level": 1,
+      "title": "19.3. Adaptive Evolution*",
+      "page": 513
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 519
+    },
+    {
+      "level": 0,
+      "title": "Chapter 20. Phylogenies and the History of Life",
+      "page": 523
+    },
+    {
+      "level": 1,
+      "title": "20.1. Organizing Life on Earth*",
+      "page": 523
+    },
+    {
+      "level": 1,
+      "title": "20.2. Determining Evolutionary Relationships*",
+      "page": 529
+    },
+    {
+      "level": 1,
+      "title": "20.3. Perspectives on the Phylogenetic Tree*",
+      "page": 535
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 543
+    },
+    {
+      "level": 0,
+      "title": "Chapter 21. Viruses",
+      "page": 547
+    },
+    {
+      "level": 1,
+      "title": "21.1. Viral Evolution, Morphology, and Classification*",
+      "page": 547
+    },
+    {
+      "level": 1,
+      "title": "21.2. Virus Infections and Hosts*",
+      "page": 554
+    },
+    {
+      "level": 1,
+      "title": "21.3. Prevention and Treatment of Viral Infections*",
+      "page": 561
+    },
+    {
+      "level": 1,
+      "title": "21.4. Other Acellular Entities: Prions and Viroids*",
+      "page": 566
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 570
+    },
+    {
+      "level": 0,
+      "title": "Chapter 22. Prokaryotes: Bacteria and Archaea",
+      "page": 575
+    },
+    {
+      "level": 1,
+      "title": "22.1. Prokaryotic Diversity*",
+      "page": 576
+    },
+    {
+      "level": 1,
+      "title": "22.2. Structure of Prokaryotes*",
+      "page": 581
+    },
+    {
+      "level": 1,
+      "title": "22.3. Prokaryotic Metabolism*",
+      "page": 590
+    },
+    {
+      "level": 1,
+      "title": "22.4. Bacterial Diseases in Humans*",
+      "page": 593
+    },
+    {
+      "level": 1,
+      "title": "22.5. Beneficial Prokaryotes*",
+      "page": 600
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 605
+    },
+    {
+      "level": 0,
+      "title": "Chapter 23. Protists",
+      "page": 611
+    },
+    {
+      "level": 1,
+      "title": "23.1. Eukaryotic Origins*",
+      "page": 612
+    },
+    {
+      "level": 1,
+      "title": "23.2. Characteristics of Protists*",
+      "page": 617
+    },
+    {
+      "level": 1,
+      "title": "23.3. Groups of Protists*",
+      "page": 619
+    },
+    {
+      "level": 1,
+      "title": "23.4. Ecology of Protists*",
+      "page": 635
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 640
+    },
+    {
+      "level": 0,
+      "title": "Chapter 24. Fungi",
+      "page": 643
+    },
+    {
+      "level": 1,
+      "title": "24.1. Characteristics of Fungi*",
+      "page": 644
+    },
+    {
+      "level": 1,
+      "title": "24.2. Classifications of Fungi*",
+      "page": 650
+    },
+    {
+      "level": 1,
+      "title": "24.3. Ecology of Fungi*",
+      "page": 658
+    },
+    {
+      "level": 1,
+      "title": "24.4. Fungal Parasites and Pathogens*",
+      "page": 664
+    },
+    {
+      "level": 1,
+      "title": "24.5. Importance of Fungi in Human Life*",
+      "page": 668
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 670
+    },
+    {
+      "level": 0,
+      "title": "Chapter 25. Seedless Plants",
+      "page": 675
+    },
+    {
+      "level": 1,
+      "title": "25.1. Early Plant Life*",
+      "page": 676
+    },
+    {
+      "level": 1,
+      "title": "25.2. Green Algae: Precursors of Land Plants*",
+      "page": 682
+    },
+    {
+      "level": 1,
+      "title": "25.3. Bryophytes*",
+      "page": 684
+    },
+    {
+      "level": 1,
+      "title": "25.4. Seedless Vascular Plants*",
+      "page": 689
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 698
+    },
+    {
+      "level": 0,
+      "title": "Chapter 26. Seed Plants",
+      "page": 703
+    },
+    {
+      "level": 1,
+      "title": "26.1. Evolution of Seed Plants*",
+      "page": 703
+    },
+    {
+      "level": 1,
+      "title": "26.2. Gymnosperms*",
+      "page": 709
+    },
+    {
+      "level": 1,
+      "title": "26.3. Angiosperms*",
+      "page": 713
+    },
+    {
+      "level": 1,
+      "title": "26.4. The Role of Seed Plants*",
+      "page": 720
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 727
+    },
+    {
+      "level": 0,
+      "title": "Chapter 27. Introduction to Animal Diversity",
+      "page": 731
+    },
+    {
+      "level": 1,
+      "title": "27.1. Features of the Animal Kingdom*",
+      "page": 732
+    },
+    {
+      "level": 1,
+      "title": "27.2. Features Used to Classify Animals*",
+      "page": 736
+    },
+    {
+      "level": 1,
+      "title": "27.3. Animal Phylogeny*",
+      "page": 743
+    },
+    {
+      "level": 1,
+      "title": "27.4. The Evolutionary History of the Animal Kingdom*",
+      "page": 745
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 751
+    },
+    {
+      "level": 0,
+      "title": "Chapter 28. Invertebrates",
+      "page": 755
+    },
+    {
+      "level": 1,
+      "title": "28.1. Phylum Porifera*",
+      "page": 755
+    },
+    {
+      "level": 1,
+      "title": "28.2. Phylum Cnidaria*",
+      "page": 760
+    },
+    {
+      "level": 1,
+      "title": "28.3. Superphylum Lophotrochozoa*",
+      "page": 767
+    },
+    {
+      "level": 1,
+      "title": "28.4. Superphylum Ecdysozoa*",
+      "page": 782
+    },
+    {
+      "level": 1,
+      "title": "28.5. Superphylum Deuterostomia*",
+      "page": 793
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 797
+    },
+    {
+      "level": 0,
+      "title": "Chapter 29. Vertebrates",
+      "page": 803
+    },
+    {
+      "level": 1,
+      "title": "29.1. Chordates*",
+      "page": 803
+    },
+    {
+      "level": 1,
+      "title": "29.2. Fishes*",
+      "page": 808
+    },
+    {
+      "level": 1,
+      "title": "29.3. Amphibians*",
+      "page": 812
+    },
+    {
+      "level": 1,
+      "title": "29.4. Reptiles*",
+      "page": 818
+    },
+    {
+      "level": 1,
+      "title": "29.5. Birds*",
+      "page": 825
+    },
+    {
+      "level": 1,
+      "title": "29.6. Mammals*",
+      "page": 828
+    },
+    {
+      "level": 1,
+      "title": "29.7. The Evolution of Primates*",
+      "page": 831
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 839
+    },
+    {
+      "level": 0,
+      "title": "Chapter 30. Plant Form and Physiology",
+      "page": 845
+    },
+    {
+      "level": 1,
+      "title": "30.1. The Plant Body*",
+      "page": 846
+    },
+    {
+      "level": 1,
+      "title": "30.2. Stems*",
+      "page": 848
+    },
+    {
+      "level": 1,
+      "title": "30.3. Roots*",
+      "page": 857
+    },
+    {
+      "level": 1,
+      "title": "30.4. Leaves*",
+      "page": 860
+    },
+    {
+      "level": 1,
+      "title": "30.5. Transport of Water and Solutes in Plants*",
+      "page": 869
+    },
+    {
+      "level": 1,
+      "title": "30.6. Plant Sensory Systems and Responses*",
+      "page": 876
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 884
+    },
+    {
+      "level": 0,
+      "title": "Chapter 31. Soil and Plant Nutrition",
+      "page": 891
+    },
+    {
+      "level": 1,
+      "title": "31.1. Nutritional Requirements of Plants*",
+      "page": 891
+    },
+    {
+      "level": 1,
+      "title": "31.2. The Soil*",
+      "page": 895
+    },
+    {
+      "level": 1,
+      "title": "31.3. Nutritional Adaptations of Plants*",
+      "page": 900
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 906
+    },
+    {
+      "level": 0,
+      "title": "Chapter 32. Plant Reproduction",
+      "page": 909
+    },
+    {
+      "level": 1,
+      "title": "32.1. Reproductive Development and Structure*",
+      "page": 909
+    },
+    {
+      "level": 1,
+      "title": "32.2. Pollination and Fertilization*",
+      "page": 919
+    },
+    {
+      "level": 1,
+      "title": "32.3. Asexual Reproduction*",
+      "page": 930
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 936
+    },
+    {
+      "level": 0,
+      "title": "Chapter 33. The Animal Body: Basic Form and Function",
+      "page": 941
+    },
+    {
+      "level": 1,
+      "title": "33.1. Animal Form and Function*",
+      "page": 942
+    },
+    {
+      "level": 1,
+      "title": "33.2. Animal Primary Tissues*",
+      "page": 947
+    },
+    {
+      "level": 1,
+      "title": "33.3. Homeostasis*",
+      "page": 958
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 963
+    },
+    {
+      "level": 0,
+      "title": "Chapter 34. Animal Nutrition and the Digestive System",
+      "page": 967
+    },
+    {
+      "level": 1,
+      "title": "34.1. Digestive Systems*",
+      "page": 968
+    },
+    {
+      "level": 1,
+      "title": "34.2. Nutrition and Energy Production*",
+      "page": 978
+    },
+    {
+      "level": 1,
+      "title": "34.3. Digestive System Processes*",
+      "page": 984
+    },
+    {
+      "level": 1,
+      "title": "34.4. Digestive System Regulation*",
+      "page": 990
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 992
+    },
+    {
+      "level": 0,
+      "title": "Chapter 35. The Nervous System",
+      "page": 997
+    },
+    {
+      "level": 1,
+      "title": "35.1. Neurons and Glial Cells*",
+      "page": 997
+    },
+    {
+      "level": 1,
+      "title": "35.2. How Neurons Communicate*",
+      "page": 1004
+    },
+    {
+      "level": 1,
+      "title": "35.3. The Central Nervous System*",
+      "page": 1016
+    },
+    {
+      "level": 1,
+      "title": "35.4. The Peripheral Nervous System*",
+      "page": 1022
+    },
+    {
+      "level": 1,
+      "title": "35.5. Nervous System Disorders*",
+      "page": 1027
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 1033
+    },
+    {
+      "level": 0,
+      "title": "Chapter 36. Sensory Systems",
+      "page": 1039
+    },
+    {
+      "level": 1,
+      "title": "36.1. Sensory Processes*",
+      "page": 1039
+    },
+    {
+      "level": 1,
+      "title": "36.2. Somatosensation*",
+      "page": 1044
+    },
+    {
+      "level": 1,
+      "title": "36.3. Taste and Smell*",
+      "page": 1048
+    },
+    {
+      "level": 1,
+      "title": "36.4. Hearing and Vestibular Sensation*",
+      "page": 1053
+    },
+    {
+      "level": 1,
+      "title": "36.5. Vision*",
+      "page": 1059
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 1066
+    },
+    {
+      "level": 0,
+      "title": "Chapter 37. The Endocrine System",
+      "page": 1073
+    },
+    {
+      "level": 1,
+      "title": "37.1. Types of Hormones*",
+      "page": 1073
+    },
+    {
+      "level": 1,
+      "title": "37.2. How Hormones Work*",
+      "page": 1076
+    },
+    {
+      "level": 1,
+      "title": "37.3. Regulation of Body Processes*",
+      "page": 1079
+    },
+    {
+      "level": 1,
+      "title": "37.4. Regulation of Hormone Production*",
+      "page": 1088
+    },
+    {
+      "level": 1,
+      "title": "37.5. Endocrine Glands*",
+      "page": 1090
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 1097
+    },
+    {
+      "level": 0,
+      "title": "Chapter 38. The Musculoskeletal System",
+      "page": 1103
+    },
+    {
+      "level": 1,
+      "title": "38.1. Types of Skeletal Systems*",
+      "page": 1104
+    },
+    {
+      "level": 1,
+      "title": "38.2. Bone*",
+      "page": 1115
+    },
+    {
+      "level": 1,
+      "title": "38.3. Joints and Skeletal Movement*",
+      "page": 1122
+    },
+    {
+      "level": 1,
+      "title": "38.4. Muscle Contraction and Locomotion*",
+      "page": 1130
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 1139
+    },
+    {
+      "level": 0,
+      "title": "Chapter 39. The Respiratory System",
+      "page": 1147
+    },
+    {
+      "level": 1,
+      "title": "39.1. Systems of Gas Exchange*",
+      "page": 1148
+    },
+    {
+      "level": 1,
+      "title": "39.2. Gas Exchange across Respiratory Surfaces*",
+      "page": 1154
+    },
+    {
+      "level": 1,
+      "title": "39.3. Breathing*",
+      "page": 1159
+    },
+    {
+      "level": 1,
+      "title": "39.4. Transport of Gases in Human Bodily Fluids*",
+      "page": 1165
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 1169
+    },
+    {
+      "level": 0,
+      "title": "Chapter 40. The Circulatory System",
+      "page": 1175
+    },
+    {
+      "level": 1,
+      "title": "40.1. Overview of the Circulatory System*",
+      "page": 1176
+    },
+    {
+      "level": 1,
+      "title": "40.2. Components of the Blood*",
+      "page": 1179
+    },
+    {
+      "level": 1,
+      "title": "40.3. Mammalian Heart and Blood Vessels*",
+      "page": 1185
+    },
+    {
+      "level": 1,
+      "title": "40.4. Blood Flow and Blood Pressure Regulation*",
+      "page": 1191
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 1195
+    },
+    {
+      "level": 0,
+      "title": "Chapter 41. Osmotic Regulation and Excretion",
+      "page": 1201
+    },
+    {
+      "level": 1,
+      "title": "41.1. Osmoregulation and Osmotic Balance*",
+      "page": 1202
+    },
+    {
+      "level": 1,
+      "title": "41.2. The Kidneys and Osmoregulatory Organs*",
+      "page": 1205
+    },
+    {
+      "level": 1,
+      "title": "41.3. Excretion Systems*",
+      "page": 1211
+    },
+    {
+      "level": 1,
+      "title": "41.4. Nitrogenous Wastes*",
+      "page": 1213
+    },
+    {
+      "level": 1,
+      "title": "41.5. Hormonal Control of Osmoregulatory Functions*",
+      "page": 1216
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 1219
+    },
+    {
+      "level": 0,
+      "title": "Chapter 42. The Immune System",
+      "page": 1225
+    },
+    {
+      "level": 1,
+      "title": "42.1. Innate Immune Response*",
+      "page": 1226
+    },
+    {
+      "level": 1,
+      "title": "42.2. Adaptive Immune Response*",
+      "page": 1233
+    },
+    {
+      "level": 1,
+      "title": "42.3. Antibodies*",
+      "page": 1246
+    },
+    {
+      "level": 1,
+      "title": "42.4. Disruptions in the Immune System*",
+      "page": 1251
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 1254
+    },
+    {
+      "level": 0,
+      "title": "Chapter 43. Animal Reproduction and Development",
+      "page": 1259
+    },
+    {
+      "level": 1,
+      "title": "43.1. Reproduction Methods*",
+      "page": 1260
+    },
+    {
+      "level": 1,
+      "title": "43.2. Fertilization*",
+      "page": 1263
+    },
+    {
+      "level": 1,
+      "title": "43.3. Human Reproductive Anatomy and Gametogenesis*",
+      "page": 1265
+    },
+    {
+      "level": 1,
+      "title": "43.4. Hormonal Control of Human Reproduction*",
+      "page": 1272
+    },
+    {
+      "level": 1,
+      "title": "43.5. Human Pregnancy and Birth*",
+      "page": 1276
+    },
+    {
+      "level": 1,
+      "title": "43.6. Fertilization and Early Embryonic Development*",
+      "page": 1281
+    },
+    {
+      "level": 1,
+      "title": "43.7. Organogenesis and Vertebrate Formation*",
+      "page": 1285
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 1288
+    },
+    {
+      "level": 0,
+      "title": "Chapter 44. Ecology and the Biosphere",
+      "page": 1295
+    },
+    {
+      "level": 1,
+      "title": "44.1. The Scope of Ecology*",
+      "page": 1296
+    },
+    {
+      "level": 1,
+      "title": "44.2. Biogeography*",
+      "page": 1300
+    },
+    {
+      "level": 1,
+      "title": "44.3. Terrestrial Biomes*",
+      "page": 1306
+    },
+    {
+      "level": 1,
+      "title": "44.4. Aquatic Biomes*",
+      "page": 1313
+    },
+    {
+      "level": 1,
+      "title": "44.5. Climate and the Effects of Global Climate Change*",
+      "page": 1319
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 1325
+    },
+    {
+      "level": 0,
+      "title": "Chapter 45. Population and Community Ecology",
+      "page": 1329
+    },
+    {
+      "level": 1,
+      "title": "45.1. Population Demography*",
+      "page": 1330
+    },
+    {
+      "level": 1,
+      "title": "45.2. Life Histories and Natural Selection*",
+      "page": 1335
+    },
+    {
+      "level": 1,
+      "title": "45.3. Environmental Limits to Population Growth*",
+      "page": 1338
+    },
+    {
+      "level": 1,
+      "title": "45.4. Population Dynamics and Regulation*",
+      "page": 1342
+    },
+    {
+      "level": 1,
+      "title": "45.5. Human Population Growth*",
+      "page": 1346
+    },
+    {
+      "level": 1,
+      "title": "45.6. Community Ecology*",
+      "page": 1350
+    },
+    {
+      "level": 1,
+      "title": "45.7. Behavioral Biology: Proximate and Ultimate Causes of Behavior*",
+      "page": 1362
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 1372
+    },
+    {
+      "level": 0,
+      "title": "Chapter 46. Ecosystems",
+      "page": 1379
+    },
+    {
+      "level": 1,
+      "title": "46.1. Ecology of Ecosystems*",
+      "page": 1379
+    },
+    {
+      "level": 1,
+      "title": "46.2. Energy Flow through Ecosystems*",
+      "page": 1388
+    },
+    {
+      "level": 1,
+      "title": "46.3. Biogeochemical Cycles*",
+      "page": 1392
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 1404
+    },
+    {
+      "level": 0,
+      "title": "Chapter 47. Conservation Biology and Biodiversity",
+      "page": 1409
+    },
+    {
+      "level": 1,
+      "title": "47.1. The Biodiversity Crisis*",
+      "page": 1410
+    },
+    {
+      "level": 1,
+      "title": "47.2. The Importance of Biodiversity to Human Life*",
+      "page": 1419
+    },
+    {
+      "level": 1,
+      "title": "47.3. Threats to Biodiversity*",
+      "page": 1422
+    },
+    {
+      "level": 1,
+      "title": "47.4. Preserving Biodiversity*",
+      "page": 1430
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 1435
+    },
+    {
+      "level": 0,
+      "title": "Appendix A. The Periodic Table of Elements*",
+      "page": 1439
+    },
+    {
+      "level": 0,
+      "title": "Appendix B. Geological Time*",
+      "page": 1441
+    },
+    {
+      "level": 0,
+      "title": "Appendix C. Measurements and the Metric System*",
+      "page": 1443
+    },
+    {
+      "level": 0,
+      "title": "Solutions",
+      "page": 1445
+    },
+    {
+      "level": 1,
+      "title": "Chapter 1",
+      "page": 1445
+    },
+    {
+      "level": 1,
+      "title": "Chapter 2",
+      "page": 1445
+    },
+    {
+      "level": 1,
+      "title": "Chapter 3",
+      "page": 1445
+    },
+    {
+      "level": 1,
+      "title": "Chapter 4",
+      "page": 1445
+    },
+    {
+      "level": 1,
+      "title": "Chapter 5",
+      "page": 1446
+    },
+    {
+      "level": 1,
+      "title": "Chapter 6",
+      "page": 1446
+    },
+    {
+      "level": 1,
+      "title": "Chapter 7",
+      "page": 1446
+    },
+    {
+      "level": 1,
+      "title": "Chapter 8",
+      "page": 1447
+    },
+    {
+      "level": 1,
+      "title": "Chapter 9",
+      "page": 1447
+    },
+    {
+      "level": 1,
+      "title": "Chapter 10",
+      "page": 1447
+    },
+    {
+      "level": 1,
+      "title": "Chapter 11",
+      "page": 1448
+    },
+    {
+      "level": 1,
+      "title": "Chapter 12",
+      "page": 1448
+    },
+    {
+      "level": 1,
+      "title": "Chapter 13",
+      "page": 1448
+    },
+    {
+      "level": 1,
+      "title": "Chapter 14",
+      "page": 1448
+    },
+    {
+      "level": 1,
+      "title": "Chapter 15",
+      "page": 1449
+    },
+    {
+      "level": 1,
+      "title": "Chapter 16",
+      "page": 1449
+    },
+    {
+      "level": 1,
+      "title": "Chapter 17",
+      "page": 1449
+    },
+    {
+      "level": 1,
+      "title": "Chapter 18",
+      "page": 1449
+    },
+    {
+      "level": 1,
+      "title": "Chapter 19",
+      "page": 1450
+    },
+    {
+      "level": 1,
+      "title": "Chapter 20",
+      "page": 1450
+    },
+    {
+      "level": 1,
+      "title": "Chapter 21",
+      "page": 1450
+    },
+    {
+      "level": 1,
+      "title": "Chapter 22",
+      "page": 1450
+    },
+    {
+      "level": 1,
+      "title": "Chapter 23",
+      "page": 1451
+    },
+    {
+      "level": 1,
+      "title": "Chapter 24",
+      "page": 1451
+    },
+    {
+      "level": 1,
+      "title": "Chapter 25",
+      "page": 1451
+    },
+    {
+      "level": 1,
+      "title": "Chapter 26",
+      "page": 1451
+    },
+    {
+      "level": 1,
+      "title": "Chapter 27",
+      "page": 1451
+    },
+    {
+      "level": 1,
+      "title": "Chapter 28",
+      "page": 1452
+    },
+    {
+      "level": 1,
+      "title": "Chapter 29",
+      "page": 1452
+    },
+    {
+      "level": 1,
+      "title": "Chapter 30",
+      "page": 1452
+    },
+    {
+      "level": 1,
+      "title": "Chapter 31",
+      "page": 1453
+    },
+    {
+      "level": 1,
+      "title": "Chapter 32",
+      "page": 1453
+    },
+    {
+      "level": 1,
+      "title": "Chapter 33",
+      "page": 1453
+    },
+    {
+      "level": 1,
+      "title": "Chapter 34",
+      "page": 1454
+    },
+    {
+      "level": 1,
+      "title": "Chapter 35",
+      "page": 1454
+    },
+    {
+      "level": 1,
+      "title": "Chapter 36",
+      "page": 1454
+    },
+    {
+      "level": 1,
+      "title": "Chapter 37",
+      "page": 1454
+    },
+    {
+      "level": 1,
+      "title": "Chapter 38",
+      "page": 1455
+    },
+    {
+      "level": 1,
+      "title": "Chapter 39",
+      "page": 1455
+    },
+    {
+      "level": 1,
+      "title": "Chapter 40",
+      "page": 1455
+    },
+    {
+      "level": 1,
+      "title": "Chapter 41",
+      "page": 1456
+    },
+    {
+      "level": 1,
+      "title": "Chapter 42",
+      "page": 1456
+    },
+    {
+      "level": 1,
+      "title": "Chapter 43",
+      "page": 1456
+    },
+    {
+      "level": 1,
+      "title": "Chapter 44",
+      "page": 1457
+    },
+    {
+      "level": 1,
+      "title": "Chapter 45",
+      "page": 1457
+    },
+    {
+      "level": 1,
+      "title": "Chapter 46",
+      "page": 1457
+    },
+    {
+      "level": 1,
+      "title": "Chapter 47",
+      "page": 1458
+    },
+    {
+      "level": 1,
+      "title": "Index",
+      "page": 1459
+    },
+    {
+      "level": 0,
+      "title": "Blank Page",
+      "page": 6
+    }
+  ],
+  "description": "Biology is designed to cover the scope and sequence requirements of a typical two-semester biology course for science majors. The text provides comprehensive coverage of foundational research and core biology concepts through an evolutionary lens. Biology includes rich features that engage students in scientific inquiry, highlight careers in the biological sciences, and offer everyday applications. The book also includes clicker questions to help students understand—and apply—key concepts. This book has been superseded by Biology 2e and is no longer being updated. We recommend that you use Biology 2e, available here.",
+  "toc_source": "pdf_outline"
+}

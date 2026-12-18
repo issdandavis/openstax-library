@@ -1,0 +1,598 @@
+{
+  "title": "Calculus Volume 3",
+  "slug": "calculus-volume-3",
+  "openstax_id": 76,
+  "language": "en",
+  "authors": [
+    "Gilbert Strang",
+    "Nicoleta Virginia Bila",
+    "Sheri J. Boyd",
+    "David Smith",
+    "Elaine A. Terry",
+    "David Torain",
+    "Edwin “Jed” Herman",
+    "Kirsten R. Messer",
+    "Alfred K. Mulzet",
+    "William Radulovich",
+    "Erica M. Rutter",
+    "David McCune",
+    "Michelle Merriweather",
+    "Joseph Lakey",
+    "Julie Levandosky",
+    "Valeree Falduto",
+    "Catherine Abbott",
+    "Joyati Debnath"
+  ],
+  "subjects": [
+    "Math"
+  ],
+  "primary_subject": "Math",
+  "k12_subjects": [
+    {
+      "category": "Math",
+      "name": "Calculus"
+    },
+    {
+      "category": "Math",
+      "name": "Math"
+    }
+  ],
+  "cte_pathways": [],
+  "book_state": "live",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY-NC-SA 4.0",
+  "isbn_digital": "978-1-947172-16-6",
+  "isbn_print": "978-1-938168-07-9",
+  "official_web_url": "https://openstax.org/details/books/calculus-volume-3",
+  "online_reader_url": "https://openstax.org/books/calculus-volume-3/pages/1-introduction",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/calculus-volume-3_-_WEB.pdf",
+  "pdf_filename": "calculus-volume-3.pdf",
+  "pdf_bytes": 79186757,
+  "page_count": 913,
+  "word_count": 196773,
+  "text_paths": [
+    "books/math/calculus-volume-3/text.txt"
+  ],
+  "markdown_paths": [
+    "books/math/calculus-volume-3/book.md"
+  ],
+  "chapters": [
+    "Chapter 1 Parametric Equations and Polar Coordinates",
+    "Chapter 2 Vectors in Space",
+    "Chapter 3 Vector-Valued Functions",
+    "Chapter 4 Differentiation of Functions of Several Variables",
+    "Chapter 5 Multiple Integration",
+    "Chapter 6 Vector Calculus",
+    "Chapter 7 Second-Order Differential Equations"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contents",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 9
+    },
+    {
+      "level": 1,
+      "title": "About OpenStax",
+      "page": 9
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1 Parametric Equations and Polar Coordinates",
+      "page": 15
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 15
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 15
+    },
+    {
+      "level": 1,
+      "title": "1.1 Parametric Equations",
+      "page": 16
+    },
+    {
+      "level": 1,
+      "title": "1.2 Calculus of Parametric Curves",
+      "page": 30
+    },
+    {
+      "level": 1,
+      "title": "1.3 Polar Coordinates",
+      "page": 46
+    },
+    {
+      "level": 1,
+      "title": "1.4 Area and Arc Length in Polar Coordinates",
+      "page": 63
+    },
+    {
+      "level": 1,
+      "title": "1.5 Conic Sections",
+      "page": 71
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 92
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2 Vectors in Space",
+      "page": 97
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 97
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 97
+    },
+    {
+      "level": 1,
+      "title": "2.1 Vectors in the Plane",
+      "page": 98
+    },
+    {
+      "level": 1,
+      "title": "2.2 Vectors in Three Dimensions",
+      "page": 117
+    },
+    {
+      "level": 1,
+      "title": "2.3 The Dot Product",
+      "page": 139
+    },
+    {
+      "level": 1,
+      "title": "2.4 The Cross Product",
+      "page": 157
+    },
+    {
+      "level": 1,
+      "title": "2.5 Equations of Lines and Planes in Space",
+      "page": 177
+    },
+    {
+      "level": 1,
+      "title": "2.6 Quadric Surfaces",
+      "page": 200
+    },
+    {
+      "level": 1,
+      "title": "2.7 Cylindrical and Spherical Coordinates",
+      "page": 217
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 236
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3 Vector-Valued Functions",
+      "page": 243
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 243
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 243
+    },
+    {
+      "level": 1,
+      "title": "3.1 Vector-Valued Functions and Space Curves",
+      "page": 243
+    },
+    {
+      "level": 1,
+      "title": "3.2 Calculus of Vector-Valued Functions",
+      "page": 252
+    },
+    {
+      "level": 1,
+      "title": "3.3 Arc Length and Curvature",
+      "page": 265
+    },
+    {
+      "level": 1,
+      "title": "3.4 Motion in Space",
+      "page": 283
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 304
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4 Differentiation of Functions of Several Variables",
+      "page": 309
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 309
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 309
+    },
+    {
+      "level": 1,
+      "title": "4.1 Functions of Several Variables",
+      "page": 310
+    },
+    {
+      "level": 1,
+      "title": "4.2 Limits and Continuity",
+      "page": 324
+    },
+    {
+      "level": 1,
+      "title": "4.3 Partial Derivatives",
+      "page": 338
+    },
+    {
+      "level": 1,
+      "title": "4.4 Tangent Planes and Linear Approximations",
+      "page": 355
+    },
+    {
+      "level": 1,
+      "title": "4.5 The Chain Rule",
+      "page": 369
+    },
+    {
+      "level": 1,
+      "title": "4.6 Directional Derivatives and the Gradient",
+      "page": 382
+    },
+    {
+      "level": 1,
+      "title": "4.7 Maxima/Minima Problems",
+      "page": 394
+    },
+    {
+      "level": 1,
+      "title": "4.8 Lagrange Multipliers",
+      "page": 410
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 421
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5 Multiple Integration",
+      "page": 427
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 427
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 427
+    },
+    {
+      "level": 1,
+      "title": "5.1 Double Integrals over Rectangular Regions",
+      "page": 428
+    },
+    {
+      "level": 1,
+      "title": "5.2 Double Integrals over General Regions",
+      "page": 448
+    },
+    {
+      "level": 1,
+      "title": "5.3 Double Integrals in Polar Coordinates",
+      "page": 472
+    },
+    {
+      "level": 1,
+      "title": "5.4 Triple Integrals",
+      "page": 492
+    },
+    {
+      "level": 1,
+      "title": "5.5 Triple Integrals in Cylindrical and Spherical Coordinates",
+      "page": 511
+    },
+    {
+      "level": 1,
+      "title": "5.6 Calculating Centers of Mass and Moments of Inertia",
+      "page": 536
+    },
+    {
+      "level": 1,
+      "title": "5.7 Change of Variables in Multiple Integrals",
+      "page": 553
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 575
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6 Vector Calculus",
+      "page": 583
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 583
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 583
+    },
+    {
+      "level": 1,
+      "title": "6.1 Vector Fields",
+      "page": 584
+    },
+    {
+      "level": 1,
+      "title": "6.2 Line Integrals",
+      "page": 601
+    },
+    {
+      "level": 1,
+      "title": "6.3 Conservative Vector Fields",
+      "page": 624
+    },
+    {
+      "level": 1,
+      "title": "6.4 Green’s Theorem",
+      "page": 643
+    },
+    {
+      "level": 1,
+      "title": "6.5 Divergence and Curl",
+      "page": 667
+    },
+    {
+      "level": 1,
+      "title": "6.6 Surface Integrals",
+      "page": 682
+    },
+    {
+      "level": 1,
+      "title": "6.7 Stokes’ Theorem",
+      "page": 713
+    },
+    {
+      "level": 1,
+      "title": "6.8 The Divergence Theorem",
+      "page": 729
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 745
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7 Second-Order Differential Equations",
+      "page": 751
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 751
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 751
+    },
+    {
+      "level": 1,
+      "title": "7.1 Second-Order Linear Equations",
+      "page": 752
+    },
+    {
+      "level": 1,
+      "title": "7.2 Nonhomogeneous Linear Equations",
+      "page": 764
+    },
+    {
+      "level": 1,
+      "title": "7.3 Applications",
+      "page": 775
+    },
+    {
+      "level": 1,
+      "title": "7.4 Series Solutions of Differential Equations",
+      "page": 792
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 800
+    },
+    {
+      "level": 0,
+      "title": "Appendix A Table of Integrals",
+      "page": 805
+    },
+    {
+      "level": 1,
+      "title": "Basic Integrals",
+      "page": 805
+    },
+    {
+      "level": 1,
+      "title": "Trigonometric Integrals",
+      "page": 805
+    },
+    {
+      "level": 1,
+      "title": "Exponential and Logarithmic Integrals",
+      "page": 806
+    },
+    {
+      "level": 1,
+      "title": "Hyperbolic Integrals",
+      "page": 807
+    },
+    {
+      "level": 1,
+      "title": "Inverse Trigonometric Integrals",
+      "page": 807
+    },
+    {
+      "level": 1,
+      "title": "Integrals Involving a2 + u2, a > 0",
+      "page": 808
+    },
+    {
+      "level": 1,
+      "title": "Integrals Involving u2 − a2, a > 0",
+      "page": 808
+    },
+    {
+      "level": 1,
+      "title": "Integrals Involving a2 − u2, a > 0",
+      "page": 809
+    },
+    {
+      "level": 1,
+      "title": "Integrals Involving 2au − u2, a > 0",
+      "page": 809
+    },
+    {
+      "level": 1,
+      "title": "Integrals Involving a + bu, a ≠ 0",
+      "page": 809
+    },
+    {
+      "level": 0,
+      "title": "Appendix B Table of Derivatives",
+      "page": 811
+    },
+    {
+      "level": 1,
+      "title": "General Formulas",
+      "page": 811
+    },
+    {
+      "level": 1,
+      "title": "Trigonometric Functions",
+      "page": 811
+    },
+    {
+      "level": 1,
+      "title": "Inverse Trigonometric Functions",
+      "page": 811
+    },
+    {
+      "level": 1,
+      "title": "Exponential and Logarithmic Functions",
+      "page": 811
+    },
+    {
+      "level": 1,
+      "title": "Hyperbolic Functions",
+      "page": 811
+    },
+    {
+      "level": 1,
+      "title": "Inverse Hyperbolic Functions",
+      "page": 812
+    },
+    {
+      "level": 0,
+      "title": "Appendix C Review of Pre-Calculus",
+      "page": 813
+    },
+    {
+      "level": 1,
+      "title": "Formulas from Geometry",
+      "page": 813
+    },
+    {
+      "level": 1,
+      "title": "Formulas from Algebra",
+      "page": 813
+    },
+    {
+      "level": 1,
+      "title": "Formulas from Trigonometry",
+      "page": 814
+    },
+    {
+      "level": 0,
+      "title": "Answer Key",
+      "page": 817
+    },
+    {
+      "level": 1,
+      "title": "Chapter 1",
+      "page": 817
+    },
+    {
+      "level": 1,
+      "title": "Chapter 2",
+      "page": 840
+    },
+    {
+      "level": 1,
+      "title": "Chapter 3",
+      "page": 859
+    },
+    {
+      "level": 1,
+      "title": "Chapter 4",
+      "page": 869
+    },
+    {
+      "level": 1,
+      "title": "Chapter 5",
+      "page": 881
+    },
+    {
+      "level": 1,
+      "title": "Chapter 6",
+      "page": 894
+    },
+    {
+      "level": 1,
+      "title": "Chapter 7",
+      "page": 906
+    },
+    {
+      "level": 0,
+      "title": "Index",
+      "page": 911
+    }
+  ],
+  "description": "Calculus is designed for the typical two- or three-semester general calculus course, incorporating innovative features to enhance student learning. The book guides students through the core concepts of calculus and helps them understand how those concepts apply to their lives and the world around them. Due to the comprehensive nature of the material, we are offering the book in three volumes for flexibility and efficiency. Volume 3 covers parametric equations and polar coordinates, vectors, functions of several variables, multiple integration, and second-order differential equations.Please note that this title is published under a CC BY-NC-SA 4.0 license, which means that you are free to use and adapt, but not for commercial purposes. Changes you make need to be shared using this license.",
+  "toc_source": "pdf_outline"
+}

@@ -1,0 +1,887 @@
+{
+  "title": "Introduction to Python Programming",
+  "slug": "introduction-python-programming",
+  "openstax_id": 775,
+  "language": "en",
+  "authors": [
+    "Udayan Das",
+    "Aubrey Lawson",
+    "Chris Mayfield",
+    "Narges Norouzi",
+    "Yamuna Rajasekhar",
+    "Reed Kanemaru"
+  ],
+  "subjects": [
+    "Computer Science"
+  ],
+  "primary_subject": "Computer Science",
+  "k12_subjects": [
+    {
+      "category": "Career and Technical Education",
+      "name": "Information Technology"
+    }
+  ],
+  "cte_pathways": [
+    "Information Technology"
+  ],
+  "book_state": "live",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY-NC-SA 4.0",
+  "isbn_digital": "978-1-961584-45-7",
+  "isbn_print": null,
+  "official_web_url": "https://openstax.org/details/books/introduction-python-programming",
+  "online_reader_url": "https://openstax.org/books/introduction-python-programming/pages/1-introduction",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/Introduction_to_Python_Programming-WEB.pdf",
+  "pdf_filename": "introduction-python-programming.pdf",
+  "pdf_bytes": 9963388,
+  "page_count": 397,
+  "word_count": 88022,
+  "text_paths": [
+    "books/computer-science/introduction-python-programming/text.txt"
+  ],
+  "markdown_paths": [
+    "books/computer-science/introduction-python-programming/book.md"
+  ],
+  "chapters": [
+    "Chapter 1 Statements",
+    "Chapter 2 Expressions",
+    "Chapter 3 Objects",
+    "Chapter 4 Decisions",
+    "Chapter 5 Loops",
+    "Chapter 6 Functions",
+    "Chapter 7 Modules",
+    "Chapter 8 Strings",
+    "Chapter 9 Lists",
+    "Chapter 10 Dictionaries",
+    "Chapter 11 Classes",
+    "Chapter 12 Recursion",
+    "Chapter 13 Inheritance",
+    "Chapter 14 Files",
+    "Chapter 15 Data Science"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contents",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 11
+    },
+    {
+      "level": 1,
+      "title": "About OpenStax",
+      "page": 11
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1 Statements",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "1.1 Background",
+      "page": 18
+    },
+    {
+      "level": 1,
+      "title": "1.2 Input/output",
+      "page": 20
+    },
+    {
+      "level": 1,
+      "title": "1.3 Variables",
+      "page": 24
+    },
+    {
+      "level": 1,
+      "title": "1.4 String basics",
+      "page": 26
+    },
+    {
+      "level": 1,
+      "title": "1.5 Number basics",
+      "page": 29
+    },
+    {
+      "level": 1,
+      "title": "1.6 Error messages",
+      "page": 33
+    },
+    {
+      "level": 1,
+      "title": "1.7 Comments",
+      "page": 37
+    },
+    {
+      "level": 1,
+      "title": "1.8 Why Python?",
+      "page": 40
+    },
+    {
+      "level": 1,
+      "title": "1.9 Chapter summary",
+      "page": 43
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2 Expressions",
+      "page": 47
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 47
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 47
+    },
+    {
+      "level": 1,
+      "title": "2.1 The Python shell",
+      "page": 48
+    },
+    {
+      "level": 1,
+      "title": "2.2 Type conversion",
+      "page": 50
+    },
+    {
+      "level": 1,
+      "title": "2.3 Mixed data types",
+      "page": 53
+    },
+    {
+      "level": 1,
+      "title": "2.4 Floating-point errors",
+      "page": 56
+    },
+    {
+      "level": 1,
+      "title": "2.5 Dividing integers",
+      "page": 59
+    },
+    {
+      "level": 1,
+      "title": "2.6 The math module",
+      "page": 62
+    },
+    {
+      "level": 1,
+      "title": "2.7 Formatting code",
+      "page": 67
+    },
+    {
+      "level": 1,
+      "title": "2.8 Python careers",
+      "page": 72
+    },
+    {
+      "level": 1,
+      "title": "2.9 Chapter summary",
+      "page": 73
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3 Objects",
+      "page": 77
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 77
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 77
+    },
+    {
+      "level": 1,
+      "title": "3.1 Strings revisited",
+      "page": 77
+    },
+    {
+      "level": 1,
+      "title": "3.2 Formatted strings",
+      "page": 82
+    },
+    {
+      "level": 1,
+      "title": "3.3 Variables revisited",
+      "page": 85
+    },
+    {
+      "level": 1,
+      "title": "3.4 List basics",
+      "page": 88
+    },
+    {
+      "level": 1,
+      "title": "3.5 Tuple basics",
+      "page": 91
+    },
+    {
+      "level": 1,
+      "title": "3.6 Chapter summary",
+      "page": 93
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4 Decisions",
+      "page": 95
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 95
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 95
+    },
+    {
+      "level": 1,
+      "title": "4.1 Boolean values",
+      "page": 95
+    },
+    {
+      "level": 1,
+      "title": "4.2 If-else statements",
+      "page": 100
+    },
+    {
+      "level": 1,
+      "title": "4.3 Boolean operations",
+      "page": 104
+    },
+    {
+      "level": 1,
+      "title": "4.4 Operator precedence",
+      "page": 108
+    },
+    {
+      "level": 1,
+      "title": "4.5 Chained decisions",
+      "page": 111
+    },
+    {
+      "level": 1,
+      "title": "4.6 Nested decisions",
+      "page": 116
+    },
+    {
+      "level": 1,
+      "title": "4.7 Conditional expressions",
+      "page": 119
+    },
+    {
+      "level": 1,
+      "title": "4.8 Chapter summary",
+      "page": 121
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5 Loops",
+      "page": 125
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 125
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 125
+    },
+    {
+      "level": 1,
+      "title": "5.1 While loop",
+      "page": 125
+    },
+    {
+      "level": 1,
+      "title": "5.2 For loop",
+      "page": 128
+    },
+    {
+      "level": 1,
+      "title": "5.3 Nested loops",
+      "page": 132
+    },
+    {
+      "level": 1,
+      "title": "5.4 Break and continue",
+      "page": 137
+    },
+    {
+      "level": 1,
+      "title": "5.5 Loop else",
+      "page": 140
+    },
+    {
+      "level": 1,
+      "title": "5.6 Chapter summary",
+      "page": 143
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6 Functions",
+      "page": 147
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 147
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 147
+    },
+    {
+      "level": 1,
+      "title": "6.1 Defining functions",
+      "page": 147
+    },
+    {
+      "level": 1,
+      "title": "6.2 Control flow",
+      "page": 151
+    },
+    {
+      "level": 1,
+      "title": "6.3 Variable scope",
+      "page": 155
+    },
+    {
+      "level": 1,
+      "title": "6.4 Parameters",
+      "page": 160
+    },
+    {
+      "level": 1,
+      "title": "6.5 Return values",
+      "page": 164
+    },
+    {
+      "level": 1,
+      "title": "6.6 Keyword arguments",
+      "page": 169
+    },
+    {
+      "level": 1,
+      "title": "6.7 Chapter summary",
+      "page": 171
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7 Modules",
+      "page": 175
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 175
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 175
+    },
+    {
+      "level": 1,
+      "title": "7.1 Module basics",
+      "page": 176
+    },
+    {
+      "level": 1,
+      "title": "7.2 Importing names",
+      "page": 179
+    },
+    {
+      "level": 1,
+      "title": "7.3 Top-level code",
+      "page": 182
+    },
+    {
+      "level": 1,
+      "title": "7.4 The help function",
+      "page": 186
+    },
+    {
+      "level": 1,
+      "title": "7.5 Finding modules",
+      "page": 191
+    },
+    {
+      "level": 1,
+      "title": "7.6 Chapter summary",
+      "page": 195
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8 Strings",
+      "page": 197
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 197
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 197
+    },
+    {
+      "level": 1,
+      "title": "8.1 String operations",
+      "page": 197
+    },
+    {
+      "level": 1,
+      "title": "8.2 String slicing",
+      "page": 200
+    },
+    {
+      "level": 1,
+      "title": "8.3 Searching/testing strings",
+      "page": 204
+    },
+    {
+      "level": 1,
+      "title": "8.4 String formatting",
+      "page": 209
+    },
+    {
+      "level": 1,
+      "title": "8.5 Splitting/joining strings",
+      "page": 216
+    },
+    {
+      "level": 1,
+      "title": "8.6 Chapter summary",
+      "page": 218
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9 Lists",
+      "page": 221
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 221
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 221
+    },
+    {
+      "level": 1,
+      "title": "9.1 Modifying and iterating lists",
+      "page": 221
+    },
+    {
+      "level": 1,
+      "title": "9.2 Sorting and reversing lists",
+      "page": 224
+    },
+    {
+      "level": 1,
+      "title": "9.3 Common list operations",
+      "page": 226
+    },
+    {
+      "level": 1,
+      "title": "9.4 Nested lists",
+      "page": 229
+    },
+    {
+      "level": 1,
+      "title": "9.5 List comprehensions",
+      "page": 232
+    },
+    {
+      "level": 1,
+      "title": "9.6 Chapter summary",
+      "page": 235
+    },
+    {
+      "level": 0,
+      "title": "Chapter 10 Dictionaries",
+      "page": 237
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 237
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 237
+    },
+    {
+      "level": 1,
+      "title": "10.1 Dictionary basics",
+      "page": 237
+    },
+    {
+      "level": 1,
+      "title": "10.2 Dictionary creation",
+      "page": 239
+    },
+    {
+      "level": 1,
+      "title": "10.3 Dictionary operations",
+      "page": 241
+    },
+    {
+      "level": 1,
+      "title": "10.4 Conditionals and looping in dictionaries",
+      "page": 246
+    },
+    {
+      "level": 1,
+      "title": "10.5 Nested dictionaries and dictionary comprehension",
+      "page": 251
+    },
+    {
+      "level": 1,
+      "title": "10.6 Chapter summary",
+      "page": 255
+    },
+    {
+      "level": 0,
+      "title": "Chapter 11 Classes",
+      "page": 259
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 259
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 259
+    },
+    {
+      "level": 1,
+      "title": "11.1 Object-oriented programming basics",
+      "page": 259
+    },
+    {
+      "level": 1,
+      "title": "11.2 Classes and instances",
+      "page": 261
+    },
+    {
+      "level": 1,
+      "title": "11.3 Instance methods",
+      "page": 266
+    },
+    {
+      "level": 1,
+      "title": "11.4 Overloading operators",
+      "page": 269
+    },
+    {
+      "level": 1,
+      "title": "11.5 Using modules with classes",
+      "page": 275
+    },
+    {
+      "level": 1,
+      "title": "11.6 Chapter summary",
+      "page": 277
+    },
+    {
+      "level": 0,
+      "title": "Chapter 12 Recursion",
+      "page": 281
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 281
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 281
+    },
+    {
+      "level": 1,
+      "title": "12.1 Recursion basics",
+      "page": 281
+    },
+    {
+      "level": 1,
+      "title": "12.2 Simple math recursion",
+      "page": 283
+    },
+    {
+      "level": 1,
+      "title": "12.3 Recursion with strings and lists",
+      "page": 286
+    },
+    {
+      "level": 1,
+      "title": "12.4 More math recursion",
+      "page": 288
+    },
+    {
+      "level": 1,
+      "title": "12.5 Using recursion to solve problems",
+      "page": 291
+    },
+    {
+      "level": 1,
+      "title": "12.6 Chapter summary",
+      "page": 295
+    },
+    {
+      "level": 0,
+      "title": "Chapter 13 Inheritance",
+      "page": 297
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 297
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 297
+    },
+    {
+      "level": 1,
+      "title": "13.1 Inheritance basics",
+      "page": 297
+    },
+    {
+      "level": 1,
+      "title": "13.2 Attribute access",
+      "page": 300
+    },
+    {
+      "level": 1,
+      "title": "13.3 Methods",
+      "page": 303
+    },
+    {
+      "level": 1,
+      "title": "13.4 Hierarchical inheritance",
+      "page": 309
+    },
+    {
+      "level": 1,
+      "title": "13.5 Multiple inheritance and mixin classes",
+      "page": 313
+    },
+    {
+      "level": 1,
+      "title": "13.6 Chapter summary",
+      "page": 317
+    },
+    {
+      "level": 0,
+      "title": "Chapter 14 Files",
+      "page": 319
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 319
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 319
+    },
+    {
+      "level": 1,
+      "title": "14.1 Reading from files",
+      "page": 319
+    },
+    {
+      "level": 1,
+      "title": "14.2 Writing to files",
+      "page": 323
+    },
+    {
+      "level": 1,
+      "title": "14.3 Files in different locations and working with CSV files",
+      "page": 327
+    },
+    {
+      "level": 1,
+      "title": "14.4 Handling exceptions",
+      "page": 331
+    },
+    {
+      "level": 1,
+      "title": "14.5 Raising exceptions",
+      "page": 336
+    },
+    {
+      "level": 1,
+      "title": "14.6 Chapter summary",
+      "page": 338
+    },
+    {
+      "level": 0,
+      "title": "Chapter 15 Data Science",
+      "page": 341
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 341
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 341
+    },
+    {
+      "level": 1,
+      "title": "15.1 Introduction to data science",
+      "page": 341
+    },
+    {
+      "level": 1,
+      "title": "15.2 NumPy",
+      "page": 343
+    },
+    {
+      "level": 1,
+      "title": "15.3 Pandas",
+      "page": 346
+    },
+    {
+      "level": 1,
+      "title": "15.4 Exploratory data analysis",
+      "page": 354
+    },
+    {
+      "level": 1,
+      "title": "15.5 Data visualization",
+      "page": 360
+    },
+    {
+      "level": 1,
+      "title": "15.6 Summary",
+      "page": 367
+    },
+    {
+      "level": 0,
+      "title": "Answer Key",
+      "page": 371
+    },
+    {
+      "level": 1,
+      "title": "Chapter 1",
+      "page": 371
+    },
+    {
+      "level": 1,
+      "title": "Chapter 2",
+      "page": 373
+    },
+    {
+      "level": 1,
+      "title": "Chapter 3",
+      "page": 375
+    },
+    {
+      "level": 1,
+      "title": "Chapter 4",
+      "page": 376
+    },
+    {
+      "level": 1,
+      "title": "Chapter 5",
+      "page": 378
+    },
+    {
+      "level": 1,
+      "title": "Chapter 6",
+      "page": 380
+    },
+    {
+      "level": 1,
+      "title": "Chapter 7",
+      "page": 382
+    },
+    {
+      "level": 1,
+      "title": "Chapter 8",
+      "page": 383
+    },
+    {
+      "level": 1,
+      "title": "Chapter 9",
+      "page": 384
+    },
+    {
+      "level": 1,
+      "title": "Chapter 10",
+      "page": 386
+    },
+    {
+      "level": 1,
+      "title": "Chapter 11",
+      "page": 387
+    },
+    {
+      "level": 1,
+      "title": "Chapter 12",
+      "page": 388
+    },
+    {
+      "level": 1,
+      "title": "Chapter 13",
+      "page": 390
+    },
+    {
+      "level": 1,
+      "title": "Chapter 14",
+      "page": 391
+    },
+    {
+      "level": 1,
+      "title": "Chapter 15",
+      "page": 393
+    },
+    {
+      "level": 0,
+      "title": "Index",
+      "page": 395
+    }
+  ],
+  "description": "Introduction to Python Programming provides a comprehensive foundation in programming concepts and skills, and it is aligned to the scope of most introductory courses. A wide array of scenarios, contexts, and problems reflect programming applications in many disciplines and careers. The offering is suitable for a diverse learner audience, including those pursuing computer science, business, science, social science, statistics, data science, and related areas of study and employment.Introduction to Python Programming is an interactive offering that teaches basic programming concepts, problem-solving skills, and the Python language using hands-on activities. The resource includes a unique, integrated code runner through which students can immediately apply what they learn to check their understanding. Embedded videos, critical thinking exercises, and explorations of external programming tools and activities all contribute to a meaningful and supportive learning experience.",
+  "toc_source": "pdf_outline"
+}

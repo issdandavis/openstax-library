@@ -1,0 +1,979 @@
+{
+  "title": "Fizyka dla szkół wyższych. Tom 1",
+  "slug": "fizyka-dla-szko-wyzszych-tom-1",
+  "openstax_id": 190,
+  "language": "pl",
+  "authors": [
+    "William Moebs",
+    "Anna Błachowicz",
+    "Tomasz Błachowicz",
+    "Beata Bochentyn",
+    "Bartosz Brzostowski",
+    "Gotard Burdziński",
+    "Roman Gołębiewski",
+    "Krzysztof Grygiel",
+    "Piotr Grygiel",
+    "Aleksandra Mielewczyk-Gryń",
+    "Brygida Mielewska",
+    "Samuel J. Ling",
+    "Jeff Sanny",
+    "Tadeusz Miruszewski",
+    "Jarosław Piskorski",
+    "Włodzimierz Salejda",
+    "Kazimierz Sierański",
+    "Radosław Strzałka",
+    "Jan Szatkowski",
+    "Agnieszka Tomaszewska",
+    "Bartłomiej Toroń",
+    "Sebastian Wachowski",
+    "Antoni Wójcik"
+  ],
+  "subjects": [
+    "Science"
+  ],
+  "primary_subject": "Polish",
+  "k12_subjects": [],
+  "cte_pathways": [],
+  "book_state": "unlisted",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY 4.0",
+  "isbn_digital": "978-83-948838-1-2",
+  "isbn_print": null,
+  "official_web_url": "https://openstax.org/details/books/fizyka-dla-szkół-wyższych-tom-1",
+  "online_reader_url": "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-1/pages/1-wstep",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/Fizyka_dla_szko%C5%82_wyzszych_Tom_1_6Ok9XZL.pdf",
+  "pdf_filename": "fizyka-dla-szko-wyzszych-tom-1.pdf",
+  "pdf_bytes": 69987722,
+  "page_count": 925,
+  "word_count": 322109,
+  "text_paths": [
+    "books/polish/fizyka-dla-szko-wyzszych-tom-1/text.txt"
+  ],
+  "markdown_paths": [
+    "books/polish/fizyka-dla-szko-wyzszych-tom-1/book.md"
+  ],
+  "chapters": [
+    "Rozdział 1 Jednostki i miary",
+    "Rozdział 2 Wektory",
+    "Rozdział 3 Ruch prostoliniowy",
+    "Rozdział 4 Ruch w dwóch i trzech wymiarach",
+    "Rozdział 5 Zasady dynamiki Newtona",
+    "Rozdział 6 Zastosowania zasad dynamiki Newtona",
+    "Rozdział 7 Praca i energia kinetyczna",
+    "Rozdział 8 Energia potencjalna i zasada zachowania energii",
+    "Rozdział 9 Pęd i zderzenia",
+    "Rozdział 10 Obroty wokół stałej osi",
+    "Rozdział 11 Moment pędu",
+    "Rozdział 12 Równowaga statyczna i sprężystość",
+    "Rozdział 13 Grawitacja",
+    "Rozdział 14 Mechanika płynów",
+    "Rozdział 15 Drgania",
+    "Rozdział 16 Fale",
+    "Rozdział 17 Dźwięk"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Spis treści",
+      "page": 5
+    },
+    {
+      "level": 0,
+      "title": "Przedmowa",
+      "page": 11
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 1 Jednostki i miary",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "Wstęp",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "1.1 Zakres stosowalności praw fizyki",
+      "page": 18
+    },
+    {
+      "level": 1,
+      "title": "1.2 Układy jednostek miar",
+      "page": 24
+    },
+    {
+      "level": 1,
+      "title": "1.3 Konwersja jednostek",
+      "page": 30
+    },
+    {
+      "level": 1,
+      "title": "1.4 Analiza wymiarowa",
+      "page": 32
+    },
+    {
+      "level": 1,
+      "title": "1.5 Szacowanie i pytania Fermiego",
+      "page": 35
+    },
+    {
+      "level": 1,
+      "title": "1.6 Cyfry znaczące",
+      "page": 38
+    },
+    {
+      "level": 1,
+      "title": "1.7 Rozwiązywanie zadań z zakresu fizyki",
+      "page": 42
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie rozdziału",
+      "page": 45
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 2 Wektory",
+      "page": 53
+    },
+    {
+      "level": 1,
+      "title": "Wstęp",
+      "page": 53
+    },
+    {
+      "level": 1,
+      "title": "2.1 Skalary i wektory",
+      "page": 54
+    },
+    {
+      "level": 1,
+      "title": "2.2 Układy współrzędnych i składowe wektora",
+      "page": 64
+    },
+    {
+      "level": 1,
+      "title": "2.3 Działania na wektorach",
+      "page": 73
+    },
+    {
+      "level": 1,
+      "title": "2.4 Mnożenie wektorów",
+      "page": 81
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie rozdziału",
+      "page": 92
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 3 Ruch prostoliniowy",
+      "page": 105
+    },
+    {
+      "level": 1,
+      "title": "Wstęp",
+      "page": 105
+    },
+    {
+      "level": 1,
+      "title": "3.1 Położenie, przemieszczenie, prędkość średnia",
+      "page": 106
+    },
+    {
+      "level": 1,
+      "title": "3.2 Prędkość chwilowa i szybkość średnia",
+      "page": 110
+    },
+    {
+      "level": 1,
+      "title": "3.3 Przyspieszenie średnie i chwilowe",
+      "page": 115
+    },
+    {
+      "level": 1,
+      "title": "3.4 Ruch ze stałym przyspieszeniem",
+      "page": 122
+    },
+    {
+      "level": 1,
+      "title": "3.5 Spadek swobodny i rzut pionowy",
+      "page": 133
+    },
+    {
+      "level": 1,
+      "title": "3.6 Wyznaczanie równań ruchu metodą całkowania",
+      "page": 138
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie rozdziału",
+      "page": 142
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 4 Ruch w dwóch i trzech wymiarach",
+      "page": 155
+    },
+    {
+      "level": 1,
+      "title": "Wstęp",
+      "page": 155
+    },
+    {
+      "level": 1,
+      "title": "4.1 Przemieszczenie i prędkość",
+      "page": 156
+    },
+    {
+      "level": 1,
+      "title": "4.2 Przyspieszenie",
+      "page": 162
+    },
+    {
+      "level": 1,
+      "title": "4.3 Rzuty",
+      "page": 166
+    },
+    {
+      "level": 1,
+      "title": "4.4 Ruch po okręgu",
+      "page": 176
+    },
+    {
+      "level": 1,
+      "title": "4.5 Ruch względny w jednym i dwóch wymiarach",
+      "page": 182
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie rozdziału",
+      "page": 187
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 5 Zasady dynamiki Newtona",
+      "page": 199
+    },
+    {
+      "level": 1,
+      "title": "Wstęp",
+      "page": 199
+    },
+    {
+      "level": 1,
+      "title": "5.1 Pojęcie siły",
+      "page": 200
+    },
+    {
+      "level": 1,
+      "title": "5.2 Pierwsza zasada dynamiki Newtona",
+      "page": 204
+    },
+    {
+      "level": 1,
+      "title": "5.3 Druga zasada dynamiki Newtona",
+      "page": 208
+    },
+    {
+      "level": 1,
+      "title": "5.4 Masa i ciężar ciała",
+      "page": 218
+    },
+    {
+      "level": 1,
+      "title": "5.5 Trzecia zasada dynamiki Newtona",
+      "page": 220
+    },
+    {
+      "level": 1,
+      "title": "5.6 Rodzaje sił",
+      "page": 226
+    },
+    {
+      "level": 1,
+      "title": "5.7 Rozkłady sił działających na ciała",
+      "page": 235
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie rozdziału",
+      "page": 239
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 6 Zastosowania zasad dynamiki Newtona",
+      "page": 253
+    },
+    {
+      "level": 1,
+      "title": "Wstęp",
+      "page": 253
+    },
+    {
+      "level": 1,
+      "title": "6.1 Rozwiązywanie zadań związanych z zasadami dynamiki Newtona",
+      "page": 253
+    },
+    {
+      "level": 1,
+      "title": "6.2 Tarcie",
+      "page": 268
+    },
+    {
+      "level": 1,
+      "title": "6.3 Siła dośrodkowa",
+      "page": 279
+    },
+    {
+      "level": 1,
+      "title": "6.4 Siła oporu i prędkość graniczna",
+      "page": 286
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie rozdziału",
+      "page": 295
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 7 Praca i energia kinetyczna",
+      "page": 313
+    },
+    {
+      "level": 1,
+      "title": "Wstęp",
+      "page": 313
+    },
+    {
+      "level": 1,
+      "title": "7.1 Praca",
+      "page": 313
+    },
+    {
+      "level": 1,
+      "title": "7.2 Energia kinetyczna",
+      "page": 321
+    },
+    {
+      "level": 1,
+      "title": "7.3 Zasada zachowania energii mechanicznej",
+      "page": 324
+    },
+    {
+      "level": 1,
+      "title": "7.4 Moc",
+      "page": 328
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie rozdziału",
+      "page": 331
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 8 Energia potencjalna i zasada zachowania energii",
+      "page": 341
+    },
+    {
+      "level": 1,
+      "title": "Wstęp",
+      "page": 341
+    },
+    {
+      "level": 1,
+      "title": "8.1 Energia potencjalna układu",
+      "page": 341
+    },
+    {
+      "level": 1,
+      "title": "8.2 Siły zachowawcze i niezachowawcze",
+      "page": 350
+    },
+    {
+      "level": 1,
+      "title": "8.3 Zasada zachowania energii",
+      "page": 354
+    },
+    {
+      "level": 1,
+      "title": "8.4 Wykresy energii potencjalnej",
+      "page": 359
+    },
+    {
+      "level": 1,
+      "title": "8.5 Źródła energii",
+      "page": 363
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie rozdziału",
+      "page": 367
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 9 Pęd i zderzenia",
+      "page": 379
+    },
+    {
+      "level": 1,
+      "title": "Wstęp",
+      "page": 379
+    },
+    {
+      "level": 1,
+      "title": "9.1 Pęd",
+      "page": 379
+    },
+    {
+      "level": 1,
+      "title": "9.2 Popęd siły i zderzenia",
+      "page": 381
+    },
+    {
+      "level": 1,
+      "title": "9.3 Zasada zachowania pędu",
+      "page": 393
+    },
+    {
+      "level": 1,
+      "title": "9.4 Rodzaje zderzeń",
+      "page": 402
+    },
+    {
+      "level": 1,
+      "title": "9.5 Zderzenia w wielu wymiarach",
+      "page": 409
+    },
+    {
+      "level": 1,
+      "title": "9.6 Środek masy",
+      "page": 414
+    },
+    {
+      "level": 1,
+      "title": "9.7 Napęd rakietowy",
+      "page": 426
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie rozdziału",
+      "page": 432
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 10 Obroty wokół stałej osi",
+      "page": 445
+    },
+    {
+      "level": 1,
+      "title": "Wstęp",
+      "page": 445
+    },
+    {
+      "level": 1,
+      "title": "10.1 Zmienne opisujące ruch obrotowy",
+      "page": 446
+    },
+    {
+      "level": 1,
+      "title": "10.2 Obroty ze stałym przyspieszeniem kątowym",
+      "page": 454
+    },
+    {
+      "level": 1,
+      "title": "10.3 Związek między wielkościami w ruchach obrotowym i postępowym",
+      "page": 459
+    },
+    {
+      "level": 1,
+      "title": "10.4 Moment bezwładności i energia kinetyczna w ruchu obrotowym",
+      "page": 464
+    },
+    {
+      "level": 1,
+      "title": "10.5 Obliczanie momentu bezwładności",
+      "page": 471
+    },
+    {
+      "level": 1,
+      "title": "10.6 Moment siły",
+      "page": 478
+    },
+    {
+      "level": 1,
+      "title": "10.7 Druga zasada dynamiki dla ruchu obrotowego",
+      "page": 483
+    },
+    {
+      "level": 1,
+      "title": "10.8 Praca i energia kinetyczna w ruchu obrotowym",
+      "page": 487
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie rozdziału",
+      "page": 493
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 11 Moment pędu",
+      "page": 509
+    },
+    {
+      "level": 1,
+      "title": "Wstęp",
+      "page": 509
+    },
+    {
+      "level": 1,
+      "title": "11.1 Toczenie się ciał",
+      "page": 510
+    },
+    {
+      "level": 1,
+      "title": "11.2 Moment pędu",
+      "page": 517
+    },
+    {
+      "level": 1,
+      "title": "11.3 Zasada zachowania momentu pędu",
+      "page": 525
+    },
+    {
+      "level": 1,
+      "title": "11.4 Precesja żyroskopu",
+      "page": 531
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie rozdziału",
+      "page": 535
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 12 Równowaga statyczna i sprężystość",
+      "page": 547
+    },
+    {
+      "level": 1,
+      "title": "Wstęp",
+      "page": 547
+    },
+    {
+      "level": 1,
+      "title": "12.1 Warunki równowagi statycznej",
+      "page": 548
+    },
+    {
+      "level": 1,
+      "title": "12.2 Przykłady równowagi statycznej",
+      "page": 555
+    },
+    {
+      "level": 1,
+      "title": "12.3 Naprężenie, odkształcenie i moduł sprężystości",
+      "page": 565
+    },
+    {
+      "level": 1,
+      "title": "12.4 Sprężystość i plastyczność",
+      "page": 574
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie rozdziału",
+      "page": 576
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 13 Grawitacja",
+      "page": 587
+    },
+    {
+      "level": 1,
+      "title": "Wstęp",
+      "page": 587
+    },
+    {
+      "level": 1,
+      "title": "13.1 Prawo powszechnego ciążenia",
+      "page": 587
+    },
+    {
+      "level": 1,
+      "title": "13.2 Grawitacja przy powierzchni Ziemi",
+      "page": 593
+    },
+    {
+      "level": 1,
+      "title": "13.3 Energia potencjalna i całkowita pola grawitacyjnego",
+      "page": 599
+    },
+    {
+      "level": 1,
+      "title": "13.4 Orbity satelitów i ich energia",
+      "page": 605
+    },
+    {
+      "level": 1,
+      "title": "13.5 Prawa Keplera",
+      "page": 611
+    },
+    {
+      "level": 1,
+      "title": "13.6 Siły pływowe",
+      "page": 617
+    },
+    {
+      "level": 1,
+      "title": "13.7 Teoria grawitacji Einsteina",
+      "page": 623
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie rozdziału",
+      "page": 631
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 14 Mechanika płynów",
+      "page": 643
+    },
+    {
+      "level": 1,
+      "title": "Wstęp",
+      "page": 643
+    },
+    {
+      "level": 1,
+      "title": "14.1 Płyny, gęstość i ciśnienie",
+      "page": 644
+    },
+    {
+      "level": 1,
+      "title": "14.2 Pomiar ciśnienia",
+      "page": 654
+    },
+    {
+      "level": 1,
+      "title": "14.3 Prawo Pascala i układy hydrauliczne",
+      "page": 658
+    },
+    {
+      "level": 1,
+      "title": "14.4 Prawo Archimedesa i siła wyporu",
+      "page": 662
+    },
+    {
+      "level": 1,
+      "title": "14.5 Dynamika płynów",
+      "page": 665
+    },
+    {
+      "level": 1,
+      "title": "14.6 Równanie Bernoulliego",
+      "page": 669
+    },
+    {
+      "level": 1,
+      "title": "14.7 Lepkość i turbulencje",
+      "page": 675
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie rozdziału",
+      "page": 683
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 15 Drgania",
+      "page": 695
+    },
+    {
+      "level": 1,
+      "title": "Wstęp",
+      "page": 695
+    },
+    {
+      "level": 1,
+      "title": "15.1 Ruch harmoniczny",
+      "page": 696
+    },
+    {
+      "level": 1,
+      "title": "15.2 Energia w ruchu harmonicznym",
+      "page": 703
+    },
+    {
+      "level": 1,
+      "title": "15.3 Porównanie ruchu harmonicznego z ruchem jednostajnym po okręgu",
+      "page": 708
+    },
+    {
+      "level": 1,
+      "title": "15.4 Wahadła",
+      "page": 710
+    },
+    {
+      "level": 1,
+      "title": "15.5 Drgania tłumione",
+      "page": 716
+    },
+    {
+      "level": 1,
+      "title": "15.6 Drgania wymuszone",
+      "page": 719
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie rozdziału",
+      "page": 724
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 16 Fale",
+      "page": 735
+    },
+    {
+      "level": 1,
+      "title": "Wstęp",
+      "page": 735
+    },
+    {
+      "level": 1,
+      "title": "16.1 Fale biegnące",
+      "page": 736
+    },
+    {
+      "level": 1,
+      "title": "16.2 Matematyczny opis fal",
+      "page": 741
+    },
+    {
+      "level": 1,
+      "title": "16.3 Prędkość fali na naprężonej strunie",
+      "page": 748
+    },
+    {
+      "level": 1,
+      "title": "16.4 Energia i moc fali",
+      "page": 751
+    },
+    {
+      "level": 1,
+      "title": "16.5 Interferencja fal",
+      "page": 755
+    },
+    {
+      "level": 1,
+      "title": "16.6 Fale stojące i rezonans",
+      "page": 762
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie rozdziału",
+      "page": 771
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 17 Dźwięk",
+      "page": 785
+    },
+    {
+      "level": 1,
+      "title": "Wstęp",
+      "page": 785
+    },
+    {
+      "level": 1,
+      "title": "17.1 Fale dźwiękowe",
+      "page": 786
+    },
+    {
+      "level": 1,
+      "title": "17.2 Prędkość dźwięku",
+      "page": 787
+    },
+    {
+      "level": 1,
+      "title": "17.3 Natężenie dźwięku",
+      "page": 795
+    },
+    {
+      "level": 1,
+      "title": "17.4 Tryby drgań fali stojącej",
+      "page": 803
+    },
+    {
+      "level": 1,
+      "title": "17.5 Źródła dźwięków muzycznych",
+      "page": 809
+    },
+    {
+      "level": 1,
+      "title": "17.6 Dudnienia",
+      "page": 813
+    },
+    {
+      "level": 1,
+      "title": "17.7 Efekt Dopplera",
+      "page": 815
+    },
+    {
+      "level": 1,
+      "title": "17.8 Fale uderzeniowe",
+      "page": 820
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie rozdziału",
+      "page": 825
+    },
+    {
+      "level": 0,
+      "title": "Dodatek A Jednostki",
+      "page": 839
+    },
+    {
+      "level": 0,
+      "title": "Dodatek B Przeliczanie jednostek",
+      "page": 843
+    },
+    {
+      "level": 0,
+      "title": "Dodatek C Najważniejsze stałe fizyczne",
+      "page": 847
+    },
+    {
+      "level": 0,
+      "title": "Dodatek D Dane astronomiczne",
+      "page": 849
+    },
+    {
+      "level": 0,
+      "title": "Dodatek E Wzory matematyczne",
+      "page": 851
+    },
+    {
+      "level": 0,
+      "title": "Dodatek F Układ okresowy pierwiastków",
+      "page": 855
+    },
+    {
+      "level": 0,
+      "title": "Dodatek G Alfabet grecki",
+      "page": 857
+    },
+    {
+      "level": 0,
+      "title": "Rozwiązania zadań",
+      "page": 859
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 1",
+      "page": 859
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 2",
+      "page": 861
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 3",
+      "page": 864
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 4",
+      "page": 869
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 5",
+      "page": 874
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 6",
+      "page": 879
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 7",
+      "page": 881
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 8",
+      "page": 884
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 9",
+      "page": 885
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 10",
+      "page": 889
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 11",
+      "page": 892
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 12",
+      "page": 897
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 13",
+      "page": 898
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 14",
+      "page": 901
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 15",
+      "page": 904
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 16",
+      "page": 906
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 17",
+      "page": 911
+    },
+    {
+      "level": 0,
+      "title": "Skorowidz nazwisk",
+      "page": 918
+    },
+    {
+      "level": 0,
+      "title": "Skorowidz rzeczowy",
+      "page": 918
+    },
+    {
+      "level": 0,
+      "title": "Skorowidz terminów obcojęzycznych",
+      "page": 922
+    }
+  ],
+  "description": "Fizyka dla szkół wyższych. Tom 1 dopasowana jest pod względem zakresu i układu treści do typowych kursów wprowadzających z fizyki ogólnej opartych na analizie matematycznej. Podręcznik kładzie nacisk na powiązania między teorią a praktycznymi zastosowaniami, wyjaśniając zagadnienia fizyczne w ciekawy i zrozumiały sposób, lecz z zachowaniem niezbędnego rygoru matematycznego. Liczne, dobrze dobrane przykłady pokazują, jak podejść do zadania, jak wykorzystać wzory i wreszcie jak sprawdzić i uogólnić wynik. Pytania prosimy wysyłać na adres kontakt@openstax.pl.OpenStax has partnered with Katalyst Education to bring free, peer-reviewed, openly licensed textbooks to Poland as part of a new effort to internationalize OpenStax’s free open textbook model. Fizyka dla szkół wyższych is the first Polish title to be published under this agreement. Click here for the English version of University Physics Volume 1.",
+  "toc_source": "pdf_outline"
+}

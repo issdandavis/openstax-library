@@ -1,0 +1,1329 @@
+{
+  "title": "Makroekonomia – Podstawy",
+  "slug": "makroekonomia-podstawy",
+  "openstax_id": 743,
+  "language": "pl",
+  "authors": [
+    "David Shapiro",
+    "Daniel MacDonald",
+    "Steven A. Greenlaw"
+  ],
+  "subjects": [
+    "Social Sciences",
+    "Business"
+  ],
+  "primary_subject": "Polish",
+  "k12_subjects": [],
+  "cte_pathways": [],
+  "book_state": "unlisted",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY 4.0",
+  "isbn_digital": "978-83-965824-2-3",
+  "isbn_print": "978-83-965824-1-6",
+  "official_web_url": "https://openstax.org/details/books/makroekonomia-podstawy",
+  "online_reader_url": "https://openstax.org/books/makroekonomia-podstawy/pages/1-wprowadzenie-do-rozdzialu",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/Makroekonomia-Podstawy-WEB.pdf",
+  "pdf_filename": "makroekonomia-podstawy.pdf",
+  "pdf_bytes": 10836323,
+  "page_count": 541,
+  "word_count": 233648,
+  "text_paths": [
+    "books/polish/makroekonomia-podstawy/text.txt"
+  ],
+  "markdown_paths": [
+    "books/polish/makroekonomia-podstawy/book.md"
+  ],
+  "chapters": [
+    "Rozdział 1 Wstęp do makroekonomii",
+    "Rozdział 2 Wzrost gospodarczy",
+    "Rozdział 3 Bezrobocie",
+    "Rozdział 4 Inflacja",
+    "Rozdział 5 Handel zagraniczny i przepływy kapitałowe",
+    "Rozdział 6 Makroekonomiczne krzywe popytu i podaży",
+    "Rozdział 7 Model keynesowski",
+    "Rozdział 8 Model neoklasyczny",
+    "Rozdział 9 Pieniądz i system bankowy",
+    "Rozdział 10 Bank centralny i polityka monetarna",
+    "Rozdział 11 Bilans płatniczy i kursy walutowe",
+    "Rozdział 12 Polityka fiskalna",
+    "Rozdział 13 Wpływ polityki fiskalnej na gospodarkę",
+    "Rozdział 14 Ekonomia rozwoju - zróżnicowanie polityki ekonomicznej na świecie",
+    "Rozdział 15 Teoria handlu międzynarodowego",
+    "Rozdział 16 Globalizacja i protekcjonizm"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Spis treści",
+      "page": 6
+    },
+    {
+      "level": 0,
+      "title": "Przedmowa",
+      "page": 12
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 1 Wstęp do makroekonomii",
+      "page": 18
+    },
+    {
+      "level": 1,
+      "title": "Wprowadzenie do rozdziału",
+      "page": 18
+    },
+    {
+      "level": 1,
+      "title": "1.1 PKB, czyli jak mierzyć kondycję gospodarki?",
+      "page": 21
+    },
+    {
+      "level": 1,
+      "title": "1.2 Przeliczanie wartości nominalnych na realne",
+      "page": 31
+    },
+    {
+      "level": 1,
+      "title": "1.3 Śledzenie zmian realnego PKB w czasie",
+      "page": 37
+    },
+    {
+      "level": 1,
+      "title": "1.4 Porównywanie PKB w różnych krajach",
+      "page": 39
+    },
+    {
+      "level": 1,
+      "title": "1.5 Czy za pomocą PKB można zmierzyć dobrobyt?",
+      "page": 42
+    },
+    {
+      "level": 1,
+      "title": "Kluczowe pojęcia",
+      "page": 46
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie",
+      "page": 47
+    },
+    {
+      "level": 1,
+      "title": "Pytania sprawdzające",
+      "page": 48
+    },
+    {
+      "level": 1,
+      "title": "Sprawdź wiedzę",
+      "page": 49
+    },
+    {
+      "level": 1,
+      "title": "Ćwicz myślenie krytyczne",
+      "page": 49
+    },
+    {
+      "level": 1,
+      "title": "Problemy",
+      "page": 49
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 2 Wzrost gospodarczy",
+      "page": 52
+    },
+    {
+      "level": 1,
+      "title": "Wprowadzenie do rozdziału",
+      "page": 52
+    },
+    {
+      "level": 1,
+      "title": "2.1 Współczesny wzrost gospodarczy",
+      "page": 54
+    },
+    {
+      "level": 1,
+      "title": "2.2 Wydajność pracy a wzrost gospodarczy",
+      "page": 57
+    },
+    {
+      "level": 1,
+      "title": "2.3 Czynniki wzrostu gospodarczego",
+      "page": 65
+    },
+    {
+      "level": 1,
+      "title": "2.4 Konwergencja dochodowa",
+      "page": 71
+    },
+    {
+      "level": 1,
+      "title": "Kluczowe pojęcia",
+      "page": 78
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie",
+      "page": 79
+    },
+    {
+      "level": 1,
+      "title": "Pytania sprawdzające",
+      "page": 80
+    },
+    {
+      "level": 1,
+      "title": "Sprawdź wiedzę",
+      "page": 81
+    },
+    {
+      "level": 1,
+      "title": "Ćwicz myślenie krytyczne",
+      "page": 81
+    },
+    {
+      "level": 1,
+      "title": "Problemy",
+      "page": 82
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 3 Bezrobocie",
+      "page": 84
+    },
+    {
+      "level": 1,
+      "title": "Wprowadzenie do rozdziału",
+      "page": 84
+    },
+    {
+      "level": 1,
+      "title": "3.1 W jaki sposób ekonomiści definiują i obliczają stopę bezrobocia",
+      "page": 86
+    },
+    {
+      "level": 1,
+      "title": "3.2 Zmiany poziomu bezrobocia",
+      "page": 90
+    },
+    {
+      "level": 1,
+      "title": "3.3 Przyczyny bezrobocia w krótkim okresie",
+      "page": 95
+    },
+    {
+      "level": 1,
+      "title": "3.4 Przyczyny bezrobocia w długim okresie",
+      "page": 100
+    },
+    {
+      "level": 1,
+      "title": "Kluczowe pojęcia",
+      "page": 109
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie",
+      "page": 110
+    },
+    {
+      "level": 1,
+      "title": "Pytania sprawdzające",
+      "page": 110
+    },
+    {
+      "level": 1,
+      "title": "Sprawdź wiedzę",
+      "page": 111
+    },
+    {
+      "level": 1,
+      "title": "Ćwicz myślenie krytyczne",
+      "page": 112
+    },
+    {
+      "level": 1,
+      "title": "Problemy",
+      "page": 113
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 4 Inflacja",
+      "page": 114
+    },
+    {
+      "level": 1,
+      "title": "Wprowadzenie do rozdziału",
+      "page": 114
+    },
+    {
+      "level": 1,
+      "title": "4.1 Pomiar inflacji",
+      "page": 116
+    },
+    {
+      "level": 1,
+      "title": "4.2 Jak mierzyć zmianę kosztów utrzymania?",
+      "page": 121
+    },
+    {
+      "level": 1,
+      "title": "4.3 Zmiany inflacji na świecie",
+      "page": 126
+    },
+    {
+      "level": 1,
+      "title": "4.4 Zamieszanie wokół inflacji",
+      "page": 131
+    },
+    {
+      "level": 1,
+      "title": "4.5 Indeksacja i jej ograniczenia",
+      "page": 137
+    },
+    {
+      "level": 1,
+      "title": "Kluczowe pojęcia",
+      "page": 141
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie",
+      "page": 141
+    },
+    {
+      "level": 1,
+      "title": "Pytania sprawdzające",
+      "page": 143
+    },
+    {
+      "level": 1,
+      "title": "Sprawdź wiedzę",
+      "page": 144
+    },
+    {
+      "level": 1,
+      "title": "Ćwicz myślenie krytyczne",
+      "page": 144
+    },
+    {
+      "level": 1,
+      "title": "Problemy",
+      "page": 145
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 5 Handel zagraniczny i przepływy kapitałowe",
+      "page": 146
+    },
+    {
+      "level": 1,
+      "title": "Wprowadzenie do rozdziału",
+      "page": 146
+    },
+    {
+      "level": 1,
+      "title": "5.1 Obliczanie bilansu handlowego",
+      "page": 148
+    },
+    {
+      "level": 1,
+      "title": "5.2 Bilans handlowy w kontekście historycznym",
+      "page": 151
+    },
+    {
+      "level": 1,
+      "title": "5.3 Bilans handlowy i przepływy kapitału",
+      "page": 154
+    },
+    {
+      "level": 1,
+      "title": "5.4 Tożsamość krajowych oszczędności i inwestycji",
+      "page": 158
+    },
+    {
+      "level": 1,
+      "title": "5.5 Czy deficyt handlowy ma jakieś zalety?",
+      "page": 163
+    },
+    {
+      "level": 1,
+      "title": "5.6 Różnica między saldem bilansu handlowego a poziomem wymiany handlowej",
+      "page": 165
+    },
+    {
+      "level": 1,
+      "title": "Kluczowe pojęcia",
+      "page": 168
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie",
+      "page": 168
+    },
+    {
+      "level": 1,
+      "title": "Pytania sprawdzające",
+      "page": 169
+    },
+    {
+      "level": 1,
+      "title": "Sprawdź wiedzę",
+      "page": 171
+    },
+    {
+      "level": 1,
+      "title": "Ćwicz myślenie krytyczne",
+      "page": 171
+    },
+    {
+      "level": 1,
+      "title": "Problemy",
+      "page": 172
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 6 Makroekonomiczne krzywe popytu i podaży",
+      "page": 174
+    },
+    {
+      "level": 1,
+      "title": "Wprowadzenie do rozdziału",
+      "page": 174
+    },
+    {
+      "level": 1,
+      "title": "6.1 Popyt i podaż z perspektywy makroekonomicznej",
+      "page": 176
+    },
+    {
+      "level": 1,
+      "title": "6.2 Model popytu globalnego i podaży globalnej (AD-AS)",
+      "page": 178
+    },
+    {
+      "level": 1,
+      "title": "6.3 Przesunięcie krzywej podaży globalnej",
+      "page": 185
+    },
+    {
+      "level": 1,
+      "title": "6.4 Przesunięcie krzywej popytu globalnego",
+      "page": 187
+    },
+    {
+      "level": 1,
+      "title": "6.5 Jak model AD-AS wyjaśnia tempo wzrostu gospodarczego, stopę bezrobocia i zmiany inflacji",
+      "page": 192
+    },
+    {
+      "level": 1,
+      "title": "6.6 Prawa Keynesa i Saya w modelu AD-AS",
+      "page": 195
+    },
+    {
+      "level": 1,
+      "title": "Kluczowe pojęcia",
+      "page": 198
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie",
+      "page": 199
+    },
+    {
+      "level": 1,
+      "title": "Pytania sprawdzające",
+      "page": 200
+    },
+    {
+      "level": 1,
+      "title": "Sprawdź wiedzę",
+      "page": 201
+    },
+    {
+      "level": 1,
+      "title": "Ćwicz myślenie krytyczne",
+      "page": 202
+    },
+    {
+      "level": 1,
+      "title": "Problemy",
+      "page": 203
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 7 Model keynesowski",
+      "page": 206
+    },
+    {
+      "level": 1,
+      "title": "Wprowadzenie do rozdziału",
+      "page": 206
+    },
+    {
+      "level": 1,
+      "title": "7.1 Popyt globalny w modelu keynesowskim",
+      "page": 208
+    },
+    {
+      "level": 1,
+      "title": "7.2 Najważniejsze elementy modelu keynesowskiego",
+      "page": 212
+    },
+    {
+      "level": 1,
+      "title": "7.3 Krzywa Phillipsa",
+      "page": 216
+    },
+    {
+      "level": 1,
+      "title": "7.4 Funkcjonowanie rynku z perspektywy keynesowskiej",
+      "page": 221
+    },
+    {
+      "level": 1,
+      "title": "Kluczowe pojęcia",
+      "page": 223
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie",
+      "page": 223
+    },
+    {
+      "level": 1,
+      "title": "Pytania sprawdzające",
+      "page": 224
+    },
+    {
+      "level": 1,
+      "title": "Sprawdź wiedzę",
+      "page": 225
+    },
+    {
+      "level": 1,
+      "title": "Ćwicz myślenie krytyczne",
+      "page": 225
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 8 Model neoklasyczny",
+      "page": 228
+    },
+    {
+      "level": 1,
+      "title": "Wprowadzenie do rozdziału",
+      "page": 228
+    },
+    {
+      "level": 1,
+      "title": "8.1 Podstawy podejścia neoklasycznego",
+      "page": 230
+    },
+    {
+      "level": 1,
+      "title": "8.2 Wpływ podejścia neoklasycznego na politykę fiskalną i pieniężną",
+      "page": 236
+    },
+    {
+      "level": 1,
+      "title": "8.3 Poszukiwanie równowagi między modelem keynesowskim a neoklasycznym",
+      "page": 243
+    },
+    {
+      "level": 1,
+      "title": "Kluczowe pojęcia",
+      "page": 245
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie",
+      "page": 245
+    },
+    {
+      "level": 1,
+      "title": "Pytania sprawdzające",
+      "page": 246
+    },
+    {
+      "level": 1,
+      "title": "Sprawdź wiedzę",
+      "page": 246
+    },
+    {
+      "level": 1,
+      "title": "Ćwicz myślenie krytyczne",
+      "page": 247
+    },
+    {
+      "level": 1,
+      "title": "Problemy",
+      "page": 247
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 9 Pieniądz i system bankowy",
+      "page": 248
+    },
+    {
+      "level": 1,
+      "title": "Wprowadzenie do rozdziału",
+      "page": 248
+    },
+    {
+      "level": 1,
+      "title": "9.1 Definicja pieniądza i jego funkcji",
+      "page": 249
+    },
+    {
+      "level": 1,
+      "title": "9.2 Agregaty pieniężne M1, M2 i M3",
+      "page": 252
+    },
+    {
+      "level": 1,
+      "title": "9.3 Funkcje banków",
+      "page": 255
+    },
+    {
+      "level": 1,
+      "title": "9.4 Jak banki kreują pieniądz",
+      "page": 260
+    },
+    {
+      "level": 1,
+      "title": "Kluczowe pojęcia",
+      "page": 265
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie",
+      "page": 266
+    },
+    {
+      "level": 1,
+      "title": "Pytania sprawdzające",
+      "page": 267
+    },
+    {
+      "level": 1,
+      "title": "Sprawdź wiedzę",
+      "page": 268
+    },
+    {
+      "level": 1,
+      "title": "Ćwicz myślenie krytyczne",
+      "page": 268
+    },
+    {
+      "level": 1,
+      "title": "Problemy",
+      "page": 269
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 10 Bank centralny i polityka monetarna",
+      "page": 270
+    },
+    {
+      "level": 1,
+      "title": "Wprowadzenie do rozdziału",
+      "page": 270
+    },
+    {
+      "level": 1,
+      "title": "10.1 Zadania banku centralnego",
+      "page": 271
+    },
+    {
+      "level": 1,
+      "title": "10.2 Jak bank centralny wprowadza politykę pieniężną",
+      "page": 275
+    },
+    {
+      "level": 1,
+      "title": "10.3 Wpływ polityki pieniężnej na sytuację w gospodarce",
+      "page": 279
+    },
+    {
+      "level": 1,
+      "title": "10.4 Pułapki polityki pieniężnej",
+      "page": 285
+    },
+    {
+      "level": 1,
+      "title": "Kluczowe pojęcia",
+      "page": 295
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie",
+      "page": 295
+    },
+    {
+      "level": 1,
+      "title": "Pytania sprawdzające",
+      "page": 297
+    },
+    {
+      "level": 1,
+      "title": "Sprawdź wiedzę",
+      "page": 297
+    },
+    {
+      "level": 1,
+      "title": "Ćwicz myślenie krytyczne",
+      "page": 298
+    },
+    {
+      "level": 1,
+      "title": "Problemy",
+      "page": 298
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 11 Bilans płatniczy i kursy walutowe",
+      "page": 300
+    },
+    {
+      "level": 1,
+      "title": "Wprowadzenie do rozdziału",
+      "page": 300
+    },
+    {
+      "level": 1,
+      "title": "11.1 Jak działają rynki walutowe",
+      "page": 301
+    },
+    {
+      "level": 1,
+      "title": "11.2 Przesunięcia krzywych popytu i podaży na rynkach walutowych",
+      "page": 310
+    },
+    {
+      "level": 1,
+      "title": "11.3 Skutki makroekonomiczne zmian kursów walutowych",
+      "page": 315
+    },
+    {
+      "level": 1,
+      "title": "11.4 Polityki kursowe",
+      "page": 318
+    },
+    {
+      "level": 1,
+      "title": "Kluczowe pojęcia",
+      "page": 326
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie",
+      "page": 327
+    },
+    {
+      "level": 1,
+      "title": "Pytania sprawdzające",
+      "page": 328
+    },
+    {
+      "level": 1,
+      "title": "Sprawdź wiedzę",
+      "page": 328
+    },
+    {
+      "level": 1,
+      "title": "Ćwicz myślenie krytyczne",
+      "page": 329
+    },
+    {
+      "level": 1,
+      "title": "Problemy",
+      "page": 330
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 12 Polityka fiskalna",
+      "page": 332
+    },
+    {
+      "level": 1,
+      "title": "Wprowadzenie do rozdziału",
+      "page": 332
+    },
+    {
+      "level": 1,
+      "title": "12.1 Wydatki państwa",
+      "page": 333
+    },
+    {
+      "level": 1,
+      "title": "12.2 Deficyt i dług publiczny",
+      "page": 337
+    },
+    {
+      "level": 1,
+      "title": "12.3 Dyskrecjonalna polityka fiskalna wykorzystywana do walki z recesją, bezrobociem i inflacją",
+      "page": 341
+    },
+    {
+      "level": 1,
+      "title": "12.4 Automatyczne stabilizatory koniunktury",
+      "page": 344
+    },
+    {
+      "level": 1,
+      "title": "12.5 Realne wyzwania wykorzystywania dyskrecjonalnej polityki fiskalnej",
+      "page": 347
+    },
+    {
+      "level": 1,
+      "title": "12.6 Polityka zrównoważonego budżetu: za i przeciw",
+      "page": 351
+    },
+    {
+      "level": 1,
+      "title": "Kluczowe pojęcia",
+      "page": 353
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie",
+      "page": 354
+    },
+    {
+      "level": 1,
+      "title": "Pytania sprawdzające",
+      "page": 355
+    },
+    {
+      "level": 1,
+      "title": "Sprawdź wiedzę",
+      "page": 356
+    },
+    {
+      "level": 1,
+      "title": "Ćwicz myślenie krytyczne",
+      "page": 356
+    },
+    {
+      "level": 1,
+      "title": "Problemy",
+      "page": 357
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 13 Wpływ polityki fiskalnej na gospodarkę",
+      "page": 358
+    },
+    {
+      "level": 1,
+      "title": "Wprowadzenie do rozdziału",
+      "page": 358
+    },
+    {
+      "level": 1,
+      "title": "13.1 Wpływ długu publicznego na bilans handlowy i inwestycje",
+      "page": 359
+    },
+    {
+      "level": 1,
+      "title": "13.2 Polityka fiskalna a bilans handlowy",
+      "page": 362
+    },
+    {
+      "level": 1,
+      "title": "13.3 Jak dług publiczny wpływa na oszczędności prywatne",
+      "page": 366
+    },
+    {
+      "level": 1,
+      "title": "13.4 Polityka fiskalna, inwestycje i wzrost gospodarczy",
+      "page": 368
+    },
+    {
+      "level": 1,
+      "title": "Kluczowe pojęcia",
+      "page": 374
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie",
+      "page": 374
+    },
+    {
+      "level": 1,
+      "title": "Pytania sprawdzające",
+      "page": 374
+    },
+    {
+      "level": 1,
+      "title": "Sprawdź wiedzę",
+      "page": 375
+    },
+    {
+      "level": 1,
+      "title": "Ćwicz myślenie krytyczne",
+      "page": 375
+    },
+    {
+      "level": 1,
+      "title": "Problemy",
+      "page": 376
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 14 Ekonomia rozwoju - zróżnicowanie polityki ekonomicznej na świecie",
+      "page": 378
+    },
+    {
+      "level": 1,
+      "title": "Wprowadzenie do rozdziału",
+      "page": 378
+    },
+    {
+      "level": 1,
+      "title": "14.1 Zróżnicowanie gospodarek na świecie",
+      "page": 380
+    },
+    {
+      "level": 1,
+      "title": "14.2 Wzrost poziomu życia",
+      "page": 383
+    },
+    {
+      "level": 1,
+      "title": "14.3 Przyczyny bezrobocia na świecie",
+      "page": 388
+    },
+    {
+      "level": 1,
+      "title": "14.4 Przyczyny inflacji w różnych krajach i regionach",
+      "page": 390
+    },
+    {
+      "level": 1,
+      "title": "14.5 Obawy dotyczące pogorszenia konkurencyjności międzynarodowej",
+      "page": 391
+    },
+    {
+      "level": 1,
+      "title": "Kluczowe pojęcia",
+      "page": 397
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie",
+      "page": 397
+    },
+    {
+      "level": 1,
+      "title": "Pytania sprawdzające",
+      "page": 398
+    },
+    {
+      "level": 1,
+      "title": "Sprawdź wiedzę",
+      "page": 399
+    },
+    {
+      "level": 1,
+      "title": "Ćwicz myślenie krytyczne",
+      "page": 400
+    },
+    {
+      "level": 1,
+      "title": "Problemy",
+      "page": 400
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 15 Teoria handlu międzynarodowego",
+      "page": 402
+    },
+    {
+      "level": 1,
+      "title": "Wprowadzenie do rozdziału",
+      "page": 402
+    },
+    {
+      "level": 1,
+      "title": "15.1 Przewaga absolutna i komparatywna",
+      "page": 403
+    },
+    {
+      "level": 1,
+      "title": "15.2 Co się stanie, gdy kraj ma przewagę absolutną w produkcji wszystkich dóbr?",
+      "page": 409
+    },
+    {
+      "level": 1,
+      "title": "15.3 Handel wewnątrzgałęziowy między podobnymi gospodarkami",
+      "page": 414
+    },
+    {
+      "level": 1,
+      "title": "15.4 Korzyści z ograniczenia barier w handlu międzynarodowym",
+      "page": 418
+    },
+    {
+      "level": 1,
+      "title": "Kluczowe pojęcia",
+      "page": 421
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie",
+      "page": 421
+    },
+    {
+      "level": 1,
+      "title": "Pytania sprawdzające",
+      "page": 422
+    },
+    {
+      "level": 1,
+      "title": "Sprawdź wiedzę",
+      "page": 423
+    },
+    {
+      "level": 1,
+      "title": "Ćwicz myślenie krytyczne",
+      "page": 423
+    },
+    {
+      "level": 1,
+      "title": "Problemy",
+      "page": 424
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 16 Globalizacja i protekcjonizm",
+      "page": 426
+    },
+    {
+      "level": 1,
+      "title": "Wprowadzenie do rozdziału",
+      "page": 426
+    },
+    {
+      "level": 1,
+      "title": "16.1 Protekcjonizm: pośrednia subwencja od konsumentów dla producentów",
+      "page": 428
+    },
+    {
+      "level": 1,
+      "title": "16.2 Handel międzynarodowy i jego wpływ na miejsca pracy, płace i warunki pracy",
+      "page": 435
+    },
+    {
+      "level": 1,
+      "title": "16.3 Argumenty na rzecz ograniczenia importu",
+      "page": 439
+    },
+    {
+      "level": 1,
+      "title": "16.4 Jak rządy wdrażają politykę handlową: globalnie, regionalnie i na szczeblu krajowym",
+      "page": 446
+    },
+    {
+      "level": 1,
+      "title": "16.5 Kompromisy w polityce handlowej",
+      "page": 450
+    },
+    {
+      "level": 1,
+      "title": "Kluczowe pojęcia",
+      "page": 452
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie",
+      "page": 452
+    },
+    {
+      "level": 1,
+      "title": "Pytania sprawdzające",
+      "page": 454
+    },
+    {
+      "level": 1,
+      "title": "Sprawdź wiedzę",
+      "page": 455
+    },
+    {
+      "level": 1,
+      "title": "Ćwicz myślenie krytyczne",
+      "page": 455
+    },
+    {
+      "level": 1,
+      "title": "Problemy",
+      "page": 457
+    },
+    {
+      "level": 0,
+      "title": "Dodatek A Matematyka zastosowana w tym podręczniku",
+      "page": 460
+    },
+    {
+      "level": 1,
+      "title": "Modele algebraiczne",
+      "page": 460
+    },
+    {
+      "level": 1,
+      "title": "Stopy wzrostu",
+      "page": 464
+    },
+    {
+      "level": 1,
+      "title": "Graficzne przedstawianie danych i interpretacja wykresów",
+      "page": 465
+    },
+    {
+      "level": 1,
+      "title": "Kluczowe pojęcia i podsumowanie",
+      "page": 476
+    },
+    {
+      "level": 1,
+      "title": "Pytania",
+      "page": 476
+    },
+    {
+      "level": 0,
+      "title": "Dodatek B Model dochodowo-wydatkowy",
+      "page": 478
+    },
+    {
+      "level": 1,
+      "title": "Osie wykresu wydatki-produkcja",
+      "page": 478
+    },
+    {
+      "level": 1,
+      "title": "Równowaga w krzyżu keynesowskim",
+      "page": 488
+    },
+    {
+      "level": 1,
+      "title": "Efekt mnożnikowy",
+      "page": 493
+    },
+    {
+      "level": 1,
+      "title": "Kluczowe pojęcia i podsumowanie",
+      "page": 497
+    },
+    {
+      "level": 1,
+      "title": "Pytania sprawdzające",
+      "page": 498
+    },
+    {
+      "level": 1,
+      "title": "Sprawdź wiedzę",
+      "page": 501
+    },
+    {
+      "level": 1,
+      "title": "Ćwicz myślenie krytyczne",
+      "page": 502
+    },
+    {
+      "level": 1,
+      "title": "Bibliografia",
+      "page": 503
+    },
+    {
+      "level": 0,
+      "title": "Rozwiązania zadań",
+      "page": 504
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 1",
+      "page": 504
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 2",
+      "page": 504
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 3",
+      "page": 506
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 4",
+      "page": 507
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 5",
+      "page": 509
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 6",
+      "page": 511
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 7",
+      "page": 512
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 8",
+      "page": 513
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 9",
+      "page": 513
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 10",
+      "page": 514
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 11",
+      "page": 515
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 12",
+      "page": 516
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 13",
+      "page": 517
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 14",
+      "page": 518
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 15",
+      "page": 521
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 16",
+      "page": 523
+    },
+    {
+      "level": 0,
+      "title": "Bibliografia",
+      "page": 526
+    },
+    {
+      "level": 1,
+      "title": "Wstęp do makroekonomii",
+      "page": 526
+    },
+    {
+      "level": 1,
+      "title": "Wzrost gospodarczy",
+      "page": 526
+    },
+    {
+      "level": 1,
+      "title": "Bezrobocie",
+      "page": 527
+    },
+    {
+      "level": 1,
+      "title": "Inflacja",
+      "page": 527
+    },
+    {
+      "level": 1,
+      "title": "Handel zagraniczny i przepływy kapitałowe",
+      "page": 528
+    },
+    {
+      "level": 1,
+      "title": "Makroekonomiczne krzywe popytu i podaży",
+      "page": 528
+    },
+    {
+      "level": 1,
+      "title": "Model keynesowski",
+      "page": 528
+    },
+    {
+      "level": 1,
+      "title": "Model neoklasyczny",
+      "page": 529
+    },
+    {
+      "level": 1,
+      "title": "Pieniądz i system bankowy",
+      "page": 529
+    },
+    {
+      "level": 1,
+      "title": "Bank centralny i polityka monetarna",
+      "page": 530
+    },
+    {
+      "level": 1,
+      "title": "Bilans płatniczy i kursy walutowe",
+      "page": 530
+    },
+    {
+      "level": 1,
+      "title": "Polityka fiskalna",
+      "page": 530
+    },
+    {
+      "level": 1,
+      "title": "Wpływ polityki fiskalnej na gospodarkę",
+      "page": 531
+    },
+    {
+      "level": 1,
+      "title": "Ekonomia rozwoju - zróżnicowanie polityki ekonomicznej na świecie",
+      "page": 532
+    },
+    {
+      "level": 1,
+      "title": "Teoria handlu międzynarodowego",
+      "page": 533
+    },
+    {
+      "level": 1,
+      "title": "Globalizacja i protekcjonizm",
+      "page": 533
+    },
+    {
+      "level": 0,
+      "title": "Skorowidz nazwisk",
+      "page": 535
+    },
+    {
+      "level": 0,
+      "title": "Skorowidz rzeczowy",
+      "page": 535
+    },
+    {
+      "level": 0,
+      "title": "Skorowidz terminów obcojęzycznych",
+      "page": 539
+    }
+  ],
+  "description": "Makroekonomia – Podstawy to polska adaptacja podręcznika Principles of Macroeconomics 3e. Publikacja przeznaczona jest dla trwających jeden semestr zajęć z podstaw makroekonomii. Treść dopasowano pod względem zakresu i układu do praktyki dydaktycznej stosowanej na większości polskich uczelni prowadzących takie zajęcia. Ponadto polskie wydanie wzbogacono o liczne adaptacje kulturowe.Ze względu na różnorodność terminologii z zakresu makroekonomii obowiązującej na polskich uczelniach, we współpracy z dydaktykami z 10 uczelni w Polsce wprowadziliśmy synonimy terminów w sekcji Kluczowe pojęcia na końcu każdego rozdziału. Zabieg ten sprawia, że podręcznik jest uniwersalny i odnajdzie się w nim student każdej uczelni w Polsce. Dla jasności przekazu i wygody studentów w obecnym wydaniu nie zostały uwzględnione te zagadnienia z Principles of Macroeconomics 3e, które na polskich uczelniach typowo są prowadzone na kursie mikroekonomii.Publikacja przygotowana została przez OpenStax Poland we współ",
+  "toc_source": "pdf_outline"
+}

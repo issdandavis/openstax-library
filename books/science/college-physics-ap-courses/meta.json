@@ -1,0 +1,1937 @@
+{
+  "title": "The AP Physics Collection",
+  "slug": "college-physics-ap-courses",
+  "openstax_id": 47,
+  "language": "en",
+  "authors": [
+    "Gregg Wolfe",
+    "Erika Gasper",
+    "John Stoke",
+    "Julie Kretchman",
+    "David Anderson",
+    "Nathan Czuba",
+    "Sudhi Oberoi",
+    "Liza Pujji",
+    "Irina Lyublinskaya",
+    "Douglas Ingram"
+  ],
+  "subjects": [
+    "Science"
+  ],
+  "primary_subject": "Science",
+  "k12_subjects": [
+    {
+      "category": "Science",
+      "name": "Physics"
+    },
+    {
+      "category": "College Readiness",
+      "name": "College Success"
+    }
+  ],
+  "cte_pathways": [],
+  "book_state": "retired",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_from_pdf": "CC BY 4.0",
+  "isbn_digital": "978-1-947172-17-3",
+  "isbn_print": "978-1-938168-93-2",
+  "official_web_url": "https://openstax.org/details/books/college-physics-ap-courses",
+  "online_reader_url": "https://openstax.org/books/college-physics-ap-courses/pages/1-connection-for-ap-r-courses",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/APCollegePhysics-OP_js6ZFp7.pdf",
+  "pdf_filename": "college-physics-ap-courses.pdf",
+  "pdf_bytes": 105524659,
+  "page_count": 1694,
+  "word_count": 856969,
+  "text_paths": [
+    "books/science/college-physics-ap-courses/text.txt"
+  ],
+  "markdown_paths": [
+    "books/science/college-physics-ap-courses/book.md"
+  ],
+  "chapters": [
+    "Chapter 1. Introduction: The Nature of Science and Physics",
+    "Chapter 2. Kinematics",
+    "Chapter 3. Two-Dimensional Kinematics",
+    "Chapter 4. Dynamics: Force and Newton's Laws of Motion",
+    "Chapter 5. Further Applications of Newton's Laws: Friction, Drag, and Elasticity",
+    "Chapter 6. Gravitation and Uniform Circular Motion",
+    "Chapter 7. Work, Energy, and Energy Resources",
+    "Chapter 8. Linear Momentum and Collisions",
+    "Chapter 9. Statics and Torque",
+    "Chapter 10. Rotational Motion and Angular Momentum",
+    "Chapter 11. Fluid Statics",
+    "Chapter 12. Fluid Dynamics and Its Biological and Medical Applications",
+    "Chapter 13. Temperature, Kinetic Theory, and the Gas Laws",
+    "Chapter 14. Heat and Heat Transfer Methods",
+    "Chapter 15. Thermodynamics",
+    "Chapter 16. Oscillatory Motion and Waves",
+    "Chapter 17. Physics of Hearing",
+    "Chapter 18. Electric Charge and Electric Field",
+    "Chapter 19. Electric Potential and Electric Field",
+    "Chapter 20. Electric Current, Resistance, and Ohm's Law",
+    "Chapter 21. Circuits, Bioelectricity, and DC Instruments",
+    "Chapter 22. Magnetism",
+    "Chapter 23. Electromagnetic Induction, AC Circuits, and Electrical Technologies",
+    "Chapter 24. Electromagnetic Waves",
+    "Chapter 25. Geometric Optics",
+    "Chapter 26. Vision and Optical Instruments",
+    "Chapter 27. Wave Optics",
+    "Chapter 28. Special Relativity",
+    "Chapter 29. Introduction to Quantum Physics",
+    "Chapter 30. Atomic Physics",
+    "Chapter 31. Radioactivity and Nuclear Physics",
+    "Chapter 32. Medical Applications of Nuclear Physics",
+    "Chapter 33. Particle Physics",
+    "Chapter 34. Frontiers of Physics"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 13
+    },
+    {
+      "level": 1,
+      "title": "1. About OpenStax",
+      "page": 13
+    },
+    {
+      "level": 1,
+      "title": "2. About OpenStax Resources",
+      "page": 13
+    },
+    {
+      "level": 1,
+      "title": "3. About College Physics for AP® Courses",
+      "page": 13
+    },
+    {
+      "level": 1,
+      "title": "4. Additional Resources",
+      "page": 15
+    },
+    {
+      "level": 1,
+      "title": "5. About the Authors",
+      "page": 15
+    },
+    {
+      "level": 1,
+      "title": "6. To the AP® Physics Student",
+      "page": 16
+    },
+    {
+      "level": 1,
+      "title": "7. To the AP® Physics Teacher",
+      "page": 17
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1. Introduction: The Nature of Science and Physics",
+      "page": 19
+    },
+    {
+      "level": 1,
+      "title": "1.1. Physics: An Introduction*",
+      "page": 20
+    },
+    {
+      "level": 1,
+      "title": "1.2. Physical Quantities and Units*",
+      "page": 27
+    },
+    {
+      "level": 1,
+      "title": "1.3. Accuracy, Precision, and Significant Figures*",
+      "page": 34
+    },
+    {
+      "level": 1,
+      "title": "1.4. Approximation*",
+      "page": 39
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 41
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2. Kinematics",
+      "page": 45
+    },
+    {
+      "level": 1,
+      "title": "2.1. Displacement*",
+      "page": 46
+    },
+    {
+      "level": 1,
+      "title": "2.2. Vectors, Scalars, and Coordinate Systems*",
+      "page": 49
+    },
+    {
+      "level": 1,
+      "title": "2.3. Time, Velocity, and Speed*",
+      "page": 51
+    },
+    {
+      "level": 1,
+      "title": "2.4. Acceleration*",
+      "page": 55
+    },
+    {
+      "level": 1,
+      "title": "2.5. Motion Equations for Constant Acceleration in One Dimension*",
+      "page": 67
+    },
+    {
+      "level": 1,
+      "title": "2.6. Problem-Solving Basics for One Dimensional Kinematics*",
+      "page": 78
+    },
+    {
+      "level": 1,
+      "title": "2.7. Falling Objects*",
+      "page": 79
+    },
+    {
+      "level": 1,
+      "title": "2.8. Graphical Analysis of One Dimensional Motion*",
+      "page": 87
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 94
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3. Two-Dimensional Kinematics",
+      "page": 109
+    },
+    {
+      "level": 1,
+      "title": "3.1. Kinematics in Two Dimensions: An Introduction*",
+      "page": 110
+    },
+    {
+      "level": 1,
+      "title": "3.2. Vector Addition and Subtraction: Graphical Methods*",
+      "page": 113
+    },
+    {
+      "level": 1,
+      "title": "3.3. Vector Addition and Subtraction: Analytical Methods*",
+      "page": 121
+    },
+    {
+      "level": 1,
+      "title": "3.4. Projectile Motion*",
+      "page": 127
+    },
+    {
+      "level": 1,
+      "title": "3.5. Addition of Velocities*",
+      "page": 135
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 142
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4. Dynamics: Force and Newton's Laws of Motion",
+      "page": 155
+    },
+    {
+      "level": 1,
+      "title": "4.1. Development of Force Concept*",
+      "page": 158
+    },
+    {
+      "level": 1,
+      "title": "4.2. Newton's First Law of Motion: Inertia*",
+      "page": 159
+    },
+    {
+      "level": 1,
+      "title": "4.3. Newton's Second Law of Motion: Concept of a System*",
+      "page": 160
+    },
+    {
+      "level": 1,
+      "title": "4.4. Newton's Third Law of Motion: Symmetry in Forces*",
+      "page": 166
+    },
+    {
+      "level": 1,
+      "title": "4.5. Normal, Tension, and Other Examples of Force*",
+      "page": 171
+    },
+    {
+      "level": 1,
+      "title": "4.6. Problem-Solving Strategies*",
+      "page": 179
+    },
+    {
+      "level": 1,
+      "title": "4.7. Further Applications of Newton's Laws of Motion*",
+      "page": 181
+    },
+    {
+      "level": 1,
+      "title": "4.8. Extended Topic: The Four Basic Forces—An Introduction*",
+      "page": 188
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 192
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5. Further Applications of Newton's Laws: Friction, Drag, and Elasticity",
+      "page": 205
+    },
+    {
+      "level": 1,
+      "title": "5.1. Friction*",
+      "page": 206
+    },
+    {
+      "level": 1,
+      "title": "5.2. Drag Forces*",
+      "page": 212
+    },
+    {
+      "level": 1,
+      "title": "5.3. Elasticity: Stress and Strain*",
+      "page": 217
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 226
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6. Gravitation and Uniform Circular Motion",
+      "page": 235
+    },
+    {
+      "level": 1,
+      "title": "6.1. Rotation Angle and Angular Velocity*",
+      "page": 236
+    },
+    {
+      "level": 1,
+      "title": "6.2. Centripetal Acceleration*",
+      "page": 240
+    },
+    {
+      "level": 1,
+      "title": "6.3. Centripetal Force*",
+      "page": 244
+    },
+    {
+      "level": 1,
+      "title": "6.4. Fictitious Forces and Non-inertial Frames: The Coriolis Force*",
+      "page": 248
+    },
+    {
+      "level": 1,
+      "title": "6.5. Newton's Universal Law of Gravitation*",
+      "page": 251
+    },
+    {
+      "level": 1,
+      "title": "6.6. Satellites and Kepler's Laws: An Argument for Simplicity*",
+      "page": 259
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 264
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7. Work, Energy, and Energy Resources",
+      "page": 277
+    },
+    {
+      "level": 1,
+      "title": "7.1. Work: The Scientific Definition*",
+      "page": 278
+    },
+    {
+      "level": 1,
+      "title": "7.2. Kinetic Energy and the Work-Energy Theorem*",
+      "page": 282
+    },
+    {
+      "level": 1,
+      "title": "7.3. Gravitational Potential Energy*",
+      "page": 287
+    },
+    {
+      "level": 1,
+      "title": "7.4. Conservative Forces and Potential Energy*",
+      "page": 293
+    },
+    {
+      "level": 1,
+      "title": "7.5. Nonconservative Forces*",
+      "page": 297
+    },
+    {
+      "level": 1,
+      "title": "7.6. Conservation of Energy*",
+      "page": 302
+    },
+    {
+      "level": 1,
+      "title": "7.7. Power*",
+      "page": 306
+    },
+    {
+      "level": 1,
+      "title": "7.8. Work, Energy, and Power in Humans*",
+      "page": 310
+    },
+    {
+      "level": 1,
+      "title": "7.9. World Energy Use*",
+      "page": 313
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 316
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8. Linear Momentum and Collisions",
+      "page": 331
+    },
+    {
+      "level": 1,
+      "title": "8.1. Linear Momentum and Force*",
+      "page": 332
+    },
+    {
+      "level": 1,
+      "title": "8.2. Impulse*",
+      "page": 335
+    },
+    {
+      "level": 1,
+      "title": "8.3. Conservation of Momentum*",
+      "page": 339
+    },
+    {
+      "level": 1,
+      "title": "8.4. Elastic Collisions in One Dimension*",
+      "page": 344
+    },
+    {
+      "level": 1,
+      "title": "8.5. Inelastic Collisions in One Dimension*",
+      "page": 347
+    },
+    {
+      "level": 1,
+      "title": "8.6. Collisions of Point Masses in Two Dimensions*",
+      "page": 351
+    },
+    {
+      "level": 1,
+      "title": "8.7. Introduction to Rocket Propulsion*",
+      "page": 356
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 359
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9. Statics and Torque",
+      "page": 373
+    },
+    {
+      "level": 1,
+      "title": "9.1. The First Condition for Equilibrium*",
+      "page": 374
+    },
+    {
+      "level": 1,
+      "title": "9.2. The Second Condition for Equilibrium*",
+      "page": 375
+    },
+    {
+      "level": 1,
+      "title": "9.3. Stability*",
+      "page": 380
+    },
+    {
+      "level": 1,
+      "title": "9.4. Applications of Statics, Including Problem-Solving Strategies*",
+      "page": 384
+    },
+    {
+      "level": 1,
+      "title": "9.5. Simple Machines*",
+      "page": 387
+    },
+    {
+      "level": 1,
+      "title": "9.6. Forces and Torques in Muscles and Joints*",
+      "page": 391
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 396
+    },
+    {
+      "level": 0,
+      "title": "Chapter 10. Rotational Motion and Angular Momentum",
+      "page": 407
+    },
+    {
+      "level": 1,
+      "title": "10.1. Angular Acceleration*",
+      "page": 409
+    },
+    {
+      "level": 1,
+      "title": "10.2. Kinematics of Rotational Motion*",
+      "page": 413
+    },
+    {
+      "level": 1,
+      "title": "10.3. Dynamics of Rotational Motion: Rotational Inertia*",
+      "page": 418
+    },
+    {
+      "level": 1,
+      "title": "10.4. Rotational Kinetic Energy: Work and Energy Revisited*",
+      "page": 423
+    },
+    {
+      "level": 1,
+      "title": "10.5. Angular Momentum and Its Conservation*",
+      "page": 430
+    },
+    {
+      "level": 1,
+      "title": "10.6. Collisions of Extended Bodies in Two Dimensions*",
+      "page": 436
+    },
+    {
+      "level": 1,
+      "title": "10.7. Gyroscopic Effects: Vector Aspects of Angular Momentum*",
+      "page": 441
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 443
+    },
+    {
+      "level": 0,
+      "title": "Chapter 11. Fluid Statics",
+      "page": 457
+    },
+    {
+      "level": 1,
+      "title": "11.1. What Is a Fluid?*",
+      "page": 458
+    },
+    {
+      "level": 1,
+      "title": "11.2. Density*",
+      "page": 459
+    },
+    {
+      "level": 1,
+      "title": "11.3. Pressure*",
+      "page": 461
+    },
+    {
+      "level": 1,
+      "title": "11.4. Variation of Pressure with Depth in a Fluid*",
+      "page": 465
+    },
+    {
+      "level": 1,
+      "title": "11.5. Pascal’s Principle*",
+      "page": 469
+    },
+    {
+      "level": 1,
+      "title": "11.6. Gauge Pressure, Absolute Pressure, and Pressure Measurement*",
+      "page": 472
+    },
+    {
+      "level": 1,
+      "title": "11.7. Archimedes’ Principle*",
+      "page": 476
+    },
+    {
+      "level": 1,
+      "title": "11.8. Cohesion and Adhesion in Liquids: Surface Tension and Capillary Action*",
+      "page": 482
+    },
+    {
+      "level": 1,
+      "title": "11.9. Pressures in the Body*",
+      "page": 491
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 495
+    },
+    {
+      "level": 0,
+      "title": "Chapter 12. Fluid Dynamics and Its Biological and Medical Applications",
+      "page": 507
+    },
+    {
+      "level": 1,
+      "title": "12.1. Flow Rate and Its Relation to Velocity*",
+      "page": 508
+    },
+    {
+      "level": 1,
+      "title": "12.2. Bernoulli’s Equation*",
+      "page": 513
+    },
+    {
+      "level": 1,
+      "title": "12.3. The Most General Applications of Bernoulli’s Equation*",
+      "page": 517
+    },
+    {
+      "level": 1,
+      "title": "12.4. Viscosity and Laminar Flow; Poiseuille’s Law*",
+      "page": 521
+    },
+    {
+      "level": 1,
+      "title": "12.5. The Onset of Turbulence*",
+      "page": 529
+    },
+    {
+      "level": 1,
+      "title": "12.6. Motion of an Object in a Viscous Fluid*",
+      "page": 531
+    },
+    {
+      "level": 1,
+      "title": "12.7. Molecular Transport Phenomena: Diffusion, Osmosis, and Related Processes*",
+      "page": 533
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 537
+    },
+    {
+      "level": 0,
+      "title": "Chapter 13. Temperature, Kinetic Theory, and the Gas Laws",
+      "page": 547
+    },
+    {
+      "level": 1,
+      "title": "13.1. Temperature*",
+      "page": 548
+    },
+    {
+      "level": 1,
+      "title": "13.2. Thermal Expansion of Solids and Liquids*",
+      "page": 554
+    },
+    {
+      "level": 1,
+      "title": "13.3. The Ideal Gas Law*",
+      "page": 561
+    },
+    {
+      "level": 1,
+      "title": "13.4. Kinetic Theory: Atomic and Molecular Explanation of Pressure and Temperature*",
+      "page": 567
+    },
+    {
+      "level": 1,
+      "title": "13.5. Phase Changes*",
+      "page": 574
+    },
+    {
+      "level": 1,
+      "title": "13.6. Humidity, Evaporation, and Boiling*",
+      "page": 578
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 583
+    },
+    {
+      "level": 0,
+      "title": "Chapter 14. Heat and Heat Transfer Methods",
+      "page": 595
+    },
+    {
+      "level": 1,
+      "title": "14.1. Heat*",
+      "page": 596
+    },
+    {
+      "level": 1,
+      "title": "14.2. Temperature Change and Heat Capacity*",
+      "page": 598
+    },
+    {
+      "level": 1,
+      "title": "14.3. Phase Change and Latent Heat*",
+      "page": 604
+    },
+    {
+      "level": 1,
+      "title": "14.4. Heat Transfer Methods*",
+      "page": 610
+    },
+    {
+      "level": 1,
+      "title": "14.5. Conduction*",
+      "page": 611
+    },
+    {
+      "level": 1,
+      "title": "14.6. Convection*",
+      "page": 617
+    },
+    {
+      "level": 1,
+      "title": "14.7. Radiation*",
+      "page": 621
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 626
+    },
+    {
+      "level": 0,
+      "title": "Chapter 15. Thermodynamics",
+      "page": 639
+    },
+    {
+      "level": 1,
+      "title": "15.1. The First Law of Thermodynamics*",
+      "page": 640
+    },
+    {
+      "level": 1,
+      "title": "15.2. The First Law of Thermodynamics and Some Simple Processes*",
+      "page": 646
+    },
+    {
+      "level": 1,
+      "title": "15.3. Introduction to the Second Law of Thermodynamics: Heat Engines and Their Efficiency*",
+      "page": 654
+    },
+    {
+      "level": 1,
+      "title": "15.4. Carnot’s Perfect Heat Engine: The Second Law of Thermodynamics Restated*",
+      "page": 659
+    },
+    {
+      "level": 1,
+      "title": "15.5. Applications of Thermodynamics: Heat Pumps and Refrigerators*",
+      "page": 664
+    },
+    {
+      "level": 1,
+      "title": "15.6. Entropy and the Second Law of Thermodynamics: Disorder and the Unavailability of Energy*",
+      "page": 669
+    },
+    {
+      "level": 1,
+      "title": "15.7. Statistical Interpretation of Entropy and the Second Law of Thermodynamics: The Underlying Explanation*",
+      "page": 676
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 681
+    },
+    {
+      "level": 0,
+      "title": "Chapter 16. Oscillatory Motion and Waves",
+      "page": 693
+    },
+    {
+      "level": 1,
+      "title": "16.1. Hooke’s Law: Stress and Strain Revisited*",
+      "page": 695
+    },
+    {
+      "level": 1,
+      "title": "16.2. Period and Frequency in Oscillations*",
+      "page": 699
+    },
+    {
+      "level": 1,
+      "title": "16.3. Simple Harmonic Motion: A Special Periodic Motion*",
+      "page": 701
+    },
+    {
+      "level": 1,
+      "title": "16.4. The Simple Pendulum*",
+      "page": 706
+    },
+    {
+      "level": 1,
+      "title": "16.5. Energy and the Simple Harmonic Oscillator*",
+      "page": 708
+    },
+    {
+      "level": 1,
+      "title": "16.6. Uniform Circular Motion and Simple Harmonic Motion*",
+      "page": 711
+    },
+    {
+      "level": 1,
+      "title": "16.7. Damped Harmonic Motion*",
+      "page": 714
+    },
+    {
+      "level": 1,
+      "title": "16.8. Forced Oscillations and Resonance*",
+      "page": 718
+    },
+    {
+      "level": 1,
+      "title": "16.9. Waves*",
+      "page": 720
+    },
+    {
+      "level": 1,
+      "title": "16.10. Superposition and Interference*",
+      "page": 723
+    },
+    {
+      "level": 1,
+      "title": "16.11. Energy in Waves: Intensity*",
+      "page": 728
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 731
+    },
+    {
+      "level": 0,
+      "title": "Chapter 17. Physics of Hearing",
+      "page": 743
+    },
+    {
+      "level": 1,
+      "title": "17.1. Sound*",
+      "page": 744
+    },
+    {
+      "level": 1,
+      "title": "17.2. Speed of Sound, Frequency, and Wavelength*",
+      "page": 746
+    },
+    {
+      "level": 1,
+      "title": "17.3. Sound Intensity and Sound Level*",
+      "page": 751
+    },
+    {
+      "level": 1,
+      "title": "17.4. Doppler Effect and Sonic Booms*",
+      "page": 756
+    },
+    {
+      "level": 1,
+      "title": "17.5. Sound Interference and Resonance: Standing Waves in Air Columns*",
+      "page": 760
+    },
+    {
+      "level": 1,
+      "title": "17.6. Hearing*",
+      "page": 769
+    },
+    {
+      "level": 1,
+      "title": "17.7. Ultrasound*",
+      "page": 774
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 781
+    },
+    {
+      "level": 0,
+      "title": "Chapter 18. Electric Charge and Electric Field",
+      "page": 793
+    },
+    {
+      "level": 1,
+      "title": "18.1. Static Electricity and Charge: Conservation of Charge*",
+      "page": 796
+    },
+    {
+      "level": 1,
+      "title": "18.2. Conductors and Insulators*",
+      "page": 801
+    },
+    {
+      "level": 1,
+      "title": "18.3. Conductors and Electric Fields in Static Equilibrium*",
+      "page": 805
+    },
+    {
+      "level": 1,
+      "title": "18.4. Coulomb’s Law*",
+      "page": 809
+    },
+    {
+      "level": 1,
+      "title": "18.5. Electric Field: Concept of a Field Revisited*",
+      "page": 811
+    },
+    {
+      "level": 1,
+      "title": "18.6. Electric Field Lines: Multiple Charges*",
+      "page": 814
+    },
+    {
+      "level": 1,
+      "title": "18.7. Electric Forces in Biology*",
+      "page": 818
+    },
+    {
+      "level": 1,
+      "title": "18.8. Applications of Electrostatics*",
+      "page": 820
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 825
+    },
+    {
+      "level": 0,
+      "title": "Chapter 19. Electric Potential and Electric Field",
+      "page": 843
+    },
+    {
+      "level": 1,
+      "title": "19.1. Electric Potential Energy: Potential Difference*",
+      "page": 845
+    },
+    {
+      "level": 1,
+      "title": "19.2. Electric Potential in a Uniform Electric Field*",
+      "page": 852
+    },
+    {
+      "level": 1,
+      "title": "19.3. Electrical Potential Due to a Point Charge*",
+      "page": 857
+    },
+    {
+      "level": 1,
+      "title": "19.4. Equipotential Lines*",
+      "page": 859
+    },
+    {
+      "level": 1,
+      "title": "19.5. Capacitors and Dielectrics*",
+      "page": 863
+    },
+    {
+      "level": 1,
+      "title": "19.6. Capacitors in Series and Parallel*",
+      "page": 871
+    },
+    {
+      "level": 1,
+      "title": "19.7. Energy Stored in Capacitors*",
+      "page": 875
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 877
+    },
+    {
+      "level": 0,
+      "title": "Chapter 20. Electric Current, Resistance, and Ohm's Law",
+      "page": 889
+    },
+    {
+      "level": 1,
+      "title": "20.1. Current*",
+      "page": 890
+    },
+    {
+      "level": 1,
+      "title": "20.2. Ohm’s Law: Resistance and Simple Circuits*",
+      "page": 896
+    },
+    {
+      "level": 1,
+      "title": "20.3. Resistance and Resistivity*",
+      "page": 899
+    },
+    {
+      "level": 1,
+      "title": "20.4. Electric Power and Energy*",
+      "page": 905
+    },
+    {
+      "level": 1,
+      "title": "20.5. Alternating Current versus Direct Current*",
+      "page": 908
+    },
+    {
+      "level": 1,
+      "title": "20.6. Electric Hazards and the Human Body*",
+      "page": 912
+    },
+    {
+      "level": 1,
+      "title": "20.7. Nerve Conduction–Electrocardiograms*",
+      "page": 917
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 923
+    },
+    {
+      "level": 0,
+      "title": "Chapter 21. Circuits, Bioelectricity, and DC Instruments",
+      "page": 935
+    },
+    {
+      "level": 1,
+      "title": "21.1. Resistors in Series and Parallel*",
+      "page": 936
+    },
+    {
+      "level": 1,
+      "title": "21.2. Electromotive Force: Terminal Voltage*",
+      "page": 945
+    },
+    {
+      "level": 1,
+      "title": "21.3. Kirchhoff’s Rules*",
+      "page": 954
+    },
+    {
+      "level": 1,
+      "title": "21.4. DC Voltmeters and Ammeters*",
+      "page": 960
+    },
+    {
+      "level": 1,
+      "title": "21.5. Null Measurements*",
+      "page": 964
+    },
+    {
+      "level": 1,
+      "title": "21.6. DC Circuits Containing Resistors and Capacitors*",
+      "page": 967
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 972
+    },
+    {
+      "level": 0,
+      "title": "Chapter 22. Magnetism",
+      "page": 987
+    },
+    {
+      "level": 1,
+      "title": "22.1. Magnets*",
+      "page": 988
+    },
+    {
+      "level": 1,
+      "title": "22.2. Ferromagnets and Electromagnets*",
+      "page": 991
+    },
+    {
+      "level": 1,
+      "title": "22.3. Magnetic Fields and Magnetic Field Lines*",
+      "page": 995
+    },
+    {
+      "level": 1,
+      "title": "22.4. Magnetic Field Strength: Force on a Moving Charge in a Magnetic Field*",
+      "page": 996
+    },
+    {
+      "level": 1,
+      "title": "22.5. Force on a Moving Charge in a Magnetic Field: Examples and Applications*",
+      "page": 999
+    },
+    {
+      "level": 1,
+      "title": "22.6. The Hall Effect*",
+      "page": 1003
+    },
+    {
+      "level": 1,
+      "title": "22.7. Magnetic Force on a Current-Carrying Conductor*",
+      "page": 1006
+    },
+    {
+      "level": 1,
+      "title": "22.8. Torque on a Current Loop: Motors and Meters*",
+      "page": 1008
+    },
+    {
+      "level": 1,
+      "title": "22.9. Magnetic Fields Produced by Currents: Ampere’s Law*",
+      "page": 1011
+    },
+    {
+      "level": 1,
+      "title": "22.10. Magnetic Force between Two Parallel Conductors*",
+      "page": 1016
+    },
+    {
+      "level": 1,
+      "title": "22.11. More Applications of Magnetism*",
+      "page": 1018
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 1021
+    },
+    {
+      "level": 0,
+      "title": "Chapter 23. Electromagnetic Induction, AC Circuits, and Electrical Technologies",
+      "page": 1037
+    },
+    {
+      "level": 1,
+      "title": "23.1. Induced Emf and Magnetic Flux*",
+      "page": 1038
+    },
+    {
+      "level": 1,
+      "title": "23.2. Faraday’s Law of Induction: Lenz’s Law*",
+      "page": 1041
+    },
+    {
+      "level": 1,
+      "title": "23.3. Motional Emf*",
+      "page": 1043
+    },
+    {
+      "level": 1,
+      "title": "23.4. Eddy Currents and Magnetic Damping*",
+      "page": 1046
+    },
+    {
+      "level": 1,
+      "title": "23.5. Electric Generators*",
+      "page": 1050
+    },
+    {
+      "level": 1,
+      "title": "23.6. Back Emf*",
+      "page": 1053
+    },
+    {
+      "level": 1,
+      "title": "23.7. Transformers*",
+      "page": 1054
+    },
+    {
+      "level": 1,
+      "title": "23.8. Electrical Safety: Systems and Devices*",
+      "page": 1058
+    },
+    {
+      "level": 1,
+      "title": "23.9. Inductance*",
+      "page": 1062
+    },
+    {
+      "level": 1,
+      "title": "23.10. RL Circuits*",
+      "page": 1067
+    },
+    {
+      "level": 1,
+      "title": "23.11. Reactance, Inductive and Capacitive*",
+      "page": 1068
+    },
+    {
+      "level": 1,
+      "title": "23.12. RLC Series AC Circuits*",
+      "page": 1072
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 1078
+    },
+    {
+      "level": 0,
+      "title": "Chapter 24. Electromagnetic Waves",
+      "page": 1093
+    },
+    {
+      "level": 1,
+      "title": "24.1. Maxwell’s Equations: Electromagnetic Waves Predicted and Observed*",
+      "page": 1095
+    },
+    {
+      "level": 1,
+      "title": "24.2. Production of Electromagnetic Waves*",
+      "page": 1097
+    },
+    {
+      "level": 1,
+      "title": "24.3. The Electromagnetic Spectrum*",
+      "page": 1101
+    },
+    {
+      "level": 1,
+      "title": "24.4. Energy in Electromagnetic Waves*",
+      "page": 1114
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 1116
+    },
+    {
+      "level": 0,
+      "title": "Chapter 25. Geometric Optics",
+      "page": 1127
+    },
+    {
+      "level": 1,
+      "title": "25.1. The Ray Aspect of Light*",
+      "page": 1128
+    },
+    {
+      "level": 1,
+      "title": "25.2. The Law of Reflection*",
+      "page": 1129
+    },
+    {
+      "level": 1,
+      "title": "25.3. The Law of Refraction*",
+      "page": 1132
+    },
+    {
+      "level": 1,
+      "title": "25.4. Total Internal Reflection*",
+      "page": 1137
+    },
+    {
+      "level": 1,
+      "title": "25.5. Dispersion: The Rainbow and Prisms*",
+      "page": 1143
+    },
+    {
+      "level": 1,
+      "title": "25.6. Image Formation by Lenses*",
+      "page": 1148
+    },
+    {
+      "level": 1,
+      "title": "25.7. Image Formation by Mirrors*",
+      "page": 1161
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 1168
+    },
+    {
+      "level": 0,
+      "title": "Chapter 26. Vision and Optical Instruments",
+      "page": 1179
+    },
+    {
+      "level": 1,
+      "title": "26.1. Physics of the Eye*",
+      "page": 1180
+    },
+    {
+      "level": 1,
+      "title": "26.2. Vision Correction*",
+      "page": 1184
+    },
+    {
+      "level": 1,
+      "title": "26.3. Color and Color Vision*",
+      "page": 1188
+    },
+    {
+      "level": 1,
+      "title": "26.4. Microscopes*",
+      "page": 1191
+    },
+    {
+      "level": 1,
+      "title": "26.5. Telescopes*",
+      "page": 1197
+    },
+    {
+      "level": 1,
+      "title": "26.6. Aberrations*",
+      "page": 1200
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 1202
+    },
+    {
+      "level": 0,
+      "title": "Chapter 27. Wave Optics",
+      "page": 1211
+    },
+    {
+      "level": 1,
+      "title": "27.1. The Wave Aspect of Light: Interference*",
+      "page": 1212
+    },
+    {
+      "level": 1,
+      "title": "27.2. Huygens's Principle: Diffraction*",
+      "page": 1214
+    },
+    {
+      "level": 1,
+      "title": "27.3. Young’s Double Slit Experiment*",
+      "page": 1216
+    },
+    {
+      "level": 1,
+      "title": "27.4. Multiple Slit Diffraction*",
+      "page": 1222
+    },
+    {
+      "level": 1,
+      "title": "27.5. Single Slit Diffraction*",
+      "page": 1226
+    },
+    {
+      "level": 1,
+      "title": "27.6. Limits of Resolution: The Rayleigh Criterion*",
+      "page": 1229
+    },
+    {
+      "level": 1,
+      "title": "27.7. Thin Film Interference*",
+      "page": 1234
+    },
+    {
+      "level": 1,
+      "title": "27.8. Polarization*",
+      "page": 1238
+    },
+    {
+      "level": 1,
+      "title": "27.9. *Extended Topic* Microscopy Enhanced by the Wave Characteristics of Light*",
+      "page": 1247
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 1250
+    },
+    {
+      "level": 0,
+      "title": "Chapter 28. Special Relativity",
+      "page": 1263
+    },
+    {
+      "level": 1,
+      "title": "28.1. Einstein’s Postulates*",
+      "page": 1264
+    },
+    {
+      "level": 1,
+      "title": "28.2. Simultaneity And Time Dilation*",
+      "page": 1266
+    },
+    {
+      "level": 1,
+      "title": "28.3. Length Contraction*",
+      "page": 1273
+    },
+    {
+      "level": 1,
+      "title": "28.4. Relativistic Addition of Velocities*",
+      "page": 1277
+    },
+    {
+      "level": 1,
+      "title": "28.5. Relativistic Momentum*",
+      "page": 1282
+    },
+    {
+      "level": 1,
+      "title": "28.6. Relativistic Energy*",
+      "page": 1284
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 1293
+    },
+    {
+      "level": 0,
+      "title": "Chapter 29. Introduction to Quantum Physics",
+      "page": 1301
+    },
+    {
+      "level": 1,
+      "title": "29.1. Quantization of Energy*",
+      "page": 1303
+    },
+    {
+      "level": 1,
+      "title": "29.2. The Photoelectric Effect*",
+      "page": 1306
+    },
+    {
+      "level": 1,
+      "title": "29.3. Photon Energies and the Electromagnetic Spectrum*",
+      "page": 1309
+    },
+    {
+      "level": 1,
+      "title": "29.4. Photon Momentum*",
+      "page": 1316
+    },
+    {
+      "level": 1,
+      "title": "29.5. The Particle-Wave Duality*",
+      "page": 1320
+    },
+    {
+      "level": 1,
+      "title": "29.6. The Wave Nature of Matter*",
+      "page": 1321
+    },
+    {
+      "level": 1,
+      "title": "29.7. Probability: The Heisenberg Uncertainty Principle*",
+      "page": 1325
+    },
+    {
+      "level": 1,
+      "title": "29.8. The Particle-Wave Duality Reviewed*",
+      "page": 1330
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 1332
+    },
+    {
+      "level": 0,
+      "title": "Chapter 30. Atomic Physics",
+      "page": 1343
+    },
+    {
+      "level": 1,
+      "title": "30.1. Discovery of the Atom*",
+      "page": 1344
+    },
+    {
+      "level": 1,
+      "title": "30.2. Discovery of the Parts of the Atom: Electrons and Nuclei*",
+      "page": 1346
+    },
+    {
+      "level": 1,
+      "title": "30.3. Bohr’s Theory of the Hydrogen Atom*",
+      "page": 1353
+    },
+    {
+      "level": 1,
+      "title": "30.4. X Rays: Atomic Origins and Applications*",
+      "page": 1360
+    },
+    {
+      "level": 1,
+      "title": "30.5. Applications of Atomic Excitations and De-Excitations*",
+      "page": 1365
+    },
+    {
+      "level": 1,
+      "title": "30.6. The Wave Nature of Matter Causes Quantization*",
+      "page": 1373
+    },
+    {
+      "level": 1,
+      "title": "30.7. Patterns in Spectra Reveal More Quantization*",
+      "page": 1376
+    },
+    {
+      "level": 1,
+      "title": "30.8. Quantum Numbers and Rules*",
+      "page": 1378
+    },
+    {
+      "level": 1,
+      "title": "30.9. The Pauli Exclusion Principle*",
+      "page": 1384
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 1390
+    },
+    {
+      "level": 0,
+      "title": "Chapter 31. Radioactivity and Nuclear Physics",
+      "page": 1403
+    },
+    {
+      "level": 1,
+      "title": "31.1. Nuclear Radioactivity*",
+      "page": 1404
+    },
+    {
+      "level": 1,
+      "title": "31.2. Radiation Detection and Detectors*",
+      "page": 1409
+    },
+    {
+      "level": 1,
+      "title": "31.3. Substructure of the Nucleus*",
+      "page": 1411
+    },
+    {
+      "level": 1,
+      "title": "31.4. Nuclear Decay and Conservation Laws*",
+      "page": 1416
+    },
+    {
+      "level": 1,
+      "title": "31.5. Half-Life and Activity*",
+      "page": 1423
+    },
+    {
+      "level": 1,
+      "title": "31.6. Binding Energy*",
+      "page": 1429
+    },
+    {
+      "level": 1,
+      "title": "31.7. Tunneling*",
+      "page": 1433
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 1436
+    },
+    {
+      "level": 0,
+      "title": "Chapter 32. Medical Applications of Nuclear Physics",
+      "page": 1449
+    },
+    {
+      "level": 1,
+      "title": "32.1. Medical Imaging and Diagnostics*",
+      "page": 1451
+    },
+    {
+      "level": 1,
+      "title": "32.2. Biological Effects of Ionizing Radiation*",
+      "page": 1454
+    },
+    {
+      "level": 1,
+      "title": "32.3. Therapeutic Uses of Ionizing Radiation*",
+      "page": 1461
+    },
+    {
+      "level": 1,
+      "title": "32.4. Food Irradiation*",
+      "page": 1463
+    },
+    {
+      "level": 1,
+      "title": "32.5. Fusion*",
+      "page": 1464
+    },
+    {
+      "level": 1,
+      "title": "32.6. Fission*",
+      "page": 1470
+    },
+    {
+      "level": 1,
+      "title": "32.7. Nuclear Weapons*",
+      "page": 1475
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 1479
+    },
+    {
+      "level": 0,
+      "title": "Chapter 33. Particle Physics",
+      "page": 1491
+    },
+    {
+      "level": 1,
+      "title": "33.1. The Yukawa Particle and the Heisenberg Uncertainty Principle Revisited*",
+      "page": 1493
+    },
+    {
+      "level": 1,
+      "title": "33.2. The Four Basic Forces*",
+      "page": 1495
+    },
+    {
+      "level": 1,
+      "title": "33.3. Accelerators Create Matter from Energy*",
+      "page": 1497
+    },
+    {
+      "level": 1,
+      "title": "33.4. Particles, Patterns, and Conservation Laws*",
+      "page": 1501
+    },
+    {
+      "level": 1,
+      "title": "33.5. Quarks: Is That All There Is?*",
+      "page": 1506
+    },
+    {
+      "level": 1,
+      "title": "33.6. GUTs: The Unification of Forces*",
+      "page": 1514
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 1518
+    },
+    {
+      "level": 0,
+      "title": "Chapter 34. Frontiers of Physics",
+      "page": 1529
+    },
+    {
+      "level": 1,
+      "title": "34.1. Cosmology and Particle Physics*",
+      "page": 1529
+    },
+    {
+      "level": 1,
+      "title": "34.2. General Relativity and Quantum Gravity*",
+      "page": 1537
+    },
+    {
+      "level": 1,
+      "title": "34.3. Superstrings*",
+      "page": 1543
+    },
+    {
+      "level": 1,
+      "title": "34.4. Dark Matter and Closure*",
+      "page": 1543
+    },
+    {
+      "level": 1,
+      "title": "34.5. Complexity and Chaos*",
+      "page": 1547
+    },
+    {
+      "level": 1,
+      "title": "34.6. High-Temperature Superconductors*",
+      "page": 1549
+    },
+    {
+      "level": 1,
+      "title": "34.7. Some Questions We Know to Ask*",
+      "page": 1551
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 1552
+    },
+    {
+      "level": 0,
+      "title": "Appendix A. Atomic Masses*",
+      "page": 1561
+    },
+    {
+      "level": 0,
+      "title": "Appendix B. Selected Radioactive Isotopes*",
+      "page": 1567
+    },
+    {
+      "level": 0,
+      "title": "Appendix C. Useful Information*",
+      "page": 1571
+    },
+    {
+      "level": 0,
+      "title": "Appendix D. Glossary of Key Symbols and Notation*",
+      "page": 1575
+    },
+    {
+      "level": 0,
+      "title": "Solutions",
+      "page": 1587
+    },
+    {
+      "level": 1,
+      "title": "Chapter 1",
+      "page": 1587
+    },
+    {
+      "level": 1,
+      "title": "Chapter 2",
+      "page": 1588
+    },
+    {
+      "level": 1,
+      "title": "Chapter 3",
+      "page": 1592
+    },
+    {
+      "level": 1,
+      "title": "Chapter 4",
+      "page": 1594
+    },
+    {
+      "level": 1,
+      "title": "Chapter 5",
+      "page": 1601
+    },
+    {
+      "level": 1,
+      "title": "Chapter 6",
+      "page": 1603
+    },
+    {
+      "level": 1,
+      "title": "Chapter 7",
+      "page": 1606
+    },
+    {
+      "level": 1,
+      "title": "Chapter 8",
+      "page": 1609
+    },
+    {
+      "level": 1,
+      "title": "Chapter 9",
+      "page": 1613
+    },
+    {
+      "level": 1,
+      "title": "Chapter 10",
+      "page": 1616
+    },
+    {
+      "level": 1,
+      "title": "Chapter 11",
+      "page": 1619
+    },
+    {
+      "level": 1,
+      "title": "Chapter 12",
+      "page": 1622
+    },
+    {
+      "level": 1,
+      "title": "Chapter 13",
+      "page": 1625
+    },
+    {
+      "level": 1,
+      "title": "Chapter 14",
+      "page": 1627
+    },
+    {
+      "level": 1,
+      "title": "Chapter 15",
+      "page": 1630
+    },
+    {
+      "level": 1,
+      "title": "Chapter 16",
+      "page": 1633
+    },
+    {
+      "level": 1,
+      "title": "Chapter 17",
+      "page": 1636
+    },
+    {
+      "level": 1,
+      "title": "Chapter 18",
+      "page": 1639
+    },
+    {
+      "level": 1,
+      "title": "Chapter 19",
+      "page": 1642
+    },
+    {
+      "level": 1,
+      "title": "Chapter 20",
+      "page": 1645
+    },
+    {
+      "level": 1,
+      "title": "Chapter 21",
+      "page": 1648
+    },
+    {
+      "level": 1,
+      "title": "Chapter 22",
+      "page": 1651
+    },
+    {
+      "level": 1,
+      "title": "Chapter 23",
+      "page": 1655
+    },
+    {
+      "level": 1,
+      "title": "Chapter 24",
+      "page": 1658
+    },
+    {
+      "level": 1,
+      "title": "Chapter 25",
+      "page": 1661
+    },
+    {
+      "level": 1,
+      "title": "Chapter 26",
+      "page": 1663
+    },
+    {
+      "level": 1,
+      "title": "Chapter 27",
+      "page": 1665
+    },
+    {
+      "level": 1,
+      "title": "Chapter 28",
+      "page": 1668
+    },
+    {
+      "level": 1,
+      "title": "Chapter 29",
+      "page": 1671
+    },
+    {
+      "level": 1,
+      "title": "Chapter 30",
+      "page": 1675
+    },
+    {
+      "level": 1,
+      "title": "Chapter 31",
+      "page": 1678
+    },
+    {
+      "level": 1,
+      "title": "Chapter 32",
+      "page": 1681
+    },
+    {
+      "level": 1,
+      "title": "Chapter 33",
+      "page": 1684
+    },
+    {
+      "level": 1,
+      "title": "Chapter 34",
+      "page": 1687
+    },
+    {
+      "level": 1,
+      "title": "Index",
+      "page": 1689
+    },
+    {
+      "level": 0,
+      "title": "Blank Page",
+      "page": 2
+    },
+    {
+      "level": 0,
+      "title": "APCollegePhysicsFM20170622.pdf",
+      "page": null
+    },
+    {
+      "level": 1,
+      "title": "Text1",
+      "page": 3
+    },
+    {
+      "level": 1,
+      "title": "Text3",
+      "page": 4
+    },
+    {
+      "level": 1,
+      "title": "Text11",
+      "page": 4
+    },
+    {
+      "level": 1,
+      "title": "Text6",
+      "page": 4
+    },
+    {
+      "level": 1,
+      "title": "Text7",
+      "page": 4
+    },
+    {
+      "level": 1,
+      "title": "Text8",
+      "page": 4
+    },
+    {
+      "level": 1,
+      "title": "Text10",
+      "page": 4
+    }
+  ],
+  "description": "The AP Physics Collection is a free, turnkey solution for your AP® Physics course, brought to you through a collaboration between OpenStax and Rice Online Learning. The integrated collection features the OpenStax College Physics for AP® Courses text, Concept Trailer videos, instructional videos, problem solution videos, and a correlation guide to help you align all of your free content.The College Physics for AP® Courses text is designed to engage students in their exploration of physics and help them apply these concepts to the Advanced Placement® test. This book is Learning List-approved for AP® Physics courses.Creators of Rice Online Learning instructional videos and problem solution videos: Jason Hafner, Gigi Nevils-Noe, and Matt Wilson",
+  "toc_source": "pdf_outline"
+}

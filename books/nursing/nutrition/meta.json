@@ -1,0 +1,1373 @@
+{
+  "title": "Nutrition for Nurses",
+  "slug": "nutrition",
+  "openstax_id": 771,
+  "language": "en",
+  "authors": [
+    "Emerald Charity Bilbrew",
+    "Jody Vogelzang",
+    "Kelli Whittington",
+    "Amy B. Britt",
+    "Millie Hepburn",
+    "Lisa R. McDonald",
+    "Lee Anne Oliver",
+    "Marygrace Piskorowski",
+    "Sharon R. Simon",
+    "Miranda Smith",
+    "Nicole M. Stephens",
+    "Cynthia Wagner"
+  ],
+  "subjects": [
+    "Nursing"
+  ],
+  "primary_subject": "Nursing",
+  "k12_subjects": [
+    {
+      "category": "Career and Technical Education",
+      "name": "Health Science"
+    }
+  ],
+  "cte_pathways": [
+    "Health Science"
+  ],
+  "book_state": "live",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY-NC-SA 4.0",
+  "isbn_digital": "978-1-961584-38-9",
+  "isbn_print": "978-1-711472-77-5",
+  "official_web_url": "https://openstax.org/details/books/nutrition",
+  "online_reader_url": "https://openstax.org/books/nutrition/pages/1-introduction",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/Nutrition_for_Nurses-WEB.pdf",
+  "pdf_filename": "nutrition.pdf",
+  "pdf_bytes": 31569933,
+  "page_count": 513,
+  "word_count": 220979,
+  "text_paths": [
+    "books/nursing/nutrition/text.txt"
+  ],
+  "markdown_paths": [
+    "books/nursing/nutrition/book.md"
+  ],
+  "chapters": [
+    "Chapter 1 Introduction to Nutrition for Nurses",
+    "Chapter 2 A Holistic View of Macronutrients",
+    "Chapter 3 A Holistic View of Micronutrients",
+    "Chapter 4 The Digestive Process",
+    "Chapter 5 Applying Clinical Judgment to Promote Nutrition for Neurological Wellness",
+    "Chapter 6 Special Nutritional Considerations for Neurological Health",
+    "Chapter 7 Applying Clinical Judgment to Promote Nutrition for Endocrine Wellness",
+    "Chapter 8 Special Nutritional Considerations for Endocrine Health",
+    "Chapter 9 Applying Clinical Judgment to Promote Nutrition for Hematologic Wellness",
+    "Chapter 10 Special Nutritional Considerations for Hematologic Health",
+    "Chapter 11 Applying Clinical Judgment to Promote Nutrition for Cardiovascular Wellness",
+    "Chapter 12 Special Nutritional Considerations for Cardiovascular Health",
+    "Chapter 13 Applying Clinical Judgment to Promote Nutrition for Pulmonary Wellness",
+    "Chapter 14 Special Nutritional Considerations for Pulmonary Health",
+    "Chapter 15 Applying Clinical Judgment to Promote Nutrition for Renal Wellness",
+    "Chapter 16 Special Nutritional Considerations for Renal Health",
+    "Chapter 17 Applying Clinical Judgment to Promote Nutrition for Gastrointestinal Wellness",
+    "Chapter 18 Special Nutritional Considerations for Gastrointestinal Health",
+    "Chapter 19 Applying Clinical Judgment to Promote Nutrition for Musculoskeletal and Integumentary Wellness",
+    "Chapter 20 Special Nutritional Considerations for Musculoskeletal and Integumentary Health"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contents",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 13
+    },
+    {
+      "level": 1,
+      "title": "About OpenStax",
+      "page": 13
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1 Introduction to Nutrition for Nurses",
+      "page": 21
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 21
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 21
+    },
+    {
+      "level": 1,
+      "title": "1.1 What Is Nutrition?",
+      "page": 21
+    },
+    {
+      "level": 1,
+      "title": "1.2 Interdisciplinary Teams and Nutrition in Nursing Practice",
+      "page": 24
+    },
+    {
+      "level": 1,
+      "title": "1.3 Nutrition and Population Health",
+      "page": 26
+    },
+    {
+      "level": 1,
+      "title": "1.4 Vulnerable Populations",
+      "page": 31
+    },
+    {
+      "level": 1,
+      "title": "1.5 Evidence-Based Practice and Nutrition",
+      "page": 33
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 36
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 36
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 37
+    },
+    {
+      "level": 1,
+      "title": "Suggested Reading",
+      "page": 38
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2 A Holistic View of Macronutrients",
+      "page": 39
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 39
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 39
+    },
+    {
+      "level": 1,
+      "title": "2.1 Carbohydrates",
+      "page": 39
+    },
+    {
+      "level": 1,
+      "title": "2.2 Fats",
+      "page": 43
+    },
+    {
+      "level": 1,
+      "title": "2.3 Protein",
+      "page": 46
+    },
+    {
+      "level": 1,
+      "title": "2.4 Hydration",
+      "page": 50
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 52
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 52
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 52
+    },
+    {
+      "level": 1,
+      "title": "Suggested Reading",
+      "page": 54
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3 A Holistic View of Micronutrients",
+      "page": 55
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 55
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 55
+    },
+    {
+      "level": 1,
+      "title": "3.1 Vitamins",
+      "page": 56
+    },
+    {
+      "level": 1,
+      "title": "3.2 Minerals",
+      "page": 64
+    },
+    {
+      "level": 1,
+      "title": "3.3 Supplements",
+      "page": 67
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 71
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 71
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 71
+    },
+    {
+      "level": 1,
+      "title": "Suggested Reading",
+      "page": 73
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4 The Digestive Process",
+      "page": 75
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 75
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 75
+    },
+    {
+      "level": 1,
+      "title": "4.1 Digestion",
+      "page": 75
+    },
+    {
+      "level": 1,
+      "title": "4.2 Physical Assessment of Digestive Organs",
+      "page": 78
+    },
+    {
+      "level": 1,
+      "title": "4.3 The Function of Digestive Organs",
+      "page": 82
+    },
+    {
+      "level": 1,
+      "title": "4.4 The Nurse’s Role in the Promotion of Gut Health",
+      "page": 85
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 88
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 88
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 88
+    },
+    {
+      "level": 1,
+      "title": "Suggested Reading",
+      "page": 90
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5 Applying Clinical Judgment to Promote Nutrition for Neurological Wellness",
+      "page": 91
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 91
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 91
+    },
+    {
+      "level": 1,
+      "title": "5.1 Assess and Analyze the Impact of Nutrition on the Neurologic System",
+      "page": 92
+    },
+    {
+      "level": 1,
+      "title": "5.2 Plan Nutritional Strategies to Impact Neurologic Wellness",
+      "page": 109
+    },
+    {
+      "level": 1,
+      "title": "5.3 Implement Nutritional Strategies to Impact Neurologic Wellness",
+      "page": 113
+    },
+    {
+      "level": 1,
+      "title": "5.4 Evaluate Nutritional Strategies to Impact Neurologic Wellness",
+      "page": 115
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 118
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 118
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 119
+    },
+    {
+      "level": 1,
+      "title": "Suggested Reading",
+      "page": 120
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6 Special Nutritional Considerations for Neurological Health",
+      "page": 121
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 121
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 121
+    },
+    {
+      "level": 1,
+      "title": "6.1 The Impact of Nutrition on Neurological Wellness Across the Lifespan",
+      "page": 122
+    },
+    {
+      "level": 1,
+      "title": "6.2 Nutrition and Chronic Neurological Illnesses",
+      "page": 131
+    },
+    {
+      "level": 1,
+      "title": "6.3 Neurologic Condition Treatments, Medications, and Nutrition",
+      "page": 134
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 139
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 139
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 139
+    },
+    {
+      "level": 1,
+      "title": "Suggested Reading",
+      "page": 141
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7 Applying Clinical Judgment to Promote Nutrition for Endocrine Wellness",
+      "page": 143
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 143
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 143
+    },
+    {
+      "level": 1,
+      "title": "7.1 Assess and Analyze the Impact of Nutrition on the Endocrine System",
+      "page": 144
+    },
+    {
+      "level": 1,
+      "title": "7.2 Plan Nutritional Strategies to Impact Endocrine Wellness",
+      "page": 150
+    },
+    {
+      "level": 1,
+      "title": "7.3 Implement Nutritional Strategies to Impact Endocrine Wellness",
+      "page": 154
+    },
+    {
+      "level": 1,
+      "title": "7.4 Evaluate Nutritional Strategies to Impact Endocrine Wellness",
+      "page": 155
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 158
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 158
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 158
+    },
+    {
+      "level": 1,
+      "title": "Suggested Reading",
+      "page": 160
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8 Special Nutritional Considerations for Endocrine Health",
+      "page": 161
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 161
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 161
+    },
+    {
+      "level": 1,
+      "title": "8.1 The Impact of Nutrition on Endocrine Wellness Across the Lifespan",
+      "page": 162
+    },
+    {
+      "level": 1,
+      "title": "8.2 Nutrition and Chronic Endocrine Illnesses",
+      "page": 173
+    },
+    {
+      "level": 1,
+      "title": "8.3 Treatments and Nutrition",
+      "page": 180
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 183
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 183
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 184
+    },
+    {
+      "level": 1,
+      "title": "Suggested Reading",
+      "page": 185
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9 Applying Clinical Judgment to Promote Nutrition for Hematologic Wellness",
+      "page": 187
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 187
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 187
+    },
+    {
+      "level": 1,
+      "title": "9.1 Assess and Analyze the Impact of Nutrition on the Hematological System",
+      "page": 188
+    },
+    {
+      "level": 1,
+      "title": "9.2 Plan Nutritional Strategies to Impact Hematological Wellness",
+      "page": 195
+    },
+    {
+      "level": 1,
+      "title": "9.3 Implement Nutritional Strategies to Impact Hematological Wellness",
+      "page": 197
+    },
+    {
+      "level": 1,
+      "title": "9.4 Evaluate Nutritional Strategies to Impact Hematological Wellness",
+      "page": 199
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 203
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 203
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 203
+    },
+    {
+      "level": 1,
+      "title": "Suggested Reading",
+      "page": 204
+    },
+    {
+      "level": 0,
+      "title": "Chapter 10 Special Nutritional Considerations for Hematologic Health",
+      "page": 205
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 205
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 205
+    },
+    {
+      "level": 1,
+      "title": "10.1 The Impact of Nutrition on Hematologic Wellness Across the Lifespan",
+      "page": 206
+    },
+    {
+      "level": 1,
+      "title": "10.2 Nutrition and Chronic Hematologic Illness",
+      "page": 216
+    },
+    {
+      "level": 1,
+      "title": "10.3 Treatments and Nutrition",
+      "page": 219
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 221
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 221
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 221
+    },
+    {
+      "level": 1,
+      "title": "Suggested Reading",
+      "page": 223
+    },
+    {
+      "level": 0,
+      "title": "Chapter 11 Applying Clinical Judgment to Promote Nutrition for Cardiovascular Wellness",
+      "page": 225
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 225
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 225
+    },
+    {
+      "level": 1,
+      "title": "11.1 Assess and Analyze the Impact of Nutrition on the Cardiovascular System",
+      "page": 226
+    },
+    {
+      "level": 1,
+      "title": "11.2 Plan Nutritional Strategies to Impact Cardiovascular Wellness",
+      "page": 234
+    },
+    {
+      "level": 1,
+      "title": "11.3 Implement Nutritional Strategies to Impact Cardiovascular Wellness",
+      "page": 239
+    },
+    {
+      "level": 1,
+      "title": "11.4 Evaluate Nutritional Strategies to Impact Cardiovascular Wellness",
+      "page": 241
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 243
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 243
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 243
+    },
+    {
+      "level": 1,
+      "title": "Suggested Reading",
+      "page": 245
+    },
+    {
+      "level": 0,
+      "title": "Chapter 12 Special Nutritional Considerations for Cardiovascular Health",
+      "page": 247
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 247
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 247
+    },
+    {
+      "level": 1,
+      "title": "12.1 The Impact of Nutrition on Cardiovascular Wellness Across the Lifespan",
+      "page": 248
+    },
+    {
+      "level": 1,
+      "title": "12.2 Nutrition and Long-Term Cardiovascular Illnesses",
+      "page": 257
+    },
+    {
+      "level": 1,
+      "title": "12.3 Treatments and Nutrition",
+      "page": 261
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 263
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 263
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 263
+    },
+    {
+      "level": 1,
+      "title": "Suggested Reading",
+      "page": 264
+    },
+    {
+      "level": 0,
+      "title": "Chapter 13 Applying Clinical Judgment to Promote Nutrition for Pulmonary Wellness",
+      "page": 267
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 267
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 267
+    },
+    {
+      "level": 1,
+      "title": "13.1 Assess and Analyze the Impact of Nutrition on the Pulmonary System",
+      "page": 268
+    },
+    {
+      "level": 1,
+      "title": "13.2 Plan Nutritional Strategies to Impact Pulmonary Wellness",
+      "page": 280
+    },
+    {
+      "level": 1,
+      "title": "13.3 Implement Nutritional Strategies to Impact Pulmonary Wellness",
+      "page": 284
+    },
+    {
+      "level": 1,
+      "title": "13.4 Evaluate Nutritional Strategies to Impact Pulmonary Wellness",
+      "page": 286
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 288
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 288
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 288
+    },
+    {
+      "level": 1,
+      "title": "Suggested Reading",
+      "page": 289
+    },
+    {
+      "level": 0,
+      "title": "Chapter 14 Special Nutritional Considerations for Pulmonary Health",
+      "page": 291
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 291
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 291
+    },
+    {
+      "level": 1,
+      "title": "14.1 The Impact of Nutrition on Pulmonary Wellness Across the Lifespan",
+      "page": 292
+    },
+    {
+      "level": 1,
+      "title": "14.2 Nutrition and Chronic Pulmonary Illnesses",
+      "page": 298
+    },
+    {
+      "level": 1,
+      "title": "14.3 Treatments and Nutrition",
+      "page": 307
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 309
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 309
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 309
+    },
+    {
+      "level": 1,
+      "title": "Suggested Reading",
+      "page": 311
+    },
+    {
+      "level": 0,
+      "title": "Chapter 15 Applying Clinical Judgment to Promote Nutrition for Renal Wellness",
+      "page": 313
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 313
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 313
+    },
+    {
+      "level": 1,
+      "title": "15.1 Assess and Analyze the Impact of Nutrition on the Renal System",
+      "page": 314
+    },
+    {
+      "level": 1,
+      "title": "15.2 Plan Nutritional Strategies to Impact Renal Wellness",
+      "page": 321
+    },
+    {
+      "level": 1,
+      "title": "15.3 Implement Nutritional Strategies to Impact Renal Wellness",
+      "page": 324
+    },
+    {
+      "level": 1,
+      "title": "15.4 Evaluate Nutritional Strategies to Impact Renal Wellness",
+      "page": 326
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 329
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 329
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 329
+    },
+    {
+      "level": 1,
+      "title": "Suggested Reading",
+      "page": 331
+    },
+    {
+      "level": 0,
+      "title": "Chapter 16 Special Nutritional Considerations for Renal Health",
+      "page": 333
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 333
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 333
+    },
+    {
+      "level": 1,
+      "title": "16.1 The Impact of Nutrition on Renal Wellness Across the Lifespan",
+      "page": 334
+    },
+    {
+      "level": 1,
+      "title": "16.2 Nutrition and Chronic Renal Illness",
+      "page": 342
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 348
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 348
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 348
+    },
+    {
+      "level": 1,
+      "title": "Suggested Reading",
+      "page": 349
+    },
+    {
+      "level": 0,
+      "title": "Chapter 17 Applying Clinical Judgment to Promote Nutrition for Gastrointestinal Wellness",
+      "page": 351
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 351
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 351
+    },
+    {
+      "level": 1,
+      "title": "17.1 Assess and Analyze the Impact of Nutrition on the Gastrointestinal System",
+      "page": 352
+    },
+    {
+      "level": 1,
+      "title": "17.2 Plan Nutritional Strategies to Impact Gastrointestinal Wellness",
+      "page": 360
+    },
+    {
+      "level": 1,
+      "title": "17.3 Implement Nutritional Strategies to Impact Gastrointestinal Wellness",
+      "page": 361
+    },
+    {
+      "level": 1,
+      "title": "17.4 Evaluate Nutritional Strategies to Impact Gastrointestinal Wellness",
+      "page": 362
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 364
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 364
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 364
+    },
+    {
+      "level": 1,
+      "title": "Suggested Reading",
+      "page": 365
+    },
+    {
+      "level": 0,
+      "title": "Chapter 18 Special Nutritional Considerations for Gastrointestinal Health",
+      "page": 367
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 367
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 367
+    },
+    {
+      "level": 1,
+      "title": "18.1 The Impact of Nutrition on Gastrointestinal Wellness Across the Lifespan",
+      "page": 368
+    },
+    {
+      "level": 1,
+      "title": "18.2 Nutrition and Chronic Gastrointestinal Illnesses",
+      "page": 377
+    },
+    {
+      "level": 1,
+      "title": "18.3 Treatments and Nutrition",
+      "page": 378
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 381
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 381
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 381
+    },
+    {
+      "level": 1,
+      "title": "Suggested Reading",
+      "page": 382
+    },
+    {
+      "level": 0,
+      "title": "Chapter 19 Applying Clinical Judgment to Promote Nutrition for Musculoskeletal and Integumentary Wellness",
+      "page": 385
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 385
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 385
+    },
+    {
+      "level": 1,
+      "title": "19.1 Assess and Analyze the Impact of Nutrition on the Musculoskeletal and Integumentary Systems",
+      "page": 386
+    },
+    {
+      "level": 1,
+      "title": "19.2 Plan Nutritional Strategies to Impact Musculoskeletal and Integumentary Wellness",
+      "page": 397
+    },
+    {
+      "level": 1,
+      "title": "19.3 Implement Nutritional Strategies to Impact Musculoskeletal and Integumentary Wellness",
+      "page": 399
+    },
+    {
+      "level": 1,
+      "title": "19.4 Evaluate Nutritional Strategies to Impact Musculoskeletal and Integumentary Wellness",
+      "page": 403
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 405
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 405
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 405
+    },
+    {
+      "level": 1,
+      "title": "Suggested Reading",
+      "page": 407
+    },
+    {
+      "level": 0,
+      "title": "Chapter 20 Special Nutritional Considerations for Musculoskeletal and Integumentary Health",
+      "page": 409
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 409
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 409
+    },
+    {
+      "level": 1,
+      "title": "20.1 The Impact of Nutrition on Musculoskeletal and Integumentary Wellness Across the Lifespan",
+      "page": 410
+    },
+    {
+      "level": 1,
+      "title": "20.2 Nutrition and Chronic Musculoskeletal and Integumentary Illness",
+      "page": 420
+    },
+    {
+      "level": 1,
+      "title": "20.3 Treatments and Nutrition",
+      "page": 422
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 424
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 424
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 424
+    },
+    {
+      "level": 1,
+      "title": "Suggested Reading",
+      "page": 425
+    },
+    {
+      "level": 0,
+      "title": "Appendix A Apps Frequently Used to Support Nutrition Wellness",
+      "page": 427
+    },
+    {
+      "level": 1,
+      "title": "",
+      "page": 427
+    },
+    {
+      "level": 0,
+      "title": "Answer Key",
+      "page": 429
+    },
+    {
+      "level": 1,
+      "title": "Chapter 1",
+      "page": 429
+    },
+    {
+      "level": 1,
+      "title": "Chapter 2",
+      "page": 429
+    },
+    {
+      "level": 1,
+      "title": "Chapter 3",
+      "page": 429
+    },
+    {
+      "level": 1,
+      "title": "Chapter 4",
+      "page": 430
+    },
+    {
+      "level": 1,
+      "title": "Chapter 5",
+      "page": 430
+    },
+    {
+      "level": 1,
+      "title": "Chapter 6",
+      "page": 431
+    },
+    {
+      "level": 1,
+      "title": "Chapter 7",
+      "page": 432
+    },
+    {
+      "level": 1,
+      "title": "Chapter 8",
+      "page": 433
+    },
+    {
+      "level": 1,
+      "title": "Chapter 9",
+      "page": 433
+    },
+    {
+      "level": 1,
+      "title": "Chapter 10",
+      "page": 434
+    },
+    {
+      "level": 1,
+      "title": "Chapter 11",
+      "page": 434
+    },
+    {
+      "level": 1,
+      "title": "Chapter 12",
+      "page": 435
+    },
+    {
+      "level": 1,
+      "title": "Chapter 13",
+      "page": 436
+    },
+    {
+      "level": 1,
+      "title": "Chapter 14",
+      "page": 437
+    },
+    {
+      "level": 1,
+      "title": "Chapter 15",
+      "page": 437
+    },
+    {
+      "level": 1,
+      "title": "Chapter 16",
+      "page": 438
+    },
+    {
+      "level": 1,
+      "title": "Chapter 17",
+      "page": 439
+    },
+    {
+      "level": 1,
+      "title": "Chapter 18",
+      "page": 439
+    },
+    {
+      "level": 1,
+      "title": "Chapter 19",
+      "page": 440
+    },
+    {
+      "level": 1,
+      "title": "Chapter 20",
+      "page": 440
+    },
+    {
+      "level": 0,
+      "title": "References",
+      "page": 443
+    },
+    {
+      "level": 1,
+      "title": "Chapter 1 Introduction to Nutrition for Nurses",
+      "page": 443
+    },
+    {
+      "level": 1,
+      "title": "Chapter 2 A Holistic View of Macronutrients",
+      "page": 446
+    },
+    {
+      "level": 1,
+      "title": "Chapter 3 A Holistic View of Micronutrients",
+      "page": 449
+    },
+    {
+      "level": 1,
+      "title": "Chapter 4 The Digestive Process",
+      "page": 452
+    },
+    {
+      "level": 1,
+      "title": "Chapter 5 Applying Clinical Judgment to Promote Nutrition for Neurological Wellness",
+      "page": 454
+    },
+    {
+      "level": 1,
+      "title": "Chapter 6 Special Nutritional Considerations for Neurological Health",
+      "page": 458
+    },
+    {
+      "level": 1,
+      "title": "Chapter 7 Applying Clinical Judgment to Promote Nutrition for Endocrine Wellness",
+      "page": 462
+    },
+    {
+      "level": 1,
+      "title": "Chapter 8 Special Nutritional Considerations for Endocrine Health",
+      "page": 465
+    },
+    {
+      "level": 1,
+      "title": "Chapter 9 Applying Clinical Judgment to Promote Nutrition for Hematologic Wellness",
+      "page": 468
+    },
+    {
+      "level": 1,
+      "title": "Chapter 10 Special Nutritional Considerations for Hematologic Health",
+      "page": 470
+    },
+    {
+      "level": 1,
+      "title": "Chapter 11 Applying Clinical Judgment to Promote Nutrition for Cardiovascular Wellness",
+      "page": 474
+    },
+    {
+      "level": 1,
+      "title": "Chapter 12 Special Nutritional Considerations for Cardiovascular Health",
+      "page": 476
+    },
+    {
+      "level": 1,
+      "title": "Chapter 13 Applying Clinical Judgment to Promote Nutrition for Pulmonary Wellness",
+      "page": 480
+    },
+    {
+      "level": 1,
+      "title": "Chapter 14 Special Nutritional Considerations for Pulmonary Health",
+      "page": 482
+    },
+    {
+      "level": 1,
+      "title": "Chapter 15 Applying Clinical Judgment to Promote Nutrition for Renal Wellness",
+      "page": 485
+    },
+    {
+      "level": 1,
+      "title": "Chapter 16 Special Nutritional Considerations for Renal Health",
+      "page": 487
+    },
+    {
+      "level": 1,
+      "title": "Chapter 17 Applying Clinical Judgment to Promote Nutrition for Gastrointestinal Wellness",
+      "page": 490
+    },
+    {
+      "level": 1,
+      "title": "Chapter 18 Special Nutritional Considerations for Gastrointestinal Health",
+      "page": 492
+    },
+    {
+      "level": 1,
+      "title": "Chapter 19 Applying Clinical Judgment to Promote Nutrition for Musculoskeletal and Integumentary Wellness",
+      "page": 494
+    },
+    {
+      "level": 1,
+      "title": "Chapter 20 Special Nutritional Considerations for Musculoskeletal and Integumentary Health",
+      "page": 495
+    },
+    {
+      "level": 0,
+      "title": "Index",
+      "page": 499
+    }
+  ],
+  "description": "Nutrition for Nurses is structured to support the flexible integration of nutrition content across both system-based and nursing competency-based curricula. It can be used whether nutrition is taught as a standalone course or part of another nursing course. The table of contents for Nutrition for Nurses presents content in 20 chapters, organized into 9 thematic units.The text emphasizes evidence-based practice and holistic assessment to facilitate the integration of nutritional awareness for pre-licensure nursing students in the provision of client-centered care. Nutrition for Nurses helps students develop sound clinical judgment as well as a deep understanding of the impact of nutrition on body systems across the lifespan.Written and reviewed by highly experienced faculty, Nutrition for Nurses includes a detailed narrative, extensive features and learning resources, and ample student support. The presentation utilizes concepts promoting the development of clinical judgment by building",
+  "toc_source": "pdf_outline"
+}

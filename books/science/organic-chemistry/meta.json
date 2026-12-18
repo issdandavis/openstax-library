@@ -1,0 +1,2996 @@
+{
+  "title": "Organic Chemistry: A Tenth Edition",
+  "slug": "organic-chemistry",
+  "openstax_id": 707,
+  "language": "en",
+  "authors": [
+    "John McMurry, Professor Emeritus"
+  ],
+  "subjects": [
+    "Science"
+  ],
+  "primary_subject": "Science",
+  "k12_subjects": [],
+  "cte_pathways": [],
+  "book_state": "live",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY-NC-SA 4.0",
+  "isbn_digital": "978-1-951693-98-5",
+  "isbn_print": "978-1-711471-85-3",
+  "official_web_url": "https://openstax.org/details/books/organic-chemistry",
+  "online_reader_url": "https://openstax.org/books/organic-chemistry/pages/dedication-and-preface",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/organic-chemistry_-_WEB.pdf",
+  "pdf_filename": "organic-chemistry.pdf",
+  "pdf_bytes": 207713388,
+  "page_count": 1245,
+  "word_count": 309887,
+  "text_paths": [
+    "books/science/organic-chemistry/text.txt"
+  ],
+  "markdown_paths": [
+    "books/science/organic-chemistry/book.md"
+  ],
+  "chapters": [
+    "Chapter 1 Structure and Bonding",
+    "Chapter 2 Polar Covalent Bonds; Acids and Bases",
+    "Chapter 3 Organic Compounds: Alkanes and Their Stereochemistry",
+    "Chapter 4 Organic Compounds: Cycloalkanes and Their Stereochemistry",
+    "Chapter 5 Stereochemistry at Tetrahedral Centers",
+    "Chapter 6 An Overview of Organic Reactions",
+    "Chapter 7 Alkenes: Structure and Reactivity",
+    "Chapter 8 Alkenes: Reactions and Synthesis",
+    "Chapter 9 Alkynes: An Introduction to Organic Synthesis",
+    "Chapter 10 Organohalides",
+    "Chapter 11 Reactions of Alkyl Halides: Nucleophilic Substitutions and Eliminations",
+    "Chapter 12 Structure Determination: Mass Spectrometry and Infrared Spectroscopy",
+    "Chapter 13 Structure Determination: Nuclear Magnetic Resonance Spectroscopy",
+    "Chapter 14 Conjugated Compounds and Ultraviolet Spectroscopy",
+    "Chapter 15 Benzene and Aromaticity",
+    "Chapter 16 Chemistry of Benzene: Electrophilic Aromatic Substitution",
+    "Chapter 17 Alcohols and Phenols",
+    "Chapter 18 Ethers and Epoxides; Thiols and Sulfides",
+    "Chapter 19 Aldehydes and Ketones: Nucleophilic Addition Reactions",
+    "Chapter 20 Carboxylic Acids and Nitriles",
+    "Chapter 21 Carboxylic Acid Derivatives: Nucleophilic Acyl Substitution Reactions",
+    "Chapter 22 Carbonyl Alpha-Substitution Reactions",
+    "Chapter 23 Carbonyl Condensation Reactions",
+    "Chapter 24 Amines and Heterocycles",
+    "Chapter 25 Biomolecules: Carbohydrates",
+    "Chapter 26 Biomolecules: Amino Acids, Peptides, and Proteins",
+    "Chapter 27 Biomolecules: Lipids",
+    "Chapter 28 Biomolecules: Nucleic Acids",
+    "Chapter 29 The Organic Chemistry of Metabolic Pathways",
+    "Chapter 30 Orbitals and Organic Chemistry: Pericyclic Reactions",
+    "Chapter 31 Synthetic Polymers"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contents",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Dedication and Preface",
+      "page": 19
+    },
+    {
+      "level": 1,
+      "title": "About OpenStax",
+      "page": 20
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1 Structure and Bonding",
+      "page": 25
+    },
+    {
+      "level": 1,
+      "title": "Chapter Contents",
+      "page": 25
+    },
+    {
+      "level": 1,
+      "title": "Why This Chapter?",
+      "page": 25
+    },
+    {
+      "level": 1,
+      "title": "1.1 Atomic Structure: The Nucleus",
+      "page": 27
+    },
+    {
+      "level": 1,
+      "title": "1.2 Atomic Structure: Orbitals",
+      "page": 27
+    },
+    {
+      "level": 1,
+      "title": "1.3 Atomic Structure: Electron Configurations",
+      "page": 29
+    },
+    {
+      "level": 1,
+      "title": "1.4 Development of Chemical Bonding Theory",
+      "page": 30
+    },
+    {
+      "level": 1,
+      "title": "1.5 Describing Chemical Bonds: Valence Bond Theory",
+      "page": 33
+    },
+    {
+      "level": 1,
+      "title": "1.6 sp3 Hybrid Orbitals and the Structure of Methane",
+      "page": 35
+    },
+    {
+      "level": 1,
+      "title": "1.7 sp3 Hybrid Orbitals and the Structure of Ethane",
+      "page": 36
+    },
+    {
+      "level": 1,
+      "title": "1.8 sp2 Hybrid Orbitals and the Structure of Ethylene",
+      "page": 37
+    },
+    {
+      "level": 1,
+      "title": "1.9 sp Hybrid Orbitals and the Structure of Acetylene",
+      "page": 39
+    },
+    {
+      "level": 1,
+      "title": "1.10 Hybridization of Nitrogen, Oxygen, Phosphorus, and Sulfur",
+      "page": 40
+    },
+    {
+      "level": 1,
+      "title": "1.11 Describing Chemical Bonds: Molecular Orbital Theory",
+      "page": 42
+    },
+    {
+      "level": 1,
+      "title": "1.12 Drawing Chemical Structures",
+      "page": 43
+    },
+    {
+      "level": 1,
+      "title": "Chemistry Matters — Organic Foods: Risk versus Benefit",
+      "page": 46
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 47
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 47
+    },
+    {
+      "level": 1,
+      "title": "Additional Problems",
+      "page": 48
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2 Polar Covalent Bonds; Acids and Bases",
+      "page": 55
+    },
+    {
+      "level": 1,
+      "title": "Chapter Contents",
+      "page": 55
+    },
+    {
+      "level": 1,
+      "title": "Why This Chapter?",
+      "page": 55
+    },
+    {
+      "level": 1,
+      "title": "2.1 Polar Covalent Bonds and Electronegativity",
+      "page": 56
+    },
+    {
+      "level": 1,
+      "title": "2.2 Polar Covalent Bonds and Dipole Moments",
+      "page": 58
+    },
+    {
+      "level": 1,
+      "title": "2.3 Formal Charges",
+      "page": 60
+    },
+    {
+      "level": 1,
+      "title": "2.4 Resonance",
+      "page": 62
+    },
+    {
+      "level": 1,
+      "title": "2.5 Rules for Resonance Forms",
+      "page": 63
+    },
+    {
+      "level": 1,
+      "title": "2.6 Drawing Resonance Forms",
+      "page": 64
+    },
+    {
+      "level": 1,
+      "title": "2.7 Acids and Bases: The Brønsted–Lowry Definition",
+      "page": 66
+    },
+    {
+      "level": 1,
+      "title": "2.8 Acid and Base Strength",
+      "page": 68
+    },
+    {
+      "level": 1,
+      "title": "2.9 Predicting Acid–Base Reactions from pKa Values",
+      "page": 69
+    },
+    {
+      "level": 1,
+      "title": "2.10 Organic Acids and Organic Bases",
+      "page": 71
+    },
+    {
+      "level": 1,
+      "title": "2.11 Acids and Bases: The Lewis Definition",
+      "page": 73
+    },
+    {
+      "level": 1,
+      "title": "2.12 Noncovalent Interactions between Molecules",
+      "page": 76
+    },
+    {
+      "level": 1,
+      "title": "Chemistry Matters — Alkaloids: From Cocaine to Dental Anesthetics",
+      "page": 79
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 80
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 80
+    },
+    {
+      "level": 1,
+      "title": "Additional Problems",
+      "page": 81
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3 Organic Compounds: Alkanes and Their Stereochemistry",
+      "page": 89
+    },
+    {
+      "level": 1,
+      "title": "Chapter Contents",
+      "page": 89
+    },
+    {
+      "level": 1,
+      "title": "Why This Chapter?",
+      "page": 89
+    },
+    {
+      "level": 1,
+      "title": "3.1 Functional Groups",
+      "page": 90
+    },
+    {
+      "level": 1,
+      "title": "3.2 Alkanes and Alkane Isomers",
+      "page": 96
+    },
+    {
+      "level": 1,
+      "title": "3.3 Alkyl Groups",
+      "page": 99
+    },
+    {
+      "level": 1,
+      "title": "3.4 Naming Alkanes",
+      "page": 102
+    },
+    {
+      "level": 1,
+      "title": "3.5 Properties of Alkanes",
+      "page": 107
+    },
+    {
+      "level": 1,
+      "title": "3.6 Conformations of Ethane",
+      "page": 108
+    },
+    {
+      "level": 1,
+      "title": "3.7 Conformations of Other Alkanes",
+      "page": 110
+    },
+    {
+      "level": 1,
+      "title": "Chemistry Matters — Gasoline",
+      "page": 115
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 116
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 116
+    },
+    {
+      "level": 1,
+      "title": "Additional Problems",
+      "page": 117
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4 Organic Compounds: Cycloalkanes and Their Stereochemistry",
+      "page": 123
+    },
+    {
+      "level": 1,
+      "title": "Chapter Contents",
+      "page": 123
+    },
+    {
+      "level": 1,
+      "title": "Why This Chapter?",
+      "page": 123
+    },
+    {
+      "level": 1,
+      "title": "4.1 Naming Cycloalkanes",
+      "page": 124
+    },
+    {
+      "level": 1,
+      "title": "4.2 Cis–Trans Isomerism in Cycloalkanes",
+      "page": 126
+    },
+    {
+      "level": 1,
+      "title": "4.3 Stability of Cycloalkanes: Ring Strain",
+      "page": 128
+    },
+    {
+      "level": 1,
+      "title": "4.4 Conformations of Cycloalkanes",
+      "page": 130
+    },
+    {
+      "level": 1,
+      "title": "4.5 Conformations of Cyclohexane",
+      "page": 131
+    },
+    {
+      "level": 1,
+      "title": "4.6 Axial and Equatorial Bonds in Cyclohexane",
+      "page": 133
+    },
+    {
+      "level": 1,
+      "title": "4.7 Conformations of Monosubstituted Cyclohexanes",
+      "page": 136
+    },
+    {
+      "level": 1,
+      "title": "4.8 Conformations of Disubstituted Cyclohexanes",
+      "page": 138
+    },
+    {
+      "level": 1,
+      "title": "4.9 Conformations of Polycyclic Molecules",
+      "page": 141
+    },
+    {
+      "level": 1,
+      "title": "Chemistry Matters — Molecular Mechanics",
+      "page": 144
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 145
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 145
+    },
+    {
+      "level": 1,
+      "title": "Additional Problems",
+      "page": 146
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5 Stereochemistry at Tetrahedral Centers",
+      "page": 153
+    },
+    {
+      "level": 1,
+      "title": "Chapter Contents",
+      "page": 153
+    },
+    {
+      "level": 1,
+      "title": "Why This Chapter?",
+      "page": 153
+    },
+    {
+      "level": 1,
+      "title": "5.1 Enantiomers and the Tetrahedral Carbon",
+      "page": 154
+    },
+    {
+      "level": 1,
+      "title": "5.2 The Reason for Handedness in Molecules: Chirality",
+      "page": 155
+    },
+    {
+      "level": 1,
+      "title": "5.3 Optical Activity",
+      "page": 158
+    },
+    {
+      "level": 1,
+      "title": "5.4 Pasteur’s Discovery of Enantiomers",
+      "page": 160
+    },
+    {
+      "level": 1,
+      "title": "5.5 Sequence Rules for Specifying Configuration",
+      "page": 161
+    },
+    {
+      "level": 1,
+      "title": "5.6 Diastereomers",
+      "page": 165
+    },
+    {
+      "level": 1,
+      "title": "5.7 Meso Compounds",
+      "page": 168
+    },
+    {
+      "level": 1,
+      "title": "5.8 Racemic Mixtures and the Resolution of Enantiomers",
+      "page": 170
+    },
+    {
+      "level": 1,
+      "title": "5.9 A Review of Isomerism",
+      "page": 172
+    },
+    {
+      "level": 1,
+      "title": "5.10 Chirality at Nitrogen, Phosphorus, and Sulfur",
+      "page": 173
+    },
+    {
+      "level": 1,
+      "title": "5.11 Prochirality",
+      "page": 174
+    },
+    {
+      "level": 1,
+      "title": "5.12 Chirality in Nature and Chiral Environments",
+      "page": 177
+    },
+    {
+      "level": 1,
+      "title": "Chemistry Matters — Chiral Drugs",
+      "page": 179
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 180
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 180
+    },
+    {
+      "level": 1,
+      "title": "Additional Problems",
+      "page": 181
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6 An Overview of Organic Reactions",
+      "page": 189
+    },
+    {
+      "level": 1,
+      "title": "Chapter Contents",
+      "page": 189
+    },
+    {
+      "level": 1,
+      "title": "Why This Chapter?",
+      "page": 189
+    },
+    {
+      "level": 1,
+      "title": "6.1 Kinds of Organic Reactions",
+      "page": 190
+    },
+    {
+      "level": 1,
+      "title": "6.2 How Organic Reactions Occur: Mechanisms",
+      "page": 191
+    },
+    {
+      "level": 1,
+      "title": "6.3 Polar Reactions",
+      "page": 191
+    },
+    {
+      "level": 1,
+      "title": "6.4 An Example of a Polar Reaction: Addition of HBr to Ethylene",
+      "page": 196
+    },
+    {
+      "level": 1,
+      "title": "6.5 Using Curved Arrows in Polar Reaction Mechanisms",
+      "page": 199
+    },
+    {
+      "level": 1,
+      "title": "6.6 Radical Reactions",
+      "page": 201
+    },
+    {
+      "level": 1,
+      "title": "6.7 Describing a Reaction: Equilibria, Rates, and Energy Changes",
+      "page": 203
+    },
+    {
+      "level": 1,
+      "title": "6.8 Describing a Reaction: Bond Dissociation Energies",
+      "page": 205
+    },
+    {
+      "level": 1,
+      "title": "6.9 Describing a Reaction: Energy Diagrams and Transition States",
+      "page": 207
+    },
+    {
+      "level": 1,
+      "title": "6.10 Describing a Reaction: Intermediates",
+      "page": 210
+    },
+    {
+      "level": 1,
+      "title": "6.11 A Comparison Between Biological Reactions and Laboratory Reactions",
+      "page": 212
+    },
+    {
+      "level": 1,
+      "title": "Chemistry Matters — Where Do Drugs Come From?",
+      "page": 215
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 216
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 216
+    },
+    {
+      "level": 1,
+      "title": "Additional Problems",
+      "page": 217
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7 Alkenes: Structure and Reactivity",
+      "page": 225
+    },
+    {
+      "level": 1,
+      "title": "Chapter Contents",
+      "page": 225
+    },
+    {
+      "level": 1,
+      "title": "Why This Chapter?",
+      "page": 225
+    },
+    {
+      "level": 1,
+      "title": "7.1 Industrial Preparation and Use of Alkenes",
+      "page": 226
+    },
+    {
+      "level": 1,
+      "title": "7.2 Calculating the Degree of Unsaturation",
+      "page": 227
+    },
+    {
+      "level": 1,
+      "title": "7.3 Naming Alkenes",
+      "page": 229
+    },
+    {
+      "level": 1,
+      "title": "7.4 Cis–Trans Isomerism in Alkenes",
+      "page": 231
+    },
+    {
+      "level": 1,
+      "title": "7.5 Alkene Stereochemistry and the E,Z Designation",
+      "page": 232
+    },
+    {
+      "level": 1,
+      "title": "7.6 Stability of Alkenes",
+      "page": 235
+    },
+    {
+      "level": 1,
+      "title": "7.7 Electrophilic Addition Reactions of Alkenes",
+      "page": 237
+    },
+    {
+      "level": 1,
+      "title": "7.8 Orientation of Electrophilic Additions: Markovnikov’s Rule",
+      "page": 240
+    },
+    {
+      "level": 1,
+      "title": "7.9 Carbocation Structure and Stability",
+      "page": 244
+    },
+    {
+      "level": 1,
+      "title": "7.10 The Hammond Postulate",
+      "page": 246
+    },
+    {
+      "level": 1,
+      "title": "7.11 Evidence for the Mechanism of Electrophilic Additions: Carbocation Rearrangements",
+      "page": 248
+    },
+    {
+      "level": 1,
+      "title": "Chemistry Matters — Bioprospecting: Hunting for Natural Products",
+      "page": 251
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 252
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 252
+    },
+    {
+      "level": 1,
+      "title": "Additional Problems",
+      "page": 253
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8 Alkenes: Reactions and Synthesis",
+      "page": 261
+    },
+    {
+      "level": 1,
+      "title": "Chapter Contents",
+      "page": 261
+    },
+    {
+      "level": 1,
+      "title": "Why This Chapter?",
+      "page": 261
+    },
+    {
+      "level": 1,
+      "title": "8.1 Preparing Alkenes: A Preview of Elimination Reactions",
+      "page": 262
+    },
+    {
+      "level": 1,
+      "title": "8.2 Halogenation of Alkenes: Addition of X2",
+      "page": 263
+    },
+    {
+      "level": 1,
+      "title": "8.3 Halohydrins from Alkenes: Addition of HO-X",
+      "page": 265
+    },
+    {
+      "level": 1,
+      "title": "8.4 Hydration of Alkenes: Addition of H2O by Oxymercuration",
+      "page": 267
+    },
+    {
+      "level": 1,
+      "title": "8.5 Hydration of Alkenes: Addition of H2O by Hydroboration",
+      "page": 270
+    },
+    {
+      "level": 1,
+      "title": "8.6 Reduction of Alkenes: Hydrogenation",
+      "page": 273
+    },
+    {
+      "level": 1,
+      "title": "8.7 Oxidation of Alkenes: Epoxidation and Hydroxylation",
+      "page": 277
+    },
+    {
+      "level": 1,
+      "title": "8.8 Oxidation of Alkenes: Cleavage to Carbonyl Compounds",
+      "page": 279
+    },
+    {
+      "level": 1,
+      "title": "8.9 Addition of Carbenes to Alkenes: Cyclopropane Synthesis",
+      "page": 281
+    },
+    {
+      "level": 1,
+      "title": "8.10 Radical Additions to Alkenes: Chain-Growth Polymers",
+      "page": 283
+    },
+    {
+      "level": 1,
+      "title": "8.11 Biological Additions of Radicals to Alkenes",
+      "page": 287
+    },
+    {
+      "level": 1,
+      "title": "8.12 Reaction Stereochemistry: Addition of H2O to an Achiral Alkene",
+      "page": 288
+    },
+    {
+      "level": 1,
+      "title": "8.13 Reaction Stereochemistry: Addition of H2O to a Chiral Alkene",
+      "page": 290
+    },
+    {
+      "level": 1,
+      "title": "Chemistry Matters — Terpenes: Naturally Occurring Alkenes",
+      "page": 291
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 292
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 293
+    },
+    {
+      "level": 1,
+      "title": "Summary of Reactions",
+      "page": 293
+    },
+    {
+      "level": 1,
+      "title": "Additional Problems",
+      "page": 295
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9 Alkynes: An Introduction to Organic Synthesis",
+      "page": 305
+    },
+    {
+      "level": 1,
+      "title": "Chapter Contents",
+      "page": 305
+    },
+    {
+      "level": 1,
+      "title": "Why This Chapter?",
+      "page": 305
+    },
+    {
+      "level": 1,
+      "title": "9.1 Naming Alkynes",
+      "page": 306
+    },
+    {
+      "level": 1,
+      "title": "9.2 Preparation of Alkynes: Elimination Reactions of Dihalides",
+      "page": 306
+    },
+    {
+      "level": 1,
+      "title": "9.3 Reactions of Alkynes: Addition of HX and X2",
+      "page": 307
+    },
+    {
+      "level": 1,
+      "title": "9.4 Hydration of Alkynes",
+      "page": 309
+    },
+    {
+      "level": 1,
+      "title": "9.5 Reduction of Alkynes",
+      "page": 312
+    },
+    {
+      "level": 1,
+      "title": "9.6 Oxidative Cleavage of Alkynes",
+      "page": 314
+    },
+    {
+      "level": 1,
+      "title": "9.7 Alkyne Acidity: Formation of Acetylide Anions",
+      "page": 315
+    },
+    {
+      "level": 1,
+      "title": "9.8 Alkylation of Acetylide Anions",
+      "page": 316
+    },
+    {
+      "level": 1,
+      "title": "9.9 An Introduction to Organic Synthesis",
+      "page": 318
+    },
+    {
+      "level": 1,
+      "title": "Chemistry Matters — The Art of Organic Synthesis",
+      "page": 322
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 323
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 323
+    },
+    {
+      "level": 1,
+      "title": "Summary of Reactions",
+      "page": 324
+    },
+    {
+      "level": 1,
+      "title": "Additional Problems",
+      "page": 325
+    },
+    {
+      "level": 0,
+      "title": "Chapter 10 Organohalides",
+      "page": 333
+    },
+    {
+      "level": 1,
+      "title": "Chapter Contents",
+      "page": 333
+    },
+    {
+      "level": 1,
+      "title": "Why This Chapter?",
+      "page": 333
+    },
+    {
+      "level": 1,
+      "title": "10.1 Names and Structures of Alkyl Halides",
+      "page": 334
+    },
+    {
+      "level": 1,
+      "title": "10.2 Preparing Alkyl Halides from Alkanes: Radical Halogenation",
+      "page": 336
+    },
+    {
+      "level": 1,
+      "title": "10.3 Preparing Alkyl Halides from Alkenes: Allylic Bromination",
+      "page": 338
+    },
+    {
+      "level": 1,
+      "title": "10.4 Stability of the Allyl Radical: Resonance Revisited",
+      "page": 339
+    },
+    {
+      "level": 1,
+      "title": "10.5 Preparing Alkyl Halides from Alcohols",
+      "page": 341
+    },
+    {
+      "level": 1,
+      "title": "10.6 Reactions of Alkyl Halides: Grignard Reagents",
+      "page": 343
+    },
+    {
+      "level": 1,
+      "title": "10.7 Organometallic Coupling Reactions",
+      "page": 344
+    },
+    {
+      "level": 1,
+      "title": "10.8 Oxidation and Reduction in Organic Chemistry",
+      "page": 346
+    },
+    {
+      "level": 1,
+      "title": "Chemistry Matters — Naturally Occurring Organohalides",
+      "page": 349
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 350
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 350
+    },
+    {
+      "level": 1,
+      "title": "Summary of Reactions",
+      "page": 350
+    },
+    {
+      "level": 1,
+      "title": "Additional Problems",
+      "page": 351
+    },
+    {
+      "level": 0,
+      "title": "Chapter 11 Reactions of Alkyl Halides: Nucleophilic Substitutions and Eliminations",
+      "page": 357
+    },
+    {
+      "level": 1,
+      "title": "Chapter Contents",
+      "page": 357
+    },
+    {
+      "level": 1,
+      "title": "Why This Chapter?",
+      "page": 357
+    },
+    {
+      "level": 1,
+      "title": "11.1 The Discovery of Nucleophilic Substitution Reactions",
+      "page": 358
+    },
+    {
+      "level": 1,
+      "title": "11.2 The SN2 Reaction",
+      "page": 360
+    },
+    {
+      "level": 1,
+      "title": "11.3 Characteristics of the SN2 Reaction",
+      "page": 362
+    },
+    {
+      "level": 1,
+      "title": "11.4 The SN1 Reaction",
+      "page": 368
+    },
+    {
+      "level": 1,
+      "title": "11.5 Characteristics of the SN1 Reaction",
+      "page": 372
+    },
+    {
+      "level": 1,
+      "title": "11.6 Biological Substitution Reactions",
+      "page": 376
+    },
+    {
+      "level": 1,
+      "title": "11.7 Elimination Reactions: Zaitsev’s Rule",
+      "page": 378
+    },
+    {
+      "level": 1,
+      "title": "11.8 The E2 Reaction and the Deuterium Isotope Effect",
+      "page": 380
+    },
+    {
+      "level": 1,
+      "title": "11.9 The E2 Reaction and Cyclohexane Conformation",
+      "page": 383
+    },
+    {
+      "level": 1,
+      "title": "11.10 The E1 and E1cB Reactions",
+      "page": 385
+    },
+    {
+      "level": 1,
+      "title": "11.11 Biological Elimination Reactions",
+      "page": 386
+    },
+    {
+      "level": 1,
+      "title": "11.12 A Summary of Reactivity: SN1, SN2, E1, E1cB, and E2",
+      "page": 387
+    },
+    {
+      "level": 1,
+      "title": "Chemistry Matters — Green Chemistry",
+      "page": 389
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 390
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 390
+    },
+    {
+      "level": 1,
+      "title": "Summary of Reactions",
+      "page": 391
+    },
+    {
+      "level": 1,
+      "title": "Additional Problems",
+      "page": 391
+    },
+    {
+      "level": 0,
+      "title": "Chapter 12 Structure Determination: Mass Spectrometry and Infrared Spectroscopy",
+      "page": 401
+    },
+    {
+      "level": 1,
+      "title": "Chapter Contents",
+      "page": 401
+    },
+    {
+      "level": 1,
+      "title": "Why This Chapter?",
+      "page": 401
+    },
+    {
+      "level": 1,
+      "title": "12.1 Mass Spectrometry of Small Molecules: Magnetic-Sector Instruments",
+      "page": 402
+    },
+    {
+      "level": 1,
+      "title": "12.2 Interpreting Mass Spectra",
+      "page": 404
+    },
+    {
+      "level": 1,
+      "title": "12.3 Mass Spectrometry of Some Common Functional Groups",
+      "page": 407
+    },
+    {
+      "level": 1,
+      "title": "12.4 Mass Spectrometry in Biological Chemistry: Time-of-Flight (TOF) Instruments",
+      "page": 412
+    },
+    {
+      "level": 1,
+      "title": "12.5 Spectroscopy and the Electromagnetic Spectrum",
+      "page": 413
+    },
+    {
+      "level": 1,
+      "title": "12.6 Infrared Spectroscopy",
+      "page": 415
+    },
+    {
+      "level": 1,
+      "title": "12.7 Interpreting Infrared Spectra",
+      "page": 416
+    },
+    {
+      "level": 1,
+      "title": "12.8 Infrared Spectra of Some Common Functional Groups",
+      "page": 420
+    },
+    {
+      "level": 1,
+      "title": "Chemistry Matters — X-Ray Crystallography",
+      "page": 426
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 427
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 427
+    },
+    {
+      "level": 1,
+      "title": "Additional Problems",
+      "page": 427
+    },
+    {
+      "level": 0,
+      "title": "Chapter 13 Structure Determination: Nuclear Magnetic Resonance Spectroscopy",
+      "page": 435
+    },
+    {
+      "level": 1,
+      "title": "Chapter Contents",
+      "page": 435
+    },
+    {
+      "level": 1,
+      "title": "Why This Chapter?",
+      "page": 435
+    },
+    {
+      "level": 1,
+      "title": "13.1 Nuclear Magnetic Resonance Spectroscopy",
+      "page": 436
+    },
+    {
+      "level": 1,
+      "title": "13.2 The Nature of NMR Absorptions",
+      "page": 438
+    },
+    {
+      "level": 1,
+      "title": "13.3 Chemical Shifts",
+      "page": 440
+    },
+    {
+      "level": 1,
+      "title": "13.4 Chemical Shifts in 1H NMR Spectroscopy",
+      "page": 441
+    },
+    {
+      "level": 1,
+      "title": "13.5 Integration of 1H NMR Absorptions: Proton Counting",
+      "page": 443
+    },
+    {
+      "level": 1,
+      "title": "13.6 Spin–Spin Splitting in 1H NMR Spectra",
+      "page": 444
+    },
+    {
+      "level": 1,
+      "title": "13.7 1H NMR Spectroscopy and Proton Equivalence",
+      "page": 448
+    },
+    {
+      "level": 1,
+      "title": "13.8 More Complex Spin–Spin Splitting Patterns",
+      "page": 450
+    },
+    {
+      "level": 1,
+      "title": "13.9 Uses of 1H NMR Spectroscopy",
+      "page": 451
+    },
+    {
+      "level": 1,
+      "title": "13.10 13C NMR Spectroscopy: Signal Averaging and FT–NMR",
+      "page": 452
+    },
+    {
+      "level": 1,
+      "title": "13.11 Characteristics of 13C NMR Spectroscopy",
+      "page": 454
+    },
+    {
+      "level": 1,
+      "title": "13.12 DEPT 13C NMR Spectroscopy",
+      "page": 456
+    },
+    {
+      "level": 1,
+      "title": "13.13 Uses of 13C NMR Spectroscopy",
+      "page": 459
+    },
+    {
+      "level": 1,
+      "title": "Chemistry Matters — Magnetic Resonance Imaging (MRI)",
+      "page": 460
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 461
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 461
+    },
+    {
+      "level": 1,
+      "title": "Additional Problems",
+      "page": 461
+    },
+    {
+      "level": 0,
+      "title": "Chapter 14 Conjugated Compounds and Ultraviolet Spectroscopy",
+      "page": 473
+    },
+    {
+      "level": 1,
+      "title": "Chapter Contents",
+      "page": 473
+    },
+    {
+      "level": 1,
+      "title": "Why This Chapter?",
+      "page": 473
+    },
+    {
+      "level": 1,
+      "title": "14.1 Stability of Conjugated Dienes: Molecular Orbital Theory",
+      "page": 474
+    },
+    {
+      "level": 1,
+      "title": "14.2 Electrophilic Additions to Conjugated Dienes: Allylic Carbocations",
+      "page": 477
+    },
+    {
+      "level": 1,
+      "title": "14.3 Kinetic versus Thermodynamic Control of Reactions",
+      "page": 480
+    },
+    {
+      "level": 1,
+      "title": "14.4 The Diels–Alder Cycloaddition Reaction",
+      "page": 482
+    },
+    {
+      "level": 1,
+      "title": "14.5 Characteristics of the Diels–Alder Reaction",
+      "page": 483
+    },
+    {
+      "level": 1,
+      "title": "14.6 Diene Polymers: Natural and Synthetic Rubbers",
+      "page": 487
+    },
+    {
+      "level": 1,
+      "title": "14.7 Ultraviolet Spectroscopy",
+      "page": 489
+    },
+    {
+      "level": 1,
+      "title": "14.8 Interpreting Ultraviolet Spectra: The Effect of Conjugation",
+      "page": 491
+    },
+    {
+      "level": 1,
+      "title": "14.9 Conjugation, Color, and the Chemistry of Vision",
+      "page": 492
+    },
+    {
+      "level": 1,
+      "title": "Chemistry Matters — Photolithography",
+      "page": 495
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 496
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 496
+    },
+    {
+      "level": 1,
+      "title": "Summary of Reactions",
+      "page": 497
+    },
+    {
+      "level": 1,
+      "title": "Additional Problems",
+      "page": 497
+    },
+    {
+      "level": 0,
+      "title": "Chapter 15 Benzene and Aromaticity",
+      "page": 507
+    },
+    {
+      "level": 1,
+      "title": "Chapter Contents",
+      "page": 507
+    },
+    {
+      "level": 1,
+      "title": "Why This Chapter?",
+      "page": 507
+    },
+    {
+      "level": 1,
+      "title": "15.1 Naming Aromatic Compounds",
+      "page": 508
+    },
+    {
+      "level": 1,
+      "title": "15.2 Structure and Stability of Benzene",
+      "page": 511
+    },
+    {
+      "level": 1,
+      "title": "15.3 Aromaticity and the Hückel 4n + 2 Rule",
+      "page": 513
+    },
+    {
+      "level": 1,
+      "title": "15.4 Aromatic Ions",
+      "page": 515
+    },
+    {
+      "level": 1,
+      "title": "15.5 Aromatic Heterocycles: Pyridine and Pyrrole",
+      "page": 517
+    },
+    {
+      "level": 1,
+      "title": "15.6 Polycyclic Aromatic Compounds",
+      "page": 520
+    },
+    {
+      "level": 1,
+      "title": "15.7 Spectroscopy of Aromatic Compounds",
+      "page": 521
+    },
+    {
+      "level": 1,
+      "title": "Chemistry Matters — Aspirin, NSAIDs, and COX-2 Inhibitors",
+      "page": 526
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 527
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 527
+    },
+    {
+      "level": 1,
+      "title": "Additional Problems",
+      "page": 528
+    },
+    {
+      "level": 0,
+      "title": "Chapter 16 Chemistry of Benzene: Electrophilic Aromatic Substitution",
+      "page": 537
+    },
+    {
+      "level": 1,
+      "title": "Chapter Contents",
+      "page": 537
+    },
+    {
+      "level": 1,
+      "title": "Why This Chapter?",
+      "page": 537
+    },
+    {
+      "level": 1,
+      "title": "16.1 Electrophilic Aromatic Substitution Reactions: Bromination",
+      "page": 538
+    },
+    {
+      "level": 1,
+      "title": "16.2 Other Aromatic Substitutions",
+      "page": 541
+    },
+    {
+      "level": 1,
+      "title": "16.3 Alkylation and Acylation of Aromatic Rings: The Friedel–Crafts Reaction",
+      "page": 546
+    },
+    {
+      "level": 1,
+      "title": "16.4 Substituent Effects in Electrophilic Substitutions",
+      "page": 550
+    },
+    {
+      "level": 1,
+      "title": "16.5 Trisubstituted Benzenes: Additivity of Effects",
+      "page": 560
+    },
+    {
+      "level": 1,
+      "title": "16.6 Nucleophilic Aromatic Substitution",
+      "page": 561
+    },
+    {
+      "level": 1,
+      "title": "16.7 Benzyne",
+      "page": 564
+    },
+    {
+      "level": 1,
+      "title": "16.8 Oxidation of Aromatic Compounds",
+      "page": 566
+    },
+    {
+      "level": 1,
+      "title": "16.9 Reduction of Aromatic Compounds",
+      "page": 568
+    },
+    {
+      "level": 1,
+      "title": "16.10 Synthesis of Polysubstituted Benzenes",
+      "page": 569
+    },
+    {
+      "level": 1,
+      "title": "Chemistry Matters — Combinatorial Chemistry",
+      "page": 574
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 575
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 575
+    },
+    {
+      "level": 1,
+      "title": "Summary of Reactions",
+      "page": 576
+    },
+    {
+      "level": 1,
+      "title": "Additional Problems",
+      "page": 577
+    },
+    {
+      "level": 0,
+      "title": "Chapter 17 Alcohols and Phenols",
+      "page": 587
+    },
+    {
+      "level": 1,
+      "title": "Chapter Contents",
+      "page": 587
+    },
+    {
+      "level": 1,
+      "title": "Why This Chapter?",
+      "page": 587
+    },
+    {
+      "level": 1,
+      "title": "17.1 Naming Alcohols and Phenols",
+      "page": 588
+    },
+    {
+      "level": 1,
+      "title": "17.2 Properties of Alcohols and Phenols",
+      "page": 590
+    },
+    {
+      "level": 1,
+      "title": "17.3 Preparation of Alcohols: A Review",
+      "page": 594
+    },
+    {
+      "level": 1,
+      "title": "17.4 Alcohols from Carbonyl Compounds: Reduction",
+      "page": 595
+    },
+    {
+      "level": 1,
+      "title": "17.5 Alcohols from Carbonyl Compounds: Grignard Reaction",
+      "page": 599
+    },
+    {
+      "level": 1,
+      "title": "17.6 Reactions of Alcohols",
+      "page": 603
+    },
+    {
+      "level": 1,
+      "title": "17.7 Oxidation of Alcohols",
+      "page": 608
+    },
+    {
+      "level": 1,
+      "title": "17.8 Protection of Alcohols",
+      "page": 610
+    },
+    {
+      "level": 1,
+      "title": "17.9 Phenols and Their Uses",
+      "page": 612
+    },
+    {
+      "level": 1,
+      "title": "17.10 Reactions of Phenols",
+      "page": 614
+    },
+    {
+      "level": 1,
+      "title": "17.11 Spectroscopy of Alcohols and Phenols",
+      "page": 615
+    },
+    {
+      "level": 1,
+      "title": "Chemistry Matters — Ethanol: Chemical, Drug, and Poison",
+      "page": 619
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 620
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 620
+    },
+    {
+      "level": 1,
+      "title": "Summary of Reactions",
+      "page": 620
+    },
+    {
+      "level": 1,
+      "title": "Additional Problems",
+      "page": 622
+    },
+    {
+      "level": 0,
+      "title": "Chapter 18 Ethers and Epoxides; Thiols and Sulfides",
+      "page": 633
+    },
+    {
+      "level": 1,
+      "title": "Chapter Contents",
+      "page": 633
+    },
+    {
+      "level": 1,
+      "title": "Why This Chapter?",
+      "page": 633
+    },
+    {
+      "level": 1,
+      "title": "18.1 Names and Properties of Ethers",
+      "page": 634
+    },
+    {
+      "level": 1,
+      "title": "18.2 Preparing Ethers",
+      "page": 635
+    },
+    {
+      "level": 1,
+      "title": "18.3 Reactions of Ethers: Acidic Cleavage",
+      "page": 638
+    },
+    {
+      "level": 1,
+      "title": "18.4 Cyclic Ethers: Epoxides",
+      "page": 639
+    },
+    {
+      "level": 1,
+      "title": "18.5 Reactions of Epoxides: Ring-Opening",
+      "page": 640
+    },
+    {
+      "level": 1,
+      "title": "18.6 Crown Ethers",
+      "page": 644
+    },
+    {
+      "level": 1,
+      "title": "18.7 Thiols and Sulfides",
+      "page": 645
+    },
+    {
+      "level": 1,
+      "title": "18.8 Spectroscopy of Ethers",
+      "page": 648
+    },
+    {
+      "level": 1,
+      "title": "Chemistry Matters — Epoxy Resins and Adhesives",
+      "page": 651
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 652
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 652
+    },
+    {
+      "level": 1,
+      "title": "Summary of Reactions",
+      "page": 652
+    },
+    {
+      "level": 1,
+      "title": "Additional Problems",
+      "page": 653
+    },
+    {
+      "level": 1,
+      "title": "Preview of Carbonyl Chemistry",
+      "page": 662
+    },
+    {
+      "level": 0,
+      "title": "Chapter 19 Aldehydes and Ketones: Nucleophilic Addition Reactions",
+      "page": 673
+    },
+    {
+      "level": 1,
+      "title": "Chapter Contents",
+      "page": 673
+    },
+    {
+      "level": 1,
+      "title": "Why This Chapter?",
+      "page": 673
+    },
+    {
+      "level": 1,
+      "title": "19.1 Naming Aldehydes and Ketones",
+      "page": 674
+    },
+    {
+      "level": 1,
+      "title": "19.2 Preparing Aldehydes and Ketones",
+      "page": 676
+    },
+    {
+      "level": 1,
+      "title": "19.3 Oxidation of Aldehydes and Ketones",
+      "page": 677
+    },
+    {
+      "level": 1,
+      "title": "19.4 Nucleophilic Addition Reactions of Aldehydes and Ketones",
+      "page": 678
+    },
+    {
+      "level": 1,
+      "title": "19.5 Nucleophilic Addition of H2O: Hydration",
+      "page": 681
+    },
+    {
+      "level": 1,
+      "title": "19.6 Nucleophilic Addition of HCN: Cyanohydrin Formation",
+      "page": 684
+    },
+    {
+      "level": 1,
+      "title": "19.7 Nucleophilic Addition of Hydride and Grignard Reagents: Alcohol Formation",
+      "page": 684
+    },
+    {
+      "level": 1,
+      "title": "19.8 Nucleophilic Addition of Amines: Imine and Enamine Formation",
+      "page": 686
+    },
+    {
+      "level": 1,
+      "title": "19.9 Nucleophilic Addition of Hydrazine: The Wolff–Kishner Reaction",
+      "page": 691
+    },
+    {
+      "level": 1,
+      "title": "19.10 Nucleophilic Addition of Alcohols: Acetal Formation",
+      "page": 693
+    },
+    {
+      "level": 1,
+      "title": "19.11 Nucleophilic Addition of Phosphorus Ylides: The Wittig Reaction",
+      "page": 696
+    },
+    {
+      "level": 1,
+      "title": "19.12 Biological Reductions",
+      "page": 699
+    },
+    {
+      "level": 1,
+      "title": "19.13 Conjugate Nucleophilic Addition to α,β‑Unsaturated Aldehydes and Ketones",
+      "page": 700
+    },
+    {
+      "level": 1,
+      "title": "19.14 Spectroscopy of Aldehydes and Ketones",
+      "page": 704
+    },
+    {
+      "level": 1,
+      "title": "Chemistry Matters — Enantioselective Synthesis",
+      "page": 709
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 710
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 710
+    },
+    {
+      "level": 1,
+      "title": "Summary of Reactions",
+      "page": 711
+    },
+    {
+      "level": 1,
+      "title": "Additional Problems",
+      "page": 712
+    },
+    {
+      "level": 0,
+      "title": "Chapter 20 Carboxylic Acids and Nitriles",
+      "page": 727
+    },
+    {
+      "level": 1,
+      "title": "Chapter Contents",
+      "page": 727
+    },
+    {
+      "level": 1,
+      "title": "Why This Chapter?",
+      "page": 727
+    },
+    {
+      "level": 1,
+      "title": "20.1 Naming Carboxylic Acids and Nitriles",
+      "page": 728
+    },
+    {
+      "level": 1,
+      "title": "20.2 Structure and Properties of Carboxylic Acids",
+      "page": 731
+    },
+    {
+      "level": 1,
+      "title": "20.3 Biological Acids and the Henderson–Hasselbalch Equation",
+      "page": 733
+    },
+    {
+      "level": 1,
+      "title": "20.4 Substituent Effects on Acidity",
+      "page": 734
+    },
+    {
+      "level": 1,
+      "title": "20.5 Preparing Carboxylic Acids",
+      "page": 737
+    },
+    {
+      "level": 1,
+      "title": "20.6 Reactions of Carboxylic Acids: An Overview",
+      "page": 738
+    },
+    {
+      "level": 1,
+      "title": "20.7 Chemistry of Nitriles",
+      "page": 739
+    },
+    {
+      "level": 1,
+      "title": "20.8 Spectroscopy of Carboxylic Acids and Nitriles",
+      "page": 744
+    },
+    {
+      "level": 1,
+      "title": "Chemistry Matters — Vitamin C",
+      "page": 746
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 747
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 747
+    },
+    {
+      "level": 1,
+      "title": "Summary of Reactions",
+      "page": 748
+    },
+    {
+      "level": 1,
+      "title": "Additional Problems",
+      "page": 749
+    },
+    {
+      "level": 0,
+      "title": "Chapter 21 Carboxylic Acid Derivatives: Nucleophilic Acyl Substitution Reactions",
+      "page": 759
+    },
+    {
+      "level": 1,
+      "title": "Chapter Contents",
+      "page": 759
+    },
+    {
+      "level": 1,
+      "title": "Why This Chapter?",
+      "page": 759
+    },
+    {
+      "level": 1,
+      "title": "21.1 Naming Carboxylic Acid Derivatives",
+      "page": 760
+    },
+    {
+      "level": 1,
+      "title": "21.2 Nucleophilic Acyl Substitution Reactions",
+      "page": 763
+    },
+    {
+      "level": 1,
+      "title": "21.3 Reactions of Carboxylic Acids",
+      "page": 767
+    },
+    {
+      "level": 1,
+      "title": "21.4 Chemistry of Acid Halides",
+      "page": 775
+    },
+    {
+      "level": 1,
+      "title": "21.5 Chemistry of Acid Anhydrides",
+      "page": 779
+    },
+    {
+      "level": 1,
+      "title": "21.6 Chemistry of Esters",
+      "page": 780
+    },
+    {
+      "level": 1,
+      "title": "21.7 Chemistry of Amides",
+      "page": 785
+    },
+    {
+      "level": 1,
+      "title": "21.8 Chemistry of Thioesters and Acyl Phosphates: Biological Carboxylic Acid Derivatives",
+      "page": 788
+    },
+    {
+      "level": 1,
+      "title": "21.9 Polyamides and Polyesters: Step-Growth Polymers",
+      "page": 790
+    },
+    {
+      "level": 1,
+      "title": "21.10 Spectroscopy of Carboxylic Acid Derivatives",
+      "page": 793
+    },
+    {
+      "level": 1,
+      "title": "Chemistry Matters — β-Lactam Antibiotics",
+      "page": 795
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 796
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 796
+    },
+    {
+      "level": 1,
+      "title": "Summary of Reactions",
+      "page": 797
+    },
+    {
+      "level": 1,
+      "title": "Additional Problems",
+      "page": 798
+    },
+    {
+      "level": 0,
+      "title": "Chapter 22 Carbonyl Alpha-Substitution Reactions",
+      "page": 811
+    },
+    {
+      "level": 1,
+      "title": "Chapter Contents",
+      "page": 811
+    },
+    {
+      "level": 1,
+      "title": "Why This Chapter?",
+      "page": 811
+    },
+    {
+      "level": 1,
+      "title": "22.1 Keto–Enol Tautomerism",
+      "page": 812
+    },
+    {
+      "level": 1,
+      "title": "22.2 Reactivity of Enols: α-Substitution Reactions",
+      "page": 814
+    },
+    {
+      "level": 1,
+      "title": "22.3 Alpha Halogenation of Aldehydes and Ketones",
+      "page": 815
+    },
+    {
+      "level": 1,
+      "title": "22.4 Alpha Bromination of Carboxylic Acids",
+      "page": 817
+    },
+    {
+      "level": 1,
+      "title": "22.5 Acidity of Alpha Hydrogen Atoms: Enolate Ion Formation",
+      "page": 818
+    },
+    {
+      "level": 1,
+      "title": "22.6 Reactivity of Enolate Ions",
+      "page": 821
+    },
+    {
+      "level": 1,
+      "title": "22.7 Alkylation of Enolate Ions",
+      "page": 822
+    },
+    {
+      "level": 1,
+      "title": "Chemistry Matters — Barbiturates",
+      "page": 830
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 831
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 831
+    },
+    {
+      "level": 1,
+      "title": "Summary of Reactions",
+      "page": 832
+    },
+    {
+      "level": 1,
+      "title": "Additional Problems",
+      "page": 833
+    },
+    {
+      "level": 0,
+      "title": "Chapter 23 Carbonyl Condensation Reactions",
+      "page": 841
+    },
+    {
+      "level": 1,
+      "title": "Chapter Contents",
+      "page": 841
+    },
+    {
+      "level": 1,
+      "title": "Why This Chapter?",
+      "page": 841
+    },
+    {
+      "level": 1,
+      "title": "23.1 Carbonyl Condensations: The Aldol Reaction",
+      "page": 842
+    },
+    {
+      "level": 1,
+      "title": "23.2 Carbonyl Condensations versus Alpha Substitutions",
+      "page": 844
+    },
+    {
+      "level": 1,
+      "title": "23.3 Dehydration of Aldol Products: Synthesis of Enones",
+      "page": 845
+    },
+    {
+      "level": 1,
+      "title": "23.4 Using Aldol Reactions in Synthesis",
+      "page": 847
+    },
+    {
+      "level": 1,
+      "title": "23.5 Mixed Aldol Reactions",
+      "page": 848
+    },
+    {
+      "level": 1,
+      "title": "23.6 Intramolecular Aldol Reactions",
+      "page": 849
+    },
+    {
+      "level": 1,
+      "title": "23.7 The Claisen Condensation Reaction",
+      "page": 851
+    },
+    {
+      "level": 1,
+      "title": "23.8 Mixed Claisen Condensations",
+      "page": 853
+    },
+    {
+      "level": 1,
+      "title": "23.9 Intramolecular Claisen Condensations: The Dieckmann Cyclization",
+      "page": 854
+    },
+    {
+      "level": 1,
+      "title": "23.10 Conjugate Carbonyl Additions: The Michael Reaction",
+      "page": 856
+    },
+    {
+      "level": 1,
+      "title": "23.11 Carbonyl Condensations with Enamines: The Stork Enamine Reaction",
+      "page": 859
+    },
+    {
+      "level": 1,
+      "title": "23.12 The Robinson Annulation Reaction",
+      "page": 861
+    },
+    {
+      "level": 1,
+      "title": "23.13 Some Biological Carbonyl Condensation Reactions",
+      "page": 862
+    },
+    {
+      "level": 1,
+      "title": "Chemistry Matters — A Prologue to Metabolism",
+      "page": 865
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 866
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 866
+    },
+    {
+      "level": 1,
+      "title": "Summary of Reactions",
+      "page": 867
+    },
+    {
+      "level": 1,
+      "title": "Additional Problems",
+      "page": 868
+    },
+    {
+      "level": 0,
+      "title": "Chapter 24 Amines and Heterocycles",
+      "page": 877
+    },
+    {
+      "level": 1,
+      "title": "Chapter Contents",
+      "page": 877
+    },
+    {
+      "level": 1,
+      "title": "Why This Chapter?",
+      "page": 877
+    },
+    {
+      "level": 1,
+      "title": "24.1 Naming Amines",
+      "page": 878
+    },
+    {
+      "level": 1,
+      "title": "24.2 Structure and Properties of Amines",
+      "page": 880
+    },
+    {
+      "level": 1,
+      "title": "24.3 Basicity of Amines",
+      "page": 881
+    },
+    {
+      "level": 1,
+      "title": "24.4 Basicity of Arylamines",
+      "page": 884
+    },
+    {
+      "level": 1,
+      "title": "24.5 Biological Amines and the Henderson–Hasselbalch Equation",
+      "page": 886
+    },
+    {
+      "level": 1,
+      "title": "24.6 Synthesis of Amines",
+      "page": 886
+    },
+    {
+      "level": 1,
+      "title": "24.7 Reactions of Amines",
+      "page": 894
+    },
+    {
+      "level": 1,
+      "title": "24.8 Reactions of Arylamines",
+      "page": 896
+    },
+    {
+      "level": 1,
+      "title": "24.9 Heterocyclic Amines",
+      "page": 902
+    },
+    {
+      "level": 1,
+      "title": "24.10 Spectroscopy of Amines",
+      "page": 907
+    },
+    {
+      "level": 1,
+      "title": "Chemistry Matters — Green Chemistry II: Ionic Liquids",
+      "page": 911
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 912
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 912
+    },
+    {
+      "level": 1,
+      "title": "Summary of Reactions",
+      "page": 913
+    },
+    {
+      "level": 1,
+      "title": "Additional Problems",
+      "page": 914
+    },
+    {
+      "level": 0,
+      "title": "Chapter 25 Biomolecules: Carbohydrates",
+      "page": 927
+    },
+    {
+      "level": 1,
+      "title": "Chapter Contents",
+      "page": 927
+    },
+    {
+      "level": 1,
+      "title": "Why This Chapter?",
+      "page": 927
+    },
+    {
+      "level": 1,
+      "title": "25.1 Classification of Carbohydrates",
+      "page": 928
+    },
+    {
+      "level": 1,
+      "title": "25.2 Representing Carbohydrate Stereochemistry: Fischer Projections",
+      "page": 929
+    },
+    {
+      "level": 1,
+      "title": "25.3 D,L Sugars",
+      "page": 932
+    },
+    {
+      "level": 1,
+      "title": "25.4 Configurations of the Aldoses",
+      "page": 933
+    },
+    {
+      "level": 1,
+      "title": "25.5 Cyclic Structures of Monosaccharides: Anomers",
+      "page": 936
+    },
+    {
+      "level": 1,
+      "title": "25.6 Reactions of Monosaccharides",
+      "page": 940
+    },
+    {
+      "level": 1,
+      "title": "25.7 The Eight Essential Monosaccharides",
+      "page": 946
+    },
+    {
+      "level": 1,
+      "title": "25.8 Disaccharides",
+      "page": 948
+    },
+    {
+      "level": 1,
+      "title": "25.9 Polysaccharides and Their Synthesis",
+      "page": 950
+    },
+    {
+      "level": 1,
+      "title": "25.10 Some Other Important Carbohydrates",
+      "page": 953
+    },
+    {
+      "level": 1,
+      "title": "Chemistry Matters — Sweetness",
+      "page": 954
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 955
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 956
+    },
+    {
+      "level": 1,
+      "title": "Summary of Reactions",
+      "page": 956
+    },
+    {
+      "level": 1,
+      "title": "Additional Problems",
+      "page": 957
+    },
+    {
+      "level": 0,
+      "title": "Chapter 26 Biomolecules: Amino Acids, Peptides, and Proteins",
+      "page": 965
+    },
+    {
+      "level": 1,
+      "title": "Chapter Contents",
+      "page": 965
+    },
+    {
+      "level": 1,
+      "title": "Why This Chapter?",
+      "page": 965
+    },
+    {
+      "level": 1,
+      "title": "26.1 Structures of Amino Acids",
+      "page": 966
+    },
+    {
+      "level": 1,
+      "title": "26.2 Amino Acids and the Henderson–Hasselbalch Equation: Isoelectric Points",
+      "page": 971
+    },
+    {
+      "level": 1,
+      "title": "26.3 Synthesis of Amino Acids",
+      "page": 973
+    },
+    {
+      "level": 1,
+      "title": "26.4 Peptides and Proteins",
+      "page": 975
+    },
+    {
+      "level": 1,
+      "title": "26.5 Amino Acid Analysis of Peptides",
+      "page": 977
+    },
+    {
+      "level": 1,
+      "title": "26.6 Peptide Sequencing: The Edman Degradation",
+      "page": 978
+    },
+    {
+      "level": 1,
+      "title": "26.7 Peptide Synthesis",
+      "page": 980
+    },
+    {
+      "level": 1,
+      "title": "26.8 Automated Peptide Synthesis: The Merrifield Solid-Phase Method",
+      "page": 983
+    },
+    {
+      "level": 1,
+      "title": "26.9 Protein Structure",
+      "page": 985
+    },
+    {
+      "level": 1,
+      "title": "26.10 Enzymes and Coenzymes",
+      "page": 987
+    },
+    {
+      "level": 1,
+      "title": "26.11 How Do Enzymes Work? Citrate Synthase",
+      "page": 989
+    },
+    {
+      "level": 1,
+      "title": "Chemistry Matters — The Protein Data Bank",
+      "page": 995
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 996
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 996
+    },
+    {
+      "level": 1,
+      "title": "Summary of Reactions",
+      "page": 997
+    },
+    {
+      "level": 1,
+      "title": "Additional Problems",
+      "page": 998
+    },
+    {
+      "level": 0,
+      "title": "Chapter 27 Biomolecules: Lipids",
+      "page": 1005
+    },
+    {
+      "level": 1,
+      "title": "Chapter Contents",
+      "page": 1005
+    },
+    {
+      "level": 1,
+      "title": "Why This Chapter?",
+      "page": 1005
+    },
+    {
+      "level": 1,
+      "title": "27.1 Waxes, Fats, and Oils",
+      "page": 1006
+    },
+    {
+      "level": 1,
+      "title": "27.2 Soap",
+      "page": 1009
+    },
+    {
+      "level": 1,
+      "title": "27.3 Phospholipids",
+      "page": 1010
+    },
+    {
+      "level": 1,
+      "title": "27.4 Prostaglandins and Other Eicosanoids",
+      "page": 1011
+    },
+    {
+      "level": 1,
+      "title": "27.5 Terpenoids",
+      "page": 1014
+    },
+    {
+      "level": 1,
+      "title": "27.6 Steroids",
+      "page": 1023
+    },
+    {
+      "level": 1,
+      "title": "27.7 Biosynthesis of Steroids",
+      "page": 1026
+    },
+    {
+      "level": 1,
+      "title": "Chemistry Matters — Saturated Fats, Cholesterol, and Heart Disease",
+      "page": 1033
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1034
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 1034
+    },
+    {
+      "level": 1,
+      "title": "Additional Problems",
+      "page": 1035
+    },
+    {
+      "level": 0,
+      "title": "Chapter 28 Biomolecules: Nucleic Acids",
+      "page": 1041
+    },
+    {
+      "level": 1,
+      "title": "Chapter Contents",
+      "page": 1041
+    },
+    {
+      "level": 1,
+      "title": "Why This Chapter?",
+      "page": 1041
+    },
+    {
+      "level": 1,
+      "title": "28.1 Nucleotides and Nucleic Acids",
+      "page": 1042
+    },
+    {
+      "level": 1,
+      "title": "28.2 Base Pairing in DNA",
+      "page": 1044
+    },
+    {
+      "level": 1,
+      "title": "28.3 Replication of DNA",
+      "page": 1046
+    },
+    {
+      "level": 1,
+      "title": "28.4 Transcription of DNA",
+      "page": 1048
+    },
+    {
+      "level": 1,
+      "title": "28.5 Translation of RNA: Protein Biosynthesis",
+      "page": 1049
+    },
+    {
+      "level": 1,
+      "title": "28.6 DNA Sequencing",
+      "page": 1052
+    },
+    {
+      "level": 1,
+      "title": "28.7 DNA Synthesis",
+      "page": 1053
+    },
+    {
+      "level": 1,
+      "title": "28.8 The Polymerase Chain Reaction",
+      "page": 1056
+    },
+    {
+      "level": 1,
+      "title": "Chemistry Matters — DNA Fingerprinting",
+      "page": 1058
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1058
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 1059
+    },
+    {
+      "level": 1,
+      "title": "Additional Problems",
+      "page": 1059
+    },
+    {
+      "level": 0,
+      "title": "Chapter 29 The Organic Chemistry of Metabolic Pathways",
+      "page": 1065
+    },
+    {
+      "level": 1,
+      "title": "Chapter Contents",
+      "page": 1065
+    },
+    {
+      "level": 1,
+      "title": "Why This Chapter?",
+      "page": 1065
+    },
+    {
+      "level": 1,
+      "title": "29.1 An Overview of Metabolism and Biochemical Energy",
+      "page": 1066
+    },
+    {
+      "level": 1,
+      "title": "29.2 Catabolism of Triacylglycerols: The Fate of Glycerol",
+      "page": 1069
+    },
+    {
+      "level": 1,
+      "title": "29.3 Catabolism of Triacylglycerols: β-Oxidation",
+      "page": 1072
+    },
+    {
+      "level": 1,
+      "title": "29.4 Biosynthesis of Fatty Acids",
+      "page": 1077
+    },
+    {
+      "level": 1,
+      "title": "29.5 Catabolism of Carbohydrates: Glycolysis",
+      "page": 1082
+    },
+    {
+      "level": 1,
+      "title": "29.6 Conversion of Pyruvate to Acetyl CoA",
+      "page": 1089
+    },
+    {
+      "level": 1,
+      "title": "29.7 The Citric Acid Cycle",
+      "page": 1093
+    },
+    {
+      "level": 1,
+      "title": "29.8 Carbohydrate Biosynthesis: Gluconeogenesis",
+      "page": 1097
+    },
+    {
+      "level": 1,
+      "title": "29.9 Catabolism of Proteins: Deamination",
+      "page": 1103
+    },
+    {
+      "level": 1,
+      "title": "29.10 Some Conclusions about Biological Chemistry",
+      "page": 1108
+    },
+    {
+      "level": 1,
+      "title": "Chemistry Matters — Statin Drugs",
+      "page": 1109
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1110
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 1110
+    },
+    {
+      "level": 1,
+      "title": "Additional Problems",
+      "page": 1111
+    },
+    {
+      "level": 0,
+      "title": "Chapter 30 Orbitals and Organic Chemistry: Pericyclic Reactions",
+      "page": 1119
+    },
+    {
+      "level": 1,
+      "title": "Chapter Contents",
+      "page": 1119
+    },
+    {
+      "level": 1,
+      "title": "Why This Chapter?",
+      "page": 1119
+    },
+    {
+      "level": 1,
+      "title": "30.1 Molecular Orbitals of Conjugated Pi Systems",
+      "page": 1120
+    },
+    {
+      "level": 1,
+      "title": "30.2 Electrocyclic Reactions",
+      "page": 1121
+    },
+    {
+      "level": 1,
+      "title": "30.3 Stereochemistry of Thermal Electrocyclic Reactions",
+      "page": 1124
+    },
+    {
+      "level": 1,
+      "title": "30.4 Photochemical Electrocyclic Reactions",
+      "page": 1125
+    },
+    {
+      "level": 1,
+      "title": "30.5 Cycloaddition Reactions",
+      "page": 1126
+    },
+    {
+      "level": 1,
+      "title": "30.6 Stereochemistry of Cycloadditions",
+      "page": 1127
+    },
+    {
+      "level": 1,
+      "title": "30.7 Sigmatropic Rearrangements",
+      "page": 1129
+    },
+    {
+      "level": 1,
+      "title": "30.8 Some Examples of Sigmatropic Rearrangements",
+      "page": 1131
+    },
+    {
+      "level": 1,
+      "title": "30.9 A Summary of Rules for Pericyclic Reactions",
+      "page": 1135
+    },
+    {
+      "level": 1,
+      "title": "Chemistry Matters — Vitamin D, the Sunshine Vitamin",
+      "page": 1136
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1137
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 1137
+    },
+    {
+      "level": 1,
+      "title": "Additional Problems",
+      "page": 1137
+    },
+    {
+      "level": 0,
+      "title": "Chapter 31 Synthetic Polymers",
+      "page": 1145
+    },
+    {
+      "level": 1,
+      "title": "Chapter Contents",
+      "page": 1145
+    },
+    {
+      "level": 1,
+      "title": "Why This Chapter?",
+      "page": 1145
+    },
+    {
+      "level": 1,
+      "title": "31.1 Chain-Growth Polymers",
+      "page": 1146
+    },
+    {
+      "level": 1,
+      "title": "31.2 Stereochemistry of Polymerization: Ziegler–Natta Catalysts",
+      "page": 1147
+    },
+    {
+      "level": 1,
+      "title": "31.3 Copolymers",
+      "page": 1149
+    },
+    {
+      "level": 1,
+      "title": "31.4 Step-Growth Polymers",
+      "page": 1151
+    },
+    {
+      "level": 1,
+      "title": "31.5 Olefin Metathesis Polymerization",
+      "page": 1152
+    },
+    {
+      "level": 1,
+      "title": "31.6 Intramolecular Olefin Metathesis",
+      "page": 1154
+    },
+    {
+      "level": 1,
+      "title": "31.7 Polymer Structure and Physical Properties",
+      "page": 1154
+    },
+    {
+      "level": 1,
+      "title": "Chemistry Matters — Degradable Polymers",
+      "page": 1158
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1159
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 1159
+    },
+    {
+      "level": 1,
+      "title": "Additional Problems",
+      "page": 1160
+    },
+    {
+      "level": 0,
+      "title": "Appendix A Nomenclature of Polyfunctional Organic Compounds",
+      "page": 1165
+    },
+    {
+      "level": 1,
+      "title": "Name Part 1. The Suffix: Functional-Group Precedence",
+      "page": 1166
+    },
+    {
+      "level": 1,
+      "title": "Name Part 2. The Parent: Selecting the Main Chain or Ring",
+      "page": 1168
+    },
+    {
+      "level": 1,
+      "title": "Name Parts 3 and 4. The Prefixes and Locants",
+      "page": 1169
+    },
+    {
+      "level": 1,
+      "title": "Writing the Name",
+      "page": 1169
+    },
+    {
+      "level": 1,
+      "title": "Additional Reading",
+      "page": 1170
+    },
+    {
+      "level": 0,
+      "title": "Appendix B Acidity Constants for Some Organic Compounds",
+      "page": 1171
+    },
+    {
+      "level": 0,
+      "title": "Appendix C Glossary",
+      "page": 1179
+    },
+    {
+      "level": 0,
+      "title": "Appendix D Periodic Table",
+      "page": 1199
+    },
+    {
+      "level": 0,
+      "title": "Answer Key",
+      "page": 1201
+    },
+    {
+      "level": 1,
+      "title": "Chapter 1",
+      "page": 1201
+    },
+    {
+      "level": 1,
+      "title": "Chapter 2",
+      "page": 1202
+    },
+    {
+      "level": 1,
+      "title": "Chapter 3",
+      "page": 1204
+    },
+    {
+      "level": 1,
+      "title": "Chapter 4",
+      "page": 1206
+    },
+    {
+      "level": 1,
+      "title": "Chapter 5",
+      "page": 1207
+    },
+    {
+      "level": 1,
+      "title": "Chapter 6",
+      "page": 1209
+    },
+    {
+      "level": 1,
+      "title": "Chapter 7",
+      "page": 1210
+    },
+    {
+      "level": 1,
+      "title": "Chapter 8",
+      "page": 1211
+    },
+    {
+      "level": 1,
+      "title": "Chapter 9",
+      "page": 1213
+    },
+    {
+      "level": 1,
+      "title": "Chapter 10",
+      "page": 1213
+    },
+    {
+      "level": 1,
+      "title": "Chapter 11",
+      "page": 1214
+    },
+    {
+      "level": 1,
+      "title": "Chapter 12",
+      "page": 1215
+    },
+    {
+      "level": 1,
+      "title": "Chapter 13",
+      "page": 1216
+    },
+    {
+      "level": 1,
+      "title": "Chapter 14",
+      "page": 1217
+    },
+    {
+      "level": 1,
+      "title": "Chapter 15",
+      "page": 1218
+    },
+    {
+      "level": 1,
+      "title": "Chapter 16",
+      "page": 1219
+    },
+    {
+      "level": 1,
+      "title": "Chapter 17",
+      "page": 1220
+    },
+    {
+      "level": 1,
+      "title": "Chapter 18",
+      "page": 1222
+    },
+    {
+      "level": 1,
+      "title": "Chapter 19",
+      "page": 1223
+    },
+    {
+      "level": 1,
+      "title": "Chapter 20",
+      "page": 1225
+    },
+    {
+      "level": 1,
+      "title": "Chapter 21",
+      "page": 1226
+    },
+    {
+      "level": 1,
+      "title": "Chapter 22",
+      "page": 1227
+    },
+    {
+      "level": 1,
+      "title": "Chapter 23",
+      "page": 1228
+    },
+    {
+      "level": 1,
+      "title": "Chapter 24",
+      "page": 1230
+    },
+    {
+      "level": 1,
+      "title": "Chapter 25",
+      "page": 1232
+    },
+    {
+      "level": 1,
+      "title": "Chapter 26",
+      "page": 1234
+    },
+    {
+      "level": 1,
+      "title": "Chapter 27",
+      "page": 1235
+    },
+    {
+      "level": 1,
+      "title": "Chapter 28",
+      "page": 1237
+    },
+    {
+      "level": 1,
+      "title": "Chapter 29",
+      "page": 1238
+    },
+    {
+      "level": 1,
+      "title": "Chapter 30",
+      "page": 1239
+    },
+    {
+      "level": 1,
+      "title": "Chapter 31",
+      "page": 1239
+    },
+    {
+      "level": 0,
+      "title": "Index",
+      "page": 1241
+    }
+  ],
+  "description": "John McMurry's Organic Chemistry is renowned as the most clearly written book available for organic chemistry. In John McMurry's words, \"I wrote this book because I love writing. I get great pleasure and satisfaction from taking a complicated subject, turning it around until I see it clearly from a new angle, and then explaining it in simple words.\" In Organic Chemistry: A Tenth Edition from OpenStax, McMurry continues this tradition while updating scientific discoveries, highlighting new applications, scrutinizing every piece of art, and providing example problems to assist students. Organic Chemistry: A Tenth Edition continues to meet the scope and sequence of a two-semester organic chemistry course that follows a functional group approach. A highlighted list of changes along with a detailed table of contents and ancillary descriptions can be found on the Instructor and Student resources sections of this page. John McMurry decided to publish Organic Chemistry: A Tenth Edition under a",
+  "toc_source": "pdf_outline"
+}

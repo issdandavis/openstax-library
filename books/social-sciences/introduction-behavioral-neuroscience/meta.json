@@ -1,0 +1,1464 @@
+{
+  "title": "Introduction to Behavioral Neuroscience",
+  "slug": "introduction-behavioral-neuroscience",
+  "openstax_id": 844,
+  "language": "en",
+  "authors": [
+    "Elizabeth D. Kirby",
+    "Melissa J. Glenn",
+    "Noah J. Sandstrom",
+    "Christina L. Williams",
+    "S. D. Bilbo",
+    "Irina Calin-Jageman",
+    "Robert J. Calin-Jageman",
+    "Matt Carter",
+    "Victoria L. Castro",
+    "Christine J. Charvet",
+    "Natalia Duque-Wilckens",
+    "Amy L. Griffin",
+    "Yanabah Jaques",
+    "Daniela Kaufer",
+    "MeeJung Ko",
+    "Megan M. Mahoney",
+    "C. Daniel Meliza",
+    "Eric M. Mintz",
+    "Sandra E. Muroy",
+    "Richard Olivo",
+    "Yuan B. Peng",
+    "Briana E. Pinales",
+    "Anita M. Quintana",
+    "Shivon A. Robinson",
+    "Michael Sandstrom",
+    "Cecil J. Saunders",
+    "Gary L. Wenk",
+    "Cedric L. Williams",
+    "Kevin D. Wilson",
+    "Joseph D. Zak"
+  ],
+  "subjects": [
+    "Social Sciences",
+    "Science"
+  ],
+  "primary_subject": "Social Sciences",
+  "k12_subjects": [],
+  "cte_pathways": [],
+  "book_state": "live",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY-NC-SA 4.0",
+  "isbn_digital": "978-1-961584-57-0",
+  "isbn_print": "979-8-3851-6183-6",
+  "official_web_url": "https://openstax.org/details/books/introduction-behavioral-neuroscience",
+  "online_reader_url": "https://openstax.org/books/introduction-behavioral-neuroscience/pages/1-introduction",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/Introduction-Behavioral-Neuroscience_-_WEB.pdf",
+  "pdf_filename": "introduction-behavioral-neuroscience.pdf",
+  "pdf_bytes": 262376027,
+  "page_count": 913,
+  "word_count": 365548,
+  "text_paths": [
+    "books/social-sciences/introduction-behavioral-neuroscience/text.txt"
+  ],
+  "markdown_paths": [
+    "books/social-sciences/introduction-behavioral-neuroscience/book.md"
+  ],
+  "chapters": [
+    "Chapter 1 Structure and Function of the Nervous System: Cells and Anatomy",
+    "Chapter 2 Neurophysiology",
+    "Chapter 3 Basic Neurochemistry",
+    "Chapter 4 Comparative Neuroscience",
+    "Chapter 5 Neurodevelopment",
+    "Chapter 6 Vision",
+    "Chapter 7 Hearing and Balance",
+    "Chapter 8 The Chemical Senses",
+    "Chapter 9 Touch and Pain",
+    "Chapter 10 Motor Control",
+    "Chapter 11 Sexual Behavior and Development",
+    "Chapter 12 Stress",
+    "Chapter 13 Emotion and Mood",
+    "Chapter 14 Psychopharmacology",
+    "Chapter 15 Biological Rhythms and Sleep",
+    "Chapter 16 Homeostasis",
+    "Chapter 17 Neuroimmunology",
+    "Chapter 18 Learning and Memory",
+    "Chapter 19 Attention and Executive Function"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contents",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 13
+    },
+    {
+      "level": 1,
+      "title": "About OpenStax",
+      "page": 13
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1 Structure and Function of the Nervous System: Cells and Anatomy",
+      "page": 21
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 21
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 21
+    },
+    {
+      "level": 1,
+      "title": "1.1 Building a Nervous System",
+      "page": 22
+    },
+    {
+      "level": 1,
+      "title": "1.2 Organization of the Nervous System",
+      "page": 33
+    },
+    {
+      "level": 1,
+      "title": "1.3 The Central Nervous System: CNS",
+      "page": 42
+    },
+    {
+      "level": 1,
+      "title": "1.4 The Brain: Structure and Function",
+      "page": 48
+    },
+    {
+      "level": 1,
+      "title": "1.5 The Peripheral Nervous System: PNS",
+      "page": 58
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 64
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 64
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 65
+    },
+    {
+      "level": 1,
+      "title": "Multiple Choice",
+      "page": 67
+    },
+    {
+      "level": 1,
+      "title": "Fill in the Blank",
+      "page": 70
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2 Neurophysiology",
+      "page": 71
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 71
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 71
+    },
+    {
+      "level": 1,
+      "title": "2.1 Neural Communication",
+      "page": 72
+    },
+    {
+      "level": 1,
+      "title": "2.2 Neural Circuits",
+      "page": 81
+    },
+    {
+      "level": 1,
+      "title": "2.3 Principles of Bioelectricity",
+      "page": 87
+    },
+    {
+      "level": 1,
+      "title": "2.4 Mechanisms of Neural Signaling",
+      "page": 102
+    },
+    {
+      "level": 1,
+      "title": "2.5 Our Deep but Still Incomplete Understanding of Neural Signaling",
+      "page": 119
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 128
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 129
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 129
+    },
+    {
+      "level": 1,
+      "title": "Multiple Choice",
+      "page": 131
+    },
+    {
+      "level": 1,
+      "title": "Fill in the Blank",
+      "page": 134
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3 Basic Neurochemistry",
+      "page": 135
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 135
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 135
+    },
+    {
+      "level": 1,
+      "title": "3.1 General Neurochemistry Principles",
+      "page": 137
+    },
+    {
+      "level": 1,
+      "title": "3.2 Neurotransmitters Made from Amino Acids",
+      "page": 141
+    },
+    {
+      "level": 1,
+      "title": "3.3 Neurotransmitters Made from Fats",
+      "page": 159
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 167
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 167
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 167
+    },
+    {
+      "level": 1,
+      "title": "Multiple Choice",
+      "page": 169
+    },
+    {
+      "level": 1,
+      "title": "Fill in the Blank",
+      "page": 172
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4 Comparative Neuroscience",
+      "page": 173
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 173
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 173
+    },
+    {
+      "level": 1,
+      "title": "4.1 How Do We Choose A Model System?",
+      "page": 174
+    },
+    {
+      "level": 1,
+      "title": "4.2 How Do We Compare Brains?",
+      "page": 176
+    },
+    {
+      "level": 1,
+      "title": "4.3 How Do Brains Vary in Size?",
+      "page": 181
+    },
+    {
+      "level": 1,
+      "title": "4.4 How Do Connections Differ Across Species?",
+      "page": 185
+    },
+    {
+      "level": 1,
+      "title": "4.5 How Can Diverse Species Help Us Make Inferences about Human Neurobiology?",
+      "page": 189
+    },
+    {
+      "level": 1,
+      "title": "4.6 How Can Brain Organoids Help Us Make Inferences about Brain Evolution?",
+      "page": 194
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 199
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 200
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 200
+    },
+    {
+      "level": 1,
+      "title": "Multiple Choice",
+      "page": 205
+    },
+    {
+      "level": 1,
+      "title": "Fill in the Blank",
+      "page": 208
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5 Neurodevelopment",
+      "page": 209
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 209
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 209
+    },
+    {
+      "level": 1,
+      "title": "5.1 Gastrulation and Formation of the Neural Tube (Neurulation)",
+      "page": 210
+    },
+    {
+      "level": 1,
+      "title": "5.2 Growth and Development of the Early Brain",
+      "page": 216
+    },
+    {
+      "level": 1,
+      "title": "5.3 Synapse Formation and Maturation",
+      "page": 224
+    },
+    {
+      "level": 1,
+      "title": "5.4 Experience Dependent Plasticity",
+      "page": 236
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 243
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 243
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 243
+    },
+    {
+      "level": 1,
+      "title": "Multiple Choice",
+      "page": 247
+    },
+    {
+      "level": 1,
+      "title": "Fill in the Blank",
+      "page": 250
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6 Vision",
+      "page": 251
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 251
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 251
+    },
+    {
+      "level": 1,
+      "title": "6.1 An Overview of the Visual System",
+      "page": 252
+    },
+    {
+      "level": 1,
+      "title": "6.2 The Retina",
+      "page": 255
+    },
+    {
+      "level": 1,
+      "title": "6.3 Visual Processing Begins in Bipolar, Horizontal, Amacrine and Ganglion Cells",
+      "page": 264
+    },
+    {
+      "level": 1,
+      "title": "6.4 The Thalamus and Primary Visual Cortex",
+      "page": 271
+    },
+    {
+      "level": 1,
+      "title": "6.5 Extrastriate Cortex",
+      "page": 286
+    },
+    {
+      "level": 1,
+      "title": "6.6 Unsolved Questions In Visual Perception",
+      "page": 290
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 295
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 296
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 296
+    },
+    {
+      "level": 1,
+      "title": "Multiple Choice",
+      "page": 298
+    },
+    {
+      "level": 1,
+      "title": "Fill in the Blank",
+      "page": 301
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7 Hearing and Balance",
+      "page": 303
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 303
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 303
+    },
+    {
+      "level": 1,
+      "title": "7.1 Acoustic Cues and Signals",
+      "page": 304
+    },
+    {
+      "level": 1,
+      "title": "7.2 How Does Acoustic Information Enter the Brain?",
+      "page": 310
+    },
+    {
+      "level": 1,
+      "title": "7.3 How Does the Brain Process Acoustic Information?",
+      "page": 322
+    },
+    {
+      "level": 1,
+      "title": "7.4 Balance: A Sense of Where You Are",
+      "page": 332
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 339
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 339
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 340
+    },
+    {
+      "level": 1,
+      "title": "Multiple Choice",
+      "page": 343
+    },
+    {
+      "level": 1,
+      "title": "Fill in the Blank",
+      "page": 346
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8 The Chemical Senses",
+      "page": 347
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 347
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 347
+    },
+    {
+      "level": 1,
+      "title": "8.1 The Chemical Senses are Several Distinct Sensory Systems",
+      "page": 348
+    },
+    {
+      "level": 1,
+      "title": "8.2 The Gustatory System",
+      "page": 352
+    },
+    {
+      "level": 1,
+      "title": "8.3 The Olfactory System",
+      "page": 367
+    },
+    {
+      "level": 1,
+      "title": "8.4 Chemethesis, Spices, and Solitary Chemosensory Cells",
+      "page": 377
+    },
+    {
+      "level": 1,
+      "title": "8.5 Influences That Shape Perception of Smell and Flavor",
+      "page": 380
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 383
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 384
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 384
+    },
+    {
+      "level": 1,
+      "title": "Multiple Choice",
+      "page": 393
+    },
+    {
+      "level": 1,
+      "title": "Fill in the Blank",
+      "page": 396
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9 Touch and Pain",
+      "page": 397
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 397
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 397
+    },
+    {
+      "level": 1,
+      "title": "9.1 Somatosensory Receptors",
+      "page": 398
+    },
+    {
+      "level": 1,
+      "title": "9.2 Somatosensation in the Central Nervous System",
+      "page": 406
+    },
+    {
+      "level": 1,
+      "title": "9.3 Pain and Itch",
+      "page": 416
+    },
+    {
+      "level": 1,
+      "title": "9.4 Pain Relief",
+      "page": 422
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 432
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 432
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 433
+    },
+    {
+      "level": 1,
+      "title": "Multiple Choice",
+      "page": 438
+    },
+    {
+      "level": 1,
+      "title": "Fill in the Blank",
+      "page": 441
+    },
+    {
+      "level": 0,
+      "title": "Chapter 10 Motor Control",
+      "page": 443
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 443
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 443
+    },
+    {
+      "level": 1,
+      "title": "10.1 The Physiological Actions Implementing Movement – Contraction of Muscles",
+      "page": 444
+    },
+    {
+      "level": 1,
+      "title": "10.2 Eliciting Contractions from Lower Levels – Lower Motoneurons and Reflex Arcs",
+      "page": 453
+    },
+    {
+      "level": 1,
+      "title": "10.3 Our Brain Gets Involved – Responsibilities of Upper Motor Systems",
+      "page": 461
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 477
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 478
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 478
+    },
+    {
+      "level": 1,
+      "title": "Multiple Choice",
+      "page": 484
+    },
+    {
+      "level": 1,
+      "title": "Fill in the Blank",
+      "page": 487
+    },
+    {
+      "level": 0,
+      "title": "Chapter 11 Sexual Behavior and Development",
+      "page": 489
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 489
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 489
+    },
+    {
+      "level": 1,
+      "title": "11.1 Understanding Sexual Reproduction and Sexual Dimorphism",
+      "page": 490
+    },
+    {
+      "level": 1,
+      "title": "11.2 Mechanisms of Sexual Determination and Differentiation",
+      "page": 498
+    },
+    {
+      "level": 1,
+      "title": "11.3 Sex Differences in Brain and Behavior: Genetic, Hormonal, and Environmental Mechanisms",
+      "page": 508
+    },
+    {
+      "level": 1,
+      "title": "11.4 Sex Differences in Brain Circuits and Susceptibility to Psychiatric Disease",
+      "page": 515
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 524
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 525
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 525
+    },
+    {
+      "level": 1,
+      "title": "Multiple Choice",
+      "page": 533
+    },
+    {
+      "level": 1,
+      "title": "Fill in the Blank",
+      "page": 536
+    },
+    {
+      "level": 0,
+      "title": "Chapter 12 Stress",
+      "page": 537
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 537
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 537
+    },
+    {
+      "level": 1,
+      "title": "12.1 What Is Stress?",
+      "page": 538
+    },
+    {
+      "level": 1,
+      "title": "12.2 Neural Mechanisms and Circuitry of the Stress Response",
+      "page": 548
+    },
+    {
+      "level": 1,
+      "title": "12.3 Interindividual Variability and Resilience in Response to Stress",
+      "page": 559
+    },
+    {
+      "level": 1,
+      "title": "12.4 Clinical Implications of Stress",
+      "page": 568
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 575
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 575
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 576
+    },
+    {
+      "level": 1,
+      "title": "Multiple Choice",
+      "page": 583
+    },
+    {
+      "level": 1,
+      "title": "Fill in the Blank",
+      "page": 586
+    },
+    {
+      "level": 0,
+      "title": "Chapter 13 Emotion and Mood",
+      "page": 587
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 587
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 587
+    },
+    {
+      "level": 1,
+      "title": "13.1 Foundational and Contemporary Theories of Emotion",
+      "page": 589
+    },
+    {
+      "level": 1,
+      "title": "13.2 What Category of Feelings Are Considered as the “Basic Emotions”?",
+      "page": 596
+    },
+    {
+      "level": 1,
+      "title": "13.3 What Is the Contribution of Brain Structures in Emotional States?",
+      "page": 605
+    },
+    {
+      "level": 1,
+      "title": "13.4 Mood and Emotional Disorders Associated with Depression",
+      "page": 618
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 626
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 627
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 627
+    },
+    {
+      "level": 1,
+      "title": "Multiple Choice",
+      "page": 630
+    },
+    {
+      "level": 1,
+      "title": "Fill in the Blank",
+      "page": 634
+    },
+    {
+      "level": 0,
+      "title": "Chapter 14 Psychopharmacology",
+      "page": 635
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 635
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 635
+    },
+    {
+      "level": 1,
+      "title": "14.1 Basic Principles of Pharmacology",
+      "page": 636
+    },
+    {
+      "level": 1,
+      "title": "14.2 Psychotherapeutics",
+      "page": 645
+    },
+    {
+      "level": 1,
+      "title": "14.3 Neural Circuitry of Drug Reward",
+      "page": 652
+    },
+    {
+      "level": 1,
+      "title": "14.4 Neurobiology of Addiction",
+      "page": 659
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 667
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 667
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 668
+    },
+    {
+      "level": 1,
+      "title": "Multiple Choice",
+      "page": 671
+    },
+    {
+      "level": 1,
+      "title": "Fill in the Blank",
+      "page": 674
+    },
+    {
+      "level": 0,
+      "title": "Chapter 15 Biological Rhythms and Sleep",
+      "page": 677
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 677
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 677
+    },
+    {
+      "level": 1,
+      "title": "15.1 What Are Circadian Rhythms?",
+      "page": 678
+    },
+    {
+      "level": 1,
+      "title": "15.2 Where Are Rhythms in the Brain?",
+      "page": 683
+    },
+    {
+      "level": 1,
+      "title": "15.3 Regulation of Sleep",
+      "page": 691
+    },
+    {
+      "level": 1,
+      "title": "15.4 Disorders of Sleep and Circadian Rhythms",
+      "page": 700
+    },
+    {
+      "level": 1,
+      "title": "15.5 Circadian Rhythms and Society",
+      "page": 703
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 709
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 709
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 710
+    },
+    {
+      "level": 1,
+      "title": "Multiple Choice",
+      "page": 715
+    },
+    {
+      "level": 1,
+      "title": "Fill in the Blank",
+      "page": 718
+    },
+    {
+      "level": 0,
+      "title": "Chapter 16 Homeostasis",
+      "page": 719
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 719
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 719
+    },
+    {
+      "level": 1,
+      "title": "16.1 Principles of Homeostasis",
+      "page": 720
+    },
+    {
+      "level": 1,
+      "title": "16.2 Neural Control of Blood Oxygenation Levels",
+      "page": 725
+    },
+    {
+      "level": 1,
+      "title": "16.3 Neural Control of Core Body Temperature",
+      "page": 729
+    },
+    {
+      "level": 1,
+      "title": "16.4 Neural Control of Feeding Behavior",
+      "page": 734
+    },
+    {
+      "level": 1,
+      "title": "16.5 Neural Control of Drinking Behavior",
+      "page": 744
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 748
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 748
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 749
+    },
+    {
+      "level": 1,
+      "title": "Multiple Choice",
+      "page": 750
+    },
+    {
+      "level": 1,
+      "title": "Fill in the Blank",
+      "page": 753
+    },
+    {
+      "level": 0,
+      "title": "Chapter 17 Neuroimmunology",
+      "page": 755
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 755
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 755
+    },
+    {
+      "level": 1,
+      "title": "17.1 Cells and Messengers of the Immune System",
+      "page": 756
+    },
+    {
+      "level": 1,
+      "title": "17.2 What Does Your Immune System Have to Do with Your Behavior?",
+      "page": 767
+    },
+    {
+      "level": 1,
+      "title": "17.3 How Does the Brain Talk to the Immune System?",
+      "page": 771
+    },
+    {
+      "level": 1,
+      "title": "17.4 What Do Immune System Signals Do Once They Reach the Brain?",
+      "page": 781
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 789
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 789
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 790
+    },
+    {
+      "level": 1,
+      "title": "Multiple Choice",
+      "page": 797
+    },
+    {
+      "level": 1,
+      "title": "Fill in the Blank",
+      "page": 799
+    },
+    {
+      "level": 0,
+      "title": "Chapter 18 Learning and Memory",
+      "page": 801
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 801
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 801
+    },
+    {
+      "level": 1,
+      "title": "18.1 Memory is Classified Based on Time Course and Type of Information Stored",
+      "page": 802
+    },
+    {
+      "level": 1,
+      "title": "18.2 Implicit Memories: Associative vs. Nonassociative Learning",
+      "page": 815
+    },
+    {
+      "level": 1,
+      "title": "18.3 Explicit Memories: Episodic and Semantic Memories",
+      "page": 823
+    },
+    {
+      "level": 1,
+      "title": "18.4 Synaptic Mechanisms of Long-Term Memory",
+      "page": 827
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 834
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 834
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 835
+    },
+    {
+      "level": 1,
+      "title": "Multiple Choice",
+      "page": 839
+    },
+    {
+      "level": 1,
+      "title": "Fill in the Blank",
+      "page": 842
+    },
+    {
+      "level": 0,
+      "title": "Chapter 19 Attention and Executive Function",
+      "page": 843
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 843
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 843
+    },
+    {
+      "level": 1,
+      "title": "19.1 What are the Different Psychological Processes Associated with Attention?",
+      "page": 844
+    },
+    {
+      "level": 1,
+      "title": "19.2 How is Attention Implemented in the Brain?",
+      "page": 849
+    },
+    {
+      "level": 1,
+      "title": "19.3 What Happens to Unattended Information?",
+      "page": 856
+    },
+    {
+      "level": 1,
+      "title": "19.4 What is the Relationship between Attention and Eye Movements?",
+      "page": 861
+    },
+    {
+      "level": 1,
+      "title": "19.5 How Do Clinical Disorders Affect Attentional Function?",
+      "page": 863
+    },
+    {
+      "level": 1,
+      "title": "19.6 How Do We Use Executive Functions to Make Decisions and Achieve Goals?",
+      "page": 869
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 878
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 878
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 879
+    },
+    {
+      "level": 1,
+      "title": "Multiple Choice",
+      "page": 888
+    },
+    {
+      "level": 1,
+      "title": "Fill in the Blank",
+      "page": 892
+    },
+    {
+      "level": 0,
+      "title": "Appendix A Methods",
+      "page": 893
+    },
+    {
+      "level": 1,
+      "title": "Transmission Electron Microscopy",
+      "page": 893
+    },
+    {
+      "level": 1,
+      "title": "Magnetic Stimulation",
+      "page": 893
+    },
+    {
+      "level": 1,
+      "title": "Sleep Studies and EEG Technology",
+      "page": 893
+    },
+    {
+      "level": 1,
+      "title": "Optogenetics",
+      "page": 893
+    },
+    {
+      "level": 1,
+      "title": "Calcium Imaging",
+      "page": 893
+    },
+    {
+      "level": 1,
+      "title": "Immunohistochemistry and Fluorescence Microscopy",
+      "page": 893
+    },
+    {
+      "level": 1,
+      "title": "Functional MRIs (fMRI)",
+      "page": 893
+    },
+    {
+      "level": 1,
+      "title": "The Science of EEGs",
+      "page": 893
+    },
+    {
+      "level": 1,
+      "title": "Deep Brain Stimulation",
+      "page": 893
+    },
+    {
+      "level": 1,
+      "title": "Chemogenetics",
+      "page": 893
+    },
+    {
+      "level": 1,
+      "title": "Electrophysiology",
+      "page": 893
+    },
+    {
+      "level": 1,
+      "title": "Lesions",
+      "page": 893
+    },
+    {
+      "level": 1,
+      "title": "Transgenic Models",
+      "page": 893
+    },
+    {
+      "level": 0,
+      "title": "Answer Key",
+      "page": 895
+    },
+    {
+      "level": 1,
+      "title": "Chapter 1",
+      "page": 895
+    },
+    {
+      "level": 1,
+      "title": "Chapter 2",
+      "page": 895
+    },
+    {
+      "level": 1,
+      "title": "Chapter 3",
+      "page": 895
+    },
+    {
+      "level": 1,
+      "title": "Chapter 4",
+      "page": 896
+    },
+    {
+      "level": 1,
+      "title": "Chapter 5",
+      "page": 896
+    },
+    {
+      "level": 1,
+      "title": "Chapter 6",
+      "page": 897
+    },
+    {
+      "level": 1,
+      "title": "Chapter 7",
+      "page": 897
+    },
+    {
+      "level": 1,
+      "title": "Chapter 8",
+      "page": 897
+    },
+    {
+      "level": 1,
+      "title": "Chapter 9",
+      "page": 898
+    },
+    {
+      "level": 1,
+      "title": "Chapter 10",
+      "page": 898
+    },
+    {
+      "level": 1,
+      "title": "Chapter 11",
+      "page": 899
+    },
+    {
+      "level": 1,
+      "title": "Chapter 12",
+      "page": 899
+    },
+    {
+      "level": 1,
+      "title": "Chapter 13",
+      "page": 899
+    },
+    {
+      "level": 1,
+      "title": "Chapter 14",
+      "page": 900
+    },
+    {
+      "level": 1,
+      "title": "Chapter 15",
+      "page": 900
+    },
+    {
+      "level": 1,
+      "title": "Chapter 16",
+      "page": 901
+    },
+    {
+      "level": 1,
+      "title": "Chapter 17",
+      "page": 901
+    },
+    {
+      "level": 1,
+      "title": "Chapter 18",
+      "page": 901
+    },
+    {
+      "level": 1,
+      "title": "Chapter 19",
+      "page": 902
+    },
+    {
+      "level": 0,
+      "title": "Index",
+      "page": 903
+    }
+  ],
+  "description": "Introduction to Behavioral Neuroscience aligns to the topics and objectives of introductory behavioral neuroscience courses taught in psychology, biology, neuroscience, and similar departments. This offering is intended for undergraduates with no presumed college-level science coursework, and presents the foundational principles of brain-behavior-environment interactions.In Introduction to Behavioral Neuroscience, students will begin to understand how the physiology of the nervous system and the environment dictate our movements, thoughts and feelings. Students will be challenged to think about real neuroscience experiments, appreciate how neuroscience knowledge evolves over time, and consider open questions in the field. They will also be invited to learn about the people behind the science, such as through interview videos and researcher profiles.The development of this material was supported by the U.S. National Science Foundation under IOS-2035041 to Elizabeth Kirby. The opinions, ",
+  "toc_source": "pdf_outline"
+}

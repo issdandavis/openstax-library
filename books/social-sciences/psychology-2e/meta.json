@@ -1,0 +1,1268 @@
+{
+  "title": "Psychology 2e",
+  "slug": "psychology-2e",
+  "openstax_id": 417,
+  "language": "en",
+  "authors": [
+    "Rose M. Spielman",
+    "William J. Jenkins",
+    "Marilyn D. Lovett",
+    "Mara Aruguete",
+    "Laura Bryant",
+    "Barbara Chappell",
+    "Kathryn Dumper",
+    "Arlene Lacombe",
+    "Julie Lazzara",
+    "Tammy McClain",
+    "Barbara B. Oswald",
+    "Marion Perlmutter",
+    "Mark D. Thomas"
+  ],
+  "subjects": [
+    "Social Sciences"
+  ],
+  "primary_subject": "Social Sciences",
+  "k12_subjects": [
+    {
+      "category": "Social Studies",
+      "name": "Psychology"
+    },
+    {
+      "category": "Social Studies",
+      "name": "Social Studies"
+    },
+    {
+      "category": "Career and Technical Education",
+      "name": "Career & Technical Education"
+    }
+  ],
+  "cte_pathways": [
+    "Career & Technical Education"
+  ],
+  "book_state": "live",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY-NC-SA 4.0",
+  "isbn_digital": "978-1-951693-23-7",
+  "isbn_print": "978-1-975076-45-0",
+  "official_web_url": "https://openstax.org/details/books/psychology-2e",
+  "online_reader_url": "https://openstax.org/books/psychology-2e/pages/1-introduction",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/Psychology2e_WEB.pdf",
+  "pdf_filename": "psychology-2e.pdf",
+  "pdf_bytes": 57739919,
+  "page_count": 755,
+  "word_count": 342235,
+  "text_paths": [
+    "books/social-sciences/psychology-2e/text.txt"
+  ],
+  "markdown_paths": [
+    "books/social-sciences/psychology-2e/book.md"
+  ],
+  "chapters": [
+    "Chapter 1 Introduction to Psychology",
+    "Chapter 2 Psychological Research",
+    "Chapter 3 Biopsychology",
+    "Chapter 4 States of Consciousness",
+    "Chapter 5 Sensation and Perception",
+    "Chapter 6 Learning",
+    "Chapter 7 Thinking and Intelligence",
+    "Chapter 8 Memory",
+    "Chapter 9 Lifespan Development",
+    "Chapter 10 Emotion and Motivation",
+    "Chapter 11 Personality",
+    "Chapter 12 Social Psychology",
+    "Chapter 13 Industrial-Organizational Psychology",
+    "Chapter 14 Stress, Lifestyle, and Health",
+    "Chapter 15 Psychological Disorders",
+    "Chapter 16 Therapy and Treatment"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contents",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 13
+    },
+    {
+      "level": 1,
+      "title": "About OpenStax",
+      "page": 13
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1 Introduction to Psychology",
+      "page": 19
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 19
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 19
+    },
+    {
+      "level": 1,
+      "title": "1.1 What Is Psychology?",
+      "page": 20
+    },
+    {
+      "level": 1,
+      "title": "1.2 History of Psychology",
+      "page": 21
+    },
+    {
+      "level": 1,
+      "title": "1.3 Contemporary Psychology",
+      "page": 30
+    },
+    {
+      "level": 1,
+      "title": "1.4 Careers in Psychology",
+      "page": 38
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 42
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 42
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 44
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 46
+    },
+    {
+      "level": 1,
+      "title": "Personal Application Questions",
+      "page": 46
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2 Psychological Research",
+      "page": 47
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 47
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 47
+    },
+    {
+      "level": 1,
+      "title": "2.1 Why Is Research Important?",
+      "page": 48
+    },
+    {
+      "level": 1,
+      "title": "2.2 Approaches to Research",
+      "page": 53
+    },
+    {
+      "level": 1,
+      "title": "2.3 Analyzing Findings",
+      "page": 60
+    },
+    {
+      "level": 1,
+      "title": "2.4 Ethics",
+      "page": 71
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 75
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 76
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 78
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 81
+    },
+    {
+      "level": 1,
+      "title": "Personal Application Questions",
+      "page": 82
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3 Biopsychology",
+      "page": 83
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 83
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 83
+    },
+    {
+      "level": 1,
+      "title": "3.1 Human Genetics",
+      "page": 83
+    },
+    {
+      "level": 1,
+      "title": "3.2 Cells of the Nervous System",
+      "page": 90
+    },
+    {
+      "level": 1,
+      "title": "3.3 Parts of the Nervous System",
+      "page": 96
+    },
+    {
+      "level": 1,
+      "title": "3.4 The Brain and Spinal Cord",
+      "page": 98
+    },
+    {
+      "level": 1,
+      "title": "3.5 The Endocrine System",
+      "page": 109
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 112
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 114
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 115
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 118
+    },
+    {
+      "level": 1,
+      "title": "Personal Application Questions",
+      "page": 118
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4 States of Consciousness",
+      "page": 121
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 121
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 121
+    },
+    {
+      "level": 1,
+      "title": "4.1 What Is Consciousness?",
+      "page": 122
+    },
+    {
+      "level": 1,
+      "title": "4.2 Sleep and Why We Sleep",
+      "page": 126
+    },
+    {
+      "level": 1,
+      "title": "4.3 Stages of Sleep",
+      "page": 129
+    },
+    {
+      "level": 1,
+      "title": "4.4 Sleep Problems and Disorders",
+      "page": 133
+    },
+    {
+      "level": 1,
+      "title": "4.5 Substance Use and Abuse",
+      "page": 138
+    },
+    {
+      "level": 1,
+      "title": "4.6 Other States of Consciousness",
+      "page": 146
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 149
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 151
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 152
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 155
+    },
+    {
+      "level": 1,
+      "title": "Personal Application Questions",
+      "page": 155
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5 Sensation and Perception",
+      "page": 157
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 157
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 157
+    },
+    {
+      "level": 1,
+      "title": "5.1 Sensation versus Perception",
+      "page": 158
+    },
+    {
+      "level": 1,
+      "title": "5.2 Waves and Wavelengths",
+      "page": 161
+    },
+    {
+      "level": 1,
+      "title": "5.3 Vision",
+      "page": 165
+    },
+    {
+      "level": 1,
+      "title": "5.4 Hearing",
+      "page": 173
+    },
+    {
+      "level": 1,
+      "title": "5.5 The Other Senses",
+      "page": 176
+    },
+    {
+      "level": 1,
+      "title": "5.6 Gestalt Principles of Perception",
+      "page": 180
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 184
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 186
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 187
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 190
+    },
+    {
+      "level": 1,
+      "title": "Personal Application Questions",
+      "page": 191
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6 Learning",
+      "page": 193
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 193
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 193
+    },
+    {
+      "level": 1,
+      "title": "6.1 What Is Learning?",
+      "page": 193
+    },
+    {
+      "level": 1,
+      "title": "6.2 Classical Conditioning",
+      "page": 195
+    },
+    {
+      "level": 1,
+      "title": "6.3 Operant Conditioning",
+      "page": 204
+    },
+    {
+      "level": 1,
+      "title": "6.4 Observational Learning (Modeling)",
+      "page": 215
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 219
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 220
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 220
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 222
+    },
+    {
+      "level": 1,
+      "title": "Personal Application Questions",
+      "page": 223
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7 Thinking and Intelligence",
+      "page": 225
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 225
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 225
+    },
+    {
+      "level": 1,
+      "title": "7.1 What Is Cognition?",
+      "page": 226
+    },
+    {
+      "level": 1,
+      "title": "7.2 Language",
+      "page": 230
+    },
+    {
+      "level": 1,
+      "title": "7.3 Problem Solving",
+      "page": 234
+    },
+    {
+      "level": 1,
+      "title": "7.4 What Are Intelligence and Creativity?",
+      "page": 240
+    },
+    {
+      "level": 1,
+      "title": "7.5 Measures of Intelligence",
+      "page": 243
+    },
+    {
+      "level": 1,
+      "title": "7.6 The Source of Intelligence",
+      "page": 249
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 253
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 254
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 255
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 258
+    },
+    {
+      "level": 1,
+      "title": "Personal Application Questions",
+      "page": 258
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8 Memory",
+      "page": 259
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 259
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 259
+    },
+    {
+      "level": 1,
+      "title": "8.1 How Memory Functions",
+      "page": 260
+    },
+    {
+      "level": 1,
+      "title": "8.2 Parts of the Brain Involved with Memory",
+      "page": 267
+    },
+    {
+      "level": 1,
+      "title": "8.3 Problems with Memory",
+      "page": 271
+    },
+    {
+      "level": 1,
+      "title": "8.4 Ways to Enhance Memory",
+      "page": 281
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 285
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 286
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 287
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 288
+    },
+    {
+      "level": 1,
+      "title": "Personal Application Questions",
+      "page": 289
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9 Lifespan Development",
+      "page": 291
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 291
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 291
+    },
+    {
+      "level": 1,
+      "title": "9.1 What Is Lifespan Development?",
+      "page": 292
+    },
+    {
+      "level": 1,
+      "title": "9.2 Lifespan Theories",
+      "page": 296
+    },
+    {
+      "level": 1,
+      "title": "9.3 Stages of Development",
+      "page": 304
+    },
+    {
+      "level": 1,
+      "title": "9.4 Death and Dying",
+      "page": 325
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 327
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 328
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 329
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 331
+    },
+    {
+      "level": 1,
+      "title": "Personal Application Questions",
+      "page": 332
+    },
+    {
+      "level": 0,
+      "title": "Chapter 10 Emotion and Motivation",
+      "page": 333
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 333
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 333
+    },
+    {
+      "level": 1,
+      "title": "10.1 Motivation",
+      "page": 334
+    },
+    {
+      "level": 1,
+      "title": "10.2 Hunger and Eating",
+      "page": 340
+    },
+    {
+      "level": 1,
+      "title": "10.3 Sexual Behavior, Sexuality, and Gender Identity",
+      "page": 346
+    },
+    {
+      "level": 1,
+      "title": "10.4 Emotion",
+      "page": 354
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 365
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 366
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 367
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 369
+    },
+    {
+      "level": 1,
+      "title": "Personal Application Questions",
+      "page": 369
+    },
+    {
+      "level": 0,
+      "title": "Chapter 11 Personality",
+      "page": 371
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 371
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 371
+    },
+    {
+      "level": 1,
+      "title": "11.1 What Is Personality?",
+      "page": 372
+    },
+    {
+      "level": 1,
+      "title": "11.2 Freud and the Psychodynamic Perspective",
+      "page": 374
+    },
+    {
+      "level": 1,
+      "title": "11.3 Neo-Freudians: Adler, Erikson, Jung, and Horney",
+      "page": 380
+    },
+    {
+      "level": 1,
+      "title": "11.4 Learning Approaches",
+      "page": 385
+    },
+    {
+      "level": 1,
+      "title": "11.5 Humanistic Approaches",
+      "page": 389
+    },
+    {
+      "level": 1,
+      "title": "11.6 Biological Approaches",
+      "page": 390
+    },
+    {
+      "level": 1,
+      "title": "11.7 Trait Theorists",
+      "page": 391
+    },
+    {
+      "level": 1,
+      "title": "11.8 Cultural Understandings of Personality",
+      "page": 396
+    },
+    {
+      "level": 1,
+      "title": "11.9 Personality Assessment",
+      "page": 398
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 403
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 404
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 406
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 409
+    },
+    {
+      "level": 1,
+      "title": "Personal Application Questions",
+      "page": 409
+    },
+    {
+      "level": 0,
+      "title": "Chapter 12 Social Psychology",
+      "page": 411
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 411
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 411
+    },
+    {
+      "level": 1,
+      "title": "12.1 What Is Social Psychology?",
+      "page": 412
+    },
+    {
+      "level": 1,
+      "title": "12.2 Self-presentation",
+      "page": 418
+    },
+    {
+      "level": 1,
+      "title": "12.3 Attitudes and Persuasion",
+      "page": 421
+    },
+    {
+      "level": 1,
+      "title": "12.4 Conformity, Compliance, and Obedience",
+      "page": 427
+    },
+    {
+      "level": 1,
+      "title": "12.5 Prejudice and Discrimination",
+      "page": 434
+    },
+    {
+      "level": 1,
+      "title": "12.6 Aggression",
+      "page": 440
+    },
+    {
+      "level": 1,
+      "title": "12.7 Prosocial Behavior",
+      "page": 443
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 448
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 450
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 451
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 455
+    },
+    {
+      "level": 1,
+      "title": "Personal Application Questions",
+      "page": 455
+    },
+    {
+      "level": 0,
+      "title": "Chapter 13 Industrial-Organizational Psychology",
+      "page": 457
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 457
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 457
+    },
+    {
+      "level": 1,
+      "title": "13.1 What Is Industrial and Organizational Psychology?",
+      "page": 458
+    },
+    {
+      "level": 1,
+      "title": "13.2 Industrial Psychology: Selecting and Evaluating Employees",
+      "page": 466
+    },
+    {
+      "level": 1,
+      "title": "13.3 Organizational Psychology: The Social Dimension of Work",
+      "page": 477
+    },
+    {
+      "level": 1,
+      "title": "13.4 Human Factors Psychology and Workplace Design",
+      "page": 487
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 490
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 491
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 491
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 493
+    },
+    {
+      "level": 1,
+      "title": "Personal Application Questions",
+      "page": 493
+    },
+    {
+      "level": 0,
+      "title": "Chapter 14 Stress, Lifestyle, and Health",
+      "page": 495
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 495
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 495
+    },
+    {
+      "level": 1,
+      "title": "14.1 What Is Stress?",
+      "page": 496
+    },
+    {
+      "level": 1,
+      "title": "14.2 Stressors",
+      "page": 506
+    },
+    {
+      "level": 1,
+      "title": "14.3 Stress and Illness",
+      "page": 512
+    },
+    {
+      "level": 1,
+      "title": "14.4 Regulation of Stress",
+      "page": 524
+    },
+    {
+      "level": 1,
+      "title": "14.5 The Pursuit of Happiness",
+      "page": 531
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 539
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 540
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 541
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 544
+    },
+    {
+      "level": 1,
+      "title": "Personal Application Questions",
+      "page": 545
+    },
+    {
+      "level": 0,
+      "title": "Chapter 15 Psychological Disorders",
+      "page": 547
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 547
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 547
+    },
+    {
+      "level": 1,
+      "title": "15.1 What Are Psychological Disorders?",
+      "page": 548
+    },
+    {
+      "level": 1,
+      "title": "15.2 Diagnosing and Classifying Psychological Disorders",
+      "page": 552
+    },
+    {
+      "level": 1,
+      "title": "15.3 Perspectives on Psychological Disorders",
+      "page": 555
+    },
+    {
+      "level": 1,
+      "title": "15.4 Anxiety Disorders",
+      "page": 558
+    },
+    {
+      "level": 1,
+      "title": "15.5 Obsessive-Compulsive and Related Disorders",
+      "page": 564
+    },
+    {
+      "level": 1,
+      "title": "15.6 Posttraumatic Stress Disorder",
+      "page": 568
+    },
+    {
+      "level": 1,
+      "title": "15.7 Mood and Related Disorders",
+      "page": 570
+    },
+    {
+      "level": 1,
+      "title": "15.8 Schizophrenia",
+      "page": 580
+    },
+    {
+      "level": 1,
+      "title": "15.9 Dissociative Disorders",
+      "page": 584
+    },
+    {
+      "level": 1,
+      "title": "15.10 Disorders in Childhood",
+      "page": 586
+    },
+    {
+      "level": 1,
+      "title": "15.11 Personality Disorders",
+      "page": 592
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 599
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 601
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 604
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 607
+    },
+    {
+      "level": 1,
+      "title": "Personal Application Questions",
+      "page": 608
+    },
+    {
+      "level": 0,
+      "title": "Chapter 16 Therapy and Treatment",
+      "page": 609
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 609
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 609
+    },
+    {
+      "level": 1,
+      "title": "16.1 Mental Health Treatment: Past and Present",
+      "page": 610
+    },
+    {
+      "level": 1,
+      "title": "16.2 Types of Treatment",
+      "page": 615
+    },
+    {
+      "level": 1,
+      "title": "16.3 Treatment Modalities",
+      "page": 628
+    },
+    {
+      "level": 1,
+      "title": "16.4 Substance-Related and Addictive Disorders: A Special Case",
+      "page": 632
+    },
+    {
+      "level": 1,
+      "title": "16.5 The Sociocultural Model and Therapy Utilization",
+      "page": 634
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 638
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 639
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 640
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 642
+    },
+    {
+      "level": 1,
+      "title": "Personal Application Questions",
+      "page": 643
+    },
+    {
+      "level": 0,
+      "title": "References",
+      "page": 645
+    },
+    {
+      "level": 1,
+      "title": "Introduction to Psychology",
+      "page": 645
+    },
+    {
+      "level": 1,
+      "title": "Psychological Research",
+      "page": 648
+    },
+    {
+      "level": 1,
+      "title": "Biopsychology",
+      "page": 650
+    },
+    {
+      "level": 1,
+      "title": "States of Consciousness",
+      "page": 652
+    },
+    {
+      "level": 1,
+      "title": "Sensation and Perception",
+      "page": 659
+    },
+    {
+      "level": 1,
+      "title": "Learning",
+      "page": 663
+    },
+    {
+      "level": 1,
+      "title": "Thinking and Intelligence",
+      "page": 666
+    },
+    {
+      "level": 1,
+      "title": "Memory",
+      "page": 670
+    },
+    {
+      "level": 1,
+      "title": "Lifespan Development",
+      "page": 675
+    },
+    {
+      "level": 1,
+      "title": "Emotion and Motivation",
+      "page": 683
+    },
+    {
+      "level": 1,
+      "title": "Personality",
+      "page": 691
+    },
+    {
+      "level": 1,
+      "title": "Social Psychology",
+      "page": 697
+    },
+    {
+      "level": 1,
+      "title": "Industrial-Organizational Psychology",
+      "page": 705
+    },
+    {
+      "level": 1,
+      "title": "Stress, Lifestyle, and Health",
+      "page": 711
+    },
+    {
+      "level": 1,
+      "title": "Psychological Disorders",
+      "page": 723
+    },
+    {
+      "level": 1,
+      "title": "Therapy and Treatment",
+      "page": 739
+    },
+    {
+      "level": 0,
+      "title": "Index",
+      "page": 747
+    }
+  ],
+  "description": "Psychology 2e is designed to meet scope and sequence requirements for the single-semester introduction to psychology course. The book offers a comprehensive treatment of core concepts, grounded in both classic studies and current and emerging research. The text also includes coverage of the DSM-5 in examinations of psychological disorders. Psychology incorporates discussions that reflect the diversity within the discipline, as well as the diversity of cultures and communities across the globe.The second edition contains detailed updates to address comments and suggestions from users. Significant improvements and additions were made in the areas of research currency, diversity and representation, and the relevance and recency of the examples. Many concepts were expanded or clarified, particularly through the judicious addition of detail and further explanation where necessary. Finally, the authors addressed the replication issues in the psychology discipline, both in the research chapte",
+  "toc_source": "pdf_outline"
+}

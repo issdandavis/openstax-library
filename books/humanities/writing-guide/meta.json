@@ -1,0 +1,1535 @@
+{
+  "title": "Writing Guide with Handbook",
+  "slug": "writing-guide",
+  "openstax_id": 555,
+  "language": "en",
+  "authors": [
+    "Michelle Bachelor Robinson",
+    "Maria Jerskey",
+    "featuring Toby Fulwiler",
+    "Michelle Baker",
+    "Mark Bernheim",
+    "Sheila Carter-Tod",
+    "Brian Flynn",
+    "Victoria Friedrich",
+    "William Gary",
+    "Carol Hollar-Zwick",
+    "Craig A. Meyer",
+    "Cynthia Mwenja",
+    "Susie Thurman"
+  ],
+  "subjects": [
+    "Humanities"
+  ],
+  "primary_subject": "Humanities",
+  "k12_subjects": [
+    {
+      "category": "College Readiness",
+      "name": "College Success"
+    }
+  ],
+  "cte_pathways": [],
+  "book_state": "live",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY-NC-SA 4.0",
+  "isbn_digital": "978-1-951693-47-3",
+  "isbn_print": "978-1-711494-85-2",
+  "official_web_url": "https://openstax.org/details/books/writing-guide",
+  "online_reader_url": "https://openstax.org/books/writing-guide/pages/1-introduction",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/WritingGuide-WEB.pdf",
+  "pdf_filename": "writing-guide.pdf",
+  "pdf_bytes": 63546834,
+  "page_count": 773,
+  "word_count": 331891,
+  "text_paths": [
+    "books/humanities/writing-guide/text.txt"
+  ],
+  "markdown_paths": [
+    "books/humanities/writing-guide/book.md"
+  ],
+  "chapters": [
+    "Unit 1 The Things We Carry: Experience, Culture, and Language",
+    "Chapter 1 The Digital World: Building on What You Already Know to Respond Critically",
+    "Chapter 2 Language, Identity, and Culture: Exploring, Employing, Embracing",
+    "Chapter 3 Literacy Narrative: Building Bridges, Bridging Gaps",
+    "Unit 2 Bridging the Divide Between Personal Identity and Academia",
+    "Chapter 4 Memoir or Personal Narrative: Learning Lessons from the Personal",
+    "Chapter 5 Profile: Telling a Rich and Compelling Story",
+    "Chapter 6 Proposal: Writing About Problems and Solutions",
+    "Chapter 7 Evaluation or Review: Would You Recommend It?",
+    "Chapter 8 Analytical Report: Writing from Facts",
+    "Chapter 9 Rhetorical Analysis: Interpreting the Art of Rhetoric",
+    "Chapter 10 Position Argument: Practicing the Art of Rhetoric",
+    "Chapter 11 Reasoning Strategies: Improving Critical Thinking",
+    "Chapter 12 Argumentative Research: Enhancing the Art of Rhetoric with Evidence",
+    "Chapter 13 Research Process: Accessing and Recording Information",
+    "Chapter 14 Annotated Bibliography: Gathering, Evaluating, and Documenting Sources",
+    "Chapter 15 Case Study Profile: What One Person Says About All",
+    "Unit 3 Navigating Rhetoric in Real Life",
+    "Chapter 16 Print or Textual Analysis: What You Read",
+    "Chapter 17 Image Analysis: What You See",
+    "Chapter 18 Multimodal and Online Writing: Creative Interaction between Text and Image",
+    "Chapter 19 Scripting for the Public Forum: Writing to Speak",
+    "Chapter 20 Portfolio Reflection: Your Growth as a Writer"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contents",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 15
+    },
+    {
+      "level": 1,
+      "title": "About OpenStax",
+      "page": 15
+    },
+    {
+      "level": 1,
+      "title": "Unit 1 Unit Introduction",
+      "page": 22
+    },
+    {
+      "level": 0,
+      "title": "Unit 1 The Things We Carry: Experience, Culture, and Language",
+      "page": 22
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1 The Digital World: Building on What You Already Know to Respond Critically",
+      "page": 23
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 23
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 23
+    },
+    {
+      "level": 1,
+      "title": "1.1 \"Reading\" to Understand and Respond",
+      "page": 24
+    },
+    {
+      "level": 1,
+      "title": "1.2 Trailblazer",
+      "page": 26
+    },
+    {
+      "level": 1,
+      "title": "1.3 Glance at Critical Response: Rhetoric and Critical Thinking",
+      "page": 27
+    },
+    {
+      "level": 1,
+      "title": "1.4 Annotated Student Sample: Social Media Post and Responses on Voter Suppression",
+      "page": 31
+    },
+    {
+      "level": 1,
+      "title": "1.5 Writing Process: Thinking Critically About a “Text”",
+      "page": 34
+    },
+    {
+      "level": 1,
+      "title": "1.6 Evaluation: Intention vs. Execution",
+      "page": 44
+    },
+    {
+      "level": 1,
+      "title": "1.7 Spotlight on … Academia",
+      "page": 46
+    },
+    {
+      "level": 1,
+      "title": "1.8 Portfolio: Tracing Writing Development",
+      "page": 48
+    },
+    {
+      "level": 1,
+      "title": "Further Reading",
+      "page": 51
+    },
+    {
+      "level": 1,
+      "title": "Works Cited",
+      "page": 51
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2 Language, Identity, and Culture: Exploring, Employing, Embracing",
+      "page": 53
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 53
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 53
+    },
+    {
+      "level": 1,
+      "title": "2.1 Seeds of Self",
+      "page": 54
+    },
+    {
+      "level": 1,
+      "title": "2.2 Trailblazer",
+      "page": 57
+    },
+    {
+      "level": 1,
+      "title": "2.3 Glance at the Issues: Oppression and Reclamation",
+      "page": 58
+    },
+    {
+      "level": 1,
+      "title": "2.4 Annotated Sample Reading from The Souls of Black Folk by W. E. B. Du Bois",
+      "page": 61
+    },
+    {
+      "level": 1,
+      "title": "2.5 Writing Process: Thinking Critically about How Identity Is Constructed Through Writing",
+      "page": 64
+    },
+    {
+      "level": 1,
+      "title": "2.6 Evaluation: Antiracism and Inclusivity",
+      "page": 69
+    },
+    {
+      "level": 1,
+      "title": "2.7 Spotlight on … Variations of English",
+      "page": 71
+    },
+    {
+      "level": 1,
+      "title": "2.8 Portfolio: Decolonizing Self",
+      "page": 74
+    },
+    {
+      "level": 1,
+      "title": "Further Reading",
+      "page": 76
+    },
+    {
+      "level": 1,
+      "title": "Works Cited",
+      "page": 76
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3 Literacy Narrative: Building Bridges, Bridging Gaps",
+      "page": 79
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 79
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 79
+    },
+    {
+      "level": 1,
+      "title": "3.1 Identity and Expression",
+      "page": 80
+    },
+    {
+      "level": 1,
+      "title": "3.2 Trailblazer",
+      "page": 83
+    },
+    {
+      "level": 1,
+      "title": "3.3 Glance at Genre: The Literacy Narrative",
+      "page": 85
+    },
+    {
+      "level": 1,
+      "title": "3.4 Annotated Sample Reading: from Narrative of the Life of Frederick Douglass by Frederick Douglass",
+      "page": 87
+    },
+    {
+      "level": 1,
+      "title": "3.5 Writing Process: Tracing the Beginnings of Literacy",
+      "page": 92
+    },
+    {
+      "level": 1,
+      "title": "3.6 Editing Focus: Sentence Structure",
+      "page": 109
+    },
+    {
+      "level": 1,
+      "title": "3.7 Evaluation: Self-Evaluating",
+      "page": 112
+    },
+    {
+      "level": 1,
+      "title": "3.8 Spotlight on … The Digital Archive of Literacy Narratives (DALN)",
+      "page": 114
+    },
+    {
+      "level": 1,
+      "title": "3.9 Portfolio: A Literacy Artifact",
+      "page": 115
+    },
+    {
+      "level": 1,
+      "title": "Further Reading",
+      "page": 117
+    },
+    {
+      "level": 1,
+      "title": "Works Cited",
+      "page": 117
+    },
+    {
+      "level": 1,
+      "title": "Works Consulted",
+      "page": 117
+    },
+    {
+      "level": 1,
+      "title": "Unit 2 Unit Introduction",
+      "page": 120
+    },
+    {
+      "level": 0,
+      "title": "Unit 2 Bridging the Divide Between Personal Identity and Academia",
+      "page": 120
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4 Memoir or Personal Narrative: Learning Lessons from the Personal",
+      "page": 121
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 121
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 121
+    },
+    {
+      "level": 1,
+      "title": "4.1 Exploring the Past to Understand the Present",
+      "page": 122
+    },
+    {
+      "level": 1,
+      "title": "4.2 Trailblazer",
+      "page": 123
+    },
+    {
+      "level": 1,
+      "title": "4.3 Glance at Genre: Conflict, Detail, and Revelation",
+      "page": 126
+    },
+    {
+      "level": 1,
+      "title": "4.4 Annotated Sample Reading: from Life on the Mississippi by Mark Twain",
+      "page": 129
+    },
+    {
+      "level": 1,
+      "title": "4.5 Writing Process: Making the Personal Public",
+      "page": 133
+    },
+    {
+      "level": 1,
+      "title": "4.6 Editing Focus: More on Characterization and Point of View",
+      "page": 141
+    },
+    {
+      "level": 1,
+      "title": "4.7 Evaluation: Structure and Organization",
+      "page": 143
+    },
+    {
+      "level": 1,
+      "title": "4.8 Spotlight on … Multilingual Writers",
+      "page": 145
+    },
+    {
+      "level": 1,
+      "title": "4.9 Portfolio: Filtered Memories",
+      "page": 146
+    },
+    {
+      "level": 1,
+      "title": "Further Reading",
+      "page": 148
+    },
+    {
+      "level": 1,
+      "title": "Works Cited",
+      "page": 148
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5 Profile: Telling a Rich and Compelling Story",
+      "page": 151
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 151
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 151
+    },
+    {
+      "level": 1,
+      "title": "5.1 Profiles as Inspiration",
+      "page": 152
+    },
+    {
+      "level": 1,
+      "title": "5.2 Trailblazer",
+      "page": 153
+    },
+    {
+      "level": 1,
+      "title": "5.3 Glance at Genre: Subject, Angle, Background, and Description",
+      "page": 155
+    },
+    {
+      "level": 1,
+      "title": "5.4 Annotated Sample Reading: “Remembering John Lewis” by Carla D. Hayden",
+      "page": 157
+    },
+    {
+      "level": 1,
+      "title": "5.5 Writing Process: Focusing on the Angle of Your Subject",
+      "page": 160
+    },
+    {
+      "level": 1,
+      "title": "5.6 Editing Focus: Verb Tense Consistency",
+      "page": 177
+    },
+    {
+      "level": 1,
+      "title": "5.7 Evaluation: Text as Personal Introduction",
+      "page": 179
+    },
+    {
+      "level": 1,
+      "title": "5.8 Spotlight on … Profiling a Cultural Artifact",
+      "page": 181
+    },
+    {
+      "level": 1,
+      "title": "5.9 Portfolio: Subject as a Reflection of Self",
+      "page": 184
+    },
+    {
+      "level": 1,
+      "title": "Works Cited",
+      "page": 186
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6 Proposal: Writing About Problems and Solutions",
+      "page": 187
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 187
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 187
+    },
+    {
+      "level": 1,
+      "title": "6.1 Proposing Change: Thinking Critically About Problems and Solutions",
+      "page": 188
+    },
+    {
+      "level": 1,
+      "title": "6.2 Trailblazer",
+      "page": 190
+    },
+    {
+      "level": 1,
+      "title": "6.3 Glance at Genre: Features of Proposals",
+      "page": 192
+    },
+    {
+      "level": 1,
+      "title": "6.4 Annotated Student Sample: “Slowing Climate Change” by Shawn Krukowski",
+      "page": 194
+    },
+    {
+      "level": 1,
+      "title": "6.5 Writing Process: Creating a Proposal",
+      "page": 202
+    },
+    {
+      "level": 1,
+      "title": "6.6 Editing Focus: Subject-Verb Agreement",
+      "page": 217
+    },
+    {
+      "level": 1,
+      "title": "6.7 Evaluation: Conventions, Clarity, and Coherence",
+      "page": 218
+    },
+    {
+      "level": 1,
+      "title": "6.8 Spotlight on … Technical Writing as a Career",
+      "page": 220
+    },
+    {
+      "level": 1,
+      "title": "6.9 Portfolio: Reflecting on Problems and Solutions",
+      "page": 222
+    },
+    {
+      "level": 1,
+      "title": "Further Reading",
+      "page": 223
+    },
+    {
+      "level": 1,
+      "title": "Works Cited",
+      "page": 223
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7 Evaluation or Review: Would You Recommend It?",
+      "page": 225
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 225
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 225
+    },
+    {
+      "level": 1,
+      "title": "7.1 Thumbs Up or Down?",
+      "page": 226
+    },
+    {
+      "level": 1,
+      "title": "7.2 Trailblazer",
+      "page": 227
+    },
+    {
+      "level": 1,
+      "title": "7.3 Glance at Genre: Criteria, Evidence, Evaluation",
+      "page": 228
+    },
+    {
+      "level": 1,
+      "title": "7.4 Annotated Student Sample: \"Black Representation in Film\" by Caelia Marshall",
+      "page": 231
+    },
+    {
+      "level": 1,
+      "title": "7.5 Writing Process: Thinking Critically About Entertainment",
+      "page": 236
+    },
+    {
+      "level": 1,
+      "title": "7.6 Editing Focus: Quotations",
+      "page": 244
+    },
+    {
+      "level": 1,
+      "title": "7.7 Evaluation: Effect on Audience",
+      "page": 246
+    },
+    {
+      "level": 1,
+      "title": "7.8 Spotlight on … Language and Culture",
+      "page": 250
+    },
+    {
+      "level": 1,
+      "title": "7.9 Portfolio: What the Arts Say About You",
+      "page": 252
+    },
+    {
+      "level": 1,
+      "title": "Further Reading",
+      "page": 253
+    },
+    {
+      "level": 1,
+      "title": "Works Cited",
+      "page": 253
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8 Analytical Report: Writing from Facts",
+      "page": 255
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 255
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 255
+    },
+    {
+      "level": 1,
+      "title": "8.1 Information and Critical Thinking",
+      "page": 256
+    },
+    {
+      "level": 1,
+      "title": "8.2 Trailblazer",
+      "page": 258
+    },
+    {
+      "level": 1,
+      "title": "8.3 Glance at Genre: Informal and Formal Analytical Reports",
+      "page": 260
+    },
+    {
+      "level": 1,
+      "title": "8.4 Annotated Student Sample: \"U.S. Response to COVID-19\" by Trevor Garcia",
+      "page": 263
+    },
+    {
+      "level": 1,
+      "title": "8.5 Writing Process: Creating an Analytical Report",
+      "page": 268
+    },
+    {
+      "level": 1,
+      "title": "8.6 Editing Focus: Commas with Nonessential and Essential Information",
+      "page": 282
+    },
+    {
+      "level": 1,
+      "title": "8.7 Evaluation: Reviewing the Final Draft",
+      "page": 283
+    },
+    {
+      "level": 1,
+      "title": "8.8 Spotlight on … Discipline-Specific and Technical Language",
+      "page": 286
+    },
+    {
+      "level": 1,
+      "title": "8.9 Portfolio: Evidence and Objectivity",
+      "page": 288
+    },
+    {
+      "level": 1,
+      "title": "Further Reading",
+      "page": 289
+    },
+    {
+      "level": 1,
+      "title": "Works Cited",
+      "page": 289
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9 Rhetorical Analysis: Interpreting the Art of Rhetoric",
+      "page": 291
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 291
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 291
+    },
+    {
+      "level": 1,
+      "title": "9.1 Breaking the Whole into Its Parts",
+      "page": 292
+    },
+    {
+      "level": 1,
+      "title": "9.2 Trailblazer",
+      "page": 294
+    },
+    {
+      "level": 1,
+      "title": "9.3 Glance at Genre: Rhetorical Strategies",
+      "page": 296
+    },
+    {
+      "level": 1,
+      "title": "9.4 Annotated Student Sample: “Rhetorical Analysis: Evicted by Matthew Desmond” by Eliana Evans",
+      "page": 301
+    },
+    {
+      "level": 1,
+      "title": "9.5 Writing Process: Thinking Critically about Rhetoric",
+      "page": 305
+    },
+    {
+      "level": 1,
+      "title": "9.6 Editing Focus: Mixed Sentence Constructions",
+      "page": 313
+    },
+    {
+      "level": 1,
+      "title": "9.7 Evaluation: Rhetorical Analysis",
+      "page": 315
+    },
+    {
+      "level": 1,
+      "title": "9.8 Spotlight on … Business and Law",
+      "page": 317
+    },
+    {
+      "level": 1,
+      "title": "9.9 Portfolio: How Thinking Critically about Rhetoric Affects Intellectual Growth",
+      "page": 325
+    },
+    {
+      "level": 1,
+      "title": "Further Reading",
+      "page": 326
+    },
+    {
+      "level": 1,
+      "title": "Works Cited",
+      "page": 326
+    },
+    {
+      "level": 0,
+      "title": "Chapter 10 Position Argument: Practicing the Art of Rhetoric",
+      "page": 327
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 327
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 327
+    },
+    {
+      "level": 1,
+      "title": "10.1 Making a Case: Defining a Position Argument",
+      "page": 328
+    },
+    {
+      "level": 1,
+      "title": "10.2 Trailblazer",
+      "page": 330
+    },
+    {
+      "level": 1,
+      "title": "10.3 Glance at Genre: Thesis, Reasoning, and Evidence",
+      "page": 331
+    },
+    {
+      "level": 1,
+      "title": "10.4 Annotated Sample Reading: \"Remarks at the University of Michigan\" by Lyndon B. Johnson",
+      "page": 334
+    },
+    {
+      "level": 1,
+      "title": "10.5 Writing Process: Creating a Position Argument",
+      "page": 341
+    },
+    {
+      "level": 1,
+      "title": "10.6 Editing Focus: Paragraphs and Transitions",
+      "page": 357
+    },
+    {
+      "level": 1,
+      "title": "10.7 Evaluation: Varied Appeals",
+      "page": 358
+    },
+    {
+      "level": 1,
+      "title": "10.8 Spotlight on … Citation",
+      "page": 360
+    },
+    {
+      "level": 1,
+      "title": "10.9 Portfolio: Growth in the Development of Argument",
+      "page": 362
+    },
+    {
+      "level": 1,
+      "title": "Further Reading",
+      "page": 363
+    },
+    {
+      "level": 1,
+      "title": "Works Cited",
+      "page": 363
+    },
+    {
+      "level": 0,
+      "title": "Chapter 11 Reasoning Strategies: Improving Critical Thinking",
+      "page": 365
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 365
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 365
+    },
+    {
+      "level": 1,
+      "title": "11.1 Developing Your Sense of Logic",
+      "page": 366
+    },
+    {
+      "level": 1,
+      "title": "11.2 Trailblazer",
+      "page": 370
+    },
+    {
+      "level": 1,
+      "title": "11.3 Glance at Genre: Reasoning Strategies and Signal Words",
+      "page": 372
+    },
+    {
+      "level": 1,
+      "title": "11.4 Annotated Sample Reading: from Book VII of The Republic by Plato",
+      "page": 383
+    },
+    {
+      "level": 1,
+      "title": "11.5 Writing Process: Reasoning Supported by Evidence",
+      "page": 388
+    },
+    {
+      "level": 1,
+      "title": "Further Reading",
+      "page": 401
+    },
+    {
+      "level": 1,
+      "title": "Works Cited",
+      "page": 401
+    },
+    {
+      "level": 0,
+      "title": "Chapter 12 Argumentative Research: Enhancing the Art of Rhetoric with Evidence",
+      "page": 403
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 403
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 403
+    },
+    {
+      "level": 1,
+      "title": "12.1 Introducing Research and Research Evidence",
+      "page": 404
+    },
+    {
+      "level": 1,
+      "title": "12.2 Trailblazer",
+      "page": 406
+    },
+    {
+      "level": 1,
+      "title": "12.3 Glance at Genre: Introducing Research as Evidence",
+      "page": 408
+    },
+    {
+      "level": 1,
+      "title": "12.4 Annotated Student Sample: \"Healthy Diets from Sustainable Sources Can Save the Earth\" by Lily Tran",
+      "page": 409
+    },
+    {
+      "level": 1,
+      "title": "12.5 Writing Process: Integrating Research",
+      "page": 416
+    },
+    {
+      "level": 1,
+      "title": "12.6 Editing Focus: Integrating Sources and Quotations",
+      "page": 425
+    },
+    {
+      "level": 1,
+      "title": "12.7 Evaluation: Effectiveness of Research Paper",
+      "page": 428
+    },
+    {
+      "level": 1,
+      "title": "12.8 Spotlight on … Bias in Language and Research",
+      "page": 431
+    },
+    {
+      "level": 1,
+      "title": "12.9 Portfolio: Why Facts Matter in Research Argumentation",
+      "page": 433
+    },
+    {
+      "level": 1,
+      "title": "Further Reading",
+      "page": 435
+    },
+    {
+      "level": 1,
+      "title": "Works Cited",
+      "page": 435
+    },
+    {
+      "level": 0,
+      "title": "Chapter 13 Research Process: Accessing and Recording Information",
+      "page": 437
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 437
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 437
+    },
+    {
+      "level": 1,
+      "title": "13.1 The Research Process: Where to Look for Existing Sources",
+      "page": 438
+    },
+    {
+      "level": 1,
+      "title": "13.2 The Research Process: How to Create Sources",
+      "page": 446
+    },
+    {
+      "level": 1,
+      "title": "13.3 Glance at the Research Process: Key Skills",
+      "page": 451
+    },
+    {
+      "level": 1,
+      "title": "13.4 Annotated Student Sample: Research Log",
+      "page": 452
+    },
+    {
+      "level": 1,
+      "title": "13.5 Research Process: Making Notes, Synthesizing Information, and Keeping a Research Log",
+      "page": 454
+    },
+    {
+      "level": 1,
+      "title": "13.6 Spotlight on … Ethical Research",
+      "page": 459
+    },
+    {
+      "level": 1,
+      "title": "Further Reading",
+      "page": 461
+    },
+    {
+      "level": 1,
+      "title": "Works Cited",
+      "page": 461
+    },
+    {
+      "level": 0,
+      "title": "Chapter 14 Annotated Bibliography: Gathering, Evaluating, and Documenting Sources",
+      "page": 463
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 463
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 463
+    },
+    {
+      "level": 1,
+      "title": "14.1 Compiling Sources for an Annotated Bibliography",
+      "page": 464
+    },
+    {
+      "level": 1,
+      "title": "14.2 Glance at Form: Citation Style, Purpose, and Formatting",
+      "page": 476
+    },
+    {
+      "level": 1,
+      "title": "14.3 Annotated Student Sample: “Healthy Diets from Sustainable Sources Can Save the Earth” by Lily Tran",
+      "page": 479
+    },
+    {
+      "level": 1,
+      "title": "14.4 Writing Process: Informing and Analyzing",
+      "page": 482
+    },
+    {
+      "level": 1,
+      "title": "Further Reading",
+      "page": 491
+    },
+    {
+      "level": 1,
+      "title": "Works Cited",
+      "page": 491
+    },
+    {
+      "level": 0,
+      "title": "Chapter 15 Case Study Profile: What One Person Says About All",
+      "page": 493
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 493
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 493
+    },
+    {
+      "level": 1,
+      "title": "15.1 Tracing a Broad Issue in the Individual",
+      "page": 494
+    },
+    {
+      "level": 1,
+      "title": "15.2 Trailblazer",
+      "page": 495
+    },
+    {
+      "level": 1,
+      "title": "15.3 Glance at Genre: Observation, Description, and Analysis",
+      "page": 498
+    },
+    {
+      "level": 1,
+      "title": "15.4 Annotated Sample Reading: Case Study on Louis Victor \"Tan\" Leborgne",
+      "page": 499
+    },
+    {
+      "level": 1,
+      "title": "15.5 Writing Process: Thinking Critically About How People and Language Interact",
+      "page": 503
+    },
+    {
+      "level": 1,
+      "title": "15.6 Editing Focus: Words Often Confused",
+      "page": 516
+    },
+    {
+      "level": 1,
+      "title": "15.7 Evaluation: Presentation and Analysis of Case Study",
+      "page": 519
+    },
+    {
+      "level": 1,
+      "title": "15.8 Spotlight on … Applied Linguistics",
+      "page": 522
+    },
+    {
+      "level": 1,
+      "title": "15.9 Portfolio: Your Own Uses of Language",
+      "page": 524
+    },
+    {
+      "level": 1,
+      "title": "Further Reading",
+      "page": 525
+    },
+    {
+      "level": 1,
+      "title": "Works Cited",
+      "page": 525
+    },
+    {
+      "level": 1,
+      "title": "Unit 3 Unit Introduction",
+      "page": 526
+    },
+    {
+      "level": 0,
+      "title": "Unit 3 Navigating Rhetoric in Real Life",
+      "page": 526
+    },
+    {
+      "level": 0,
+      "title": "Chapter 16 Print or Textual Analysis: What You Read",
+      "page": 527
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 527
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 527
+    },
+    {
+      "level": 1,
+      "title": "16.1 An Author’s Choices: What Text Says and How It Says It",
+      "page": 528
+    },
+    {
+      "level": 1,
+      "title": "16.2 Trailblazer",
+      "page": 529
+    },
+    {
+      "level": 1,
+      "title": "16.3 Glance at Genre: Print or Textual Analysis",
+      "page": 531
+    },
+    {
+      "level": 1,
+      "title": "16.4 Annotated Student Sample: \"Artists at Work\" by Gwyn Garrison",
+      "page": 533
+    },
+    {
+      "level": 1,
+      "title": "16.5 Writing Process: Thinking Critically About Text",
+      "page": 541
+    },
+    {
+      "level": 1,
+      "title": "16.6 Editing Focus: Literary Works Live in the Present",
+      "page": 555
+    },
+    {
+      "level": 1,
+      "title": "16.7 Evaluation: Self-Directed Assessment",
+      "page": 556
+    },
+    {
+      "level": 1,
+      "title": "16.8 Spotlight on … Humanities",
+      "page": 558
+    },
+    {
+      "level": 1,
+      "title": "16.9 Portfolio: The Academic and the Personal",
+      "page": 560
+    },
+    {
+      "level": 1,
+      "title": "Further Reading",
+      "page": 561
+    },
+    {
+      "level": 1,
+      "title": "Works Cited",
+      "page": 561
+    },
+    {
+      "level": 0,
+      "title": "Chapter 17 Image Analysis: What You See",
+      "page": 563
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 563
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 563
+    },
+    {
+      "level": 1,
+      "title": "17.1 “Reading” Images",
+      "page": 564
+    },
+    {
+      "level": 1,
+      "title": "17.2 Trailblazer",
+      "page": 574
+    },
+    {
+      "level": 1,
+      "title": "17.3 Glance at Genre: Relationship Between Image and Rhetoric",
+      "page": 576
+    },
+    {
+      "level": 1,
+      "title": "17.4 Annotated Student Sample: “Hints of the Homoerotic” by Leo Davis",
+      "page": 579
+    },
+    {
+      "level": 1,
+      "title": "17.5 Writing Process: Thinking Critically and Writing Persuasively About Images",
+      "page": 583
+    },
+    {
+      "level": 1,
+      "title": "17.6 Editing Focus: Descriptive Diction",
+      "page": 592
+    },
+    {
+      "level": 1,
+      "title": "17.7 Evaluation: Relationship Between Analysis and Image",
+      "page": 593
+    },
+    {
+      "level": 1,
+      "title": "17.8 Spotlight on … Video and Film",
+      "page": 595
+    },
+    {
+      "level": 1,
+      "title": "17.9 Portfolio: Interplay Between Text and Image",
+      "page": 598
+    },
+    {
+      "level": 1,
+      "title": "Further Reading",
+      "page": 600
+    },
+    {
+      "level": 1,
+      "title": "Works Cited",
+      "page": 600
+    },
+    {
+      "level": 0,
+      "title": "Chapter 18 Multimodal and Online Writing: Creative Interaction between Text and Image",
+      "page": 603
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 603
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 603
+    },
+    {
+      "level": 1,
+      "title": "18.1 Mixing Genres and Modes",
+      "page": 605
+    },
+    {
+      "level": 1,
+      "title": "18.2 Trailblazer",
+      "page": 608
+    },
+    {
+      "level": 1,
+      "title": "18.3 Glance at Genre: Genre, Audience, Purpose, Organization",
+      "page": 609
+    },
+    {
+      "level": 1,
+      "title": "18.4 Annotated Sample Reading: “Celebrating a Win-Win” by Alexandra Dapolito Dunn",
+      "page": 615
+    },
+    {
+      "level": 1,
+      "title": "18.5 Writing Process: Create a Multimodal Advocacy Project",
+      "page": 617
+    },
+    {
+      "level": 1,
+      "title": "18.6 Evaluation: Transitions",
+      "page": 632
+    },
+    {
+      "level": 1,
+      "title": "18.7 Spotlight on . . . Technology",
+      "page": 636
+    },
+    {
+      "level": 1,
+      "title": "18.8 Portfolio: Multimodalism",
+      "page": 640
+    },
+    {
+      "level": 1,
+      "title": "Further Reading",
+      "page": 642
+    },
+    {
+      "level": 1,
+      "title": "Works Cited",
+      "page": 642
+    },
+    {
+      "level": 0,
+      "title": "Chapter 19 Scripting for the Public Forum: Writing to Speak",
+      "page": 643
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 643
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 643
+    },
+    {
+      "level": 1,
+      "title": "19.1 Writing, Speaking, and Activism",
+      "page": 644
+    },
+    {
+      "level": 1,
+      "title": "19.2 Trailblazer",
+      "page": 649
+    },
+    {
+      "level": 1,
+      "title": "19.3 Glance at Genre: Language Performance and Visuals",
+      "page": 651
+    },
+    {
+      "level": 1,
+      "title": "19.4 Annotated Student Sample: “Are New DOT Regulations Discriminatory?” by Zain A. Kumar",
+      "page": 653
+    },
+    {
+      "level": 1,
+      "title": "19.5 Writing Process: Writing to Speak",
+      "page": 656
+    },
+    {
+      "level": 1,
+      "title": "19.6 Evaluation: Bridging Writing and Speaking",
+      "page": 667
+    },
+    {
+      "level": 1,
+      "title": "19.7 Spotlight on … Delivery/Public Speaking",
+      "page": 669
+    },
+    {
+      "level": 1,
+      "title": "19.8 Portfolio: Everyday Rhetoric, Rhetoric Every Day",
+      "page": 673
+    },
+    {
+      "level": 1,
+      "title": "Further Reading",
+      "page": 674
+    },
+    {
+      "level": 1,
+      "title": "Works Cited",
+      "page": 674
+    },
+    {
+      "level": 0,
+      "title": "Chapter 20 Portfolio Reflection: Your Growth as a Writer",
+      "page": 677
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 677
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 677
+    },
+    {
+      "level": 1,
+      "title": "20.1 Thinking Critically about Your Semester",
+      "page": 678
+    },
+    {
+      "level": 1,
+      "title": "20.2 Trailblazer",
+      "page": 678
+    },
+    {
+      "level": 1,
+      "title": "20.3 Glance at Genre: Purpose and Structure",
+      "page": 680
+    },
+    {
+      "level": 1,
+      "title": "20.4 Annotated Sample Reading: “Don’t Expect Congrats” by Dale Trumbore",
+      "page": 682
+    },
+    {
+      "level": 1,
+      "title": "20.5 Writing Process: Looking Back, Looking Forward",
+      "page": 687
+    },
+    {
+      "level": 1,
+      "title": "20.6 Editing Focus: Pronouns",
+      "page": 693
+    },
+    {
+      "level": 1,
+      "title": "20.7 Evaluation: Evaluating Self-Reflection",
+      "page": 697
+    },
+    {
+      "level": 1,
+      "title": "20.8 Spotlight on … Pronouns in Context",
+      "page": 698
+    },
+    {
+      "level": 1,
+      "title": "Further Reading",
+      "page": 701
+    },
+    {
+      "level": 1,
+      "title": "Works Cited",
+      "page": 701
+    },
+    {
+      "level": 0,
+      "title": "Handbook",
+      "page": 703
+    },
+    {
+      "level": 1,
+      "title": "Outline",
+      "page": 703
+    },
+    {
+      "level": 1,
+      "title": "H 1 . Introduction",
+      "page": 703
+    },
+    {
+      "level": 1,
+      "title": "H 2 . Paragraphs and Transitions",
+      "page": 703
+    },
+    {
+      "level": 1,
+      "title": "H 3 . Clear and Effective Sentences",
+      "page": 706
+    },
+    {
+      "level": 1,
+      "title": "H 4 . Sentence Errors",
+      "page": 710
+    },
+    {
+      "level": 1,
+      "title": "H 5 . Words and Language",
+      "page": 713
+    },
+    {
+      "level": 1,
+      "title": "H 6 . Point of View",
+      "page": 717
+    },
+    {
+      "level": 1,
+      "title": "H 7 . Verbs",
+      "page": 718
+    },
+    {
+      "level": 1,
+      "title": "H 8 . Pronouns",
+      "page": 723
+    },
+    {
+      "level": 1,
+      "title": "H 9 . Punctuation",
+      "page": 726
+    },
+    {
+      "level": 1,
+      "title": "H 10 . Mechanics",
+      "page": 730
+    },
+    {
+      "level": 1,
+      "title": "H 11 . Quotations",
+      "page": 731
+    },
+    {
+      "level": 1,
+      "title": "H 12 . Index and Guide to Documentation",
+      "page": 734
+    },
+    {
+      "level": 1,
+      "title": "H 13 . MLA Documentation and Format",
+      "page": 739
+    },
+    {
+      "level": 1,
+      "title": "H 14 . APA Documentation and Format",
+      "page": 753
+    },
+    {
+      "level": 1,
+      "title": "H 15 . Further Reading",
+      "page": 762
+    },
+    {
+      "level": 1,
+      "title": "H 16 . Works Cited",
+      "page": 762
+    },
+    {
+      "level": 0,
+      "title": "Index",
+      "page": 765
+    }
+  ],
+  "description": "Writing Guide with Handbook aligns to the goals, topics, and objectives of many first-year writing and composition courses. It is organized according to relevant genres, and focuses on the writing process, effective writing practices or strategies—including graphic organizers, writing frames, and word banks to support visual learning—and conventions of usage and style. The text includes an editing and documentation handbook, which provides information on grammar and mechanics, common usage errors, and citation styles.Writing Guide with Handbook breaks down barriers in the field of composition by offering an inviting and inclusive approach to students of all intersectional identities. To meet this goal, the text creates a reciprocal relationship between everyday rhetoric and the evolving world of academia. Writing Guide with Handbook builds on students’ life experiences and their participation in rhetorical communities within the familiar contexts of personal interaction and social medi",
+  "toc_source": "pdf_outline"
+}

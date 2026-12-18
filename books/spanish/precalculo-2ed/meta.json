@@ -1,0 +1,771 @@
+{
+  "title": "Precálculo 2ed",
+  "slug": "precalculo-2ed",
+  "openstax_id": 597,
+  "language": "es",
+  "authors": [
+    "Jay Abramson",
+    "Valeree Falduto",
+    "Rachael Gross",
+    "David Lippman",
+    "Melonie Rasmussen",
+    "Rick Norwood",
+    "Nicholas Belloit",
+    "Jean-Marie Magnier",
+    "Harold Whipple",
+    "Christina Fernandez"
+  ],
+  "subjects": [
+    "Math"
+  ],
+  "primary_subject": "Spanish",
+  "k12_subjects": [],
+  "cte_pathways": [],
+  "book_state": "live",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_from_pdf": "CC BY 4.0",
+  "isbn_digital": "978-1-951693-55-8",
+  "isbn_print": null,
+  "official_web_url": "https://openstax.org/details/books/precálculo-2ed",
+  "online_reader_url": "https://openstax.org/books/prec%C3%A1lculo-2ed/pages/1-introduccion",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/Precalculo_2ed-WEB_R2h7jtX.pdf",
+  "pdf_filename": "precalculo-2ed.pdf",
+  "pdf_bytes": 104457432,
+  "page_count": 1531,
+  "word_count": 345279,
+  "text_paths": [
+    "books/spanish/precalculo-2ed/text.txt"
+  ],
+  "markdown_paths": [
+    "books/spanish/precalculo-2ed/book.md"
+  ],
+  "chapters": [
+    "Capítulo 1 Funciones",
+    "Capítulo 2 Funciones lineales",
+    "Capítulo 3 Funciones polinómicas y racionales",
+    "Capítulo 4 Funciones exponenciales y logarítmicas",
+    "Capítulo 5 Funciones trigonométricas",
+    "Capítulo 6 Funciones periódicas",
+    "Capítulo 7 Identidades trigonométricas y ecuaciones",
+    "Capítulo 8 Otras aplicaciones de la Trigonometría",
+    "Capítulo 9 Sistemas de ecuaciones e inecuaciones",
+    "Capítulo 10 Geometría analítica",
+    "Capítulo 11 Secuencia, probabilidad y teoría del recuento",
+    "Capítulo 12 Introducción a Cálculo"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contenido",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Prefacio",
+      "page": 11
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 1 Funciones",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "1.1 Funciones y notación de funciones",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "1.2 Dominio y rango",
+      "page": 44
+    },
+    {
+      "level": 1,
+      "title": "1.3 Tasas de variación y comportamiento de los gráficos",
+      "page": 66
+    },
+    {
+      "level": 1,
+      "title": "1.4 Composición de las funciones",
+      "page": 83
+    },
+    {
+      "level": 1,
+      "title": "1.5 Transformación de funciones",
+      "page": 100
+    },
+    {
+      "level": 1,
+      "title": "1.6 Funciones de valor absoluto",
+      "page": 134
+    },
+    {
+      "level": 1,
+      "title": "1.7 Funciones inversas",
+      "page": 147
+    },
+    {
+      "level": 1,
+      "title": "Revisión del capítulo",
+      "page": 163
+    },
+    {
+      "level": 1,
+      "title": "Ejercicios",
+      "page": 167
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 2 Funciones lineales",
+      "page": 177
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 177
+    },
+    {
+      "level": 1,
+      "title": "2.1 Funciones lineales",
+      "page": 178
+    },
+    {
+      "level": 1,
+      "title": "2.2 Gráficos de funciones lineales",
+      "page": 200
+    },
+    {
+      "level": 1,
+      "title": "2.3 Modelado con funciones lineales",
+      "page": 226
+    },
+    {
+      "level": 1,
+      "title": "2.4 Ajuste de modelos lineales a los datos",
+      "page": 241
+    },
+    {
+      "level": 1,
+      "title": "Revisión del capítulo",
+      "page": 258
+    },
+    {
+      "level": 1,
+      "title": "Ejercicios",
+      "page": 260
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 3 Funciones polinómicas y racionales",
+      "page": 271
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 271
+    },
+    {
+      "level": 1,
+      "title": "3.1 Números complejos",
+      "page": 272
+    },
+    {
+      "level": 1,
+      "title": "3.2 Funciones cuadráticas",
+      "page": 283
+    },
+    {
+      "level": 1,
+      "title": "3.3 Funciones potencia y funciones polinómicas",
+      "page": 305
+    },
+    {
+      "level": 1,
+      "title": "3.4 Gráfico de funciones polinómicas",
+      "page": 326
+    },
+    {
+      "level": 1,
+      "title": "3.5 Dividir polinomios",
+      "page": 350
+    },
+    {
+      "level": 1,
+      "title": "3.6 Ceros de funciones polinómicas",
+      "page": 361
+    },
+    {
+      "level": 1,
+      "title": "3.7 Funciones racionales",
+      "page": 376
+    },
+    {
+      "level": 1,
+      "title": "3.8 Inversas y funciones radicales",
+      "page": 403
+    },
+    {
+      "level": 1,
+      "title": "3.9 Modelado mediante la variación",
+      "page": 417
+    },
+    {
+      "level": 1,
+      "title": "Revisión del capítulo",
+      "page": 428
+    },
+    {
+      "level": 1,
+      "title": "Ejercicios",
+      "page": 432
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 4 Funciones exponenciales y logarítmicas",
+      "page": 439
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 439
+    },
+    {
+      "level": 1,
+      "title": "4.1 Funciones exponenciales",
+      "page": 440
+    },
+    {
+      "level": 1,
+      "title": "4.2 Gráficos de funciones exponenciales",
+      "page": 460
+    },
+    {
+      "level": 1,
+      "title": "4.3 Funciones logarítmicas",
+      "page": 477
+    },
+    {
+      "level": 1,
+      "title": "4.4 Gráficos de funciones logarítmicas",
+      "page": 487
+    },
+    {
+      "level": 1,
+      "title": "4.5 Propiedades logarítmicas",
+      "page": 509
+    },
+    {
+      "level": 1,
+      "title": "4.6 Ecuaciones exponenciales y logarítmicas",
+      "page": 521
+    },
+    {
+      "level": 1,
+      "title": "4.7 Modelos exponenciales y logarítmicos",
+      "page": 534
+    },
+    {
+      "level": 1,
+      "title": "4.8 Ajustar modelos exponenciales a los datos",
+      "page": 555
+    },
+    {
+      "level": 1,
+      "title": "Revisión del capítulo",
+      "page": 574
+    },
+    {
+      "level": 1,
+      "title": "Ejercicios",
+      "page": 580
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 5 Funciones trigonométricas",
+      "page": 591
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 591
+    },
+    {
+      "level": 1,
+      "title": "5.1 Ángulos",
+      "page": 592
+    },
+    {
+      "level": 1,
+      "title": "5.2 Círculo unitario: funciones seno y coseno",
+      "page": 616
+    },
+    {
+      "level": 1,
+      "title": "5.3 Las otras funciones trigonométricas",
+      "page": 639
+    },
+    {
+      "level": 1,
+      "title": "5.4 Trigonometría de triángulos rectángulos",
+      "page": 656
+    },
+    {
+      "level": 1,
+      "title": "Revisión del capítulo",
+      "page": 670
+    },
+    {
+      "level": 1,
+      "title": "Ejercicios",
+      "page": 673
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 6 Funciones periódicas",
+      "page": 677
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 677
+    },
+    {
+      "level": 1,
+      "title": "6.1 Gráficos de las funciones seno y coseno",
+      "page": 677
+    },
+    {
+      "level": 1,
+      "title": "6.2 Gráficos de las otras funciones trigonométricas",
+      "page": 697
+    },
+    {
+      "level": 1,
+      "title": "6.3 Funciones trigonométricas inversas",
+      "page": 719
+    },
+    {
+      "level": 1,
+      "title": "Revisión del capítulo",
+      "page": 733
+    },
+    {
+      "level": 1,
+      "title": "Ejercicios",
+      "page": 734
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 7 Identidades trigonométricas y ecuaciones",
+      "page": 741
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 741
+    },
+    {
+      "level": 1,
+      "title": "7.1 Resolver ecuaciones trigonométricas con identidades",
+      "page": 742
+    },
+    {
+      "level": 1,
+      "title": "7.2 Identidades de suma y resta",
+      "page": 752
+    },
+    {
+      "level": 1,
+      "title": "7.3 Fórmulas del ángulo doble, el ángulo medio y la reducción",
+      "page": 768
+    },
+    {
+      "level": 1,
+      "title": "7.4 Fórmulas de suma a producto y de producto a suma",
+      "page": 782
+    },
+    {
+      "level": 1,
+      "title": "7.5 Resolver ecuaciones trigonométricas",
+      "page": 790
+    },
+    {
+      "level": 1,
+      "title": "7.6 Modelado con funciones trigonométricas",
+      "page": 806
+    },
+    {
+      "level": 1,
+      "title": "Revisión del capítulo",
+      "page": 831
+    },
+    {
+      "level": 1,
+      "title": "Ejercicios",
+      "page": 835
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 8 Otras aplicaciones de la Trigonometría",
+      "page": 841
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 841
+    },
+    {
+      "level": 1,
+      "title": "8.1 Triángulos no rectángulos: ley de senos",
+      "page": 841
+    },
+    {
+      "level": 1,
+      "title": "8.2 Triángulos no rectángulos: ley de cosenos",
+      "page": 859
+    },
+    {
+      "level": 1,
+      "title": "8.3 Coordenadas polares",
+      "page": 872
+    },
+    {
+      "level": 1,
+      "title": "8.4 Coordenadas polares: gráficos",
+      "page": 886
+    },
+    {
+      "level": 1,
+      "title": "8.5 Forma polar de los números complejos",
+      "page": 907
+    },
+    {
+      "level": 1,
+      "title": "8.6 Ecuaciones paramétricas",
+      "page": 918
+    },
+    {
+      "level": 1,
+      "title": "8.7 Ecuaciones paramétricas: gráficos",
+      "page": 932
+    },
+    {
+      "level": 1,
+      "title": "8.8 Vectores",
+      "page": 946
+    },
+    {
+      "level": 1,
+      "title": "Revisión del capítulo",
+      "page": 970
+    },
+    {
+      "level": 1,
+      "title": "Ejercicios",
+      "page": 974
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 9 Sistemas de ecuaciones e inecuaciones",
+      "page": 981
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 981
+    },
+    {
+      "level": 1,
+      "title": "9.1 Sistemas de ecuaciones lineales: dos variables",
+      "page": 982
+    },
+    {
+      "level": 1,
+      "title": "9.2 Sistemas de ecuaciones lineales: tres variables",
+      "page": 1002
+    },
+    {
+      "level": 1,
+      "title": "9.3 Sistemas de ecuaciones e inecuaciones no lineales: dos variables",
+      "page": 1015
+    },
+    {
+      "level": 1,
+      "title": "9.4 Fracciones parciales",
+      "page": 1027
+    },
+    {
+      "level": 1,
+      "title": "9.5 Matrices y operaciones con matrices",
+      "page": 1038
+    },
+    {
+      "level": 1,
+      "title": "9.6 Resolver sistemas con eliminación de Gauss-Jordan",
+      "page": 1051
+    },
+    {
+      "level": 1,
+      "title": "9.7 Resolver sistemas con inversas",
+      "page": 1065
+    },
+    {
+      "level": 1,
+      "title": "9.8 Resolver sistemas con la regla de Cramer",
+      "page": 1081
+    },
+    {
+      "level": 1,
+      "title": "Revisión del capítulo",
+      "page": 1095
+    },
+    {
+      "level": 1,
+      "title": "Ejercicios",
+      "page": 1099
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 10 Geometría analítica",
+      "page": 1105
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 1105
+    },
+    {
+      "level": 1,
+      "title": "10.1 La elipse",
+      "page": 1106
+    },
+    {
+      "level": 1,
+      "title": "10.2 La hipérbola",
+      "page": 1124
+    },
+    {
+      "level": 1,
+      "title": "10.3 La parábola",
+      "page": 1142
+    },
+    {
+      "level": 1,
+      "title": "10.4 Rotación de ejes",
+      "page": 1157
+    },
+    {
+      "level": 1,
+      "title": "10.5 Secciones cónicas en coordenadas polares",
+      "page": 1173
+    },
+    {
+      "level": 1,
+      "title": "Revisión del capítulo",
+      "page": 1184
+    },
+    {
+      "level": 1,
+      "title": "Ejercicios",
+      "page": 1186
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 11 Secuencia, probabilidad y teoría del recuento",
+      "page": 1191
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 1191
+    },
+    {
+      "level": 1,
+      "title": "11.1 Secuencias y sus notaciones",
+      "page": 1192
+    },
+    {
+      "level": 1,
+      "title": "11.2 Secuencias aritméticas",
+      "page": 1207
+    },
+    {
+      "level": 1,
+      "title": "11.3 Secuencias geométricas",
+      "page": 1219
+    },
+    {
+      "level": 1,
+      "title": "11.4 Series y sus notaciones",
+      "page": 1229
+    },
+    {
+      "level": 1,
+      "title": "11.5 Principios de conteo",
+      "page": 1244
+    },
+    {
+      "level": 1,
+      "title": "11.6 Teorema del binomio",
+      "page": 1256
+    },
+    {
+      "level": 1,
+      "title": "11.7 Probabilidad",
+      "page": 1263
+    },
+    {
+      "level": 1,
+      "title": "Revisión del capítulo",
+      "page": 1275
+    },
+    {
+      "level": 1,
+      "title": "Ejercicios",
+      "page": 1278
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 12 Introducción a Cálculo",
+      "page": 1285
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 1285
+    },
+    {
+      "level": 1,
+      "title": "12.1 Hallar los límites: enfoques numéricos y gráficos",
+      "page": 1285
+    },
+    {
+      "level": 1,
+      "title": "12.2 Hallar los límites: propiedades de los límites",
+      "page": 1299
+    },
+    {
+      "level": 1,
+      "title": "12.3 Continuidad",
+      "page": 1310
+    },
+    {
+      "level": 1,
+      "title": "12.4 Derivadas",
+      "page": 1325
+    },
+    {
+      "level": 1,
+      "title": "Revisión del capítulo",
+      "page": 1350
+    },
+    {
+      "level": 1,
+      "title": "Ejercicios",
+      "page": 1352
+    },
+    {
+      "level": 0,
+      "title": "Apéndice A Funciones e identidades básicas",
+      "page": 1359
+    },
+    {
+      "level": 1,
+      "title": "Gráficos de funciones matriz",
+      "page": 1359
+    },
+    {
+      "level": 1,
+      "title": "Gráficos de las funciones trigonométricas",
+      "page": 1360
+    },
+    {
+      "level": 1,
+      "title": "Identidades trigonométricas",
+      "page": 1361
+    },
+    {
+      "level": 0,
+      "title": "Clave de respuestas",
+      "page": 1365
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 1",
+      "page": 1365
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 2",
+      "page": 1384
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 3",
+      "page": 1392
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 4",
+      "page": 1412
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 5",
+      "page": 1433
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 6",
+      "page": 1440
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 7",
+      "page": 1454
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 8",
+      "page": 1465
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 9",
+      "page": 1483
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 10",
+      "page": 1494
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 11",
+      "page": 1508
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 12",
+      "page": 1520
+    },
+    {
+      "level": 0,
+      "title": "Índice",
+      "page": 1527
+    },
+    {
+      "level": 0,
+      "title": "Blank Page",
+      "page": 2
+    }
+  ],
+  "description": "Precálculo 2ed es adaptable y está diseñado para satisfacer las necesidades de diversos cursos de precálculo. Es un texto integral que abarca más temas que un curso típico de precálculo de un semestre. El contenido está organizado por objetivos de aprendizaje claramente definidos e incluye ejemplos prácticos que demuestran enfoques de resolución de problemas de una forma accesible.Si se encuentra con una pantalla blanca mientras intenta acceder a su libro de texto de Openstax, nuestros desarrolladores sugieren que cierre todas las pestañas abiertas de Openstax.org e intente recargar el libro.",
+  "toc_source": "pdf_outline"
+}

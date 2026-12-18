@@ -1,0 +1,1341 @@
+{
+  "title": "Principles of Accounting, Volume 2: Managerial Accounting",
+  "slug": "principles-managerial-accounting",
+  "openstax_id": 292,
+  "language": "en",
+  "authors": [
+    "Mitchell Franklin",
+    "Patty Graybeal",
+    "Dixon Cooper",
+    "LuAnn Bean",
+    "Ian Burt",
+    "Shana Carr",
+    "David T. Collins",
+    "Shawna Coram",
+    "Kenneth Creech",
+    "Alan Czyzewski",
+    "Michael Gauci",
+    "Cindy Greenman",
+    "Michael Haselkorn",
+    "Christine Irujo",
+    "Cynthia Johnson",
+    "Cynthia Khanlarian",
+    "Terri Lukshaitis",
+    "Debra Luna",
+    "Bill Nantz",
+    "Tatyana Pashnyak",
+    "Brian Pusateri",
+    "Ellen Rackas",
+    "Marianne Rexer",
+    "Roslyn Roberts",
+    "Rebecca Rosner",
+    "Jeffrey J. Sabolish",
+    "Jason E. Swartzlander",
+    "Diane Tanner",
+    "Mark M. Ulrich",
+    "Janis Weber",
+    "Linda Williams",
+    "Darryl Woolley"
+  ],
+  "subjects": [
+    "Business"
+  ],
+  "primary_subject": "Business",
+  "k12_subjects": [
+    {
+      "category": "Career and Technical Education",
+      "name": "Business"
+    },
+    {
+      "category": "Career and Technical Education",
+      "name": "Career & Technical Education"
+    }
+  ],
+  "cte_pathways": [
+    "Business",
+    "Career & Technical Education"
+  ],
+  "book_state": "live",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY-NC-SA 4.0",
+  "isbn_digital": "978-1-947172-59-3",
+  "isbn_print": "978-1-947172-60-9",
+  "official_web_url": "https://openstax.org/details/books/principles-managerial-accounting",
+  "online_reader_url": "https://openstax.org/books/principles-managerial-accounting/pages/1-why-it-matters",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/principles-managerial-accounting_-_WEB.pdf",
+  "pdf_filename": "principles-managerial-accounting.pdf",
+  "pdf_bytes": 89822467,
+  "page_count": 677,
+  "word_count": 262442,
+  "text_paths": [
+    "books/business/principles-managerial-accounting/text.txt"
+  ],
+  "markdown_paths": [
+    "books/business/principles-managerial-accounting/book.md"
+  ],
+  "chapters": [
+    "Chapter 1 Accounting as a Tool for Managers",
+    "Chapter 2 Building Blocks of Managerial Accounting",
+    "Chapter 3 Cost-Volume-Profit Analysis",
+    "Chapter 4 Job Order Costing",
+    "Chapter 5 Process Costing",
+    "Chapter 6 Activity-Based, Variable, and Absorption Costing",
+    "Chapter 7 Budgeting",
+    "Chapter 8 Standard Costs and Variances",
+    "Chapter 9 Responsibility Accounting and Decentralization",
+    "Chapter 10 Short-Term Decision Making",
+    "Chapter 11 Capital Budgeting Decisions",
+    "Chapter 12 Balanced Scorecard and Other Performance Measures",
+    "Chapter 13 Sustainability Reporting"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contents",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 13
+    },
+    {
+      "level": 1,
+      "title": "About OpenStax",
+      "page": 13
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1 Accounting as a Tool for Managers",
+      "page": 23
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 23
+    },
+    {
+      "level": 1,
+      "title": "Why It Matters",
+      "page": 23
+    },
+    {
+      "level": 1,
+      "title": "1.1 Define Managerial Accounting and Identify the Three Primary Responsibilities of Management",
+      "page": 24
+    },
+    {
+      "level": 1,
+      "title": "1.2 Distinguish between Financial and Managerial Accounting",
+      "page": 32
+    },
+    {
+      "level": 1,
+      "title": "1.3 Explain the Primary Roles and Skills Required of Managerial Accountants",
+      "page": 39
+    },
+    {
+      "level": 1,
+      "title": "1.4 Describe the Role of the Institute of Management Accountants and the Use of Ethical Standards",
+      "page": 48
+    },
+    {
+      "level": 1,
+      "title": "1.5 Describe Trends in Today’s Business Environment and Analyze Their Impact on Accounting",
+      "page": 52
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 63
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 65
+    },
+    {
+      "level": 1,
+      "title": "Multiple Choice",
+      "page": 67
+    },
+    {
+      "level": 1,
+      "title": "Questions",
+      "page": 70
+    },
+    {
+      "level": 1,
+      "title": "Exercise Set A",
+      "page": 71
+    },
+    {
+      "level": 1,
+      "title": "Exercise Set B",
+      "page": 73
+    },
+    {
+      "level": 1,
+      "title": "Thought Provokers",
+      "page": 75
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2 Building Blocks of Managerial Accounting",
+      "page": 77
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 77
+    },
+    {
+      "level": 1,
+      "title": "Why It Matters",
+      "page": 77
+    },
+    {
+      "level": 1,
+      "title": "2.1 Distinguish between Merchandising, Manufacturing, and Service Organizations",
+      "page": 78
+    },
+    {
+      "level": 1,
+      "title": "2.2 Identify and Apply Basic Cost Behavior Patterns",
+      "page": 88
+    },
+    {
+      "level": 1,
+      "title": "2.3 Estimate a Variable and Fixed Cost Equation and Predict Future Costs",
+      "page": 105
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 114
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 114
+    },
+    {
+      "level": 1,
+      "title": "Multiple Choice",
+      "page": 115
+    },
+    {
+      "level": 1,
+      "title": "Questions",
+      "page": 117
+    },
+    {
+      "level": 1,
+      "title": "Exercise Set A",
+      "page": 118
+    },
+    {
+      "level": 1,
+      "title": "Exercise Set B",
+      "page": 121
+    },
+    {
+      "level": 1,
+      "title": "Problem Set A",
+      "page": 123
+    },
+    {
+      "level": 1,
+      "title": "Problem Set B",
+      "page": 125
+    },
+    {
+      "level": 1,
+      "title": "Thought Provokers",
+      "page": 127
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3 Cost-Volume-Profit Analysis",
+      "page": 129
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 129
+    },
+    {
+      "level": 1,
+      "title": "Why It Matters",
+      "page": 129
+    },
+    {
+      "level": 1,
+      "title": "3.1 Explain Contribution Margin and Calculate Contribution Margin per Unit, Contribution Margin Ratio, and Total Contribution Margin",
+      "page": 130
+    },
+    {
+      "level": 1,
+      "title": "3.2 Calculate a Break-Even Point in Units and Dollars",
+      "page": 136
+    },
+    {
+      "level": 1,
+      "title": "3.3 Perform Break-Even Sensitivity Analysis for a Single Product Under Changing Business Situations",
+      "page": 147
+    },
+    {
+      "level": 1,
+      "title": "3.4 Perform Break-Even Sensitivity Analysis for a Multi-Product Environment Under Changing Business Situations",
+      "page": 154
+    },
+    {
+      "level": 1,
+      "title": "3.5 Calculate and Interpret a Company’s Margin of Safety and Operating Leverage",
+      "page": 158
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 164
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 164
+    },
+    {
+      "level": 1,
+      "title": "Multiple Choice",
+      "page": 165
+    },
+    {
+      "level": 1,
+      "title": "Questions",
+      "page": 168
+    },
+    {
+      "level": 1,
+      "title": "Exercise Set A",
+      "page": 169
+    },
+    {
+      "level": 1,
+      "title": "Exercise Set B",
+      "page": 171
+    },
+    {
+      "level": 1,
+      "title": "Problem Set A",
+      "page": 174
+    },
+    {
+      "level": 1,
+      "title": "Problem Set B",
+      "page": 177
+    },
+    {
+      "level": 1,
+      "title": "Thought Provokers",
+      "page": 179
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4 Job Order Costing",
+      "page": 181
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 181
+    },
+    {
+      "level": 1,
+      "title": "Why It Matters",
+      "page": 181
+    },
+    {
+      "level": 1,
+      "title": "4.1 Distinguish between Job Order Costing and Process Costing",
+      "page": 182
+    },
+    {
+      "level": 1,
+      "title": "4.2 Describe and Identify the Three Major Components of Product Costs under Job Order Costing",
+      "page": 189
+    },
+    {
+      "level": 1,
+      "title": "4.3 Use the Job Order Costing Method to Trace the Flow of Product Costs through the Inventory Accounts",
+      "page": 200
+    },
+    {
+      "level": 1,
+      "title": "4.4 Compute a Predetermined Overhead Rate and Apply Overhead to Production",
+      "page": 205
+    },
+    {
+      "level": 1,
+      "title": "4.5 Compute the Cost of a Job Using Job Order Costing",
+      "page": 209
+    },
+    {
+      "level": 1,
+      "title": "4.6 Determine and Dispose of Underapplied or Overapplied Overhead",
+      "page": 212
+    },
+    {
+      "level": 1,
+      "title": "4.7 Prepare Journal Entries for a Job Order Cost System",
+      "page": 215
+    },
+    {
+      "level": 1,
+      "title": "4.8 Explain How a Job Order Cost System Applies to a Nonmanufacturing Environment",
+      "page": 218
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 220
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 220
+    },
+    {
+      "level": 1,
+      "title": "Multiple Choice",
+      "page": 222
+    },
+    {
+      "level": 1,
+      "title": "Questions",
+      "page": 224
+    },
+    {
+      "level": 1,
+      "title": "Exercise Set A",
+      "page": 225
+    },
+    {
+      "level": 1,
+      "title": "Exercise Set B",
+      "page": 229
+    },
+    {
+      "level": 1,
+      "title": "Problem Set A",
+      "page": 233
+    },
+    {
+      "level": 1,
+      "title": "Problem Set B",
+      "page": 236
+    },
+    {
+      "level": 1,
+      "title": "Thought Provokers",
+      "page": 239
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5 Process Costing",
+      "page": 241
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 241
+    },
+    {
+      "level": 1,
+      "title": "Why It Matters",
+      "page": 241
+    },
+    {
+      "level": 1,
+      "title": "5.1 Compare and Contrast Job Order Costing and Process Costing",
+      "page": 241
+    },
+    {
+      "level": 1,
+      "title": "5.2 Explain and Identify Conversion Costs",
+      "page": 251
+    },
+    {
+      "level": 1,
+      "title": "5.3 Explain and Compute Equivalent Units and Total Cost of Production in an Initial Processing Stage",
+      "page": 253
+    },
+    {
+      "level": 1,
+      "title": "5.4 Explain and Compute Equivalent Units and Total Cost of Production in a Subsequent Processing Stage",
+      "page": 257
+    },
+    {
+      "level": 1,
+      "title": "5.5 Prepare Journal Entries for a Process Costing System",
+      "page": 259
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 264
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 264
+    },
+    {
+      "level": 1,
+      "title": "Multiple Choice",
+      "page": 265
+    },
+    {
+      "level": 1,
+      "title": "Questions",
+      "page": 268
+    },
+    {
+      "level": 1,
+      "title": "Exercise Set A",
+      "page": 269
+    },
+    {
+      "level": 1,
+      "title": "Exercise Set B",
+      "page": 271
+    },
+    {
+      "level": 1,
+      "title": "Problem Set A",
+      "page": 272
+    },
+    {
+      "level": 1,
+      "title": "Problem Set B",
+      "page": 275
+    },
+    {
+      "level": 1,
+      "title": "Thought Provokers",
+      "page": 278
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6 Activity-Based, Variable, and Absorption Costing",
+      "page": 279
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 279
+    },
+    {
+      "level": 1,
+      "title": "Why It Matters",
+      "page": 279
+    },
+    {
+      "level": 1,
+      "title": "6.1 Calculate Predetermined Overhead and Total Cost under the Traditional Allocation Method",
+      "page": 280
+    },
+    {
+      "level": 1,
+      "title": "6.2 Describe and Identify Cost Drivers",
+      "page": 284
+    },
+    {
+      "level": 1,
+      "title": "6.3 Calculate Activity-Based Product Costs",
+      "page": 286
+    },
+    {
+      "level": 1,
+      "title": "6.4 Compare and Contrast Traditional and Activity-Based Costing Systems",
+      "page": 293
+    },
+    {
+      "level": 1,
+      "title": "6.5 Compare and Contrast Variable and Absorption Costing",
+      "page": 296
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 305
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 305
+    },
+    {
+      "level": 1,
+      "title": "Multiple Choice",
+      "page": 306
+    },
+    {
+      "level": 1,
+      "title": "Questions",
+      "page": 309
+    },
+    {
+      "level": 1,
+      "title": "Exercise Set A",
+      "page": 309
+    },
+    {
+      "level": 1,
+      "title": "Exercise Set B",
+      "page": 312
+    },
+    {
+      "level": 1,
+      "title": "Problem Set A",
+      "page": 314
+    },
+    {
+      "level": 1,
+      "title": "Problem Set B",
+      "page": 320
+    },
+    {
+      "level": 1,
+      "title": "Thought Provokers",
+      "page": 325
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7 Budgeting",
+      "page": 327
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 327
+    },
+    {
+      "level": 1,
+      "title": "Why It Matters",
+      "page": 327
+    },
+    {
+      "level": 1,
+      "title": "7.1 Describe How and Why Managers Use Budgets",
+      "page": 328
+    },
+    {
+      "level": 1,
+      "title": "7.2 Prepare Operating Budgets",
+      "page": 335
+    },
+    {
+      "level": 1,
+      "title": "7.3 Prepare Financial Budgets",
+      "page": 341
+    },
+    {
+      "level": 1,
+      "title": "7.4 Prepare Flexible Budgets",
+      "page": 348
+    },
+    {
+      "level": 1,
+      "title": "7.5 Explain How Budgets Are Used to Evaluate Goals",
+      "page": 352
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 356
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 356
+    },
+    {
+      "level": 1,
+      "title": "Multiple Choice",
+      "page": 357
+    },
+    {
+      "level": 1,
+      "title": "Questions",
+      "page": 359
+    },
+    {
+      "level": 1,
+      "title": "Exercise Set A",
+      "page": 360
+    },
+    {
+      "level": 1,
+      "title": "Exercise Set B",
+      "page": 361
+    },
+    {
+      "level": 1,
+      "title": "Problem Set A",
+      "page": 363
+    },
+    {
+      "level": 1,
+      "title": "Problem Set B",
+      "page": 369
+    },
+    {
+      "level": 1,
+      "title": "Thought Provokers",
+      "page": 375
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8 Standard Costs and Variances",
+      "page": 377
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 377
+    },
+    {
+      "level": 1,
+      "title": "Why It Matters",
+      "page": 377
+    },
+    {
+      "level": 1,
+      "title": "8.1 Explain How and Why a Standard Cost Is Developed",
+      "page": 378
+    },
+    {
+      "level": 1,
+      "title": "8.2 Compute and Evaluate Materials Variances",
+      "page": 382
+    },
+    {
+      "level": 1,
+      "title": "8.3 Compute and Evaluate Labor Variances",
+      "page": 387
+    },
+    {
+      "level": 1,
+      "title": "8.4 Compute and Evaluate Overhead Variances",
+      "page": 392
+    },
+    {
+      "level": 1,
+      "title": "8.5 Describe How Companies Use Variance Analysis",
+      "page": 398
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 406
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 406
+    },
+    {
+      "level": 1,
+      "title": "Multiple Choice",
+      "page": 407
+    },
+    {
+      "level": 1,
+      "title": "Questions",
+      "page": 410
+    },
+    {
+      "level": 1,
+      "title": "Exercise Set A",
+      "page": 411
+    },
+    {
+      "level": 1,
+      "title": "Exercise Set B",
+      "page": 414
+    },
+    {
+      "level": 1,
+      "title": "Problem Set A",
+      "page": 416
+    },
+    {
+      "level": 1,
+      "title": "Problem Set B",
+      "page": 419
+    },
+    {
+      "level": 1,
+      "title": "Thought Provokers",
+      "page": 421
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9 Responsibility Accounting and Decentralization",
+      "page": 423
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 423
+    },
+    {
+      "level": 1,
+      "title": "Why It Matters",
+      "page": 423
+    },
+    {
+      "level": 1,
+      "title": "9.1 Differentiate between Centralized and Decentralized Management",
+      "page": 423
+    },
+    {
+      "level": 1,
+      "title": "9.2 Describe How Decision-Making Differs between Centralized and Decentralized Environments",
+      "page": 429
+    },
+    {
+      "level": 1,
+      "title": "9.3 Describe the Types of Responsibility Centers",
+      "page": 432
+    },
+    {
+      "level": 1,
+      "title": "9.4 Describe the Effects of Various Decisions on Performance Evaluation of Responsibility Centers",
+      "page": 444
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 452
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 453
+    },
+    {
+      "level": 1,
+      "title": "Multiple Choice",
+      "page": 454
+    },
+    {
+      "level": 1,
+      "title": "Questions",
+      "page": 456
+    },
+    {
+      "level": 1,
+      "title": "Exercise Set A",
+      "page": 458
+    },
+    {
+      "level": 1,
+      "title": "Exercise Set B",
+      "page": 460
+    },
+    {
+      "level": 1,
+      "title": "Problem Set A",
+      "page": 462
+    },
+    {
+      "level": 1,
+      "title": "Problem Set B",
+      "page": 466
+    },
+    {
+      "level": 1,
+      "title": "Thought Provokers",
+      "page": 469
+    },
+    {
+      "level": 0,
+      "title": "Chapter 10 Short-Term Decision Making",
+      "page": 471
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 471
+    },
+    {
+      "level": 1,
+      "title": "Why It Matters",
+      "page": 471
+    },
+    {
+      "level": 1,
+      "title": "10.1 Identify Relevant Information for Decision-Making",
+      "page": 472
+    },
+    {
+      "level": 1,
+      "title": "10.2 Evaluate and Determine Whether to Accept or Reject a Special Order",
+      "page": 478
+    },
+    {
+      "level": 1,
+      "title": "10.3 Evaluate and Determine Whether to Make or Buy a Component",
+      "page": 480
+    },
+    {
+      "level": 1,
+      "title": "10.4 Evaluate and Determine Whether to Keep or Discontinue a Segment or Product",
+      "page": 484
+    },
+    {
+      "level": 1,
+      "title": "10.5 Evaluate and Determine Whether to Sell or Process Further",
+      "page": 488
+    },
+    {
+      "level": 1,
+      "title": "10.6 Evaluate and Determine How to Make Decisions When Resources Are Constrained",
+      "page": 491
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 496
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 496
+    },
+    {
+      "level": 1,
+      "title": "Multiple Choice",
+      "page": 497
+    },
+    {
+      "level": 1,
+      "title": "Questions",
+      "page": 500
+    },
+    {
+      "level": 1,
+      "title": "Exercise Set A",
+      "page": 501
+    },
+    {
+      "level": 1,
+      "title": "Exercise Set B",
+      "page": 504
+    },
+    {
+      "level": 1,
+      "title": "Problem Set A",
+      "page": 506
+    },
+    {
+      "level": 1,
+      "title": "Problem Set B",
+      "page": 510
+    },
+    {
+      "level": 1,
+      "title": "Thought Provokers",
+      "page": 515
+    },
+    {
+      "level": 0,
+      "title": "Chapter 11 Capital Budgeting Decisions",
+      "page": 517
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 517
+    },
+    {
+      "level": 1,
+      "title": "Why It Matters",
+      "page": 517
+    },
+    {
+      "level": 1,
+      "title": "11.1 Describe Capital Investment Decisions and How They Are Applied",
+      "page": 518
+    },
+    {
+      "level": 1,
+      "title": "11.2 Evaluate the Payback and Accounting Rate of Return in Capital Investment Decisions",
+      "page": 521
+    },
+    {
+      "level": 1,
+      "title": "11.3 Explain the Time Value of Money and Calculate Present and Future Values of Lump Sums and Annuities",
+      "page": 527
+    },
+    {
+      "level": 1,
+      "title": "11.4 Use Discounted Cash Flow Models to Make Capital Investment Decisions",
+      "page": 535
+    },
+    {
+      "level": 1,
+      "title": "11.5 Compare and Contrast Non-Time Value-Based Methods and Time Value-Based Methods in Capital Investment Decisions",
+      "page": 543
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 548
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 548
+    },
+    {
+      "level": 1,
+      "title": "Multiple Choice",
+      "page": 550
+    },
+    {
+      "level": 1,
+      "title": "Questions",
+      "page": 552
+    },
+    {
+      "level": 1,
+      "title": "Exercise Set A",
+      "page": 553
+    },
+    {
+      "level": 1,
+      "title": "Exercise Set B",
+      "page": 555
+    },
+    {
+      "level": 1,
+      "title": "Problem Set A",
+      "page": 558
+    },
+    {
+      "level": 1,
+      "title": "Problem Set B",
+      "page": 560
+    },
+    {
+      "level": 1,
+      "title": "Thought Provokers",
+      "page": 562
+    },
+    {
+      "level": 0,
+      "title": "Chapter 12 Balanced Scorecard and Other Performance Measures",
+      "page": 565
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 565
+    },
+    {
+      "level": 1,
+      "title": "Why It Matters",
+      "page": 565
+    },
+    {
+      "level": 1,
+      "title": "12.1 Explain the Importance of Performance Measurement",
+      "page": 566
+    },
+    {
+      "level": 1,
+      "title": "12.2 Identify the Characteristics of an Effective Performance Measure",
+      "page": 571
+    },
+    {
+      "level": 1,
+      "title": "12.3 Evaluate an Operating Segment or a Project Using Return on Investment, Residual Income, and Economic Value Added",
+      "page": 574
+    },
+    {
+      "level": 1,
+      "title": "12.4 Describe the Balanced Scorecard and Explain How It Is Used",
+      "page": 582
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 592
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 593
+    },
+    {
+      "level": 1,
+      "title": "Multiple Choice",
+      "page": 593
+    },
+    {
+      "level": 1,
+      "title": "Questions",
+      "page": 596
+    },
+    {
+      "level": 1,
+      "title": "Exercise Set A",
+      "page": 597
+    },
+    {
+      "level": 1,
+      "title": "Exercise Set B",
+      "page": 598
+    },
+    {
+      "level": 1,
+      "title": "Problem Set A",
+      "page": 600
+    },
+    {
+      "level": 1,
+      "title": "Problem Set B",
+      "page": 601
+    },
+    {
+      "level": 1,
+      "title": "Thought Provokers",
+      "page": 603
+    },
+    {
+      "level": 0,
+      "title": "Chapter 13 Sustainability Reporting",
+      "page": 605
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 605
+    },
+    {
+      "level": 1,
+      "title": "Why It Matters",
+      "page": 605
+    },
+    {
+      "level": 1,
+      "title": "13.1 Describe Sustainability and the Way It Creates Business Value",
+      "page": 606
+    },
+    {
+      "level": 1,
+      "title": "13.2 Identify User Needs for Information",
+      "page": 621
+    },
+    {
+      "level": 1,
+      "title": "13.3 Discuss Examples of Major Sustainability Initiatives",
+      "page": 626
+    },
+    {
+      "level": 1,
+      "title": "13.4 Future Issues in Sustainability",
+      "page": 630
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 633
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 633
+    },
+    {
+      "level": 1,
+      "title": "Multiple Choice",
+      "page": 635
+    },
+    {
+      "level": 1,
+      "title": "Questions",
+      "page": 637
+    },
+    {
+      "level": 1,
+      "title": "Thought Provokers",
+      "page": 637
+    },
+    {
+      "level": 0,
+      "title": "Appendix A Financial Statement Analysis",
+      "page": 639
+    },
+    {
+      "level": 1,
+      "title": "Financial Statement Analysis",
+      "page": 639
+    },
+    {
+      "level": 1,
+      "title": "Horizontal Analysis",
+      "page": 639
+    },
+    {
+      "level": 1,
+      "title": "Vertical Analysis",
+      "page": 641
+    },
+    {
+      "level": 1,
+      "title": "Overview of Financial Ratios",
+      "page": 643
+    },
+    {
+      "level": 1,
+      "title": "Advantages and Disadvantages of Financial Statement Analysis",
+      "page": 648
+    },
+    {
+      "level": 0,
+      "title": "Appendix B Time Value of Money",
+      "page": 651
+    },
+    {
+      "level": 1,
+      "title": "Present Value of $1 Table",
+      "page": 651
+    },
+    {
+      "level": 1,
+      "title": "Present Value of an Ordinary Annuity Table",
+      "page": 652
+    },
+    {
+      "level": 1,
+      "title": "Future Value of $1 Table",
+      "page": 652
+    },
+    {
+      "level": 1,
+      "title": "Future Value of an Ordinary Annuity Table",
+      "page": 653
+    },
+    {
+      "level": 0,
+      "title": "Appendix C Suggested Resources",
+      "page": 655
+    },
+    {
+      "level": 1,
+      "title": "Sample Financial Statements",
+      "page": 655
+    },
+    {
+      "level": 1,
+      "title": "Accounting Software and Tools",
+      "page": 655
+    },
+    {
+      "level": 1,
+      "title": "Personal Finance",
+      "page": 655
+    },
+    {
+      "level": 1,
+      "title": "Accounting-Related Organizations",
+      "page": 656
+    },
+    {
+      "level": 1,
+      "title": "Accounting Exams and Certificates",
+      "page": 656
+    },
+    {
+      "level": 0,
+      "title": "Answer Key",
+      "page": 659
+    },
+    {
+      "level": 1,
+      "title": "Chapter 1",
+      "page": 659
+    },
+    {
+      "level": 1,
+      "title": "Chapter 2",
+      "page": 660
+    },
+    {
+      "level": 1,
+      "title": "Chapter 3",
+      "page": 660
+    },
+    {
+      "level": 1,
+      "title": "Chapter 4",
+      "page": 661
+    },
+    {
+      "level": 1,
+      "title": "Chapter 5",
+      "page": 662
+    },
+    {
+      "level": 1,
+      "title": "Chapter 6",
+      "page": 663
+    },
+    {
+      "level": 1,
+      "title": "Chapter 7",
+      "page": 664
+    },
+    {
+      "level": 1,
+      "title": "Chapter 8",
+      "page": 664
+    },
+    {
+      "level": 1,
+      "title": "Chapter 9",
+      "page": 665
+    },
+    {
+      "level": 1,
+      "title": "Chapter 10",
+      "page": 667
+    },
+    {
+      "level": 1,
+      "title": "Chapter 11",
+      "page": 668
+    },
+    {
+      "level": 1,
+      "title": "Chapter 12",
+      "page": 670
+    },
+    {
+      "level": 1,
+      "title": "Chapter 13",
+      "page": 671
+    },
+    {
+      "level": 0,
+      "title": "Index",
+      "page": 673
+    }
+  ],
+  "description": "Principles of Accounting is designed to meet the scope and sequence requirements of a two-semester accounting course that covers the fundamentals of financial and managerial accounting. Due to the comprehensive nature of the material, we are offering the book in two volumes. This book is specifically designed to appeal to both accounting and non-accounting majors, exposing students to the core concepts of accounting in familiar ways to build a strong foundation that can be applied across business fields. Each chapter opens with a relatable real-life scenario for today’s college student. Thoughtfully designed examples are presented throughout each chapter, allowing students to build on emerging accounting knowledge. Concepts are further reinforced through applicable connections to more detailed business processes. Students are immersed in the “why” as well as the “how” aspects of accounting in order to reinforce concepts and promote comprehension over rote memorization.",
+  "toc_source": "pdf_outline"
+}

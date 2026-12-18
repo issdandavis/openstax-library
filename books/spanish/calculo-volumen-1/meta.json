@@ -1,0 +1,538 @@
+{
+  "title": "Cálculo volumen 1",
+  "slug": "calculo-volumen-1",
+  "openstax_id": 578,
+  "language": "es",
+  "authors": [
+    "Gilbert Strang",
+    "Edwin “Jed” Herman",
+    "Joseph Lakey",
+    "Elaine A. Terry",
+    "Alfred K. Mulzet",
+    "Sheri J. Boyd",
+    "Joyati Debnath",
+    "Michelle Merriweather",
+    "David Smith",
+    "Nicoleta Virginia Bila",
+    "Valeree Falduto",
+    "Kirsten R. Messer",
+    "William Radulovich",
+    "Erica M. Rutter",
+    "David Torain",
+    "Catherine Abbott",
+    "Julie Levandosky",
+    "David McCune"
+  ],
+  "subjects": [
+    "Math"
+  ],
+  "primary_subject": "Spanish",
+  "k12_subjects": [],
+  "cte_pathways": [],
+  "book_state": "live",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY-NC-SA 4.0",
+  "isbn_digital": "978-1-951693-51-0",
+  "isbn_print": "978-1-711494-92-0",
+  "official_web_url": "https://openstax.org/details/books/cálculo-volumen-1",
+  "online_reader_url": "https://openstax.org/books/c%C3%A1lculo-volumen-1/pages/1-introduccion",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/Calculo_volumen_1_-_WEB_vGHB4xK.pdf",
+  "pdf_filename": "calculo-volumen-1.pdf",
+  "pdf_bytes": 43346007,
+  "page_count": 791,
+  "word_count": 179253,
+  "text_paths": [
+    "books/spanish/calculo-volumen-1/text.txt"
+  ],
+  "markdown_paths": [
+    "books/spanish/calculo-volumen-1/book.md"
+  ],
+  "chapters": [
+    "Capítulo 1 Funciones y gráficos",
+    "Capítulo 2 Límites",
+    "Capítulo 3 Derivadas",
+    "Capítulo 4 Aplicaciones de las derivadas",
+    "Capítulo 5 Integración",
+    "Capítulo 6 Aplicaciones de la integración"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contenido",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Prefacio",
+      "page": 9
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 1 Funciones y gráficos",
+      "page": 15
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 15
+    },
+    {
+      "level": 1,
+      "title": "1.1 Repaso de las funciones",
+      "page": 16
+    },
+    {
+      "level": 1,
+      "title": "1.2 Clases básicas de funciones",
+      "page": 39
+    },
+    {
+      "level": 1,
+      "title": "1.3 Funciones trigonométricas",
+      "page": 62
+    },
+    {
+      "level": 1,
+      "title": "1.4 Funciones inversas",
+      "page": 76
+    },
+    {
+      "level": 1,
+      "title": "1.5 Funciones exponenciales y logarítmicas",
+      "page": 91
+    },
+    {
+      "level": 1,
+      "title": "Revisión del capítulo",
+      "page": 111
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 2 Límites",
+      "page": 117
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 117
+    },
+    {
+      "level": 1,
+      "title": "2.1 Un repaso previo del cálculo",
+      "page": 118
+    },
+    {
+      "level": 1,
+      "title": "2.2 El límite de una función",
+      "page": 129
+    },
+    {
+      "level": 1,
+      "title": "2.3 Las leyes de los límites",
+      "page": 153
+    },
+    {
+      "level": 1,
+      "title": "2.4 Continuidad",
+      "page": 169
+    },
+    {
+      "level": 1,
+      "title": "2.5 La definición precisa de un límite",
+      "page": 184
+    },
+    {
+      "level": 1,
+      "title": "Revisión del capítulo",
+      "page": 198
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 3 Derivadas",
+      "page": 203
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 203
+    },
+    {
+      "level": 1,
+      "title": "3.1 Definir la derivada",
+      "page": 204
+    },
+    {
+      "level": 1,
+      "title": "3.2 La derivada como función",
+      "page": 219
+    },
+    {
+      "level": 1,
+      "title": "3.3 Reglas de diferenciación",
+      "page": 233
+    },
+    {
+      "level": 1,
+      "title": "3.4 Las derivadas como tasas de cambio",
+      "page": 249
+    },
+    {
+      "level": 1,
+      "title": "3.5 Derivadas de funciones trigonométricas",
+      "page": 263
+    },
+    {
+      "level": 1,
+      "title": "3.6 La regla de la cadena",
+      "page": 271
+    },
+    {
+      "level": 1,
+      "title": "3.7 Derivadas de funciones inversas",
+      "page": 282
+    },
+    {
+      "level": 1,
+      "title": "3.8 Diferenciación implícita",
+      "page": 291
+    },
+    {
+      "level": 1,
+      "title": "3.9 Derivadas de funciones exponenciales y logarítmicas",
+      "page": 299
+    },
+    {
+      "level": 1,
+      "title": "Revisión del capítulo",
+      "page": 312
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 4 Aplicaciones de las derivadas",
+      "page": 319
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 319
+    },
+    {
+      "level": 1,
+      "title": "4.1 Tasas relacionadas",
+      "page": 320
+    },
+    {
+      "level": 1,
+      "title": "4.2 Aproximaciones lineales y diferenciales",
+      "page": 332
+    },
+    {
+      "level": 1,
+      "title": "4.3 Máximos y mínimos",
+      "page": 341
+    },
+    {
+      "level": 1,
+      "title": "4.4 El teorema del valor medio",
+      "page": 354
+    },
+    {
+      "level": 1,
+      "title": "4.5 Las derivadas y la forma de un gráfico",
+      "page": 363
+    },
+    {
+      "level": 1,
+      "title": "4.6 Límites al infinito y asíntotas",
+      "page": 379
+    },
+    {
+      "level": 1,
+      "title": "4.7 Problemas de optimización aplicados",
+      "page": 406
+    },
+    {
+      "level": 1,
+      "title": "4.8 La regla de L'Hôpital",
+      "page": 421
+    },
+    {
+      "level": 1,
+      "title": "4.9 Método de Newton",
+      "page": 436
+    },
+    {
+      "level": 1,
+      "title": "4.10 Antiderivadas",
+      "page": 447
+    },
+    {
+      "level": 1,
+      "title": "Revisión del capítulo",
+      "page": 460
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 5 Integración",
+      "page": 467
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 467
+    },
+    {
+      "level": 1,
+      "title": "5.1 Aproximación de áreas",
+      "page": 468
+    },
+    {
+      "level": 1,
+      "title": "5.2 La integral definida",
+      "page": 488
+    },
+    {
+      "level": 1,
+      "title": "5.3 El teorema fundamental del cálculo",
+      "page": 505
+    },
+    {
+      "level": 1,
+      "title": "5.4 Fórmulas de integración y el teorema del cambio neto",
+      "page": 522
+    },
+    {
+      "level": 1,
+      "title": "5.5 Sustitución",
+      "page": 540
+    },
+    {
+      "level": 1,
+      "title": "5.6 Integrales con funciones exponenciales y logarítmicas",
+      "page": 550
+    },
+    {
+      "level": 1,
+      "title": "5.7 Integrales que resultan en funciones trigonométricas inversas",
+      "page": 562
+    },
+    {
+      "level": 1,
+      "title": "Revisión del capítulo",
+      "page": 569
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 6 Aplicaciones de la integración",
+      "page": 575
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 575
+    },
+    {
+      "level": 1,
+      "title": "6.1 Áreas entre curvas",
+      "page": 576
+    },
+    {
+      "level": 1,
+      "title": "6.2 Determinar los volúmenes mediante el corte",
+      "page": 588
+    },
+    {
+      "level": 1,
+      "title": "6.3 Volúmenes de revolución: capas cilíndricas",
+      "page": 606
+    },
+    {
+      "level": 1,
+      "title": "6.4 Longitud del arco de una curva y superficie",
+      "page": 620
+    },
+    {
+      "level": 1,
+      "title": "6.5 Aplicaciones físicas",
+      "page": 633
+    },
+    {
+      "level": 1,
+      "title": "6.6 Momentos y centros de masa",
+      "page": 649
+    },
+    {
+      "level": 1,
+      "title": "6.7 Integrales, funciones exponenciales y logaritmos",
+      "page": 665
+    },
+    {
+      "level": 1,
+      "title": "6.8 Crecimiento y decaimiento exponencial",
+      "page": 676
+    },
+    {
+      "level": 1,
+      "title": "6.9 Cálculo de las funciones hiperbólicas",
+      "page": 687
+    },
+    {
+      "level": 1,
+      "title": "Revisión del capítulo",
+      "page": 698
+    },
+    {
+      "level": 0,
+      "title": "Apéndice A Tabla de integrales",
+      "page": 705
+    },
+    {
+      "level": 1,
+      "title": "Integrales básicas",
+      "page": 705
+    },
+    {
+      "level": 1,
+      "title": "Integrales trigonométricas",
+      "page": 705
+    },
+    {
+      "level": 1,
+      "title": "Integrales exponenciales y logarítmicas",
+      "page": 706
+    },
+    {
+      "level": 1,
+      "title": "Integrales hiperbólicas",
+      "page": 707
+    },
+    {
+      "level": 1,
+      "title": "Integrales trigonométricas inversas",
+      "page": 707
+    },
+    {
+      "level": 1,
+      "title": "Integrales que implican a2 + u2, a > 0",
+      "page": 708
+    },
+    {
+      "level": 1,
+      "title": "Integrales que implican u2 - a2, a > 0",
+      "page": 708
+    },
+    {
+      "level": 1,
+      "title": "Integrales que implican a2 - u2, a > 0",
+      "page": 709
+    },
+    {
+      "level": 1,
+      "title": "Integrales que implican 2au - u2, a > 0",
+      "page": 709
+    },
+    {
+      "level": 1,
+      "title": "Integrales que implican a + bu, a ≠ 0",
+      "page": 709
+    },
+    {
+      "level": 0,
+      "title": "Apéndice B Tabla de derivadas",
+      "page": 711
+    },
+    {
+      "level": 1,
+      "title": "Fórmulas generales",
+      "page": 711
+    },
+    {
+      "level": 1,
+      "title": "Funciones trigonométricas",
+      "page": 711
+    },
+    {
+      "level": 1,
+      "title": "Funciones trigonométricas inversas",
+      "page": 711
+    },
+    {
+      "level": 1,
+      "title": "Funciones exponenciales y logarítmicas",
+      "page": 711
+    },
+    {
+      "level": 1,
+      "title": "Funciones hiperbólicas",
+      "page": 711
+    },
+    {
+      "level": 1,
+      "title": "Funciones hiperbólicas inversas",
+      "page": 712
+    },
+    {
+      "level": 0,
+      "title": "Apéndice C Repaso de Precálculo",
+      "page": 713
+    },
+    {
+      "level": 1,
+      "title": "Fórmulas de geometría",
+      "page": 713
+    },
+    {
+      "level": 1,
+      "title": "Fórmulas de álgebra",
+      "page": 713
+    },
+    {
+      "level": 1,
+      "title": "Fórmulas de trigonometría",
+      "page": 714
+    },
+    {
+      "level": 0,
+      "title": "Clave de respuestas",
+      "page": 717
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 1",
+      "page": 717
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 2",
+      "page": 727
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 3",
+      "page": 735
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 4",
+      "page": 748
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 5",
+      "page": 759
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 6",
+      "page": 777
+    },
+    {
+      "level": 0,
+      "title": "Índice",
+      "page": 789
+    }
+  ],
+  "description": "Cálculo está diseñado para el curso típico de cálculo general de dos o tres semestres, e incorpora características innovadoras que refuerzan el aprendizaje. El libro guía a los estudiantes a través de los conceptos básicos del cálculo y los ayuda a comprender cómo se aplican a sus vidas y al mundo que los rodea. Debido a la naturaleza integral del material, ofrecemos el libro en tres volúmenes para mayor flexibilidad y eficiencia. El volumen 1 abarca las funciones, los límites, las derivadas y la integración.Tenga en cuenta que este título se publica bajo una licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional (CC BY-NC-SA 4.0), lo que significa que puede usarlo y adaptarlo libremente, pero no con fines comerciales. Los cambios que realice deberán compartirse con esta licencia.Si se encuentra con una pantalla blanca mientras intenta acceder a su libro de texto de Openstax, nuestros desarrolladores sugieren que cierre todas las pestañas abiertas de Openstax",
+  "toc_source": "pdf_outline"
+}

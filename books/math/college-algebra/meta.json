@@ -1,0 +1,578 @@
+{
+  "title": "College Algebra",
+  "slug": "college-algebra",
+  "openstax_id": 39,
+  "language": "en",
+  "authors": [
+    "Jay Abramson",
+    "Valeree Falduto",
+    "Rachael Gross",
+    "David Lippman",
+    "Melonie Rasmussen",
+    "Christina Fernandez",
+    "Harold Whipple",
+    "Jean-Marie Magnier",
+    "Rick Norwood",
+    "Nicholas Belloit"
+  ],
+  "subjects": [
+    "Math"
+  ],
+  "primary_subject": "Math",
+  "k12_subjects": [],
+  "cte_pathways": [],
+  "book_state": "retired",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_from_pdf": "CC BY 4.0",
+  "isbn_digital": "978-1-947172-12-8",
+  "isbn_print": "978-1-938168-38-3",
+  "official_web_url": "https://openstax.org/details/books/college-algebra",
+  "online_reader_url": "https://openstax.org/books/college-algebra/pages/1-introduction-to-prerequisites",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/CollegeAlgebra-OP.pdf",
+  "pdf_filename": "college-algebra.pdf",
+  "pdf_bytes": 56807291,
+  "page_count": 896,
+  "word_count": 410663,
+  "text_paths": [
+    "books/math/college-algebra/text.txt"
+  ],
+  "markdown_paths": [
+    "books/math/college-algebra/book.md"
+  ],
+  "chapters": [
+    "Chapter 1. Prerequisites",
+    "Chapter 2. Equations and Inequalities",
+    "Chapter 3. Functions",
+    "Chapter 4. Linear Functions",
+    "Chapter 5. Polynomial and Rational Functions",
+    "Chapter 6. Exponential and Logarithmic Functions",
+    "Chapter 7. Systems of Equations and Inequalities",
+    "Chapter 8. Analytic Geometry",
+    "Chapter 9. Sequences, Probability, and Counting Theory"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 13
+    },
+    {
+      "level": 1,
+      "title": "1. About OpenStax",
+      "page": 13
+    },
+    {
+      "level": 1,
+      "title": "2. About OpenStax's Resources",
+      "page": 13
+    },
+    {
+      "level": 1,
+      "title": "3. About College Algebra",
+      "page": 14
+    },
+    {
+      "level": 1,
+      "title": "4. Pedagogical Foundations and Features",
+      "page": 15
+    },
+    {
+      "level": 1,
+      "title": "5. Additional Resources",
+      "page": 16
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1. Prerequisites",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "1.1. Real Numbers: Algebra Essentials",
+      "page": 18
+    },
+    {
+      "level": 1,
+      "title": "1.2. Exponents and Scientific Notation",
+      "page": 33
+    },
+    {
+      "level": 1,
+      "title": "1.3. Radicals and Rational Exponents",
+      "page": 47
+    },
+    {
+      "level": 1,
+      "title": "1.4. Polynomials",
+      "page": 57
+    },
+    {
+      "level": 1,
+      "title": "1.5. Factoring Polynomials",
+      "page": 65
+    },
+    {
+      "level": 1,
+      "title": "1.6. Rational Expressions",
+      "page": 74
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 82
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2. Equations and Inequalities",
+      "page": 89
+    },
+    {
+      "level": 1,
+      "title": "2.1. The Rectangular Coordinate System and Graphs",
+      "page": 90
+    },
+    {
+      "level": 1,
+      "title": "2.2. Linear Equations in One Variable",
+      "page": 103
+    },
+    {
+      "level": 1,
+      "title": "2.3. Models and Applications",
+      "page": 118
+    },
+    {
+      "level": 1,
+      "title": "2.4. Complex Numbers",
+      "page": 127
+    },
+    {
+      "level": 1,
+      "title": "2.5. Quadratic Equations",
+      "page": 135
+    },
+    {
+      "level": 1,
+      "title": "2.6. Other Types of Equations",
+      "page": 147
+    },
+    {
+      "level": 1,
+      "title": "2.7. Linear Inequalities and Absolute Value Inequalities",
+      "page": 158
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 167
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3. Functions",
+      "page": 175
+    },
+    {
+      "level": 1,
+      "title": "3.1. Functions and Function Notation",
+      "page": 176
+    },
+    {
+      "level": 1,
+      "title": "3.2. Domain and Range",
+      "page": 196
+    },
+    {
+      "level": 1,
+      "title": "3.3. Rates of Change and Behavior of Graphs",
+      "page": 212
+    },
+    {
+      "level": 1,
+      "title": "3.4. Composition of Functions",
+      "page": 225
+    },
+    {
+      "level": 1,
+      "title": "3.5. Transformation of Functions",
+      "page": 238
+    },
+    {
+      "level": 1,
+      "title": "3.6. Absolute Value Functions",
+      "page": 263
+    },
+    {
+      "level": 1,
+      "title": "3.7. Inverse Functions",
+      "page": 270
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 283
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4. Linear Functions",
+      "page": 295
+    },
+    {
+      "level": 1,
+      "title": "4.1. Linear Functions",
+      "page": 296
+    },
+    {
+      "level": 1,
+      "title": "4.2. Modeling with Linear Functions",
+      "page": 325
+    },
+    {
+      "level": 1,
+      "title": "4.3. Fitting Linear Models to Data",
+      "page": 338
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 350
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5. Polynomial and Rational Functions",
+      "page": 359
+    },
+    {
+      "level": 1,
+      "title": "5.1. Quadratic Functions",
+      "page": 360
+    },
+    {
+      "level": 1,
+      "title": "5.2. Power Functions and Polynomial Functions",
+      "page": 376
+    },
+    {
+      "level": 1,
+      "title": "5.3. Graphs of Polynomial Functions",
+      "page": 391
+    },
+    {
+      "level": 1,
+      "title": "5.4. Dividing Polynomials",
+      "page": 409
+    },
+    {
+      "level": 1,
+      "title": "5.5. Zeros of Polynomial Functions",
+      "page": 418
+    },
+    {
+      "level": 1,
+      "title": "5.6. Rational Functions",
+      "page": 430
+    },
+    {
+      "level": 1,
+      "title": "5.7. Inverses and Radical Functions",
+      "page": 451
+    },
+    {
+      "level": 1,
+      "title": "5.8. Modeling Using Variation",
+      "page": 462
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 469
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6. Exponential and Logarithmic Functions",
+      "page": 479
+    },
+    {
+      "level": 1,
+      "title": "6.1. Exponential Functions",
+      "page": 480
+    },
+    {
+      "level": 1,
+      "title": "6.2. Graphs of Exponential Functions",
+      "page": 495
+    },
+    {
+      "level": 1,
+      "title": "6.3. Logarithmic Functions",
+      "page": 507
+    },
+    {
+      "level": 1,
+      "title": "6.4. Graphs of Logarithmic Functions",
+      "page": 515
+    },
+    {
+      "level": 1,
+      "title": "6.5. Logarithmic Properties",
+      "page": 532
+    },
+    {
+      "level": 1,
+      "title": "6.6. Exponential and Logarithmic Equations",
+      "page": 542
+    },
+    {
+      "level": 1,
+      "title": "6.7. Exponential and Logarithmic Models",
+      "page": 553
+    },
+    {
+      "level": 1,
+      "title": "6.8. Fitting Exponential Models to Data",
+      "page": 568
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 581
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7. Systems of Equations and Inequalities",
+      "page": 591
+    },
+    {
+      "level": 1,
+      "title": "7.1. Systems of Linear Equations: Two Variables",
+      "page": 592
+    },
+    {
+      "level": 1,
+      "title": "7.2. Systems of Linear Equations: Three Variables",
+      "page": 608
+    },
+    {
+      "level": 1,
+      "title": "7.3. Systems of Nonlinear Equations and Inequalities: Two Variables",
+      "page": 619
+    },
+    {
+      "level": 1,
+      "title": "7.4. Partial Fractions",
+      "page": 629
+    },
+    {
+      "level": 1,
+      "title": "7.5. Matrices and Matrix Operations",
+      "page": 639
+    },
+    {
+      "level": 1,
+      "title": "7.6. Solving Systems with Gaussian Elimination",
+      "page": 650
+    },
+    {
+      "level": 1,
+      "title": "7.7. Solving Systems with Inverses",
+      "page": 663
+    },
+    {
+      "level": 1,
+      "title": "7.8. Solving Systems with Cramer's Rule",
+      "page": 677
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 688
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8. Analytic Geometry",
+      "page": 697
+    },
+    {
+      "level": 1,
+      "title": "8.1. The Ellipse",
+      "page": 698
+    },
+    {
+      "level": 1,
+      "title": "8.2. The Hyperbola",
+      "page": 713
+    },
+    {
+      "level": 1,
+      "title": "8.3. The Parabola",
+      "page": 730
+    },
+    {
+      "level": 1,
+      "title": "8.4. Rotation of Axis",
+      "page": 743
+    },
+    {
+      "level": 1,
+      "title": "8.5. Conic Sections in Polar Coordinates",
+      "page": 756
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 765
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9. Sequences, Probability, and Counting Theory",
+      "page": 771
+    },
+    {
+      "level": 1,
+      "title": "9.1. Sequences and their Notations",
+      "page": 772
+    },
+    {
+      "level": 1,
+      "title": "9.2. Arithmetic Sequences",
+      "page": 785
+    },
+    {
+      "level": 1,
+      "title": "9.3. Geometric Sequences",
+      "page": 795
+    },
+    {
+      "level": 1,
+      "title": "9.4. Series and their Notations",
+      "page": 803
+    },
+    {
+      "level": 1,
+      "title": "9.5. Counting Principles",
+      "page": 816
+    },
+    {
+      "level": 1,
+      "title": "9.6. Binomial Theorem",
+      "page": 826
+    },
+    {
+      "level": 1,
+      "title": "9.7. Probability",
+      "page": 833
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 842
+    },
+    {
+      "level": 0,
+      "title": "Try It Answers",
+      "page": 851
+    },
+    {
+      "level": 1,
+      "title": "Chapter 1",
+      "page": 851
+    },
+    {
+      "level": 1,
+      "title": "Chapter 2",
+      "page": 851
+    },
+    {
+      "level": 1,
+      "title": "Chapter 3",
+      "page": 852
+    },
+    {
+      "level": 1,
+      "title": "Chapter 4",
+      "page": 853
+    },
+    {
+      "level": 1,
+      "title": "Chapter 5",
+      "page": 853
+    },
+    {
+      "level": 1,
+      "title": "Chapter 6",
+      "page": 855
+    },
+    {
+      "level": 1,
+      "title": "Chapter 7",
+      "page": 857
+    },
+    {
+      "level": 1,
+      "title": "Chapter 8",
+      "page": 857
+    },
+    {
+      "level": 1,
+      "title": "Chapter 9",
+      "page": 858
+    },
+    {
+      "level": 0,
+      "title": "Odd Answers",
+      "page": 859
+    },
+    {
+      "level": 1,
+      "title": "Chapter 1",
+      "page": 859
+    },
+    {
+      "level": 1,
+      "title": "Chapter 2",
+      "page": 860
+    },
+    {
+      "level": 1,
+      "title": "Chapter 3",
+      "page": 863
+    },
+    {
+      "level": 1,
+      "title": "Chapter 4",
+      "page": 867
+    },
+    {
+      "level": 1,
+      "title": "Chapter 5",
+      "page": 870
+    },
+    {
+      "level": 1,
+      "title": "Chapter 6",
+      "page": 874
+    },
+    {
+      "level": 1,
+      "title": "Chapter 7",
+      "page": 879
+    },
+    {
+      "level": 1,
+      "title": "Chapter 8",
+      "page": 883
+    },
+    {
+      "level": 1,
+      "title": "Chapter 9",
+      "page": 888
+    },
+    {
+      "level": 0,
+      "title": "Index",
+      "page": 893
+    }
+  ],
+  "description": "College Algebra provides a comprehensive exploration of algebraic principles and meets scope and sequence requirements for a typical introductory algebra course. The modular approach and richness of content ensure that the book meets the needs of a variety of courses. College Algebra offers a wealth of examples with detailed, conceptual explanations, building a strong foundation in the material before asking students to apply what they’ve learned.",
+  "toc_source": "pdf_outline"
+}

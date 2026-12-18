@@ -1,0 +1,840 @@
+{
+  "title": "Precalculus 2e",
+  "slug": "precalculus-2e",
+  "openstax_id": 551,
+  "language": "en",
+  "authors": [
+    "Jay Abramson",
+    "Valeree Falduto",
+    "Rachael Gross",
+    "David Lippman",
+    "Melonie Rasmussen",
+    "Rick Norwood",
+    "Nicholas Belloit",
+    "Harold Whipple",
+    "Jean-Marie Magnier",
+    "Christina Fernandez"
+  ],
+  "subjects": [
+    "Math"
+  ],
+  "primary_subject": "Math",
+  "k12_subjects": [
+    {
+      "category": "Math",
+      "name": "Precalculus"
+    },
+    {
+      "category": "Math",
+      "name": "Math"
+    }
+  ],
+  "cte_pathways": [],
+  "book_state": "live",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY-NC-SA 4.0",
+  "isbn_digital": "978-1-951693-39-8",
+  "isbn_print": "978-1-711494-00-5",
+  "official_web_url": "https://openstax.org/details/books/precalculus-2e",
+  "online_reader_url": "https://openstax.org/books/precalculus-2e/pages/1-introduction-to-functions",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/precalculus-2e_-_WEB.pdf",
+  "pdf_filename": "precalculus-2e.pdf",
+  "pdf_bytes": 114386806,
+  "page_count": 1411,
+  "word_count": 325617,
+  "text_paths": [
+    "books/math/precalculus-2e/text.txt"
+  ],
+  "markdown_paths": [
+    "books/math/precalculus-2e/book.md"
+  ],
+  "chapters": [
+    "Chapter 1 Functions",
+    "Chapter 2 Linear Functions",
+    "Chapter 3 Polynomial and Rational Functions",
+    "Chapter 4 Exponential and Logarithmic Functions",
+    "Chapter 5 Trigonometric Functions",
+    "Chapter 6 Periodic Functions",
+    "Chapter 7 Trigonometric Identities and Equations",
+    "Chapter 8 Further Applications of Trigonometry",
+    "Chapter 9 Systems of Equations and Inequalities",
+    "Chapter 10 Analytic Geometry",
+    "Chapter 11 Sequences, Probability and Counting Theory",
+    "Chapter 12 Introduction to Calculus"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contents",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 11
+    },
+    {
+      "level": 1,
+      "title": "About OpenStax",
+      "page": 11
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1 Functions",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "Introduction to Functions",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "1.1 Functions and Function Notation",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "1.2 Domain and Range",
+      "page": 43
+    },
+    {
+      "level": 1,
+      "title": "1.3 Rates of Change and Behavior of Graphs",
+      "page": 64
+    },
+    {
+      "level": 1,
+      "title": "1.4 Composition of Functions",
+      "page": 80
+    },
+    {
+      "level": 1,
+      "title": "1.5 Transformation of Functions",
+      "page": 96
+    },
+    {
+      "level": 1,
+      "title": "1.6 Absolute Value Functions",
+      "page": 127
+    },
+    {
+      "level": 1,
+      "title": "1.7 Inverse Functions",
+      "page": 140
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 155
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 159
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2 Linear Functions",
+      "page": 169
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 169
+    },
+    {
+      "level": 1,
+      "title": "Introduction to Linear Functions",
+      "page": 169
+    },
+    {
+      "level": 1,
+      "title": "2.1 Linear Functions",
+      "page": 170
+    },
+    {
+      "level": 1,
+      "title": "2.2 Graphs of Linear Functions",
+      "page": 191
+    },
+    {
+      "level": 1,
+      "title": "2.3 Modeling with Linear Functions",
+      "page": 216
+    },
+    {
+      "level": 1,
+      "title": "2.4 Fitting Linear Models to Data",
+      "page": 230
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 243
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 244
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3 Polynomial and Rational Functions",
+      "page": 255
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 255
+    },
+    {
+      "level": 1,
+      "title": "Introduction to Polynomial and Rational Functions",
+      "page": 255
+    },
+    {
+      "level": 1,
+      "title": "3.1 Complex Numbers",
+      "page": 255
+    },
+    {
+      "level": 1,
+      "title": "3.2 Quadratic Functions",
+      "page": 265
+    },
+    {
+      "level": 1,
+      "title": "3.3 Power Functions and Polynomial Functions",
+      "page": 285
+    },
+    {
+      "level": 1,
+      "title": "3.4 Graphs of Polynomial Functions",
+      "page": 305
+    },
+    {
+      "level": 1,
+      "title": "3.5 Dividing Polynomials",
+      "page": 326
+    },
+    {
+      "level": 1,
+      "title": "3.6 Zeros of Polynomial Functions",
+      "page": 336
+    },
+    {
+      "level": 1,
+      "title": "3.7 Rational Functions",
+      "page": 350
+    },
+    {
+      "level": 1,
+      "title": "3.8 Inverses and Radical Functions",
+      "page": 375
+    },
+    {
+      "level": 1,
+      "title": "3.9 Modeling Using Variation",
+      "page": 388
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 398
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 402
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4 Exponential and Logarithmic Functions",
+      "page": 407
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 407
+    },
+    {
+      "level": 1,
+      "title": "Introduction to Exponential and Logarithmic Functions",
+      "page": 407
+    },
+    {
+      "level": 1,
+      "title": "4.1 Exponential Functions",
+      "page": 408
+    },
+    {
+      "level": 1,
+      "title": "4.2 Graphs of Exponential Functions",
+      "page": 426
+    },
+    {
+      "level": 1,
+      "title": "4.3 Logarithmic Functions",
+      "page": 439
+    },
+    {
+      "level": 1,
+      "title": "4.4 Graphs of Logarithmic Functions",
+      "page": 449
+    },
+    {
+      "level": 1,
+      "title": "4.5 Logarithmic Properties",
+      "page": 470
+    },
+    {
+      "level": 1,
+      "title": "4.6 Exponential and Logarithmic Equations",
+      "page": 482
+    },
+    {
+      "level": 1,
+      "title": "4.7 Exponential and Logarithmic Models",
+      "page": 494
+    },
+    {
+      "level": 1,
+      "title": "4.8 Fitting Exponential Models to Data",
+      "page": 513
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 530
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 535
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5 Trigonometric Functions",
+      "page": 545
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 545
+    },
+    {
+      "level": 1,
+      "title": "Introduction to Trigonometric Functions",
+      "page": 545
+    },
+    {
+      "level": 1,
+      "title": "5.1 Angles",
+      "page": 546
+    },
+    {
+      "level": 1,
+      "title": "5.2 Unit Circle: Sine and Cosine Functions",
+      "page": 569
+    },
+    {
+      "level": 1,
+      "title": "5.3 The Other Trigonometric Functions",
+      "page": 589
+    },
+    {
+      "level": 1,
+      "title": "5.4 Right Triangle Trigonometry",
+      "page": 604
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 618
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 621
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6 Periodic Functions",
+      "page": 625
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 625
+    },
+    {
+      "level": 1,
+      "title": "Introduction to Periodic Functions",
+      "page": 625
+    },
+    {
+      "level": 1,
+      "title": "6.1 Graphs of the Sine and Cosine Functions",
+      "page": 625
+    },
+    {
+      "level": 1,
+      "title": "6.2 Graphs of the Other Trigonometric Functions",
+      "page": 644
+    },
+    {
+      "level": 1,
+      "title": "6.3 Inverse Trigonometric Functions",
+      "page": 664
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 678
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 679
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7 Trigonometric Identities and Equations",
+      "page": 685
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 685
+    },
+    {
+      "level": 1,
+      "title": "Introduction to Trigonometric Identities and Equations",
+      "page": 685
+    },
+    {
+      "level": 1,
+      "title": "7.1 Simplifying and Verifying Trigonometric Identities",
+      "page": 685
+    },
+    {
+      "level": 1,
+      "title": "7.2 Sum and Difference Identities",
+      "page": 695
+    },
+    {
+      "level": 1,
+      "title": "7.3 Double-Angle, Half-Angle, and Reduction Formulas",
+      "page": 710
+    },
+    {
+      "level": 1,
+      "title": "7.4 Sum-to-Product and Product-to-Sum Formulas",
+      "page": 722
+    },
+    {
+      "level": 1,
+      "title": "7.5 Solving Trigonometric Equations",
+      "page": 729
+    },
+    {
+      "level": 1,
+      "title": "7.6 Modeling with Trigonometric Functions",
+      "page": 744
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 766
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 770
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8 Further Applications of Trigonometry",
+      "page": 775
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 775
+    },
+    {
+      "level": 1,
+      "title": "Introduction to Further Applications of Trigonometry",
+      "page": 775
+    },
+    {
+      "level": 1,
+      "title": "8.1 Non-right Triangles: Law of Sines",
+      "page": 775
+    },
+    {
+      "level": 1,
+      "title": "8.2 Non-right Triangles: Law of Cosines",
+      "page": 792
+    },
+    {
+      "level": 1,
+      "title": "8.3 Polar Coordinates",
+      "page": 806
+    },
+    {
+      "level": 1,
+      "title": "8.4 Polar Coordinates: Graphs",
+      "page": 819
+    },
+    {
+      "level": 1,
+      "title": "8.5 Polar Form of Complex Numbers",
+      "page": 838
+    },
+    {
+      "level": 1,
+      "title": "8.6 Parametric Equations",
+      "page": 849
+    },
+    {
+      "level": 1,
+      "title": "8.7 Parametric Equations: Graphs",
+      "page": 862
+    },
+    {
+      "level": 1,
+      "title": "8.8 Vectors",
+      "page": 874
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 895
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 899
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9 Systems of Equations and Inequalities",
+      "page": 905
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 905
+    },
+    {
+      "level": 1,
+      "title": "Introduction to Systems of Equations and Inequalities",
+      "page": 905
+    },
+    {
+      "level": 1,
+      "title": "9.1 Systems of Linear Equations: Two Variables",
+      "page": 906
+    },
+    {
+      "level": 1,
+      "title": "9.2 Systems of Linear Equations: Three Variables",
+      "page": 924
+    },
+    {
+      "level": 1,
+      "title": "9.3 Systems of Nonlinear Equations and Inequalities: Two Variables",
+      "page": 935
+    },
+    {
+      "level": 1,
+      "title": "9.4 Partial Fractions",
+      "page": 947
+    },
+    {
+      "level": 1,
+      "title": "9.5 Matrices and Matrix Operations",
+      "page": 956
+    },
+    {
+      "level": 1,
+      "title": "9.6 Solving Systems with Gaussian Elimination",
+      "page": 969
+    },
+    {
+      "level": 1,
+      "title": "9.7 Solving Systems with Inverses",
+      "page": 982
+    },
+    {
+      "level": 1,
+      "title": "9.8 Solving Systems with Cramer's Rule",
+      "page": 997
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 1010
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 1013
+    },
+    {
+      "level": 0,
+      "title": "Chapter 10 Analytic Geometry",
+      "page": 1019
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1019
+    },
+    {
+      "level": 1,
+      "title": "Introduction to Analytic Geometry",
+      "page": 1019
+    },
+    {
+      "level": 1,
+      "title": "10.1 The Ellipse",
+      "page": 1020
+    },
+    {
+      "level": 1,
+      "title": "10.2 The Hyperbola",
+      "page": 1036
+    },
+    {
+      "level": 1,
+      "title": "10.3 The Parabola",
+      "page": 1052
+    },
+    {
+      "level": 1,
+      "title": "10.4 Rotation of Axes",
+      "page": 1066
+    },
+    {
+      "level": 1,
+      "title": "10.5 Conic Sections in Polar Coordinates",
+      "page": 1080
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 1092
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 1094
+    },
+    {
+      "level": 0,
+      "title": "Chapter 11 Sequences, Probability and Counting Theory",
+      "page": 1099
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1099
+    },
+    {
+      "level": 1,
+      "title": "Introduction to Sequences, Probability and Counting Theory",
+      "page": 1099
+    },
+    {
+      "level": 1,
+      "title": "11.1 Sequences and Their Notations",
+      "page": 1099
+    },
+    {
+      "level": 1,
+      "title": "11.2 Arithmetic Sequences",
+      "page": 1114
+    },
+    {
+      "level": 1,
+      "title": "11.3 Geometric Sequences",
+      "page": 1125
+    },
+    {
+      "level": 1,
+      "title": "11.4 Series and Their Notations",
+      "page": 1134
+    },
+    {
+      "level": 1,
+      "title": "11.5 Counting Principles",
+      "page": 1147
+    },
+    {
+      "level": 1,
+      "title": "11.6 Binomial Theorem",
+      "page": 1158
+    },
+    {
+      "level": 1,
+      "title": "11.7 Probability",
+      "page": 1164
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 1175
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 1178
+    },
+    {
+      "level": 0,
+      "title": "Chapter 12 Introduction to Calculus",
+      "page": 1185
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1185
+    },
+    {
+      "level": 1,
+      "title": "Introduction to Calculus",
+      "page": 1185
+    },
+    {
+      "level": 1,
+      "title": "12.1 Finding Limits: Numerical and Graphical Approaches",
+      "page": 1185
+    },
+    {
+      "level": 1,
+      "title": "12.2 Finding Limits: Properties of Limits",
+      "page": 1197
+    },
+    {
+      "level": 1,
+      "title": "12.3 Continuity",
+      "page": 1207
+    },
+    {
+      "level": 1,
+      "title": "12.4 Derivatives",
+      "page": 1221
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 1243
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 1245
+    },
+    {
+      "level": 0,
+      "title": "Appendix A Basic Functions and Identities",
+      "page": 1251
+    },
+    {
+      "level": 1,
+      "title": "Graphs of the Parent Functions",
+      "page": 1251
+    },
+    {
+      "level": 1,
+      "title": "Graphs of the Trigonometric Functions",
+      "page": 1252
+    },
+    {
+      "level": 1,
+      "title": "Trigonometric Identities",
+      "page": 1253
+    },
+    {
+      "level": 0,
+      "title": "Answer Key",
+      "page": 1255
+    },
+    {
+      "level": 1,
+      "title": "Chapter 1",
+      "page": 1255
+    },
+    {
+      "level": 1,
+      "title": "Chapter 2",
+      "page": 1273
+    },
+    {
+      "level": 1,
+      "title": "Chapter 3",
+      "page": 1280
+    },
+    {
+      "level": 1,
+      "title": "Chapter 4",
+      "page": 1299
+    },
+    {
+      "level": 1,
+      "title": "Chapter 5",
+      "page": 1319
+    },
+    {
+      "level": 1,
+      "title": "Chapter 6",
+      "page": 1326
+    },
+    {
+      "level": 1,
+      "title": "Chapter 7",
+      "page": 1338
+    },
+    {
+      "level": 1,
+      "title": "Chapter 8",
+      "page": 1347
+    },
+    {
+      "level": 1,
+      "title": "Chapter 9",
+      "page": 1364
+    },
+    {
+      "level": 1,
+      "title": "Chapter 10",
+      "page": 1374
+    },
+    {
+      "level": 1,
+      "title": "Chapter 11",
+      "page": 1388
+    },
+    {
+      "level": 1,
+      "title": "Chapter 12",
+      "page": 1399
+    },
+    {
+      "level": 0,
+      "title": "Index",
+      "page": 1407
+    }
+  ],
+  "description": "Precalculus 2e provides a comprehensive exploration of mathematical principles and meets scope and sequence requirements for a typical precalculus course. The text proceeds from functions through trigonometry and ends with an introduction to calculus. The modular approach and the richness of content ensure that the book addresses the needs of a variety of courses. Precalculus 2e offers a wealth of examples with detailed, conceptual explanations, building a strong foundation in the material before asking students to apply what they’ve learned.The Precalculus 2e revision focused on improving relevance and representation as well as mathematical clarity and accuracy. Introductory narratives, examples, and problems were reviewed and revised using a diversity, equity, and inclusion framework. Many contexts, scenarios, and images have been changed to become even more relevant to students’ lives and interests. To maintain our commitment to accuracy and precision, examples, exercises, and solut",
+  "toc_source": "pdf_outline"
+}

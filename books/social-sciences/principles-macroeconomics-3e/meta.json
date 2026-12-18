@@ -1,0 +1,1816 @@
+{
+  "title": "Principles of Macroeconomics 3e",
+  "slug": "principles-macroeconomics-3e",
+  "openstax_id": 622,
+  "language": "en",
+  "authors": [
+    "David Shapiro",
+    "Daniel MacDonald",
+    "Steven A. Greenlaw",
+    "Eric Dodge",
+    "Cynthia Gamez",
+    "Andres Jauregui",
+    "Diane Keenan",
+    "Amyaz Moledina",
+    "Craig Richardson",
+    "Ralph Sonenshine"
+  ],
+  "subjects": [
+    "Social Sciences",
+    "Business"
+  ],
+  "primary_subject": "Social Sciences",
+  "k12_subjects": [
+    {
+      "category": "Social Studies",
+      "name": "Economics"
+    },
+    {
+      "category": "Social Studies",
+      "name": "Social Studies"
+    },
+    {
+      "category": "Career and Technical Education",
+      "name": "Career & Technical Education"
+    }
+  ],
+  "cte_pathways": [
+    "Career & Technical Education"
+  ],
+  "book_state": "live",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY-NC-SA 4.0",
+  "isbn_digital": "978-1-951693-64-0",
+  "isbn_print": "978-1-711471-47-1",
+  "official_web_url": "https://openstax.org/details/books/principles-macroeconomics-3e",
+  "online_reader_url": "https://openstax.org/books/principles-macroeconomics-3e/pages/1-introduction",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/principles-macroeconomics-3e_-_WEB.pdf",
+  "pdf_filename": "principles-macroeconomics-3e.pdf",
+  "pdf_bytes": 33585123,
+  "page_count": 635,
+  "word_count": 296679,
+  "text_paths": [
+    "books/social-sciences/principles-macroeconomics-3e/text.txt"
+  ],
+  "markdown_paths": [
+    "books/social-sciences/principles-macroeconomics-3e/book.md"
+  ],
+  "chapters": [
+    "Chapter 1 Welcome to Economics!",
+    "Chapter 2 Choice in a World of Scarcity",
+    "Chapter 3 Demand and Supply",
+    "Chapter 4 Labor and Financial Markets",
+    "Chapter 5 Elasticity",
+    "Chapter 6 The Macroeconomic Perspective",
+    "Chapter 7 Economic Growth",
+    "Chapter 8 Unemployment",
+    "Chapter 9 Inflation",
+    "Chapter 10 The International Trade and Capital Flows",
+    "Chapter 11 The Aggregate Demand/Aggregate Supply Model",
+    "Chapter 12 The Keynesian Perspective",
+    "Chapter 13 The Neoclassical Perspective",
+    "Chapter 14 Money and Banking",
+    "Chapter 15 Monetary Policy and Bank Regulation",
+    "Chapter 16 Exchange Rates and International Capital Flows",
+    "Chapter 17 Government Budgets and Fiscal Policy",
+    "Chapter 18 The Impacts of Government Borrowing",
+    "Chapter 19 Macroeconomic Policy Around the World",
+    "Chapter 20 International Trade",
+    "Chapter 21 Globalization and Protectionism"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contents",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 15
+    },
+    {
+      "level": 1,
+      "title": "About OpenStax",
+      "page": 15
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1 Welcome to Economics!",
+      "page": 23
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 23
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 23
+    },
+    {
+      "level": 1,
+      "title": "1.1 What Is Economics, and Why Is It Important?",
+      "page": 24
+    },
+    {
+      "level": 1,
+      "title": "1.2 Microeconomics and Macroeconomics",
+      "page": 29
+    },
+    {
+      "level": 1,
+      "title": "1.3 How Economists Use Theories and Models to Understand Economic Issues",
+      "page": 30
+    },
+    {
+      "level": 1,
+      "title": "1.4 How To Organize Economies: An Overview of Economic Systems",
+      "page": 32
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 38
+    },
+    {
+      "level": 1,
+      "title": "Key Concepts and Summary",
+      "page": 38
+    },
+    {
+      "level": 1,
+      "title": "Self-Check Questions",
+      "page": 39
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 39
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 40
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2 Choice in a World of Scarcity",
+      "page": 41
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 41
+    },
+    {
+      "level": 1,
+      "title": "Introduction to Choice in a World of Scarcity",
+      "page": 41
+    },
+    {
+      "level": 1,
+      "title": "2.1 How Individuals Make Choices Based on Their Budget Constraint",
+      "page": 42
+    },
+    {
+      "level": 1,
+      "title": "2.2 The Production Possibilities Frontier and Social Choices",
+      "page": 48
+    },
+    {
+      "level": 1,
+      "title": "2.3 Confronting Objections to the Economic Approach",
+      "page": 53
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 57
+    },
+    {
+      "level": 1,
+      "title": "Key Concepts and Summary",
+      "page": 57
+    },
+    {
+      "level": 1,
+      "title": "Self-Check Questions",
+      "page": 58
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 58
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 59
+    },
+    {
+      "level": 1,
+      "title": "Problems",
+      "page": 59
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3 Demand and Supply",
+      "page": 61
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 61
+    },
+    {
+      "level": 1,
+      "title": "Introduction to Demand and Supply",
+      "page": 61
+    },
+    {
+      "level": 1,
+      "title": "3.1 Demand, Supply, and Equilibrium in Markets for Goods and Services",
+      "page": 62
+    },
+    {
+      "level": 1,
+      "title": "3.2 Shifts in Demand and Supply for Goods and Services",
+      "page": 68
+    },
+    {
+      "level": 1,
+      "title": "3.3 Changes in Equilibrium Price and Quantity: The Four-Step Process",
+      "page": 78
+    },
+    {
+      "level": 1,
+      "title": "3.4 Price Ceilings and Price Floors",
+      "page": 84
+    },
+    {
+      "level": 1,
+      "title": "3.5 Demand, Supply, and Efficiency",
+      "page": 88
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 92
+    },
+    {
+      "level": 1,
+      "title": "Key Concepts and Summary",
+      "page": 93
+    },
+    {
+      "level": 1,
+      "title": "Self-Check Questions",
+      "page": 94
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 95
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 95
+    },
+    {
+      "level": 1,
+      "title": "Problems",
+      "page": 96
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4 Labor and Financial Markets",
+      "page": 99
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 99
+    },
+    {
+      "level": 1,
+      "title": "Introduction to Labor and Financial Markets",
+      "page": 99
+    },
+    {
+      "level": 1,
+      "title": "4.1 Demand and Supply at Work in Labor Markets",
+      "page": 100
+    },
+    {
+      "level": 1,
+      "title": "4.2 Demand and Supply in Financial Markets",
+      "page": 108
+    },
+    {
+      "level": 1,
+      "title": "4.3 The Market System as an Efficient Mechanism for Information",
+      "page": 114
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 118
+    },
+    {
+      "level": 1,
+      "title": "Key Concepts and Summary",
+      "page": 118
+    },
+    {
+      "level": 1,
+      "title": "Self-Check Questions",
+      "page": 118
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 120
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 120
+    },
+    {
+      "level": 1,
+      "title": "Problems",
+      "page": 120
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5 Elasticity",
+      "page": 123
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 123
+    },
+    {
+      "level": 1,
+      "title": "Introduction to Elasticity",
+      "page": 123
+    },
+    {
+      "level": 1,
+      "title": "5.1 Price Elasticity of Demand and Price Elasticity of Supply",
+      "page": 124
+    },
+    {
+      "level": 1,
+      "title": "5.2 Polar Cases of Elasticity and Constant Elasticity",
+      "page": 129
+    },
+    {
+      "level": 1,
+      "title": "5.3 Elasticity and Pricing",
+      "page": 132
+    },
+    {
+      "level": 1,
+      "title": "5.4 Elasticity in Areas Other Than Price",
+      "page": 140
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 144
+    },
+    {
+      "level": 1,
+      "title": "Key Concepts and Summary",
+      "page": 144
+    },
+    {
+      "level": 1,
+      "title": "Self-Check Questions",
+      "page": 145
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 146
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 147
+    },
+    {
+      "level": 1,
+      "title": "Problems",
+      "page": 147
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6 The Macroeconomic Perspective",
+      "page": 149
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 149
+    },
+    {
+      "level": 1,
+      "title": "Introduction to the Macroeconomic Perspective",
+      "page": 149
+    },
+    {
+      "level": 1,
+      "title": "6.1 Measuring the Size of the Economy: Gross Domestic Product",
+      "page": 151
+    },
+    {
+      "level": 1,
+      "title": "6.2 Adjusting Nominal Values to Real Values",
+      "page": 160
+    },
+    {
+      "level": 1,
+      "title": "6.3 Tracking Real GDP over Time",
+      "page": 165
+    },
+    {
+      "level": 1,
+      "title": "6.4 Comparing GDP among Countries",
+      "page": 168
+    },
+    {
+      "level": 1,
+      "title": "6.5 How Well GDP Measures the Well-Being of Society",
+      "page": 170
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 174
+    },
+    {
+      "level": 1,
+      "title": "Key Concepts and Summary",
+      "page": 174
+    },
+    {
+      "level": 1,
+      "title": "Self-Check Questions",
+      "page": 175
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 176
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 176
+    },
+    {
+      "level": 1,
+      "title": "Problems",
+      "page": 177
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7 Economic Growth",
+      "page": 179
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 179
+    },
+    {
+      "level": 1,
+      "title": "Introduction to Economic Growth",
+      "page": 179
+    },
+    {
+      "level": 1,
+      "title": "7.1 The Relatively Recent Arrival of Economic Growth",
+      "page": 180
+    },
+    {
+      "level": 1,
+      "title": "7.2 Labor Productivity and Economic Growth",
+      "page": 183
+    },
+    {
+      "level": 1,
+      "title": "7.3 Components of Economic Growth",
+      "page": 190
+    },
+    {
+      "level": 1,
+      "title": "7.4 Economic Convergence",
+      "page": 195
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 200
+    },
+    {
+      "level": 1,
+      "title": "Key Concepts and Summary",
+      "page": 200
+    },
+    {
+      "level": 1,
+      "title": "Self-Check Questions",
+      "page": 201
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 202
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 202
+    },
+    {
+      "level": 1,
+      "title": "Problems",
+      "page": 203
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8 Unemployment",
+      "page": 205
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 205
+    },
+    {
+      "level": 1,
+      "title": "Introduction to Unemployment",
+      "page": 205
+    },
+    {
+      "level": 1,
+      "title": "8.1 How Economists Define and Compute Unemployment Rate",
+      "page": 206
+    },
+    {
+      "level": 1,
+      "title": "8.2 Patterns of Unemployment",
+      "page": 210
+    },
+    {
+      "level": 1,
+      "title": "8.3 What Causes Changes in Unemployment over the Short Run",
+      "page": 215
+    },
+    {
+      "level": 1,
+      "title": "8.4 What Causes Changes in Unemployment over the Long Run",
+      "page": 219
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 227
+    },
+    {
+      "level": 1,
+      "title": "Key Concepts and Summary",
+      "page": 227
+    },
+    {
+      "level": 1,
+      "title": "Self-Check Questions",
+      "page": 228
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 228
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 230
+    },
+    {
+      "level": 1,
+      "title": "Problems",
+      "page": 230
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9 Inflation",
+      "page": 233
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 233
+    },
+    {
+      "level": 1,
+      "title": "Introduction to Inflation",
+      "page": 233
+    },
+    {
+      "level": 1,
+      "title": "9.1 Tracking Inflation",
+      "page": 234
+    },
+    {
+      "level": 1,
+      "title": "9.2 How to Measure Changes in the Cost of Living",
+      "page": 238
+    },
+    {
+      "level": 1,
+      "title": "9.3 How the U.S. and Other Countries Experience Inflation",
+      "page": 243
+    },
+    {
+      "level": 1,
+      "title": "9.4 The Confusion Over Inflation",
+      "page": 247
+    },
+    {
+      "level": 1,
+      "title": "9.5 Indexing and Its Limitations",
+      "page": 252
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 255
+    },
+    {
+      "level": 1,
+      "title": "Key Concepts and Summary",
+      "page": 255
+    },
+    {
+      "level": 1,
+      "title": "Self-Check Questions",
+      "page": 256
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 257
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 258
+    },
+    {
+      "level": 1,
+      "title": "Problems",
+      "page": 258
+    },
+    {
+      "level": 0,
+      "title": "Chapter 10 The International Trade and Capital Flows",
+      "page": 261
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 261
+    },
+    {
+      "level": 1,
+      "title": "Introduction to the International Trade and Capital Flows",
+      "page": 261
+    },
+    {
+      "level": 1,
+      "title": "10.1 Measuring Trade Balances",
+      "page": 263
+    },
+    {
+      "level": 1,
+      "title": "10.2 Trade Balances in Historical and International Context",
+      "page": 266
+    },
+    {
+      "level": 1,
+      "title": "10.3 Trade Balances and Flows of Financial Capital",
+      "page": 268
+    },
+    {
+      "level": 1,
+      "title": "10.4 The National Saving and Investment Identity",
+      "page": 271
+    },
+    {
+      "level": 1,
+      "title": "10.5 The Pros and Cons of Trade Deficits and Surpluses",
+      "page": 276
+    },
+    {
+      "level": 1,
+      "title": "10.6 The Difference between Level of Trade and the Trade Balance",
+      "page": 278
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 280
+    },
+    {
+      "level": 1,
+      "title": "Key Concepts and Summary",
+      "page": 280
+    },
+    {
+      "level": 1,
+      "title": "Self-Check Questions",
+      "page": 281
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 282
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 283
+    },
+    {
+      "level": 1,
+      "title": "Problems",
+      "page": 283
+    },
+    {
+      "level": 0,
+      "title": "Chapter 11 The Aggregate Demand/Aggregate Supply Model",
+      "page": 285
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 285
+    },
+    {
+      "level": 1,
+      "title": "Introduction to the Aggregate Supply–Aggregate Demand Model",
+      "page": 285
+    },
+    {
+      "level": 1,
+      "title": "11.1 Macroeconomic Perspectives on Demand and Supply",
+      "page": 287
+    },
+    {
+      "level": 1,
+      "title": "11.2 Building a Model of Aggregate Demand and Aggregate Supply",
+      "page": 288
+    },
+    {
+      "level": 1,
+      "title": "11.3 Shifts in Aggregate Supply",
+      "page": 294
+    },
+    {
+      "level": 1,
+      "title": "11.4 Shifts in Aggregate Demand",
+      "page": 296
+    },
+    {
+      "level": 1,
+      "title": "11.5 How the AD/AS Model Incorporates Growth, Unemployment, and Inflation",
+      "page": 300
+    },
+    {
+      "level": 1,
+      "title": "11.6 Keynes’ Law and Say’s Law in the AD/AS Model",
+      "page": 303
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 305
+    },
+    {
+      "level": 1,
+      "title": "Key Concepts and Summary",
+      "page": 305
+    },
+    {
+      "level": 1,
+      "title": "Self-Check Questions",
+      "page": 307
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 307
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 308
+    },
+    {
+      "level": 1,
+      "title": "Problems",
+      "page": 309
+    },
+    {
+      "level": 0,
+      "title": "Chapter 12 The Keynesian Perspective",
+      "page": 313
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 313
+    },
+    {
+      "level": 1,
+      "title": "Introduction to the Keynesian Perspective",
+      "page": 313
+    },
+    {
+      "level": 1,
+      "title": "12.1 Aggregate Demand in Keynesian Analysis",
+      "page": 315
+    },
+    {
+      "level": 1,
+      "title": "12.2 The Building Blocks of Keynesian Analysis",
+      "page": 318
+    },
+    {
+      "level": 1,
+      "title": "12.3 The Phillips Curve",
+      "page": 322
+    },
+    {
+      "level": 1,
+      "title": "12.4 The Keynesian Perspective on Market Forces",
+      "page": 326
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 328
+    },
+    {
+      "level": 1,
+      "title": "Key Concepts and Summary",
+      "page": 328
+    },
+    {
+      "level": 1,
+      "title": "Self-Check Questions",
+      "page": 329
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 329
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 330
+    },
+    {
+      "level": 0,
+      "title": "Chapter 13 The Neoclassical Perspective",
+      "page": 331
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 331
+    },
+    {
+      "level": 1,
+      "title": "Introduction to the Neoclassical Perspective",
+      "page": 331
+    },
+    {
+      "level": 1,
+      "title": "13.1 The Building Blocks of Neoclassical Analysis",
+      "page": 333
+    },
+    {
+      "level": 1,
+      "title": "13.2 The Policy Implications of the Neoclassical Perspective",
+      "page": 338
+    },
+    {
+      "level": 1,
+      "title": "13.3 Balancing Keynesian and Neoclassical Models",
+      "page": 345
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 347
+    },
+    {
+      "level": 1,
+      "title": "Key Concepts and Summary",
+      "page": 347
+    },
+    {
+      "level": 1,
+      "title": "Self-Check Questions",
+      "page": 347
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 348
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 348
+    },
+    {
+      "level": 1,
+      "title": "Problems",
+      "page": 349
+    },
+    {
+      "level": 0,
+      "title": "Chapter 14 Money and Banking",
+      "page": 351
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 351
+    },
+    {
+      "level": 1,
+      "title": "Introduction to Money and Banking",
+      "page": 351
+    },
+    {
+      "level": 1,
+      "title": "14.1 Defining Money by Its Functions",
+      "page": 352
+    },
+    {
+      "level": 1,
+      "title": "14.2 Measuring Money: Currency, M1, and M2",
+      "page": 354
+    },
+    {
+      "level": 1,
+      "title": "14.3 The Role of Banks",
+      "page": 358
+    },
+    {
+      "level": 1,
+      "title": "14.4 How Banks Create Money",
+      "page": 363
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 367
+    },
+    {
+      "level": 1,
+      "title": "Key Concepts and Summary",
+      "page": 368
+    },
+    {
+      "level": 1,
+      "title": "Self-Check Questions",
+      "page": 369
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 369
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 370
+    },
+    {
+      "level": 1,
+      "title": "Problems",
+      "page": 370
+    },
+    {
+      "level": 0,
+      "title": "Chapter 15 Monetary Policy and Bank Regulation",
+      "page": 371
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 371
+    },
+    {
+      "level": 1,
+      "title": "Introduction to Monetary Policy and Bank Regulation",
+      "page": 371
+    },
+    {
+      "level": 1,
+      "title": "15.1 The Federal Reserve Banking System and Central Banks",
+      "page": 372
+    },
+    {
+      "level": 1,
+      "title": "15.2 Bank Regulation",
+      "page": 375
+    },
+    {
+      "level": 1,
+      "title": "15.3 How a Central Bank Executes Monetary Policy",
+      "page": 377
+    },
+    {
+      "level": 1,
+      "title": "15.4 Monetary Policy and Economic Outcomes",
+      "page": 383
+    },
+    {
+      "level": 1,
+      "title": "15.5 Pitfalls for Monetary Policy",
+      "page": 387
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 395
+    },
+    {
+      "level": 1,
+      "title": "Key Concepts and Summary",
+      "page": 395
+    },
+    {
+      "level": 1,
+      "title": "Self-Check Questions",
+      "page": 396
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 397
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 397
+    },
+    {
+      "level": 1,
+      "title": "Problems",
+      "page": 398
+    },
+    {
+      "level": 0,
+      "title": "Chapter 16 Exchange Rates and International Capital Flows",
+      "page": 399
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 399
+    },
+    {
+      "level": 1,
+      "title": "Introduction to Exchange Rates and International Capital Flows",
+      "page": 399
+    },
+    {
+      "level": 1,
+      "title": "16.1 How the Foreign Exchange Market Works",
+      "page": 400
+    },
+    {
+      "level": 1,
+      "title": "16.2 Demand and Supply Shifts in Foreign Exchange Markets",
+      "page": 408
+    },
+    {
+      "level": 1,
+      "title": "16.3 Macroeconomic Effects of Exchange Rates",
+      "page": 412
+    },
+    {
+      "level": 1,
+      "title": "16.4 Exchange Rate Policies",
+      "page": 415
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 422
+    },
+    {
+      "level": 1,
+      "title": "Key Concepts and Summary",
+      "page": 422
+    },
+    {
+      "level": 1,
+      "title": "Self-Check Questions",
+      "page": 423
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 424
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 424
+    },
+    {
+      "level": 1,
+      "title": "Problems",
+      "page": 425
+    },
+    {
+      "level": 0,
+      "title": "Chapter 17 Government Budgets and Fiscal Policy",
+      "page": 427
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 427
+    },
+    {
+      "level": 1,
+      "title": "Introduction to Government Budgets and Fiscal Policy",
+      "page": 427
+    },
+    {
+      "level": 1,
+      "title": "17.1 Government Spending",
+      "page": 428
+    },
+    {
+      "level": 1,
+      "title": "17.2 Taxation",
+      "page": 431
+    },
+    {
+      "level": 1,
+      "title": "17.3 Federal Deficits and the National Debt",
+      "page": 434
+    },
+    {
+      "level": 1,
+      "title": "17.4 Using Fiscal Policy to Fight Recession, Unemployment, and Inflation",
+      "page": 437
+    },
+    {
+      "level": 1,
+      "title": "17.5 Automatic Stabilizers",
+      "page": 441
+    },
+    {
+      "level": 1,
+      "title": "17.6 Practical Problems with Discretionary Fiscal Policy",
+      "page": 443
+    },
+    {
+      "level": 1,
+      "title": "17.7 The Question of a Balanced Budget",
+      "page": 446
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 448
+    },
+    {
+      "level": 1,
+      "title": "Key Concepts and Summary",
+      "page": 448
+    },
+    {
+      "level": 1,
+      "title": "Self-Check Questions",
+      "page": 449
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 451
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 451
+    },
+    {
+      "level": 1,
+      "title": "Problems",
+      "page": 452
+    },
+    {
+      "level": 0,
+      "title": "Chapter 18 The Impacts of Government Borrowing",
+      "page": 453
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 453
+    },
+    {
+      "level": 1,
+      "title": "Introduction to the Impacts of Government Borrowing",
+      "page": 453
+    },
+    {
+      "level": 1,
+      "title": "18.1 How Government Borrowing Affects Investment and the Trade Balance",
+      "page": 454
+    },
+    {
+      "level": 1,
+      "title": "18.2 Fiscal Policy and the Trade Balance",
+      "page": 457
+    },
+    {
+      "level": 1,
+      "title": "18.3 How Government Borrowing Affects Private Saving",
+      "page": 460
+    },
+    {
+      "level": 1,
+      "title": "18.4 Fiscal Policy, Investment, and Economic Growth",
+      "page": 462
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 468
+    },
+    {
+      "level": 1,
+      "title": "Key Concepts and Summary",
+      "page": 468
+    },
+    {
+      "level": 1,
+      "title": "Self-Check Questions",
+      "page": 468
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 469
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 469
+    },
+    {
+      "level": 1,
+      "title": "Problems",
+      "page": 470
+    },
+    {
+      "level": 0,
+      "title": "Chapter 19 Macroeconomic Policy Around the World",
+      "page": 471
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 471
+    },
+    {
+      "level": 1,
+      "title": "Introduction to Macroeconomic Policy around the World",
+      "page": 471
+    },
+    {
+      "level": 1,
+      "title": "19.1 The Diversity of Countries and Economies across the World",
+      "page": 472
+    },
+    {
+      "level": 1,
+      "title": "19.2 Improving Countries’ Standards of Living",
+      "page": 476
+    },
+    {
+      "level": 1,
+      "title": "19.3 Causes of Unemployment around the World",
+      "page": 481
+    },
+    {
+      "level": 1,
+      "title": "19.4 Causes of Inflation in Various Countries and Regions",
+      "page": 483
+    },
+    {
+      "level": 1,
+      "title": "19.5 Balance of Trade Concerns",
+      "page": 484
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 489
+    },
+    {
+      "level": 1,
+      "title": "Key Concepts and Summary",
+      "page": 489
+    },
+    {
+      "level": 1,
+      "title": "Self-Check Questions",
+      "page": 490
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 491
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 491
+    },
+    {
+      "level": 1,
+      "title": "Problems",
+      "page": 491
+    },
+    {
+      "level": 0,
+      "title": "Chapter 20 International Trade",
+      "page": 493
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 493
+    },
+    {
+      "level": 1,
+      "title": "Introduction to International Trade",
+      "page": 493
+    },
+    {
+      "level": 1,
+      "title": "20.1 Absolute and Comparative Advantage",
+      "page": 494
+    },
+    {
+      "level": 1,
+      "title": "20.2 What Happens When a Country Has an Absolute Advantage in All Goods",
+      "page": 500
+    },
+    {
+      "level": 1,
+      "title": "20.3 Intra-Industry Trade between Similar Economies",
+      "page": 505
+    },
+    {
+      "level": 1,
+      "title": "20.4 The Benefits of Reducing Barriers to International Trade",
+      "page": 508
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 510
+    },
+    {
+      "level": 1,
+      "title": "Key Concepts and Summary",
+      "page": 510
+    },
+    {
+      "level": 1,
+      "title": "Self-Check Questions",
+      "page": 510
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 511
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 512
+    },
+    {
+      "level": 1,
+      "title": "Problems",
+      "page": 512
+    },
+    {
+      "level": 0,
+      "title": "Chapter 21 Globalization and Protectionism",
+      "page": 515
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 515
+    },
+    {
+      "level": 1,
+      "title": "Introduction to Globalization and Protectionism",
+      "page": 515
+    },
+    {
+      "level": 1,
+      "title": "21.1 Protectionism: An Indirect Subsidy from Consumers to Producers",
+      "page": 516
+    },
+    {
+      "level": 1,
+      "title": "21.2 International Trade and Its Effects on Jobs, Wages, and Working Conditions",
+      "page": 523
+    },
+    {
+      "level": 1,
+      "title": "21.3 Arguments in Support of Restricting Imports",
+      "page": 526
+    },
+    {
+      "level": 1,
+      "title": "21.4 How Governments Enact Trade Policy: Globally, Regionally, and Nationally",
+      "page": 532
+    },
+    {
+      "level": 1,
+      "title": "21.5 The Tradeoffs of Trade Policy",
+      "page": 536
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 539
+    },
+    {
+      "level": 1,
+      "title": "Key Concepts and Summary",
+      "page": 539
+    },
+    {
+      "level": 1,
+      "title": "Self-Check Questions",
+      "page": 540
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 541
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 542
+    },
+    {
+      "level": 1,
+      "title": "Problems",
+      "page": 543
+    },
+    {
+      "level": 0,
+      "title": "Appendix A The Use of Mathematics in Principles of Economics",
+      "page": 545
+    },
+    {
+      "level": 1,
+      "title": "Algebraic Models",
+      "page": 545
+    },
+    {
+      "level": 1,
+      "title": "Growth Rates",
+      "page": 549
+    },
+    {
+      "level": 1,
+      "title": "Displaying Data Graphically and Interpreting the Graph",
+      "page": 550
+    },
+    {
+      "level": 1,
+      "title": "Key Concepts and Summary",
+      "page": 561
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 561
+    },
+    {
+      "level": 0,
+      "title": "Appendix B The Expenditure-Output Model",
+      "page": 563
+    },
+    {
+      "level": 1,
+      "title": "The Axes of the Expenditure-Output Diagram",
+      "page": 563
+    },
+    {
+      "level": 1,
+      "title": "Building the Aggregate Expenditure Schedule",
+      "page": 564
+    },
+    {
+      "level": 1,
+      "title": "Equilibrium in the Keynesian Cross Model",
+      "page": 573
+    },
+    {
+      "level": 1,
+      "title": "The Multiplier Effect",
+      "page": 578
+    },
+    {
+      "level": 1,
+      "title": "Key Concepts and Summary",
+      "page": 582
+    },
+    {
+      "level": 1,
+      "title": "Self-Check Questions",
+      "page": 582
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 585
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 586
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 586
+    },
+    {
+      "level": 0,
+      "title": "Appendix C How Open Market Operations Affect Balance Sheets in a Limited Reserves Environment",
+      "page": 589
+    },
+    {
+      "level": 0,
+      "title": "Answer Key",
+      "page": 591
+    },
+    {
+      "level": 1,
+      "title": "Chapter 1",
+      "page": 591
+    },
+    {
+      "level": 1,
+      "title": "Chapter 2",
+      "page": 591
+    },
+    {
+      "level": 1,
+      "title": "Chapter 3",
+      "page": 592
+    },
+    {
+      "level": 1,
+      "title": "Chapter 4",
+      "page": 594
+    },
+    {
+      "level": 1,
+      "title": "Chapter 5",
+      "page": 596
+    },
+    {
+      "level": 1,
+      "title": "Chapter 6",
+      "page": 599
+    },
+    {
+      "level": 1,
+      "title": "Chapter 7",
+      "page": 599
+    },
+    {
+      "level": 1,
+      "title": "Chapter 8",
+      "page": 601
+    },
+    {
+      "level": 1,
+      "title": "Chapter 9",
+      "page": 602
+    },
+    {
+      "level": 1,
+      "title": "Chapter 10",
+      "page": 603
+    },
+    {
+      "level": 1,
+      "title": "Chapter 11",
+      "page": 605
+    },
+    {
+      "level": 1,
+      "title": "Chapter 12",
+      "page": 606
+    },
+    {
+      "level": 1,
+      "title": "Chapter 13",
+      "page": 607
+    },
+    {
+      "level": 1,
+      "title": "Chapter 14",
+      "page": 607
+    },
+    {
+      "level": 1,
+      "title": "Chapter 15",
+      "page": 608
+    },
+    {
+      "level": 1,
+      "title": "Chapter 16",
+      "page": 608
+    },
+    {
+      "level": 1,
+      "title": "Chapter 17",
+      "page": 609
+    },
+    {
+      "level": 1,
+      "title": "Chapter 18",
+      "page": 611
+    },
+    {
+      "level": 1,
+      "title": "Chapter 19",
+      "page": 612
+    },
+    {
+      "level": 1,
+      "title": "Chapter 20",
+      "page": 614
+    },
+    {
+      "level": 1,
+      "title": "Chapter 21",
+      "page": 616
+    },
+    {
+      "level": 0,
+      "title": "References",
+      "page": 619
+    },
+    {
+      "level": 1,
+      "title": "Welcome to Economics!",
+      "page": 619
+    },
+    {
+      "level": 1,
+      "title": "Choice in a World of Scarcity",
+      "page": 619
+    },
+    {
+      "level": 1,
+      "title": "Demand and Supply",
+      "page": 619
+    },
+    {
+      "level": 1,
+      "title": "Labor and Financial Markets",
+      "page": 620
+    },
+    {
+      "level": 1,
+      "title": "Elasticity",
+      "page": 620
+    },
+    {
+      "level": 1,
+      "title": "The Macroeconomic Perspective",
+      "page": 621
+    },
+    {
+      "level": 1,
+      "title": "Economic Growth",
+      "page": 621
+    },
+    {
+      "level": 1,
+      "title": "Unemployment",
+      "page": 622
+    },
+    {
+      "level": 1,
+      "title": "Inflation",
+      "page": 623
+    },
+    {
+      "level": 1,
+      "title": "The International Trade and Capital Flows",
+      "page": 623
+    },
+    {
+      "level": 1,
+      "title": "The Aggregate Demand/Aggregate Supply Model",
+      "page": 623
+    },
+    {
+      "level": 1,
+      "title": "The Keynesian Perspective",
+      "page": 624
+    },
+    {
+      "level": 1,
+      "title": "The Neoclassical Perspective",
+      "page": 624
+    },
+    {
+      "level": 1,
+      "title": "Money and Banking",
+      "page": 625
+    },
+    {
+      "level": 1,
+      "title": "Monetary Policy and Bank Regulation",
+      "page": 625
+    },
+    {
+      "level": 1,
+      "title": "Exchange Rates and International Capital Flows",
+      "page": 626
+    },
+    {
+      "level": 1,
+      "title": "Government Budgets and Fiscal Policy",
+      "page": 626
+    },
+    {
+      "level": 1,
+      "title": "The Impacts of Government Borrowing",
+      "page": 627
+    },
+    {
+      "level": 1,
+      "title": "Macroeconomic Policy Around the World",
+      "page": 627
+    },
+    {
+      "level": 1,
+      "title": "International Trade",
+      "page": 629
+    },
+    {
+      "level": 1,
+      "title": "Globalization and Protectionism",
+      "page": 629
+    },
+    {
+      "level": 0,
+      "title": "Index",
+      "page": 631
+    }
+  ],
+  "description": "Principles of Macroeconomics 3e covers the scope and sequence of most one semester introductory macroeconomics courses. The third edition takes a balanced approach to the theory and application of macroeconomics concepts. The text uses conversational language and ample illustrations to explore economic theories, and provides a wide array of examples using both fictional and real-world scenarios. The third edition has been carefully and thoroughly updated to reflect current data and understanding, as well as to provide a deeper background in diverse contributors and their impacts on economic thought and analysis. For example, the third edition highlights the research and views of a broader group of economists. Brief references and deeply explored socio-political examples have also been updated to showcase the critical – and sometimes unnoticed – ties between economic developments and topics relevant to students.A fuller list of changes made in Principles of Macroeconomics 3e are describ",
+  "toc_source": "pdf_outline"
+}

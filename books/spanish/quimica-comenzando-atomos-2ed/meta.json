@@ -1,0 +1,1470 @@
+{
+  "title": "Química: Comenzando con los átomos 2ed",
+  "slug": "quimica-comenzando-atomos-2ed",
+  "openstax_id": 600,
+  "language": "es",
+  "authors": [
+    "Edward J. Neth",
+    "Paul Flowers",
+    "Klaus Theopold",
+    "Richard Langley",
+    "William R. Robinson, PhD"
+  ],
+  "subjects": [
+    "Science"
+  ],
+  "primary_subject": "Spanish",
+  "k12_subjects": [],
+  "cte_pathways": [],
+  "book_state": "live",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_from_pdf": "CC BY 4.0",
+  "isbn_digital": "978-1-951693-58-9",
+  "isbn_print": null,
+  "official_web_url": "https://openstax.org/details/books/química-comenzando-átomos-2ed",
+  "online_reader_url": "https://openstax.org/books/qu%C3%ADmica-comenzando-%C3%A1tomos-2ed/pages/1-introduccion",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/Quimica-comenzando-atomos-2ed-WEB_oNc32Lp.pdf",
+  "pdf_filename": "quimica-comenzando-atomos-2ed.pdf",
+  "pdf_bytes": 185589729,
+  "page_count": 1231,
+  "word_count": 454446,
+  "text_paths": [
+    "books/spanish/quimica-comenzando-atomos-2ed/text.txt"
+  ],
+  "markdown_paths": [
+    "books/spanish/quimica-comenzando-atomos-2ed/book.md"
+  ],
+  "chapters": [
+    "Capítulo 1 Ideas esenciales",
+    "Capítulo 2 Átomos, moléculas e iones",
+    "Capítulo 3 Estructura electrónica y propiedades periódicas de los elementos",
+    "Capítulo 4 Enlace químico y geometría molecular",
+    "Capítulo 5 Teorías avanzadas de enlace",
+    "Capítulo 6 Composición de sustancias y soluciones",
+    "Capítulo 7 Estequiometría de las reacciones químicas",
+    "Capítulo 8 Gases",
+    "Capítulo 9 Termoquímica",
+    "Capítulo 10 Líquidos y sólidos",
+    "Capítulo 11 Soluciones y coloides",
+    "Capítulo 12 Termodinámica",
+    "Capítulo 13 Conceptos fundamentales del equilibrio",
+    "Capítulo 14 Equilibrios ácido-base",
+    "Capítulo 15 Equilibrios de otras clases de reacción",
+    "Capítulo 16 Electroquímica",
+    "Capítulo 17 Cinética",
+    "Capítulo 18 Metales representativos, metaloides y no metales",
+    "Capítulo 19 Metales de transición y química de coordinación",
+    "Capítulo 20 Química nuclear",
+    "Capítulo 21 Química orgánica"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contenido",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Prefacio",
+      "page": 15
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 1 Ideas esenciales",
+      "page": 23
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 23
+    },
+    {
+      "level": 1,
+      "title": "1.1 La química en su contexto",
+      "page": 23
+    },
+    {
+      "level": 1,
+      "title": "1.2 Fases y clasificación de la materia",
+      "page": 28
+    },
+    {
+      "level": 1,
+      "title": "1.3 Propiedades físicas y químicas",
+      "page": 37
+    },
+    {
+      "level": 1,
+      "title": "1.4 Mediciones",
+      "page": 41
+    },
+    {
+      "level": 1,
+      "title": "1.5 Incertidumbre, exactitud y precisión de las mediciones",
+      "page": 48
+    },
+    {
+      "level": 1,
+      "title": "1.6 Tratamiento matemático de los resultados de las mediciones",
+      "page": 55
+    },
+    {
+      "level": 1,
+      "title": "Términos clave",
+      "page": 63
+    },
+    {
+      "level": 1,
+      "title": "Ecuaciones clave",
+      "page": 64
+    },
+    {
+      "level": 1,
+      "title": "Resumen",
+      "page": 64
+    },
+    {
+      "level": 1,
+      "title": "Ejercicios",
+      "page": 65
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 2 Átomos, moléculas e iones",
+      "page": 75
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 75
+    },
+    {
+      "level": 1,
+      "title": "2.1 Las primeras ideas de la teoría atómica",
+      "page": 76
+    },
+    {
+      "level": 1,
+      "title": "2.2 Evolución de la teoría atómica",
+      "page": 80
+    },
+    {
+      "level": 1,
+      "title": "2.3 Estructura atómica y simbolismo",
+      "page": 85
+    },
+    {
+      "level": 1,
+      "title": "2.4 Fórmulas químicas",
+      "page": 94
+    },
+    {
+      "level": 1,
+      "title": "Términos clave",
+      "page": 108
+    },
+    {
+      "level": 1,
+      "title": "Ecuaciones clave",
+      "page": 108
+    },
+    {
+      "level": 1,
+      "title": "Resumen",
+      "page": 108
+    },
+    {
+      "level": 1,
+      "title": "Ejercicios",
+      "page": 109
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 3 Estructura electrónica y propiedades periódicas de los elementos",
+      "page": 117
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 117
+    },
+    {
+      "level": 1,
+      "title": "3.1 Energía electromagnética",
+      "page": 118
+    },
+    {
+      "level": 1,
+      "title": "3.2 El modelo de Bohr",
+      "page": 130
+    },
+    {
+      "level": 1,
+      "title": "3.3 Desarrollo de la teoría cuántica",
+      "page": 134
+    },
+    {
+      "level": 1,
+      "title": "3.4 Estructura electrónica de los átomos (configuraciones de electrones)",
+      "page": 147
+    },
+    {
+      "level": 1,
+      "title": "3.5 Variaciones periódicas de las propiedades de los elementos",
+      "page": 156
+    },
+    {
+      "level": 1,
+      "title": "3.6 La tabla periódica",
+      "page": 164
+    },
+    {
+      "level": 1,
+      "title": "3.7 Compuestos iónicos y moleculares",
+      "page": 169
+    },
+    {
+      "level": 1,
+      "title": "Términos clave",
+      "page": 177
+    },
+    {
+      "level": 1,
+      "title": "Ecuaciones clave",
+      "page": 179
+    },
+    {
+      "level": 1,
+      "title": "Resumen",
+      "page": 179
+    },
+    {
+      "level": 1,
+      "title": "Ejercicios",
+      "page": 181
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 4 Enlace químico y geometría molecular",
+      "page": 189
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 189
+    },
+    {
+      "level": 1,
+      "title": "4.1 Enlace iónico",
+      "page": 189
+    },
+    {
+      "level": 1,
+      "title": "4.2 Enlace covalente",
+      "page": 193
+    },
+    {
+      "level": 1,
+      "title": "4.3 Nomenclatura química",
+      "page": 198
+    },
+    {
+      "level": 1,
+      "title": "4.4 Símbolos y estructuras de Lewis",
+      "page": 206
+    },
+    {
+      "level": 1,
+      "title": "4.5 Cargas formales y resonancia",
+      "page": 216
+    },
+    {
+      "level": 1,
+      "title": "4.6 Estructura molecular y polaridad",
+      "page": 220
+    },
+    {
+      "level": 1,
+      "title": "Términos clave",
+      "page": 235
+    },
+    {
+      "level": 1,
+      "title": "Ecuaciones clave",
+      "page": 236
+    },
+    {
+      "level": 1,
+      "title": "Resumen",
+      "page": 236
+    },
+    {
+      "level": 1,
+      "title": "Ejercicios",
+      "page": 237
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 5 Teorías avanzadas de enlace",
+      "page": 251
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 251
+    },
+    {
+      "level": 1,
+      "title": "5.1 Teoría de enlace de valencia",
+      "page": 252
+    },
+    {
+      "level": 1,
+      "title": "5.2 Orbitales atómicos híbridos",
+      "page": 257
+    },
+    {
+      "level": 1,
+      "title": "5.3 Enlaces múltiples",
+      "page": 267
+    },
+    {
+      "level": 1,
+      "title": "5.4 Teoría de los orbitales moleculares",
+      "page": 270
+    },
+    {
+      "level": 1,
+      "title": "Términos clave",
+      "page": 285
+    },
+    {
+      "level": 1,
+      "title": "Ecuaciones clave",
+      "page": 286
+    },
+    {
+      "level": 1,
+      "title": "Resumen",
+      "page": 286
+    },
+    {
+      "level": 1,
+      "title": "Ejercicios",
+      "page": 286
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 6 Composición de sustancias y soluciones",
+      "page": 291
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 291
+    },
+    {
+      "level": 1,
+      "title": "6.1 Fórmula de masa",
+      "page": 291
+    },
+    {
+      "level": 1,
+      "title": "6.2 Determinación de fórmulas empíricas y moleculares",
+      "page": 294
+    },
+    {
+      "level": 1,
+      "title": "6.3 Molaridad",
+      "page": 301
+    },
+    {
+      "level": 1,
+      "title": "6.4 Otras unidades para las concentraciones de las soluciones",
+      "page": 308
+    },
+    {
+      "level": 1,
+      "title": "Términos clave",
+      "page": 315
+    },
+    {
+      "level": 1,
+      "title": "Ecuaciones clave",
+      "page": 315
+    },
+    {
+      "level": 1,
+      "title": "Resumen",
+      "page": 315
+    },
+    {
+      "level": 1,
+      "title": "Ejercicios",
+      "page": 316
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 7 Estequiometría de las reacciones químicas",
+      "page": 323
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 323
+    },
+    {
+      "level": 1,
+      "title": "7.1 Escritura y balance de ecuaciones químicas",
+      "page": 324
+    },
+    {
+      "level": 1,
+      "title": "7.2 Clasificación de las reacciones químicas",
+      "page": 330
+    },
+    {
+      "level": 1,
+      "title": "7.3 Estequiometría de la reacción",
+      "page": 345
+    },
+    {
+      "level": 1,
+      "title": "7.4 Rendimiento de la reacción",
+      "page": 350
+    },
+    {
+      "level": 1,
+      "title": "7.5 Análisis químico cuantitativo",
+      "page": 355
+    },
+    {
+      "level": 1,
+      "title": "Términos clave",
+      "page": 362
+    },
+    {
+      "level": 1,
+      "title": "Ecuaciones clave",
+      "page": 363
+    },
+    {
+      "level": 1,
+      "title": "Resumen",
+      "page": 363
+    },
+    {
+      "level": 1,
+      "title": "Ejercicios",
+      "page": 364
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 8 Gases",
+      "page": 375
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 375
+    },
+    {
+      "level": 1,
+      "title": "8.1 Presión del gas",
+      "page": 376
+    },
+    {
+      "level": 1,
+      "title": "8.2 Relaciones entre presión, volumen, cantidad y temperatura: la ley de los gases ideales",
+      "page": 385
+    },
+    {
+      "level": 1,
+      "title": "8.3 Estequiometría de sustancias gaseosas, mezclas y reacciones",
+      "page": 397
+    },
+    {
+      "level": 1,
+      "title": "8.4 Efusión y difusión de los gases",
+      "page": 409
+    },
+    {
+      "level": 1,
+      "title": "8.5 La teoría cinético-molecular",
+      "page": 414
+    },
+    {
+      "level": 1,
+      "title": "8.6 Comportamiento no ideal de los gases",
+      "page": 418
+    },
+    {
+      "level": 1,
+      "title": "Términos clave",
+      "page": 422
+    },
+    {
+      "level": 1,
+      "title": "Ecuaciones clave",
+      "page": 423
+    },
+    {
+      "level": 1,
+      "title": "Resumen",
+      "page": 423
+    },
+    {
+      "level": 1,
+      "title": "Ejercicios",
+      "page": 424
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 9 Termoquímica",
+      "page": 435
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 435
+    },
+    {
+      "level": 1,
+      "title": "9.1 Conceptos básicos de energía",
+      "page": 436
+    },
+    {
+      "level": 1,
+      "title": "9.2 Calorimetría",
+      "page": 445
+    },
+    {
+      "level": 1,
+      "title": "9.3 Entalpía",
+      "page": 456
+    },
+    {
+      "level": 1,
+      "title": "9.4 Fuerza de los enlaces iónicos y covalentes",
+      "page": 470
+    },
+    {
+      "level": 1,
+      "title": "Términos clave",
+      "page": 478
+    },
+    {
+      "level": 1,
+      "title": "Ecuaciones clave",
+      "page": 479
+    },
+    {
+      "level": 1,
+      "title": "Resumen",
+      "page": 479
+    },
+    {
+      "level": 1,
+      "title": "Ejercicios",
+      "page": 480
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 10 Líquidos y sólidos",
+      "page": 491
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 491
+    },
+    {
+      "level": 1,
+      "title": "10.1 Fuerzas intermoleculares",
+      "page": 492
+    },
+    {
+      "level": 1,
+      "title": "10.2 Propiedades de los líquidos",
+      "page": 503
+    },
+    {
+      "level": 1,
+      "title": "10.3 Transiciones de fase",
+      "page": 509
+    },
+    {
+      "level": 1,
+      "title": "10.4 Diagramas de fase",
+      "page": 519
+    },
+    {
+      "level": 1,
+      "title": "10.5 El estado sólido de la materia",
+      "page": 526
+    },
+    {
+      "level": 1,
+      "title": "10.6 Estructuras de red en los sólidos cristalinos",
+      "page": 532
+    },
+    {
+      "level": 1,
+      "title": "Términos clave",
+      "page": 550
+    },
+    {
+      "level": 1,
+      "title": "Ecuaciones clave",
+      "page": 551
+    },
+    {
+      "level": 1,
+      "title": "Resumen",
+      "page": 551
+    },
+    {
+      "level": 1,
+      "title": "Ejercicios",
+      "page": 553
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 11 Soluciones y coloides",
+      "page": 563
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 563
+    },
+    {
+      "level": 1,
+      "title": "11.1 El proceso de disolución",
+      "page": 564
+    },
+    {
+      "level": 1,
+      "title": "11.2 Electrolitos",
+      "page": 568
+    },
+    {
+      "level": 1,
+      "title": "11.3 Solubilidad",
+      "page": 570
+    },
+    {
+      "level": 1,
+      "title": "11.4 Propiedades coligativas",
+      "page": 579
+    },
+    {
+      "level": 1,
+      "title": "11.5 Coloides",
+      "page": 599
+    },
+    {
+      "level": 1,
+      "title": "Términos clave",
+      "page": 607
+    },
+    {
+      "level": 1,
+      "title": "Ecuaciones clave",
+      "page": 608
+    },
+    {
+      "level": 1,
+      "title": "Resumen",
+      "page": 608
+    },
+    {
+      "level": 1,
+      "title": "Ejercicios",
+      "page": 609
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 12 Termodinámica",
+      "page": 615
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 615
+    },
+    {
+      "level": 1,
+      "title": "12.1 Espontaneidad",
+      "page": 615
+    },
+    {
+      "level": 1,
+      "title": "12.2 Entropía",
+      "page": 619
+    },
+    {
+      "level": 1,
+      "title": "12.3 La segunda y la tercera ley de la termodinámica",
+      "page": 625
+    },
+    {
+      "level": 1,
+      "title": "12.4 Energía libre",
+      "page": 629
+    },
+    {
+      "level": 1,
+      "title": "Términos clave",
+      "page": 635
+    },
+    {
+      "level": 1,
+      "title": "Ecuaciones clave",
+      "page": 635
+    },
+    {
+      "level": 1,
+      "title": "Resumen",
+      "page": 635
+    },
+    {
+      "level": 1,
+      "title": "Ejercicios",
+      "page": 636
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 13 Conceptos fundamentales del equilibrio",
+      "page": 643
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 643
+    },
+    {
+      "level": 1,
+      "title": "13.1 Equilibrio químico",
+      "page": 644
+    },
+    {
+      "level": 1,
+      "title": "13.2 Constantes de equilibrio",
+      "page": 647
+    },
+    {
+      "level": 1,
+      "title": "13.3 Equilibrios cambiantes: el principio de Le Châtelier",
+      "page": 655
+    },
+    {
+      "level": 1,
+      "title": "13.4 Cálculos de equilibrio",
+      "page": 659
+    },
+    {
+      "level": 1,
+      "title": "Términos clave",
+      "page": 673
+    },
+    {
+      "level": 1,
+      "title": "Ecuaciones clave",
+      "page": 673
+    },
+    {
+      "level": 1,
+      "title": "Resumen",
+      "page": 673
+    },
+    {
+      "level": 1,
+      "title": "Ejercicios",
+      "page": 674
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 14 Equilibrios ácido-base",
+      "page": 685
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 685
+    },
+    {
+      "level": 1,
+      "title": "14.1 Ácidos y Bases de Brønsted-Lowry",
+      "page": 685
+    },
+    {
+      "level": 1,
+      "title": "14.2 pH y pOH",
+      "page": 689
+    },
+    {
+      "level": 1,
+      "title": "14.3 Fuerza relativa de los ácidos y las bases",
+      "page": 694
+    },
+    {
+      "level": 1,
+      "title": "14.4 Hidrólisis de sales",
+      "page": 709
+    },
+    {
+      "level": 1,
+      "title": "14.5 Ácidos polipróticos",
+      "page": 714
+    },
+    {
+      "level": 1,
+      "title": "14.6 Tampones",
+      "page": 716
+    },
+    {
+      "level": 1,
+      "title": "14.7 Titulaciones ácido-base",
+      "page": 723
+    },
+    {
+      "level": 1,
+      "title": "Términos clave",
+      "page": 730
+    },
+    {
+      "level": 1,
+      "title": "Ecuaciones clave",
+      "page": 730
+    },
+    {
+      "level": 1,
+      "title": "Resumen",
+      "page": 731
+    },
+    {
+      "level": 1,
+      "title": "Ejercicios",
+      "page": 732
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 15 Equilibrios de otras clases de reacción",
+      "page": 741
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 741
+    },
+    {
+      "level": 1,
+      "title": "15.1 Precipitación y disolución",
+      "page": 741
+    },
+    {
+      "level": 1,
+      "title": "15.2 Ácidos y Bases de Lewis",
+      "page": 755
+    },
+    {
+      "level": 1,
+      "title": "15.3 Equilibrios acoplados",
+      "page": 759
+    },
+    {
+      "level": 1,
+      "title": "Términos clave",
+      "page": 765
+    },
+    {
+      "level": 1,
+      "title": "Ecuaciones clave",
+      "page": 765
+    },
+    {
+      "level": 1,
+      "title": "Resumen",
+      "page": 765
+    },
+    {
+      "level": 1,
+      "title": "Ejercicios",
+      "page": 766
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 16 Electroquímica",
+      "page": 775
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 775
+    },
+    {
+      "level": 1,
+      "title": "16.1 Repaso de química redox",
+      "page": 776
+    },
+    {
+      "level": 1,
+      "title": "16.2 Celdas galvánicas",
+      "page": 779
+    },
+    {
+      "level": 1,
+      "title": "16.3 Potenciales del electrodo y de la celda",
+      "page": 782
+    },
+    {
+      "level": 1,
+      "title": "16.4 Potencial, energía libre y equilibrio",
+      "page": 788
+    },
+    {
+      "level": 1,
+      "title": "16.5 Baterías y pilas de combustible",
+      "page": 792
+    },
+    {
+      "level": 1,
+      "title": "16.6 Corrosión",
+      "page": 798
+    },
+    {
+      "level": 1,
+      "title": "16.7 Electrólisis",
+      "page": 801
+    },
+    {
+      "level": 1,
+      "title": "Términos clave",
+      "page": 807
+    },
+    {
+      "level": 1,
+      "title": "Ecuaciones clave",
+      "page": 808
+    },
+    {
+      "level": 1,
+      "title": "Resumen",
+      "page": 808
+    },
+    {
+      "level": 1,
+      "title": "Ejercicios",
+      "page": 809
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 17 Cinética",
+      "page": 815
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 815
+    },
+    {
+      "level": 1,
+      "title": "17.1 Tasas de reacciones químicas",
+      "page": 816
+    },
+    {
+      "level": 1,
+      "title": "17.2 Factores que afectan las tasas de reacción",
+      "page": 821
+    },
+    {
+      "level": 1,
+      "title": "17.3 Leyes de velocidad",
+      "page": 823
+    },
+    {
+      "level": 1,
+      "title": "17.4 Leyes de tasas integradas",
+      "page": 830
+    },
+    {
+      "level": 1,
+      "title": "17.5 Teoría de colisiones",
+      "page": 841
+    },
+    {
+      "level": 1,
+      "title": "17.6 Mecanismos de reacción",
+      "page": 846
+    },
+    {
+      "level": 1,
+      "title": "17.7 Catálisis",
+      "page": 851
+    },
+    {
+      "level": 1,
+      "title": "Términos clave",
+      "page": 861
+    },
+    {
+      "level": 1,
+      "title": "Ecuaciones clave",
+      "page": 862
+    },
+    {
+      "level": 1,
+      "title": "Resumen",
+      "page": 862
+    },
+    {
+      "level": 1,
+      "title": "Ejercicios",
+      "page": 863
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 18 Metales representativos, metaloides y no metales",
+      "page": 877
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 877
+    },
+    {
+      "level": 1,
+      "title": "18.1 Periodicidad",
+      "page": 877
+    },
+    {
+      "level": 1,
+      "title": "18.2 Incidencia y preparación de los metales representativos",
+      "page": 887
+    },
+    {
+      "level": 1,
+      "title": "18.3 Estructura y propiedades generales de los metaloides",
+      "page": 890
+    },
+    {
+      "level": 1,
+      "title": "18.4 Estructura y propiedades generales de los no metales",
+      "page": 898
+    },
+    {
+      "level": 1,
+      "title": "18.5 Incidencia, preparación y compuestos de hidrógeno",
+      "page": 906
+    },
+    {
+      "level": 1,
+      "title": "18.6 Incidencia, preparación y propiedades de los carbonatos",
+      "page": 912
+    },
+    {
+      "level": 1,
+      "title": "18.7 Incidencia, preparación y propiedades del nitrógeno",
+      "page": 914
+    },
+    {
+      "level": 1,
+      "title": "18.8 Incidencia, preparación y propiedades del fósforo",
+      "page": 919
+    },
+    {
+      "level": 1,
+      "title": "18.9 Incidencia, preparación y compuestos del oxígeno",
+      "page": 921
+    },
+    {
+      "level": 1,
+      "title": "18.10 Incidencia, preparación y propiedades del azufre",
+      "page": 935
+    },
+    {
+      "level": 1,
+      "title": "18.11 Incidencia, preparación y propiedades de los halógenos",
+      "page": 937
+    },
+    {
+      "level": 1,
+      "title": "18.12 Incidencia, preparación y propiedades de los gases nobles",
+      "page": 942
+    },
+    {
+      "level": 1,
+      "title": "Términos clave",
+      "page": 945
+    },
+    {
+      "level": 1,
+      "title": "Resumen",
+      "page": 946
+    },
+    {
+      "level": 1,
+      "title": "Ejercicios",
+      "page": 948
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 19 Metales de transición y química de coordinación",
+      "page": 957
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 957
+    },
+    {
+      "level": 1,
+      "title": "19.1 Incidencia, preparación y propiedades de los metales de transición y sus compuestos",
+      "page": 957
+    },
+    {
+      "level": 1,
+      "title": "19.2 Química de coordinación de los metales de transición",
+      "page": 971
+    },
+    {
+      "level": 1,
+      "title": "19.3 Propiedades espectroscópicas y magnéticas de los compuestos de coordinación",
+      "page": 984
+    },
+    {
+      "level": 1,
+      "title": "Términos clave",
+      "page": 993
+    },
+    {
+      "level": 1,
+      "title": "Resumen",
+      "page": 994
+    },
+    {
+      "level": 1,
+      "title": "Ejercicios",
+      "page": 995
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 20 Química nuclear",
+      "page": 1001
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 1001
+    },
+    {
+      "level": 1,
+      "title": "20.1 Estructura y estabilidad nuclear",
+      "page": 1002
+    },
+    {
+      "level": 1,
+      "title": "20.2 Ecuaciones nucleares",
+      "page": 1008
+    },
+    {
+      "level": 1,
+      "title": "20.3 Decaimiento radiactivo",
+      "page": 1011
+    },
+    {
+      "level": 1,
+      "title": "20.4 Transmutación y energía nuclear",
+      "page": 1022
+    },
+    {
+      "level": 1,
+      "title": "20.5 Usos de los radioisótopos",
+      "page": 1034
+    },
+    {
+      "level": 1,
+      "title": "20.6 Efectos biológicos de la radiación",
+      "page": 1038
+    },
+    {
+      "level": 1,
+      "title": "Términos clave",
+      "page": 1047
+    },
+    {
+      "level": 1,
+      "title": "Ecuaciones clave",
+      "page": 1049
+    },
+    {
+      "level": 1,
+      "title": "Resumen",
+      "page": 1049
+    },
+    {
+      "level": 1,
+      "title": "Ejercicios",
+      "page": 1050
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 21 Química orgánica",
+      "page": 1057
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 1057
+    },
+    {
+      "level": 1,
+      "title": "21.1 Hidrocarburos",
+      "page": 1058
+    },
+    {
+      "level": 1,
+      "title": "21.2 Alcoholes y éteres",
+      "page": 1075
+    },
+    {
+      "level": 1,
+      "title": "21.3 Aldehídos, cetonas, ácidos carboxílicos y ésteres",
+      "page": 1079
+    },
+    {
+      "level": 1,
+      "title": "21.4 Aminas y amidas",
+      "page": 1084
+    },
+    {
+      "level": 1,
+      "title": "Términos clave",
+      "page": 1094
+    },
+    {
+      "level": 1,
+      "title": "Resumen",
+      "page": 1094
+    },
+    {
+      "level": 1,
+      "title": "Ejercicios",
+      "page": 1095
+    },
+    {
+      "level": 0,
+      "title": "Apéndice A La tabla periódica",
+      "page": 1101
+    },
+    {
+      "level": 0,
+      "title": "Apéndice B Matemáticas esenciales",
+      "page": 1103
+    },
+    {
+      "level": 1,
+      "title": "Aritmética exponencial",
+      "page": 1103
+    },
+    {
+      "level": 1,
+      "title": "Cifras significativas",
+      "page": 1105
+    },
+    {
+      "level": 1,
+      "title": "El uso de logaritmos y números exponenciales",
+      "page": 1106
+    },
+    {
+      "level": 1,
+      "title": "La solución de las ecuaciones cuadráticas",
+      "page": 1107
+    },
+    {
+      "level": 1,
+      "title": "Gráficos bidimensionales (x-y)",
+      "page": 1107
+    },
+    {
+      "level": 0,
+      "title": "Apéndice C Unidades y factores de conversión",
+      "page": 1111
+    },
+    {
+      "level": 0,
+      "title": "Apéndice D Constantes físicas fundamentales",
+      "page": 1115
+    },
+    {
+      "level": 0,
+      "title": "Apéndice E Propiedades del agua",
+      "page": 1117
+    },
+    {
+      "level": 0,
+      "title": "Apéndice F Composición de los ácidos y las bases comerciales",
+      "page": 1123
+    },
+    {
+      "level": 0,
+      "title": "Apéndice G Propiedades termodinámicas estándar de determinadas sustancias",
+      "page": 1125
+    },
+    {
+      "level": 0,
+      "title": "Apéndice H Constantes de ionización de los ácidos débiles",
+      "page": 1143
+    },
+    {
+      "level": 0,
+      "title": "Apéndice I Constantes de ionización de las bases débiles",
+      "page": 1147
+    },
+    {
+      "level": 0,
+      "title": "Apéndice J Productos de solubilidad",
+      "page": 1149
+    },
+    {
+      "level": 0,
+      "title": "Apéndice K Constantes de formación de iones complejos",
+      "page": 1155
+    },
+    {
+      "level": 0,
+      "title": "Apéndice L Potenciales de electrodos estándar (media celda)",
+      "page": 1157
+    },
+    {
+      "level": 0,
+      "title": "Apéndice M Semivida de varios isótopos radiactivos",
+      "page": 1163
+    },
+    {
+      "level": 0,
+      "title": "Clave de respuestas",
+      "page": 1165
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 1",
+      "page": 1165
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 2",
+      "page": 1166
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 3",
+      "page": 1168
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 4",
+      "page": 1171
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 5",
+      "page": 1178
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 6",
+      "page": 1181
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 7",
+      "page": 1181
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 8",
+      "page": 1183
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 9",
+      "page": 1186
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 10",
+      "page": 1188
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 11",
+      "page": 1192
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 12",
+      "page": 1194
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 13",
+      "page": 1195
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 14",
+      "page": 1198
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 15",
+      "page": 1201
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 16",
+      "page": 1205
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 17",
+      "page": 1206
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 18",
+      "page": 1209
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 19",
+      "page": 1214
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 20",
+      "page": 1217
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 21",
+      "page": 1219
+    },
+    {
+      "level": 0,
+      "title": "Índice",
+      "page": 1225
+    },
+    {
+      "level": 0,
+      "title": "Blank Page",
+      "page": 2
+    }
+  ],
+  "description": "Química: Comenzando con los átomos 2ed es un libro de texto introductorio, revisado por colegas y con licencia abierta. Es el producto de la alianza editorial entre OpenStax, la Universidad de Connecticut y su Federación de Centros de Estudiantes. Este libro es la adaptación de Química: Comenzando con los átomos 2ed de OpenStax. La intención de \"comenzando con los átomos\" implica algunos principios básicos. En primer lugar, presenta la estructura atómica y molecular mucho antes que el enfoque tradicional, y luego enlaza estos temas en los capítulos posteriores. Puede elegirse este enfoque como una forma de postergar la introducción de material como la estequiometría, que los estudiantes hallan a menudo abstracto y difícil. Esto les da tiempo para adaptarse al estudio de la química. Además, les proporciona una base para comprender la aplicación de los principios cuantitativos a la química que subyace en todo el curso. También pretende centrar el estudio de la química en la base atómica ",
+  "toc_source": "pdf_outline"
+}

@@ -1,0 +1,1610 @@
+{
+  "title": "Introduction to Business 2e",
+  "slug": "introduction-business-2e",
+  "openstax_id": 960,
+  "language": "en",
+  "authors": [
+    "Lawrence J. Gitman",
+    "Carl McDaniel",
+    "Amit Shah",
+    "Monique Reece",
+    "Linda Koffel",
+    "Bethann Talsma",
+    "James C. Hyatt"
+  ],
+  "subjects": [
+    "Business"
+  ],
+  "primary_subject": "Business",
+  "k12_subjects": [
+    {
+      "category": "Career and Technical Education",
+      "name": "Business"
+    },
+    {
+      "category": "Career and Technical Education",
+      "name": "Career & Technical Education"
+    }
+  ],
+  "cte_pathways": [
+    "Business",
+    "Career & Technical Education"
+  ],
+  "book_state": "live",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY-NC-SA 4.0",
+  "isbn_digital": null,
+  "isbn_print": "979-8-3197-1398-8",
+  "official_web_url": "https://openstax.org/details/books/introduction-business-2e",
+  "online_reader_url": "https://openstax.org/books/introduction-business-2e/pages/1-introduction",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/Introduction_to_Business_2e_-_WEB.pdf",
+  "pdf_filename": "introduction-business-2e.pdf",
+  "pdf_bytes": 148842597,
+  "page_count": 663,
+  "word_count": 318316,
+  "text_paths": [
+    "books/business/introduction-business-2e/text.txt"
+  ],
+  "markdown_paths": [
+    "books/business/introduction-business-2e/book.md"
+  ],
+  "chapters": [
+    "Chapter 1 Understanding Economic Systems and Business",
+    "Chapter 2 Making Ethical Decisions and Managing a Socially Responsible Business",
+    "Chapter 3 Competing in the Global Marketplace",
+    "Chapter 4 Forms of Business Ownership",
+    "Chapter 5 Entrepreneurship: Starting and Managing Your Own Business",
+    "Chapter 6 Management and Leadership in Today's Organizations",
+    "Chapter 7 Designing Organizational Structures",
+    "Chapter 8 Managing Human Resources and Labor Relations",
+    "Chapter 9 Motivating Employees",
+    "Chapter 10 Achieving World-Class Operations Management",
+    "Chapter 11 Creating Products and Pricing Strategies to Meet Customers' Needs",
+    "Chapter 12 Distributing and Promoting Products and Services",
+    "Chapter 13 Using Technology to Manage Information",
+    "Chapter 14 Using Financial Information and Accounting",
+    "Chapter 15 Understanding Money and Financial Institutions",
+    "Chapter 16 Understanding Financial Management and Securities Markets",
+    "Chapter 17 Your Career in Business"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contents",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 15
+    },
+    {
+      "level": 1,
+      "title": "About OpenStax",
+      "page": 15
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1 Understanding Economic Systems and Business",
+      "page": 23
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 23
+    },
+    {
+      "level": 1,
+      "title": "1.1 The Nature of Business",
+      "page": 25
+    },
+    {
+      "level": 1,
+      "title": "1.2 Understanding the Business Environment",
+      "page": 30
+    },
+    {
+      "level": 1,
+      "title": "1.3 How Business and Economics Work",
+      "page": 34
+    },
+    {
+      "level": 1,
+      "title": "1.4 Macroeconomics: The Big Picture",
+      "page": 39
+    },
+    {
+      "level": 1,
+      "title": "1.5 Achieving Macroeconomic Goals",
+      "page": 43
+    },
+    {
+      "level": 1,
+      "title": "1.6 Microeconomics: Zeroing in on Businesses and Consumers",
+      "page": 46
+    },
+    {
+      "level": 1,
+      "title": "1.7 Competing in a Free Market",
+      "page": 52
+    },
+    {
+      "level": 1,
+      "title": "1.8 Trends in the Business Environment and Competition",
+      "page": 54
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 59
+    },
+    {
+      "level": 1,
+      "title": "Summary of Learning Outcomes",
+      "page": 61
+    },
+    {
+      "level": 1,
+      "title": "Preparing for Tomorrow's Workplace Skills",
+      "page": 63
+    },
+    {
+      "level": 1,
+      "title": "Ethics Activity",
+      "page": 63
+    },
+    {
+      "level": 1,
+      "title": "Working the Net",
+      "page": 64
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Case",
+      "page": 65
+    },
+    {
+      "level": 1,
+      "title": "Hot Links Address Book",
+      "page": 66
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2 Making Ethical Decisions and Managing a Socially Responsible Business",
+      "page": 67
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 67
+    },
+    {
+      "level": 1,
+      "title": "2.1 Understanding Business Ethics",
+      "page": 69
+    },
+    {
+      "level": 1,
+      "title": "2.2 How Organizations Influence Ethical Conduct",
+      "page": 72
+    },
+    {
+      "level": 1,
+      "title": "2.3 Managing a Socially Responsible Business",
+      "page": 76
+    },
+    {
+      "level": 1,
+      "title": "2.4 Responsibilities to Stakeholders",
+      "page": 79
+    },
+    {
+      "level": 1,
+      "title": "2.5 Trends in Ethics and Corporate Social Responsibility",
+      "page": 82
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 84
+    },
+    {
+      "level": 1,
+      "title": "Summary of Learning Outcomes",
+      "page": 84
+    },
+    {
+      "level": 1,
+      "title": "Preparing for Tomorrow's Workplace Skills",
+      "page": 85
+    },
+    {
+      "level": 1,
+      "title": "Ethics Activity",
+      "page": 86
+    },
+    {
+      "level": 1,
+      "title": "Working the Net",
+      "page": 86
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Case",
+      "page": 87
+    },
+    {
+      "level": 1,
+      "title": "Hot Links Address Book",
+      "page": 88
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3 Competing in the Global Marketplace",
+      "page": 91
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 91
+    },
+    {
+      "level": 1,
+      "title": "3.1 Global Trade in the United States",
+      "page": 93
+    },
+    {
+      "level": 1,
+      "title": "3.2 Why Nations Trade",
+      "page": 96
+    },
+    {
+      "level": 1,
+      "title": "3.3 Barriers to Trade",
+      "page": 98
+    },
+    {
+      "level": 1,
+      "title": "3.4 Fostering Global Trade",
+      "page": 100
+    },
+    {
+      "level": 1,
+      "title": "3.5 International Economic Communities",
+      "page": 102
+    },
+    {
+      "level": 1,
+      "title": "3.6 Participating in the Global Marketplace",
+      "page": 106
+    },
+    {
+      "level": 1,
+      "title": "3.7 Threats and Opportunities in the Global Marketplace",
+      "page": 110
+    },
+    {
+      "level": 1,
+      "title": "3.8 The Impact of Multinational Corporations",
+      "page": 114
+    },
+    {
+      "level": 1,
+      "title": "3.9 Trends in Global Competition",
+      "page": 118
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 122
+    },
+    {
+      "level": 1,
+      "title": "Summary of Learning Outcomes",
+      "page": 123
+    },
+    {
+      "level": 1,
+      "title": "Preparing for Tomorrow's Workplace Skills",
+      "page": 125
+    },
+    {
+      "level": 1,
+      "title": "Ethics Activity",
+      "page": 125
+    },
+    {
+      "level": 1,
+      "title": "Working the Net",
+      "page": 125
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Case",
+      "page": 126
+    },
+    {
+      "level": 1,
+      "title": "Hot Links Address Book",
+      "page": 127
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4 Forms of Business Ownership",
+      "page": 129
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 129
+    },
+    {
+      "level": 1,
+      "title": "4.1 Going It Alone: Sole Proprietorships",
+      "page": 131
+    },
+    {
+      "level": 1,
+      "title": "4.2 Partnerships: Sharing the Load",
+      "page": 133
+    },
+    {
+      "level": 1,
+      "title": "4.3 Corporations: Limiting Your Liability",
+      "page": 136
+    },
+    {
+      "level": 1,
+      "title": "4.4 Specialized Forms of Business Organization",
+      "page": 143
+    },
+    {
+      "level": 1,
+      "title": "4.5 Franchising: A Popular Trend",
+      "page": 145
+    },
+    {
+      "level": 1,
+      "title": "4.6 Mergers and Acquisitions",
+      "page": 152
+    },
+    {
+      "level": 1,
+      "title": "4.7 Trends in Business Ownership",
+      "page": 154
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 157
+    },
+    {
+      "level": 1,
+      "title": "Summary of Learning Outcomes",
+      "page": 158
+    },
+    {
+      "level": 1,
+      "title": "Preparing for Tomorrow's Workplace Skills",
+      "page": 159
+    },
+    {
+      "level": 1,
+      "title": "Ethics Activity",
+      "page": 160
+    },
+    {
+      "level": 1,
+      "title": "Working the Net",
+      "page": 161
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Case",
+      "page": 162
+    },
+    {
+      "level": 1,
+      "title": "Hot Links Address Book",
+      "page": 163
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5 Entrepreneurship: Starting and Managing Your Own Business",
+      "page": 165
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 165
+    },
+    {
+      "level": 1,
+      "title": "5.1 Entrepreneurship Today",
+      "page": 167
+    },
+    {
+      "level": 1,
+      "title": "5.2 Characteristics of Successful Entrepreneurs",
+      "page": 172
+    },
+    {
+      "level": 1,
+      "title": "5.3 Small Business: Driving America's Growth",
+      "page": 175
+    },
+    {
+      "level": 1,
+      "title": "5.4 Ready, Set, Start Your Own Business",
+      "page": 178
+    },
+    {
+      "level": 1,
+      "title": "5.5 Managing a Small Business",
+      "page": 186
+    },
+    {
+      "level": 1,
+      "title": "5.6 Small Business, Large Impact",
+      "page": 188
+    },
+    {
+      "level": 1,
+      "title": "5.7 The Small Business Administration",
+      "page": 190
+    },
+    {
+      "level": 1,
+      "title": "5.8 Trends in Entrepreneurship and Small-Business Ownership",
+      "page": 191
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 195
+    },
+    {
+      "level": 1,
+      "title": "Summary of Learning Outcomes",
+      "page": 195
+    },
+    {
+      "level": 1,
+      "title": "Preparing for Tomorrow's Workplace Skills",
+      "page": 196
+    },
+    {
+      "level": 1,
+      "title": "Ethics Activity",
+      "page": 197
+    },
+    {
+      "level": 1,
+      "title": "Working the Net",
+      "page": 198
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Case",
+      "page": 198
+    },
+    {
+      "level": 1,
+      "title": "Hot Links Address Book",
+      "page": 199
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6 Management and Leadership in Today's Organizations",
+      "page": 201
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 201
+    },
+    {
+      "level": 1,
+      "title": "6.1 The Role of Management",
+      "page": 202
+    },
+    {
+      "level": 1,
+      "title": "6.2 Planning",
+      "page": 204
+    },
+    {
+      "level": 1,
+      "title": "6.3 Organizing",
+      "page": 209
+    },
+    {
+      "level": 1,
+      "title": "6.4 Leading, Guiding, and Motivating Others",
+      "page": 211
+    },
+    {
+      "level": 1,
+      "title": "6.5 Controlling",
+      "page": 216
+    },
+    {
+      "level": 1,
+      "title": "6.6 Managerial Roles",
+      "page": 217
+    },
+    {
+      "level": 1,
+      "title": "6.7 Managerial Skills",
+      "page": 220
+    },
+    {
+      "level": 1,
+      "title": "6.8 Trends in Management and Leadership",
+      "page": 221
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 225
+    },
+    {
+      "level": 1,
+      "title": "Summary of Learning Outcomes",
+      "page": 226
+    },
+    {
+      "level": 1,
+      "title": "Preparing for Tomorrow's Workplace Skills",
+      "page": 227
+    },
+    {
+      "level": 1,
+      "title": "Ethics Activity",
+      "page": 228
+    },
+    {
+      "level": 1,
+      "title": "Working the Net",
+      "page": 229
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Case",
+      "page": 229
+    },
+    {
+      "level": 1,
+      "title": "Hot Links Address Book",
+      "page": 230
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7 Designing Organizational Structures",
+      "page": 231
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 231
+    },
+    {
+      "level": 1,
+      "title": "7.1 Building Organizational Structures",
+      "page": 233
+    },
+    {
+      "level": 1,
+      "title": "7.2 Contemporary Structures",
+      "page": 239
+    },
+    {
+      "level": 1,
+      "title": "7.3 Using Teams to Enhance Motivation and Performance",
+      "page": 241
+    },
+    {
+      "level": 1,
+      "title": "7.4 Authority—Establishing Organizational Relationships",
+      "page": 245
+    },
+    {
+      "level": 1,
+      "title": "7.5 Degree of Centralization",
+      "page": 247
+    },
+    {
+      "level": 1,
+      "title": "7.6 Organizational Design Considerations",
+      "page": 248
+    },
+    {
+      "level": 1,
+      "title": "7.7 The Informal Organization",
+      "page": 252
+    },
+    {
+      "level": 1,
+      "title": "7.8 Trends in Organizational Structure",
+      "page": 253
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 257
+    },
+    {
+      "level": 1,
+      "title": "Summary of Learning Outcomes",
+      "page": 258
+    },
+    {
+      "level": 1,
+      "title": "Preparing for Tomorrow's Workplace Skills",
+      "page": 260
+    },
+    {
+      "level": 1,
+      "title": "Ethics Activity",
+      "page": 261
+    },
+    {
+      "level": 1,
+      "title": "Working the Net",
+      "page": 261
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Case",
+      "page": 262
+    },
+    {
+      "level": 1,
+      "title": "Hot Links Address Book",
+      "page": 263
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8 Managing Human Resources and Labor Relations",
+      "page": 265
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 265
+    },
+    {
+      "level": 1,
+      "title": "8.1 Achieving High Performance through Human Resources Management",
+      "page": 267
+    },
+    {
+      "level": 1,
+      "title": "8.2 Employee Recruitment",
+      "page": 271
+    },
+    {
+      "level": 1,
+      "title": "8.3 Employee Selection",
+      "page": 274
+    },
+    {
+      "level": 1,
+      "title": "8.4 Employee Training and Development",
+      "page": 277
+    },
+    {
+      "level": 1,
+      "title": "8.5 Performance Planning and Evaluation",
+      "page": 280
+    },
+    {
+      "level": 1,
+      "title": "8.6 Employee Compensation and Benefits",
+      "page": 282
+    },
+    {
+      "level": 1,
+      "title": "8.7 The Labor Relations Process",
+      "page": 285
+    },
+    {
+      "level": 1,
+      "title": "8.8 Managing Grievances and Conflicts",
+      "page": 291
+    },
+    {
+      "level": 1,
+      "title": "8.9 Legal Environment of Human Resources and Labor Relations",
+      "page": 294
+    },
+    {
+      "level": 1,
+      "title": "8.10 Trends in Human Resource Management and Labor Relations",
+      "page": 298
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 301
+    },
+    {
+      "level": 1,
+      "title": "Summary of Learning Outcomes",
+      "page": 302
+    },
+    {
+      "level": 1,
+      "title": "Preparing for Tomorrow's Workplace Skills",
+      "page": 304
+    },
+    {
+      "level": 1,
+      "title": "Ethics Activity",
+      "page": 305
+    },
+    {
+      "level": 1,
+      "title": "Working the Net",
+      "page": 306
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Case",
+      "page": 307
+    },
+    {
+      "level": 1,
+      "title": "Hot Links Address Book",
+      "page": 308
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9 Motivating Employees",
+      "page": 309
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 309
+    },
+    {
+      "level": 1,
+      "title": "9.1 Early Theories of Motivation",
+      "page": 311
+    },
+    {
+      "level": 1,
+      "title": "9.2 The Hawthorne Studies",
+      "page": 313
+    },
+    {
+      "level": 1,
+      "title": "9.3 Maslow's Hierarchy of Needs",
+      "page": 314
+    },
+    {
+      "level": 1,
+      "title": "9.4 McGregor's Theories X and Y",
+      "page": 316
+    },
+    {
+      "level": 1,
+      "title": "9.5 Herzberg's Motivator-Hygiene Theory",
+      "page": 318
+    },
+    {
+      "level": 1,
+      "title": "9.6 Contemporary Views on Motivation",
+      "page": 320
+    },
+    {
+      "level": 1,
+      "title": "9.7 From Motivation Theory to Application",
+      "page": 323
+    },
+    {
+      "level": 1,
+      "title": "9.8 Trends in Employee Motivation",
+      "page": 327
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 334
+    },
+    {
+      "level": 1,
+      "title": "Summary of Learning Outcomes",
+      "page": 334
+    },
+    {
+      "level": 1,
+      "title": "Preparing for Tomorrow's Workplace Skills",
+      "page": 336
+    },
+    {
+      "level": 1,
+      "title": "Ethics Activity",
+      "page": 337
+    },
+    {
+      "level": 1,
+      "title": "Working the Net",
+      "page": 337
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Case",
+      "page": 338
+    },
+    {
+      "level": 1,
+      "title": "Hot Links Address Book",
+      "page": 339
+    },
+    {
+      "level": 0,
+      "title": "Chapter 10 Achieving World-Class Operations Management",
+      "page": 341
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 341
+    },
+    {
+      "level": 1,
+      "title": "10.1 Production and Operations Management—An Overview",
+      "page": 343
+    },
+    {
+      "level": 1,
+      "title": "10.2 The Production Process: How Do We Make It?",
+      "page": 345
+    },
+    {
+      "level": 1,
+      "title": "10.3 Location, Location, Location: Where Do We Make It?",
+      "page": 348
+    },
+    {
+      "level": 1,
+      "title": "10.4 Pulling It Together: Resource Planning",
+      "page": 351
+    },
+    {
+      "level": 1,
+      "title": "10.5 Production and Operations Control",
+      "page": 356
+    },
+    {
+      "level": 1,
+      "title": "10.6 Looking for a Better Way: Improving Production and Operations",
+      "page": 358
+    },
+    {
+      "level": 1,
+      "title": "10.7 Transforming the Factory Floor with Technology",
+      "page": 361
+    },
+    {
+      "level": 1,
+      "title": "10.8 Trends in Production and Operations Management",
+      "page": 364
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 367
+    },
+    {
+      "level": 1,
+      "title": "Summary of Learning Outcomes",
+      "page": 369
+    },
+    {
+      "level": 1,
+      "title": "Preparing for Tomorrow's Workplace Skills",
+      "page": 370
+    },
+    {
+      "level": 1,
+      "title": "Ethics Activity",
+      "page": 372
+    },
+    {
+      "level": 1,
+      "title": "Working the Net",
+      "page": 372
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Case",
+      "page": 373
+    },
+    {
+      "level": 1,
+      "title": "Hot Links Address Book",
+      "page": 373
+    },
+    {
+      "level": 0,
+      "title": "Chapter 11 Creating Products and Pricing Strategies to Meet Customers' Needs",
+      "page": 375
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 375
+    },
+    {
+      "level": 1,
+      "title": "11.1 The Marketing Concept",
+      "page": 376
+    },
+    {
+      "level": 1,
+      "title": "11.2 Creating a Marketing Strategy",
+      "page": 379
+    },
+    {
+      "level": 1,
+      "title": "11.3 Developing a Marketing Mix",
+      "page": 383
+    },
+    {
+      "level": 1,
+      "title": "11.4 Buyer Behavior",
+      "page": 385
+    },
+    {
+      "level": 1,
+      "title": "11.5 Market Segmentation",
+      "page": 389
+    },
+    {
+      "level": 1,
+      "title": "11.6 What Is a Product?",
+      "page": 393
+    },
+    {
+      "level": 1,
+      "title": "11.7 Creating Products That Deliver Value",
+      "page": 397
+    },
+    {
+      "level": 1,
+      "title": "11.8 The Product Life Cycle",
+      "page": 400
+    },
+    {
+      "level": 1,
+      "title": "11.9 Pricing Strategies and Future Trends",
+      "page": 402
+    },
+    {
+      "level": 1,
+      "title": "11.10 Trends in Developing Products and Pricing",
+      "page": 406
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 409
+    },
+    {
+      "level": 1,
+      "title": "Summary of Learning Outcomes",
+      "page": 411
+    },
+    {
+      "level": 1,
+      "title": "Preparing for Tomorrow's Workplace Skills",
+      "page": 413
+    },
+    {
+      "level": 1,
+      "title": "Ethics Activity",
+      "page": 413
+    },
+    {
+      "level": 1,
+      "title": "Working the Net",
+      "page": 414
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Case",
+      "page": 415
+    },
+    {
+      "level": 1,
+      "title": "Hot Links Address Book",
+      "page": 415
+    },
+    {
+      "level": 0,
+      "title": "Chapter 12 Distributing and Promoting Products and Services",
+      "page": 417
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 417
+    },
+    {
+      "level": 1,
+      "title": "12.1 The Nature and Functions of Distribution (Place)",
+      "page": 419
+    },
+    {
+      "level": 1,
+      "title": "12.2 Wholesaling",
+      "page": 422
+    },
+    {
+      "level": 1,
+      "title": "12.3 The Competitive World of Retailing",
+      "page": 423
+    },
+    {
+      "level": 1,
+      "title": "12.4 Using Supply Chain Management to Increase Efficiency and Customer Satisfaction",
+      "page": 427
+    },
+    {
+      "level": 1,
+      "title": "12.5 Promotion Strategy",
+      "page": 428
+    },
+    {
+      "level": 1,
+      "title": "12.6 The Huge Impact of Advertising",
+      "page": 431
+    },
+    {
+      "level": 1,
+      "title": "12.7 The Importance of Personal Selling",
+      "page": 433
+    },
+    {
+      "level": 1,
+      "title": "12.8 Sales Promotion",
+      "page": 435
+    },
+    {
+      "level": 1,
+      "title": "12.9 Public Relations Helps Build Goodwill",
+      "page": 439
+    },
+    {
+      "level": 1,
+      "title": "12.10 Trends in Social Media",
+      "page": 441
+    },
+    {
+      "level": 1,
+      "title": "12.11 Trends in E-Commerce",
+      "page": 442
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 444
+    },
+    {
+      "level": 1,
+      "title": "Summary of Learning Outcomes",
+      "page": 445
+    },
+    {
+      "level": 1,
+      "title": "Preparing for Tomorrow's Workplace Skills",
+      "page": 447
+    },
+    {
+      "level": 1,
+      "title": "Ethics Activity",
+      "page": 448
+    },
+    {
+      "level": 1,
+      "title": "Working the Net",
+      "page": 448
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Case",
+      "page": 449
+    },
+    {
+      "level": 1,
+      "title": "Hot Links Address Book",
+      "page": 450
+    },
+    {
+      "level": 0,
+      "title": "Chapter 13 Using Technology to Manage Information",
+      "page": 451
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 451
+    },
+    {
+      "level": 1,
+      "title": "13.1 Transforming Businesses through Information",
+      "page": 452
+    },
+    {
+      "level": 1,
+      "title": "13.2 Linking Up: Computer Networks",
+      "page": 457
+    },
+    {
+      "level": 1,
+      "title": "13.3 Management Information Systems",
+      "page": 463
+    },
+    {
+      "level": 1,
+      "title": "13.4 Technology Management and Planning",
+      "page": 467
+    },
+    {
+      "level": 1,
+      "title": "13.5 Protecting Computers and Information",
+      "page": 469
+    },
+    {
+      "level": 1,
+      "title": "13.6 Trends in Information Technology",
+      "page": 474
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 478
+    },
+    {
+      "level": 1,
+      "title": "Summary of Learning Outcomes",
+      "page": 479
+    },
+    {
+      "level": 1,
+      "title": "Preparing for Tomorrow's Workplace Skills",
+      "page": 480
+    },
+    {
+      "level": 1,
+      "title": "Ethics Activity",
+      "page": 481
+    },
+    {
+      "level": 1,
+      "title": "Working the Net",
+      "page": 481
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Case",
+      "page": 482
+    },
+    {
+      "level": 1,
+      "title": "Hot Links Address Book",
+      "page": 482
+    },
+    {
+      "level": 0,
+      "title": "Chapter 14 Using Financial Information and Accounting",
+      "page": 485
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 485
+    },
+    {
+      "level": 1,
+      "title": "14.1 Accounting: More than Numbers",
+      "page": 487
+    },
+    {
+      "level": 1,
+      "title": "14.2 The Accounting Profession",
+      "page": 491
+    },
+    {
+      "level": 1,
+      "title": "14.3 Basic Accounting Procedures",
+      "page": 494
+    },
+    {
+      "level": 1,
+      "title": "14.4 The Balance Sheet",
+      "page": 498
+    },
+    {
+      "level": 1,
+      "title": "14.5 The Income Statement",
+      "page": 501
+    },
+    {
+      "level": 1,
+      "title": "14.6 The Statement of Cash Flows",
+      "page": 504
+    },
+    {
+      "level": 1,
+      "title": "14.7 Analyzing Financial Statements",
+      "page": 506
+    },
+    {
+      "level": 1,
+      "title": "14.8 Trends in Accounting",
+      "page": 510
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 514
+    },
+    {
+      "level": 1,
+      "title": "Summary of Learning Outcomes",
+      "page": 515
+    },
+    {
+      "level": 1,
+      "title": "Preparing for Tomorrow's Workplace Skills",
+      "page": 517
+    },
+    {
+      "level": 1,
+      "title": "Ethics Activity",
+      "page": 519
+    },
+    {
+      "level": 1,
+      "title": "Working the Net",
+      "page": 520
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Case",
+      "page": 520
+    },
+    {
+      "level": 1,
+      "title": "Hot Links Address Book",
+      "page": 521
+    },
+    {
+      "level": 0,
+      "title": "Chapter 15 Understanding Money and Financial Institutions",
+      "page": 523
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 523
+    },
+    {
+      "level": 1,
+      "title": "15.1 Show Me the Money",
+      "page": 525
+    },
+    {
+      "level": 1,
+      "title": "15.2 The Federal Reserve System",
+      "page": 528
+    },
+    {
+      "level": 1,
+      "title": "15.3 U.S. Financial Institutions",
+      "page": 531
+    },
+    {
+      "level": 1,
+      "title": "15.4 Insuring Bank Deposits",
+      "page": 539
+    },
+    {
+      "level": 1,
+      "title": "15.5 International Banking",
+      "page": 540
+    },
+    {
+      "level": 1,
+      "title": "15.6 Trends in Financial Institutions",
+      "page": 541
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 545
+    },
+    {
+      "level": 1,
+      "title": "Summary of Learning Outcomes",
+      "page": 545
+    },
+    {
+      "level": 1,
+      "title": "Preparing for Tomorrow's Workplace Skills",
+      "page": 546
+    },
+    {
+      "level": 1,
+      "title": "Ethics Activity",
+      "page": 547
+    },
+    {
+      "level": 1,
+      "title": "Working the Net",
+      "page": 548
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Case",
+      "page": 548
+    },
+    {
+      "level": 1,
+      "title": "Hot Links Address Book",
+      "page": 550
+    },
+    {
+      "level": 0,
+      "title": "Chapter 16 Understanding Financial Management and Securities Markets",
+      "page": 551
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 551
+    },
+    {
+      "level": 1,
+      "title": "16.1 The Role of Finance and the Financial Manager",
+      "page": 553
+    },
+    {
+      "level": 1,
+      "title": "16.2 How Organizations Use Funds",
+      "page": 555
+    },
+    {
+      "level": 1,
+      "title": "16.3 Obtaining Short-Term Financing",
+      "page": 557
+    },
+    {
+      "level": 1,
+      "title": "16.4 Raising Long-Term Financing",
+      "page": 559
+    },
+    {
+      "level": 1,
+      "title": "16.5 Equity Financing",
+      "page": 561
+    },
+    {
+      "level": 1,
+      "title": "16.6 Securities Markets",
+      "page": 563
+    },
+    {
+      "level": 1,
+      "title": "16.7 Buying and Selling at Securities Exchanges",
+      "page": 569
+    },
+    {
+      "level": 1,
+      "title": "16.8 Trends in Financial Management and Securities Markets",
+      "page": 575
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 576
+    },
+    {
+      "level": 1,
+      "title": "Summary of Learning Outcomes",
+      "page": 577
+    },
+    {
+      "level": 1,
+      "title": "Preparing for Tomorrow's Workplace Skills",
+      "page": 579
+    },
+    {
+      "level": 1,
+      "title": "Ethics Activity",
+      "page": 580
+    },
+    {
+      "level": 1,
+      "title": "Working the Net",
+      "page": 580
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Case",
+      "page": 581
+    },
+    {
+      "level": 1,
+      "title": "Hot Links Address Book",
+      "page": 582
+    },
+    {
+      "level": 0,
+      "title": "Chapter 17 Your Career in Business",
+      "page": 585
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 585
+    },
+    {
+      "level": 1,
+      "title": "17.1 Learn the Basics of Business",
+      "page": 586
+    },
+    {
+      "level": 1,
+      "title": "17.2 Developing Interpersonal Skills Is Key to Your Success",
+      "page": 587
+    },
+    {
+      "level": 1,
+      "title": "17.3 Make Your Future Happen: Learn to Plan",
+      "page": 591
+    },
+    {
+      "level": 1,
+      "title": "17.4 Optimize Your Education",
+      "page": 594
+    },
+    {
+      "level": 1,
+      "title": "17.5 Get Your Career Off on the Right Track",
+      "page": 600
+    },
+    {
+      "level": 1,
+      "title": "17.6 Self-Test Scoring Guidelines",
+      "page": 610
+    },
+    {
+      "level": 0,
+      "title": "Appendix A Understanding the Legal and Tax Environment",
+      "page": 613
+    },
+    {
+      "level": 1,
+      "title": "Learning Outcomes",
+      "page": 613
+    },
+    {
+      "level": 1,
+      "title": "Understanding the Legal Environment",
+      "page": 613
+    },
+    {
+      "level": 1,
+      "title": "Contract Law",
+      "page": 616
+    },
+    {
+      "level": 1,
+      "title": "Understanding the Tax Environment of Business",
+      "page": 624
+    },
+    {
+      "level": 0,
+      "title": "Index",
+      "page": 627
+    },
+    {
+      "level": 0,
+      "title": "References",
+      "page": 635
+    },
+    {
+      "level": 1,
+      "title": "Understanding Economic Systems and Business",
+      "page": 635
+    },
+    {
+      "level": 1,
+      "title": "Making Ethical Decisions and Managing a Socially Responsible Business",
+      "page": 637
+    },
+    {
+      "level": 1,
+      "title": "Competing in the Global Marketplace",
+      "page": 639
+    },
+    {
+      "level": 1,
+      "title": "Forms of Business Ownership",
+      "page": 641
+    },
+    {
+      "level": 1,
+      "title": "Entrepreneurship: Starting and Managing Your Own Business",
+      "page": 643
+    },
+    {
+      "level": 1,
+      "title": "Management and Leadership in Today's Organizations",
+      "page": 645
+    },
+    {
+      "level": 1,
+      "title": "Designing Organizational Structures",
+      "page": 646
+    },
+    {
+      "level": 1,
+      "title": "Managing Human Resources and Labor Relations",
+      "page": 647
+    },
+    {
+      "level": 1,
+      "title": "Motivating Employees",
+      "page": 649
+    },
+    {
+      "level": 1,
+      "title": "Achieving World-Class Operations Management",
+      "page": 653
+    },
+    {
+      "level": 1,
+      "title": "Creating Products and Pricing Strategies to Meet Customers' Needs",
+      "page": 654
+    },
+    {
+      "level": 1,
+      "title": "Distributing and Promoting Products and Services",
+      "page": 655
+    },
+    {
+      "level": 1,
+      "title": "Using Technology to Manage Information",
+      "page": 656
+    },
+    {
+      "level": 1,
+      "title": "Using Financial Information and Accounting",
+      "page": 657
+    },
+    {
+      "level": 1,
+      "title": "Understanding Money and Financial Institutions",
+      "page": 658
+    },
+    {
+      "level": 1,
+      "title": "Understanding Financial Management and Securities Markets",
+      "page": 660
+    },
+    {
+      "level": 1,
+      "title": "Your Career in Business",
+      "page": 661
+    }
+  ],
+  "description": "Introduction to Business 2e provides a strong, multidimensional foundation in the concepts, skills, and real-world examples of contemporary business. Welcoming and relevant narratives support students as they engage in core themes such as decision making, ethics, customer satisfaction, entrepreneurship, global business, and managing technological and societal changes. The material includes hundreds of current business examples from a range of industries and geographic locations. Extensive illustrations, case studies, review materials, and assessments offer instructors and learners the tools needed to develop a deep, practical understanding. The outcome is a balanced approach to the theory and application of business concepts, with attention to the knowledge and skills necessary for success in further studies and careers.The Second Edition was written with extensive input from faculty, industry experts, and students. Revisions focus on currency, emerging technologies, changing business ",
+  "toc_source": "pdf_outline"
+}

@@ -1,0 +1,1502 @@
+{
+  "title": "Organizational Behavior",
+  "slug": "organizational-behavior",
+  "openstax_id": 315,
+  "language": "en",
+  "authors": [
+    "J. Stewart Black",
+    "David S. Bright",
+    "Donald G. Gardner",
+    "Eva Hartmann",
+    "Jason Lambert",
+    "Laura M. Leduc",
+    "Joy Leopold",
+    "James S. O’Rourke",
+    "Jon L. Pierce",
+    "Richard M. Steers",
+    "Siri Terjesen",
+    "Joseph Weiss"
+  ],
+  "subjects": [
+    "Business"
+  ],
+  "primary_subject": "Business",
+  "k12_subjects": [
+    {
+      "category": "Career and Technical Education",
+      "name": "Career & Technical Education"
+    }
+  ],
+  "cte_pathways": [
+    "Career & Technical Education"
+  ],
+  "book_state": "live",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY-NC-SA 4.0",
+  "isbn_digital": "978-1-947172-72-2",
+  "isbn_print": "978-1-947172-71-5",
+  "official_web_url": "https://openstax.org/details/books/organizational-behavior",
+  "online_reader_url": "https://openstax.org/books/organizational-behavior/pages/1-introduction",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/organizational-behavior_-_WEB.pdf",
+  "pdf_filename": "organizational-behavior.pdf",
+  "pdf_bytes": 46231554,
+  "page_count": 631,
+  "word_count": 296133,
+  "text_paths": [
+    "books/business/organizational-behavior/text.txt"
+  ],
+  "markdown_paths": [
+    "books/business/organizational-behavior/book.md"
+  ],
+  "chapters": [
+    "Chapter 1 Management and Organizational Behavior",
+    "Chapter 2 Individual and Cultural Differences",
+    "Chapter 3 Perception and Job Attitudes",
+    "Chapter 4 Learning and Reinforcement",
+    "Chapter 5 Diversity in Organizations",
+    "Chapter 6 Perception and Managerial Decision Making",
+    "Chapter 7 Work Motivation for Performance",
+    "Chapter 8 Performance Appraisal and Rewards",
+    "Chapter 9 Group and Intergroup Relations",
+    "Chapter 10 Understanding and Managing Work Teams",
+    "Chapter 11 Communication",
+    "Chapter 12 Leadership",
+    "Chapter 13 Organizational Power and Politics",
+    "Chapter 14 Conflict and Negotiations",
+    "Chapter 15 External and Internal Organizational Environments and Corporate Culture",
+    "Chapter 16 Organizational Structure and Change",
+    "Chapter 17 Human Resource Management",
+    "Chapter 18 Stress and Well Being",
+    "Chapter 19 Entrepreneurship"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contents",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 15
+    },
+    {
+      "level": 1,
+      "title": "About OpenStax",
+      "page": 15
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1 Management and Organizational Behavior",
+      "page": 21
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 21
+    },
+    {
+      "level": 1,
+      "title": "1.1 The Nature of Work",
+      "page": 22
+    },
+    {
+      "level": 1,
+      "title": "1.2 The Changing Workplace",
+      "page": 25
+    },
+    {
+      "level": 1,
+      "title": "1.3 The Nature of Management",
+      "page": 32
+    },
+    {
+      "level": 1,
+      "title": "1.4 A Model of Organizational Behavior and Management",
+      "page": 37
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 41
+    },
+    {
+      "level": 1,
+      "title": "Summary of Learning Outcomes",
+      "page": 41
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review Questions",
+      "page": 42
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Case",
+      "page": 42
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2 Individual and Cultural Differences",
+      "page": 45
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 45
+    },
+    {
+      "level": 1,
+      "title": "2.1 Individual and Cultural Factors in Employee Performance",
+      "page": 46
+    },
+    {
+      "level": 1,
+      "title": "2.2 Employee Abilities and Skills",
+      "page": 47
+    },
+    {
+      "level": 1,
+      "title": "2.3 Personality: An Introduction",
+      "page": 49
+    },
+    {
+      "level": 1,
+      "title": "2.4 Personality and Work Behavior",
+      "page": 51
+    },
+    {
+      "level": 1,
+      "title": "2.5 Personality and Organization: A Basic Conflict?",
+      "page": 54
+    },
+    {
+      "level": 1,
+      "title": "2.6 Personal Values and Ethics",
+      "page": 57
+    },
+    {
+      "level": 1,
+      "title": "2.7 Cultural Differences",
+      "page": 61
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 65
+    },
+    {
+      "level": 1,
+      "title": "Summary of Learning Outcomes",
+      "page": 65
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review Questions",
+      "page": 67
+    },
+    {
+      "level": 1,
+      "title": "Management Skills Application Exercises",
+      "page": 67
+    },
+    {
+      "level": 1,
+      "title": "Managerial Decision Exercises",
+      "page": 68
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Case",
+      "page": 69
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3 Perception and Job Attitudes",
+      "page": 71
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 71
+    },
+    {
+      "level": 1,
+      "title": "3.1 The Perceptual Process",
+      "page": 72
+    },
+    {
+      "level": 1,
+      "title": "3.2 Barriers to Accurate Social Perception",
+      "page": 79
+    },
+    {
+      "level": 1,
+      "title": "3.3 Attributions: Interpreting the Causes of Behavior",
+      "page": 83
+    },
+    {
+      "level": 1,
+      "title": "3.4 Attitudes and Behavior",
+      "page": 86
+    },
+    {
+      "level": 1,
+      "title": "3.5 Work-Related Attitudes",
+      "page": 88
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 92
+    },
+    {
+      "level": 1,
+      "title": "Summary of Learning Outcomes",
+      "page": 93
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review Questions",
+      "page": 94
+    },
+    {
+      "level": 1,
+      "title": "Management Skills Application Exercises",
+      "page": 94
+    },
+    {
+      "level": 1,
+      "title": "Managerial Decision Exercises",
+      "page": 96
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Case",
+      "page": 97
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4 Learning and Reinforcement",
+      "page": 99
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 99
+    },
+    {
+      "level": 1,
+      "title": "4.1 Basic Models of Learning",
+      "page": 100
+    },
+    {
+      "level": 1,
+      "title": "4.2 Reinforcement and Behavioral Change",
+      "page": 107
+    },
+    {
+      "level": 1,
+      "title": "4.3 Behavior Modification in Organizations",
+      "page": 114
+    },
+    {
+      "level": 1,
+      "title": "4.4 Behavioral Self-Management",
+      "page": 118
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 121
+    },
+    {
+      "level": 1,
+      "title": "Summary of Learning Outcomes",
+      "page": 122
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review Questions",
+      "page": 123
+    },
+    {
+      "level": 1,
+      "title": "Management Skills Application Exercises",
+      "page": 123
+    },
+    {
+      "level": 1,
+      "title": "Managerial Decision Exercises",
+      "page": 123
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Case",
+      "page": 124
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5 Diversity in Organizations",
+      "page": 125
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 125
+    },
+    {
+      "level": 1,
+      "title": "5.1 An Introduction to Workplace Diversity",
+      "page": 126
+    },
+    {
+      "level": 1,
+      "title": "5.2 Diversity and the Workforce",
+      "page": 127
+    },
+    {
+      "level": 1,
+      "title": "5.3 Diversity and Its Impact on Companies",
+      "page": 136
+    },
+    {
+      "level": 1,
+      "title": "5.4 Challenges of Diversity",
+      "page": 140
+    },
+    {
+      "level": 1,
+      "title": "5.5 Key Diversity Theories",
+      "page": 144
+    },
+    {
+      "level": 1,
+      "title": "5.6 Benefits and Challenges of Workplace Diversity",
+      "page": 147
+    },
+    {
+      "level": 1,
+      "title": "5.7 Recommendations for Managing Diversity",
+      "page": 149
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 152
+    },
+    {
+      "level": 1,
+      "title": "Summary of Learning Outcomes",
+      "page": 154
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review Questions",
+      "page": 155
+    },
+    {
+      "level": 1,
+      "title": "Management Skills Application Exercises",
+      "page": 155
+    },
+    {
+      "level": 1,
+      "title": "Managerial Decision Exercises",
+      "page": 156
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Case",
+      "page": 157
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6 Perception and Managerial Decision Making",
+      "page": 159
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 159
+    },
+    {
+      "level": 1,
+      "title": "6.1 Overview of Managerial Decision-Making",
+      "page": 161
+    },
+    {
+      "level": 1,
+      "title": "6.2 How the Brain Processes Information to Make Decisions: Reflective and Reactive Systems",
+      "page": 164
+    },
+    {
+      "level": 1,
+      "title": "6.3 Programmed and Nonprogrammed Decisions",
+      "page": 165
+    },
+    {
+      "level": 1,
+      "title": "6.4 Barriers to Effective Decision-Making",
+      "page": 167
+    },
+    {
+      "level": 1,
+      "title": "6.5 Improving the Quality of Decision-Making",
+      "page": 171
+    },
+    {
+      "level": 1,
+      "title": "6.6 Group Decision-Making",
+      "page": 180
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 183
+    },
+    {
+      "level": 1,
+      "title": "Summary of Learning Outcomes",
+      "page": 183
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review Questions",
+      "page": 185
+    },
+    {
+      "level": 1,
+      "title": "Management Skills Application Exercises",
+      "page": 185
+    },
+    {
+      "level": 1,
+      "title": "Managerial Decision Exercises",
+      "page": 185
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Case",
+      "page": 186
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7 Work Motivation for Performance",
+      "page": 189
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 189
+    },
+    {
+      "level": 1,
+      "title": "7.1 Motivation: Direction and Intensity",
+      "page": 191
+    },
+    {
+      "level": 1,
+      "title": "7.2 Content Theories of Motivation",
+      "page": 194
+    },
+    {
+      "level": 1,
+      "title": "7.3 Process Theories of Motivation",
+      "page": 207
+    },
+    {
+      "level": 1,
+      "title": "7.4 Recent Research on Motivation Theories",
+      "page": 222
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 225
+    },
+    {
+      "level": 1,
+      "title": "Summary of Learning Outcomes",
+      "page": 226
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review Questions",
+      "page": 227
+    },
+    {
+      "level": 1,
+      "title": "Management Skills Application Exercises",
+      "page": 228
+    },
+    {
+      "level": 1,
+      "title": "Managerial Decision Exercises",
+      "page": 228
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Case",
+      "page": 228
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8 Performance Appraisal and Rewards",
+      "page": 231
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 231
+    },
+    {
+      "level": 1,
+      "title": "8.1 Performance Appraisal Systems",
+      "page": 232
+    },
+    {
+      "level": 1,
+      "title": "8.2 Techniques of Performance Appraisal",
+      "page": 236
+    },
+    {
+      "level": 1,
+      "title": "8.3 Feedback",
+      "page": 247
+    },
+    {
+      "level": 1,
+      "title": "8.4 Reward Systems in Organizations",
+      "page": 248
+    },
+    {
+      "level": 1,
+      "title": "8.5 Individual and Group Incentive Plans",
+      "page": 252
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 259
+    },
+    {
+      "level": 1,
+      "title": "Summary of Learning Outcomes",
+      "page": 259
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review Questions",
+      "page": 260
+    },
+    {
+      "level": 1,
+      "title": "Management Skills Application Exercises",
+      "page": 261
+    },
+    {
+      "level": 1,
+      "title": "Managerial Decision Exercises",
+      "page": 263
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Case",
+      "page": 263
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9 Group and Intergroup Relations",
+      "page": 265
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 265
+    },
+    {
+      "level": 1,
+      "title": "9.1 Work Groups: Basic Considerations",
+      "page": 266
+    },
+    {
+      "level": 1,
+      "title": "9.2 Work Group Structure",
+      "page": 269
+    },
+    {
+      "level": 1,
+      "title": "9.3 Managing Effective Work Groups",
+      "page": 279
+    },
+    {
+      "level": 1,
+      "title": "9.4 Intergroup Behavior and Performance",
+      "page": 282
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 289
+    },
+    {
+      "level": 1,
+      "title": "Summary of Learning Outcomes",
+      "page": 289
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review Questions",
+      "page": 290
+    },
+    {
+      "level": 1,
+      "title": "Management Skills Application Exercises",
+      "page": 291
+    },
+    {
+      "level": 1,
+      "title": "Managerial Decision Exercises",
+      "page": 293
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Case",
+      "page": 294
+    },
+    {
+      "level": 0,
+      "title": "Chapter 10 Understanding and Managing Work Teams",
+      "page": 295
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 295
+    },
+    {
+      "level": 1,
+      "title": "10.1 Teamwork in the Workplace",
+      "page": 296
+    },
+    {
+      "level": 1,
+      "title": "10.2 Team Development Over Time",
+      "page": 298
+    },
+    {
+      "level": 1,
+      "title": "10.3 Things to Consider When Managing Teams",
+      "page": 301
+    },
+    {
+      "level": 1,
+      "title": "10.4 Opportunities and Challenges to Team Building",
+      "page": 305
+    },
+    {
+      "level": 1,
+      "title": "10.5 Team Diversity",
+      "page": 306
+    },
+    {
+      "level": 1,
+      "title": "10.6 Multicultural Teams",
+      "page": 308
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 313
+    },
+    {
+      "level": 1,
+      "title": "Summary of Learning Outcomes",
+      "page": 313
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review Questions",
+      "page": 315
+    },
+    {
+      "level": 1,
+      "title": "Management Skills Application Exercises",
+      "page": 315
+    },
+    {
+      "level": 1,
+      "title": "Managerial Decision Exercises",
+      "page": 315
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Case",
+      "page": 316
+    },
+    {
+      "level": 0,
+      "title": "Chapter 11 Communication",
+      "page": 317
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 317
+    },
+    {
+      "level": 1,
+      "title": "11.1 The Process of Managerial Communication",
+      "page": 318
+    },
+    {
+      "level": 1,
+      "title": "11.2 Types of Communications in Organizations",
+      "page": 320
+    },
+    {
+      "level": 1,
+      "title": "11.3 Factors Affecting Communications and the Roles of Managers",
+      "page": 324
+    },
+    {
+      "level": 1,
+      "title": "11.4 Managerial Communication and Corporate Reputation",
+      "page": 326
+    },
+    {
+      "level": 1,
+      "title": "11.5 The Major Channels of Management Communication Are Talking, Listening, Reading, and Writing",
+      "page": 327
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 335
+    },
+    {
+      "level": 1,
+      "title": "Summary of Learning Outcomes",
+      "page": 335
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review Questions",
+      "page": 336
+    },
+    {
+      "level": 1,
+      "title": "Management Skills Application Exercises",
+      "page": 336
+    },
+    {
+      "level": 1,
+      "title": "Managerial Decision Exercises",
+      "page": 337
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Case",
+      "page": 337
+    },
+    {
+      "level": 0,
+      "title": "Chapter 12 Leadership",
+      "page": 341
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 341
+    },
+    {
+      "level": 1,
+      "title": "12.1 The Nature of Leadership",
+      "page": 342
+    },
+    {
+      "level": 1,
+      "title": "12.2 The Leadership Process",
+      "page": 344
+    },
+    {
+      "level": 1,
+      "title": "12.3 Leader Emergence",
+      "page": 348
+    },
+    {
+      "level": 1,
+      "title": "12.4 The Trait Approach to Leadership",
+      "page": 353
+    },
+    {
+      "level": 1,
+      "title": "12.5 Behavioral Approaches to Leadership",
+      "page": 356
+    },
+    {
+      "level": 1,
+      "title": "12.6 Situational (Contingency) Approaches to Leadership",
+      "page": 359
+    },
+    {
+      "level": 1,
+      "title": "12.7 Substitutes for and Neutralizers of Leadership",
+      "page": 363
+    },
+    {
+      "level": 1,
+      "title": "12.8 Transformational, Visionary, and Charismatic Leadership",
+      "page": 366
+    },
+    {
+      "level": 1,
+      "title": "12.9 Leadership Needs in the 21st Century",
+      "page": 370
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 372
+    },
+    {
+      "level": 1,
+      "title": "Summary of Learning Outcomes",
+      "page": 372
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review Questions",
+      "page": 374
+    },
+    {
+      "level": 1,
+      "title": "Management Skills Application Exercises",
+      "page": 374
+    },
+    {
+      "level": 1,
+      "title": "Managerial Decision Exercises",
+      "page": 374
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Case",
+      "page": 375
+    },
+    {
+      "level": 0,
+      "title": "Chapter 13 Organizational Power and Politics",
+      "page": 379
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 379
+    },
+    {
+      "level": 1,
+      "title": "13.1 Power in Interpersonal Relations",
+      "page": 380
+    },
+    {
+      "level": 1,
+      "title": "13.2 Uses of Power",
+      "page": 386
+    },
+    {
+      "level": 1,
+      "title": "13.3 Political Behavior in Organizations",
+      "page": 390
+    },
+    {
+      "level": 1,
+      "title": "13.4 Limiting the Influence of Political Behavior",
+      "page": 399
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 401
+    },
+    {
+      "level": 1,
+      "title": "Summary of Learning Outcomes",
+      "page": 401
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review Questions",
+      "page": 402
+    },
+    {
+      "level": 1,
+      "title": "Management Skills Application Exercises",
+      "page": 403
+    },
+    {
+      "level": 1,
+      "title": "Managerial Decision Exercises",
+      "page": 405
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Case",
+      "page": 405
+    },
+    {
+      "level": 0,
+      "title": "Chapter 14 Conflict and Negotiations",
+      "page": 407
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 407
+    },
+    {
+      "level": 1,
+      "title": "14.1 Conflict in Organizations: Basic Considerations",
+      "page": 408
+    },
+    {
+      "level": 1,
+      "title": "14.2 Causes of Conflict in Organizations",
+      "page": 411
+    },
+    {
+      "level": 1,
+      "title": "14.3 Resolving Conflict in Organizations",
+      "page": 416
+    },
+    {
+      "level": 1,
+      "title": "14.4 Negotiation Behavior",
+      "page": 420
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 432
+    },
+    {
+      "level": 1,
+      "title": "Summary of Learning Outcomes",
+      "page": 433
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review Questions",
+      "page": 433
+    },
+    {
+      "level": 1,
+      "title": "Management Skills Application Exercises",
+      "page": 434
+    },
+    {
+      "level": 1,
+      "title": "Managerial Decision Exercises",
+      "page": 435
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Case",
+      "page": 435
+    },
+    {
+      "level": 0,
+      "title": "Chapter 15 External and Internal Organizational Environments and Corporate Culture",
+      "page": 437
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 437
+    },
+    {
+      "level": 1,
+      "title": "15.1 The Organization's External Environment",
+      "page": 439
+    },
+    {
+      "level": 1,
+      "title": "15.2 External Environments and Industries",
+      "page": 443
+    },
+    {
+      "level": 1,
+      "title": "15.3 Organizational Designs and Structures",
+      "page": 446
+    },
+    {
+      "level": 1,
+      "title": "15.4 The Internal Organization and External Environments",
+      "page": 455
+    },
+    {
+      "level": 1,
+      "title": "15.5 Corporate Cultures",
+      "page": 459
+    },
+    {
+      "level": 1,
+      "title": "15.6 Organizing for Change in the 21st Century",
+      "page": 461
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 463
+    },
+    {
+      "level": 1,
+      "title": "Summary of Learning Outcomes",
+      "page": 464
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review Questions",
+      "page": 465
+    },
+    {
+      "level": 1,
+      "title": "Management Skills Application Exercises",
+      "page": 465
+    },
+    {
+      "level": 1,
+      "title": "Managerial Decision Exercises",
+      "page": 466
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Case",
+      "page": 466
+    },
+    {
+      "level": 0,
+      "title": "Chapter 16 Organizational Structure and Change",
+      "page": 469
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 469
+    },
+    {
+      "level": 1,
+      "title": "16.1 Organizational Structures and Design",
+      "page": 470
+    },
+    {
+      "level": 1,
+      "title": "16.2 Organizational Change",
+      "page": 476
+    },
+    {
+      "level": 1,
+      "title": "16.3 Managing Change",
+      "page": 480
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 492
+    },
+    {
+      "level": 1,
+      "title": "Summary of Learning Outcomes",
+      "page": 493
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review Questions",
+      "page": 494
+    },
+    {
+      "level": 1,
+      "title": "Management Skills Application Exercises",
+      "page": 494
+    },
+    {
+      "level": 1,
+      "title": "Managerial Decision Exercises",
+      "page": 495
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Case",
+      "page": 496
+    },
+    {
+      "level": 0,
+      "title": "Chapter 17 Human Resource Management",
+      "page": 497
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 497
+    },
+    {
+      "level": 1,
+      "title": "17.1 An Introduction to Human Resource Management",
+      "page": 498
+    },
+    {
+      "level": 1,
+      "title": "17.2 Human Resource Management and Compliance",
+      "page": 500
+    },
+    {
+      "level": 1,
+      "title": "17.3 Performance Management",
+      "page": 503
+    },
+    {
+      "level": 1,
+      "title": "17.4 Influencing Employee Performance and Motivation",
+      "page": 506
+    },
+    {
+      "level": 1,
+      "title": "17.5 Building an Organization for the Future",
+      "page": 509
+    },
+    {
+      "level": 1,
+      "title": "17.6 Talent Development and Succession Planning",
+      "page": 513
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 519
+    },
+    {
+      "level": 1,
+      "title": "Summary of Learning Outcomes",
+      "page": 520
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review Questions",
+      "page": 521
+    },
+    {
+      "level": 1,
+      "title": "Management Skills Application Exercises",
+      "page": 522
+    },
+    {
+      "level": 1,
+      "title": "Managerial Decision Exercises",
+      "page": 522
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Case",
+      "page": 522
+    },
+    {
+      "level": 0,
+      "title": "Chapter 18 Stress and Well Being",
+      "page": 525
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 525
+    },
+    {
+      "level": 1,
+      "title": "18.1 Problems of Work Adjustment",
+      "page": 526
+    },
+    {
+      "level": 1,
+      "title": "18.2 Organizational Influences on Stress",
+      "page": 529
+    },
+    {
+      "level": 1,
+      "title": "18.3 Buffering Effects of Work related Stress",
+      "page": 538
+    },
+    {
+      "level": 1,
+      "title": "18.4 Coping with Work related Stress",
+      "page": 543
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 548
+    },
+    {
+      "level": 1,
+      "title": "Summary of Learning Outcomes",
+      "page": 548
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review Questions",
+      "page": 549
+    },
+    {
+      "level": 1,
+      "title": "Management Skills Application Exercises",
+      "page": 549
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Case",
+      "page": 554
+    },
+    {
+      "level": 0,
+      "title": "Chapter 19 Entrepreneurship",
+      "page": 557
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 557
+    },
+    {
+      "level": 1,
+      "title": "19.1 Overview of Entrepreneurship",
+      "page": 558
+    },
+    {
+      "level": 1,
+      "title": "19.2 Characteristics of Successful Entrepreneurs",
+      "page": 561
+    },
+    {
+      "level": 1,
+      "title": "19.3 Business Model Canvas",
+      "page": 563
+    },
+    {
+      "level": 1,
+      "title": "19.4 New Venture Financing",
+      "page": 569
+    },
+    {
+      "level": 1,
+      "title": "19.5 Design Thinking",
+      "page": 573
+    },
+    {
+      "level": 1,
+      "title": "19.6 Optimal Support for Entrepreneurship",
+      "page": 575
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 579
+    },
+    {
+      "level": 1,
+      "title": "Summary of Learning Outcomes",
+      "page": 579
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review Questions",
+      "page": 581
+    },
+    {
+      "level": 1,
+      "title": "Management Skills Application Exercises",
+      "page": 581
+    },
+    {
+      "level": 1,
+      "title": "Managerial Decision Exercises",
+      "page": 582
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Case",
+      "page": 582
+    },
+    {
+      "level": 0,
+      "title": "Appendix A Scientific Method in Organizational Research",
+      "page": 585
+    },
+    {
+      "level": 1,
+      "title": "Theory Building in Organizations",
+      "page": 585
+    },
+    {
+      "level": 1,
+      "title": "Scientific Method in Organizational Behavior Research",
+      "page": 586
+    },
+    {
+      "level": 1,
+      "title": "Basic Research Designs",
+      "page": 587
+    },
+    {
+      "level": 0,
+      "title": "Appendix B Scoring Keys for Self-Assessment Exercises",
+      "page": 593
+    },
+    {
+      "level": 1,
+      "title": "Chapter 2",
+      "page": 593
+    },
+    {
+      "level": 1,
+      "title": "Chapter 3",
+      "page": 593
+    },
+    {
+      "level": 1,
+      "title": "Chapter 4",
+      "page": 593
+    },
+    {
+      "level": 1,
+      "title": "Chapter 8",
+      "page": 594
+    },
+    {
+      "level": 1,
+      "title": "Chapter 9",
+      "page": 594
+    },
+    {
+      "level": 1,
+      "title": "Chapter 13",
+      "page": 595
+    },
+    {
+      "level": 1,
+      "title": "Chapter 14",
+      "page": 595
+    },
+    {
+      "level": 1,
+      "title": "Chapter 18",
+      "page": 596
+    },
+    {
+      "level": 0,
+      "title": "References",
+      "page": 599
+    },
+    {
+      "level": 1,
+      "title": "Management and Organizational Behavior",
+      "page": 599
+    },
+    {
+      "level": 1,
+      "title": "Individual and Cultural Differences",
+      "page": 599
+    },
+    {
+      "level": 1,
+      "title": "Perception and Job Attitudes",
+      "page": 600
+    },
+    {
+      "level": 1,
+      "title": "Learning and Reinforcement",
+      "page": 601
+    },
+    {
+      "level": 1,
+      "title": "Diversity in Organizations",
+      "page": 602
+    },
+    {
+      "level": 1,
+      "title": "Perception and Managerial Decision Making",
+      "page": 608
+    },
+    {
+      "level": 1,
+      "title": "Work Motivation for Performance",
+      "page": 609
+    },
+    {
+      "level": 1,
+      "title": "Performance Appraisal and Rewards",
+      "page": 611
+    },
+    {
+      "level": 1,
+      "title": "Group and Intergroup Relations",
+      "page": 612
+    },
+    {
+      "level": 1,
+      "title": "Understanding and Managing Work Teams",
+      "page": 613
+    },
+    {
+      "level": 1,
+      "title": "Communication",
+      "page": 613
+    },
+    {
+      "level": 1,
+      "title": "Leadership",
+      "page": 614
+    },
+    {
+      "level": 1,
+      "title": "Organizational Power and Politics",
+      "page": 618
+    },
+    {
+      "level": 1,
+      "title": "Conflict and Negotiations",
+      "page": 619
+    },
+    {
+      "level": 1,
+      "title": "External and Internal Organizational Environments and Corporate Culture",
+      "page": 620
+    },
+    {
+      "level": 1,
+      "title": "Organizational Structure and Change",
+      "page": 623
+    },
+    {
+      "level": 1,
+      "title": "Human Resource Management",
+      "page": 623
+    },
+    {
+      "level": 1,
+      "title": "Stress and Well Being",
+      "page": 624
+    },
+    {
+      "level": 1,
+      "title": "Entrepreneurship",
+      "page": 625
+    },
+    {
+      "level": 0,
+      "title": "Index",
+      "page": 627
+    }
+  ],
+  "description": "This OpenStax resource aligns to introductory courses in Organizational Behavior. The text presents the theory, concepts, and applications with particular emphasis on the impact that individuals and groups can have on organizational performance and culture. An array of recurring features engages students in entrepreneurial thinking, managing change, using tools/technology, and responsible management.",
+  "toc_source": "pdf_outline"
+}

@@ -1,0 +1,41 @@
+{
+  "title": "Mikroekonomia – Podstawy",
+  "slug": "mikroekonomia-podstawy",
+  "openstax_id": 610,
+  "language": "pl",
+  "authors": [
+    "Steven A. Greenlaw",
+    "David Shapiro",
+    "Waldemar Karpa"
+  ],
+  "subjects": [
+    "Social Sciences",
+    "Business"
+  ],
+  "primary_subject": "Polish",
+  "k12_subjects": [],
+  "cte_pathways": [],
+  "book_state": "unlisted",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY 4.0",
+  "isbn_digital": "978-83-965824-0-9",
+  "isbn_print": "978-83-948838-9-8",
+  "official_web_url": "https://openstax.org/details/books/mikroekonomia-podstawy",
+  "online_reader_url": "https://openstax.org/books/mikroekonomia-podstawy/pages/1-wprowadzenie-do-rozdzialu",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/Mikroekonomia-Podstawy-WEB.pdf",
+  "pdf_filename": "mikroekonomia-podstawy.pdf",
+  "pdf_bytes": 8395600,
+  "page_count": 445,
+  "word_count": 182829,
+  "text_paths": [
+    "books/polish/mikroekonomia-podstawy/text.txt"
+  ],
+  "markdown_paths": [
+    "books/polish/mikroekonomia-podstawy/book.md"
+  ],
+  "chapters": [],
+  "toc": [],
+  "description": "Mikroekonomia – Podstawy to polska adaptacja podręcznika Principles of Microeconomics 2e. Publikacja przeznaczona jest dla trwających jeden semestr zajęć z podstaw mikroekonomii. Treść dopasowano pod względem zakresu i układu do praktyki dydaktycznej stosowanej na większości polskich uczelni prowadzących takie zajęcia. Ponadto polskie wydanie wzbogacono o liczne adaptacje kulturowe.Ze względu na różnorodność terminologii z zakresu mikroekonomii obowiązującej na polskich uczelniach, we współpracy z dydaktykami z siedmiu uczelni w Polsce wprowadziliśmy synonimy terminów w sekcji Kluczowe pojęcia na końcu każdego rozdziału. Zabieg ten sprawia, że podręcznik jest uniwersalny i odnajdzie się w nim student każdej uczelni w Polsce. Mając na uwadze coraz bardziej odczuwalne skutki działalności człowieka na klimat, przygotowaliśmy także dodatkowy rozdział o wpływie katastrofy klimatycznej na rozwój przedsiębiorstw. Dla jasności przekazu i wygody studentów w obecnym wydaniu nie zostały uwzględni",
+  "toc_source": "pdf_outline"
+}

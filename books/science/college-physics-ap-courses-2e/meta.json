@@ -1,0 +1,2879 @@
+{
+  "title": "College Physics For AP® Courses 2e",
+  "slug": "college-physics-ap-courses-2e",
+  "openstax_id": 604,
+  "language": "en",
+  "authors": [
+    "Gregg Wolfe",
+    "Erika Gasper",
+    "John Stoke",
+    "Julie Kretchman",
+    "David Anderson",
+    "Nathan Czuba",
+    "Sudhi Oberoi",
+    "Liza Pujji",
+    "Irina Lyublinskaya",
+    "Douglas Ingram",
+    "Kenneth Podolak",
+    "Henry Smith"
+  ],
+  "subjects": [
+    "Science"
+  ],
+  "primary_subject": "Science",
+  "k12_subjects": [
+    {
+      "category": "Science",
+      "name": "Physics"
+    },
+    {
+      "category": "Science",
+      "name": "Science"
+    }
+  ],
+  "cte_pathways": [],
+  "book_state": "live",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY-NC-SA 4.0",
+  "isbn_digital": "978-1-951693-61-9",
+  "isbn_print": "978-1-711470-84-9",
+  "official_web_url": "https://openstax.org/details/books/college-physics-ap-courses-2e",
+  "online_reader_url": "https://openstax.org/books/college-physics-ap-courses-2e/pages/1-connection-for-ap-r-courses",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/college-physics-ap-courses-2e_-_WEB.pdf",
+  "pdf_filename": "college-physics-ap-courses-2e.pdf",
+  "pdf_bytes": 266882977,
+  "page_count": 1773,
+  "word_count": 745739,
+  "text_paths": [
+    "books/science/college-physics-ap-courses-2e/text.txt"
+  ],
+  "markdown_paths": [
+    "books/science/college-physics-ap-courses-2e/book.md"
+  ],
+  "chapters": [
+    "Chapter 1 Introduction: The Nature of Science and Physics",
+    "Chapter 2 Kinematics",
+    "Chapter 3 Two-Dimensional Kinematics",
+    "Chapter 4 Dynamics: Force and Newton's Laws of Motion",
+    "Chapter 5 Further Applications of Newton's Laws: Friction, Drag, and Elasticity",
+    "Chapter 6 Uniform Circular Motion and Gravitation",
+    "Chapter 7 Work, Energy, and Energy Resources",
+    "Chapter 8 Linear Momentum and Collisions",
+    "Chapter 9 Statics and Torque",
+    "Chapter 10 Rotational Motion and Angular Momentum",
+    "Chapter 11 Fluid Statics",
+    "Chapter 12 Fluid Dynamics and Its Biological and Medical Applications",
+    "Chapter 13 Temperature, Kinetic Theory, and the Gas Laws",
+    "Chapter 14 Heat and Heat Transfer Methods",
+    "Chapter 15 Thermodynamics",
+    "Chapter 16 Oscillatory Motion and Waves",
+    "Chapter 17 Physics of Hearing",
+    "Chapter 18 Electric Charge and Electric Field",
+    "Chapter 19 Electric Potential and Electric Field",
+    "Chapter 20 Electric Current, Resistance, and Ohm's Law",
+    "Chapter 21 Circuits and DC Instruments",
+    "Chapter 22 Magnetism",
+    "Chapter 23 Electromagnetic Induction, AC Circuits, and Electrical Technologies",
+    "Chapter 24 Electromagnetic Waves",
+    "Chapter 25 Geometric Optics",
+    "Chapter 26 Vision and Optical Instruments",
+    "Chapter 27 Wave Optics",
+    "Chapter 28 Special Relativity",
+    "Chapter 29 Quantum Physics",
+    "Chapter 30 Atomic Physics",
+    "Chapter 31 Radioactivity and Nuclear Physics",
+    "Chapter 32 Medical Applications of Nuclear Physics",
+    "Chapter 33 Particle Physics",
+    "Chapter 34 Frontiers of Physics"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contents",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 19
+    },
+    {
+      "level": 1,
+      "title": "About OpenStax",
+      "page": 19
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1 Introduction: The Nature of Science and Physics",
+      "page": 27
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 27
+    },
+    {
+      "level": 1,
+      "title": "Connection for AP® Courses",
+      "page": 27
+    },
+    {
+      "level": 1,
+      "title": "1.1 Physics: An Introduction",
+      "page": 28
+    },
+    {
+      "level": 1,
+      "title": "1.2 Physical Quantities and Units",
+      "page": 37
+    },
+    {
+      "level": 1,
+      "title": "1.3 Accuracy, Precision, and Significant Figures",
+      "page": 45
+    },
+    {
+      "level": 1,
+      "title": "1.4 Approximation",
+      "page": 51
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 54
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 54
+    },
+    {
+      "level": 1,
+      "title": "Conceptual Questions",
+      "page": 55
+    },
+    {
+      "level": 1,
+      "title": "Problems & Exercises",
+      "page": 55
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2 Kinematics",
+      "page": 59
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 59
+    },
+    {
+      "level": 1,
+      "title": "Connection for AP® Courses",
+      "page": 59
+    },
+    {
+      "level": 1,
+      "title": "2.1 Displacement",
+      "page": 60
+    },
+    {
+      "level": 1,
+      "title": "2.2 Vectors, Scalars, and Coordinate Systems",
+      "page": 63
+    },
+    {
+      "level": 1,
+      "title": "2.3 Time, Velocity, and Speed",
+      "page": 65
+    },
+    {
+      "level": 1,
+      "title": "2.4 Acceleration",
+      "page": 69
+    },
+    {
+      "level": 1,
+      "title": "2.5 Motion Equations for Constant Acceleration in One Dimension",
+      "page": 80
+    },
+    {
+      "level": 1,
+      "title": "2.6 Problem-Solving Basics for One-Dimensional Kinematics",
+      "page": 91
+    },
+    {
+      "level": 1,
+      "title": "2.7 Falling Objects",
+      "page": 93
+    },
+    {
+      "level": 1,
+      "title": "2.8 Graphical Analysis of One-Dimensional Motion",
+      "page": 102
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 110
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 110
+    },
+    {
+      "level": 1,
+      "title": "Conceptual Questions",
+      "page": 112
+    },
+    {
+      "level": 1,
+      "title": "Problems & Exercises",
+      "page": 114
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 120
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3 Two-Dimensional Kinematics",
+      "page": 123
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 123
+    },
+    {
+      "level": 1,
+      "title": "Connection for AP® Courses",
+      "page": 123
+    },
+    {
+      "level": 1,
+      "title": "3.1 Kinematics in Two Dimensions: An Introduction",
+      "page": 124
+    },
+    {
+      "level": 1,
+      "title": "3.2 Vector Addition and Subtraction: Graphical Methods",
+      "page": 127
+    },
+    {
+      "level": 1,
+      "title": "3.3 Vector Addition and Subtraction: Analytical Methods",
+      "page": 135
+    },
+    {
+      "level": 1,
+      "title": "3.4 Projectile Motion",
+      "page": 142
+    },
+    {
+      "level": 1,
+      "title": "3.5 Addition of Velocities",
+      "page": 150
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 159
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 159
+    },
+    {
+      "level": 1,
+      "title": "Conceptual Questions",
+      "page": 161
+    },
+    {
+      "level": 1,
+      "title": "Problems & Exercises",
+      "page": 162
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 170
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4 Dynamics: Force and Newton's Laws of Motion",
+      "page": 173
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 173
+    },
+    {
+      "level": 1,
+      "title": "Connection for AP® Courses",
+      "page": 173
+    },
+    {
+      "level": 1,
+      "title": "4.1 Development of Force Concept",
+      "page": 177
+    },
+    {
+      "level": 1,
+      "title": "4.2 Newton’s First Law of Motion: Inertia",
+      "page": 178
+    },
+    {
+      "level": 1,
+      "title": "4.3 Newton’s Second Law of Motion: Concept of a System",
+      "page": 179
+    },
+    {
+      "level": 1,
+      "title": "4.4 Newton’s Third Law of Motion: Symmetry in Forces",
+      "page": 185
+    },
+    {
+      "level": 1,
+      "title": "4.5 Normal, Tension, and Other Examples of Forces",
+      "page": 189
+    },
+    {
+      "level": 1,
+      "title": "4.6 Problem-Solving Strategies",
+      "page": 198
+    },
+    {
+      "level": 1,
+      "title": "4.7 Further Applications of Newton’s Laws of Motion",
+      "page": 200
+    },
+    {
+      "level": 1,
+      "title": "4.8 Extended Topic: The Four Basic Forces—An Introduction",
+      "page": 207
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 213
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 213
+    },
+    {
+      "level": 1,
+      "title": "Conceptual Questions",
+      "page": 215
+    },
+    {
+      "level": 1,
+      "title": "Problems & Exercises",
+      "page": 217
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 223
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5 Further Applications of Newton's Laws: Friction, Drag, and Elasticity",
+      "page": 229
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 229
+    },
+    {
+      "level": 1,
+      "title": "Connection for AP® Courses",
+      "page": 229
+    },
+    {
+      "level": 1,
+      "title": "5.1 Friction",
+      "page": 230
+    },
+    {
+      "level": 1,
+      "title": "5.2 Drag Forces",
+      "page": 237
+    },
+    {
+      "level": 1,
+      "title": "5.3 Elasticity: Stress and Strain",
+      "page": 242
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 253
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 253
+    },
+    {
+      "level": 1,
+      "title": "Conceptual Questions",
+      "page": 254
+    },
+    {
+      "level": 1,
+      "title": "Problems & Exercises",
+      "page": 254
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 259
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6 Uniform Circular Motion and Gravitation",
+      "page": 261
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 261
+    },
+    {
+      "level": 1,
+      "title": "Connection for AP® Courses",
+      "page": 261
+    },
+    {
+      "level": 1,
+      "title": "6.1 Rotation Angle and Angular Velocity",
+      "page": 263
+    },
+    {
+      "level": 1,
+      "title": "6.2 Centripetal Acceleration",
+      "page": 267
+    },
+    {
+      "level": 1,
+      "title": "6.3 Centripetal Force",
+      "page": 271
+    },
+    {
+      "level": 1,
+      "title": "6.4 Fictitious Forces and Non-inertial Frames: The Coriolis Force",
+      "page": 276
+    },
+    {
+      "level": 1,
+      "title": "6.5 Newton’s Universal Law of Gravitation",
+      "page": 279
+    },
+    {
+      "level": 1,
+      "title": "6.6 Satellites and Kepler’s Laws: An Argument for Simplicity",
+      "page": 287
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 293
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 293
+    },
+    {
+      "level": 1,
+      "title": "Conceptual Questions",
+      "page": 294
+    },
+    {
+      "level": 1,
+      "title": "Problems & Exercises",
+      "page": 296
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 302
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7 Work, Energy, and Energy Resources",
+      "page": 303
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 303
+    },
+    {
+      "level": 1,
+      "title": "Connection for AP® Courses",
+      "page": 303
+    },
+    {
+      "level": 1,
+      "title": "7.1 Work: The Scientific Definition",
+      "page": 305
+    },
+    {
+      "level": 1,
+      "title": "7.2 Kinetic Energy and the Work-Energy Theorem",
+      "page": 308
+    },
+    {
+      "level": 1,
+      "title": "7.3 Gravitational Potential Energy",
+      "page": 313
+    },
+    {
+      "level": 1,
+      "title": "7.4 Conservative Forces and Potential Energy",
+      "page": 319
+    },
+    {
+      "level": 1,
+      "title": "7.5 Nonconservative Forces",
+      "page": 323
+    },
+    {
+      "level": 1,
+      "title": "7.6 Conservation of Energy",
+      "page": 328
+    },
+    {
+      "level": 1,
+      "title": "7.7 Power",
+      "page": 332
+    },
+    {
+      "level": 1,
+      "title": "7.8 Work, Energy, and Power in Humans",
+      "page": 337
+    },
+    {
+      "level": 1,
+      "title": "7.9 World Energy Use",
+      "page": 341
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 345
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 345
+    },
+    {
+      "level": 1,
+      "title": "Conceptual Questions",
+      "page": 347
+    },
+    {
+      "level": 1,
+      "title": "Problems & Exercises",
+      "page": 349
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 356
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8 Linear Momentum and Collisions",
+      "page": 361
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 361
+    },
+    {
+      "level": 1,
+      "title": "Connection for AP® courses",
+      "page": 361
+    },
+    {
+      "level": 1,
+      "title": "8.1 Linear Momentum and Force",
+      "page": 362
+    },
+    {
+      "level": 1,
+      "title": "8.2 Impulse",
+      "page": 365
+    },
+    {
+      "level": 1,
+      "title": "8.3 Conservation of Momentum",
+      "page": 368
+    },
+    {
+      "level": 1,
+      "title": "8.4 Elastic Collisions in One Dimension",
+      "page": 372
+    },
+    {
+      "level": 1,
+      "title": "8.5 Inelastic Collisions in One Dimension",
+      "page": 374
+    },
+    {
+      "level": 1,
+      "title": "8.6 Collisions of Point Masses in Two Dimensions",
+      "page": 379
+    },
+    {
+      "level": 1,
+      "title": "8.7 Introduction to Rocket Propulsion",
+      "page": 383
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 387
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 387
+    },
+    {
+      "level": 1,
+      "title": "Conceptual Questions",
+      "page": 388
+    },
+    {
+      "level": 1,
+      "title": "Problems & Exercises",
+      "page": 389
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 395
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9 Statics and Torque",
+      "page": 403
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 403
+    },
+    {
+      "level": 1,
+      "title": "Connection for AP® Courses",
+      "page": 403
+    },
+    {
+      "level": 1,
+      "title": "9.1 The First Condition for Equilibrium",
+      "page": 404
+    },
+    {
+      "level": 1,
+      "title": "9.2 The Second Condition for Equilibrium",
+      "page": 406
+    },
+    {
+      "level": 1,
+      "title": "9.3 Stability",
+      "page": 410
+    },
+    {
+      "level": 1,
+      "title": "9.4 Applications of Statics, Including Problem-Solving Strategies",
+      "page": 415
+    },
+    {
+      "level": 1,
+      "title": "9.5 Simple Machines",
+      "page": 418
+    },
+    {
+      "level": 1,
+      "title": "9.6 Forces and Torques in Muscles and Joints",
+      "page": 422
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 429
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 429
+    },
+    {
+      "level": 1,
+      "title": "Conceptual Questions",
+      "page": 430
+    },
+    {
+      "level": 1,
+      "title": "Problems & Exercises",
+      "page": 431
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 436
+    },
+    {
+      "level": 0,
+      "title": "Chapter 10 Rotational Motion and Angular Momentum",
+      "page": 439
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 439
+    },
+    {
+      "level": 1,
+      "title": "Connection for AP® Courses",
+      "page": 439
+    },
+    {
+      "level": 1,
+      "title": "10.1 Angular Acceleration",
+      "page": 441
+    },
+    {
+      "level": 1,
+      "title": "10.2 Kinematics of Rotational Motion",
+      "page": 446
+    },
+    {
+      "level": 1,
+      "title": "10.3 Dynamics of Rotational Motion: Rotational Inertia",
+      "page": 451
+    },
+    {
+      "level": 1,
+      "title": "10.4 Rotational Kinetic Energy: Work and Energy Revisited",
+      "page": 456
+    },
+    {
+      "level": 1,
+      "title": "10.5 Angular Momentum and Its Conservation",
+      "page": 464
+    },
+    {
+      "level": 1,
+      "title": "10.6 Collisions of Extended Bodies in Two Dimensions",
+      "page": 470
+    },
+    {
+      "level": 1,
+      "title": "10.7 Gyroscopic Effects: Vector Aspects of Angular Momentum",
+      "page": 475
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 478
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 478
+    },
+    {
+      "level": 1,
+      "title": "Conceptual Questions",
+      "page": 479
+    },
+    {
+      "level": 1,
+      "title": "Problems & Exercises",
+      "page": 482
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 487
+    },
+    {
+      "level": 0,
+      "title": "Chapter 11 Fluid Statics",
+      "page": 491
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 491
+    },
+    {
+      "level": 1,
+      "title": "Connection for AP® Courses",
+      "page": 491
+    },
+    {
+      "level": 1,
+      "title": "11.1 What Is a Fluid?",
+      "page": 492
+    },
+    {
+      "level": 1,
+      "title": "11.2 Density",
+      "page": 493
+    },
+    {
+      "level": 1,
+      "title": "11.3 Pressure",
+      "page": 496
+    },
+    {
+      "level": 1,
+      "title": "11.4 Variation of Pressure with Depth in a Fluid",
+      "page": 499
+    },
+    {
+      "level": 1,
+      "title": "11.5 Pascal’s Principle",
+      "page": 502
+    },
+    {
+      "level": 1,
+      "title": "11.6 Gauge Pressure, Absolute Pressure, and Pressure Measurement",
+      "page": 505
+    },
+    {
+      "level": 1,
+      "title": "11.7 Archimedes’ Principle",
+      "page": 510
+    },
+    {
+      "level": 1,
+      "title": "11.8 Cohesion and Adhesion in Liquids: Surface Tension and Capillary Action",
+      "page": 517
+    },
+    {
+      "level": 1,
+      "title": "11.9 Pressures in the Body",
+      "page": 526
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 532
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 532
+    },
+    {
+      "level": 1,
+      "title": "Conceptual Questions",
+      "page": 533
+    },
+    {
+      "level": 1,
+      "title": "Problems & Exercises",
+      "page": 535
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 541
+    },
+    {
+      "level": 0,
+      "title": "Chapter 12 Fluid Dynamics and Its Biological and Medical Applications",
+      "page": 543
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 543
+    },
+    {
+      "level": 1,
+      "title": "Connection for AP® Courses",
+      "page": 543
+    },
+    {
+      "level": 1,
+      "title": "12.1 Flow Rate and Its Relation to Velocity",
+      "page": 544
+    },
+    {
+      "level": 1,
+      "title": "12.2 Bernoulli’s Equation",
+      "page": 547
+    },
+    {
+      "level": 1,
+      "title": "12.3 The Most General Applications of Bernoulli’s Equation",
+      "page": 552
+    },
+    {
+      "level": 1,
+      "title": "12.4 Viscosity and Laminar Flow; Poiseuille’s Law",
+      "page": 555
+    },
+    {
+      "level": 1,
+      "title": "12.5 The Onset of Turbulence",
+      "page": 563
+    },
+    {
+      "level": 1,
+      "title": "12.6 Motion of an Object in a Viscous Fluid",
+      "page": 565
+    },
+    {
+      "level": 1,
+      "title": "12.7 Molecular Transport Phenomena: Diffusion, Osmosis, and Related Processes",
+      "page": 567
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 572
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 572
+    },
+    {
+      "level": 1,
+      "title": "Conceptual Questions",
+      "page": 573
+    },
+    {
+      "level": 1,
+      "title": "Problems & Exercises",
+      "page": 575
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 581
+    },
+    {
+      "level": 0,
+      "title": "Chapter 13 Temperature, Kinetic Theory, and the Gas Laws",
+      "page": 583
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 583
+    },
+    {
+      "level": 1,
+      "title": "Connection for AP® Courses",
+      "page": 583
+    },
+    {
+      "level": 1,
+      "title": "13.1 Temperature",
+      "page": 584
+    },
+    {
+      "level": 1,
+      "title": "13.2 Thermal Expansion of Solids and Liquids",
+      "page": 592
+    },
+    {
+      "level": 1,
+      "title": "13.3 The Ideal Gas Law",
+      "page": 599
+    },
+    {
+      "level": 1,
+      "title": "13.4 Kinetic Theory: Atomic and Molecular Explanation of Pressure and Temperature",
+      "page": 607
+    },
+    {
+      "level": 1,
+      "title": "13.5 Phase Changes",
+      "page": 614
+    },
+    {
+      "level": 1,
+      "title": "13.6 Humidity, Evaporation, and Boiling",
+      "page": 619
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 625
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 625
+    },
+    {
+      "level": 1,
+      "title": "Conceptual Questions",
+      "page": 627
+    },
+    {
+      "level": 1,
+      "title": "Problems & Exercises",
+      "page": 628
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 633
+    },
+    {
+      "level": 0,
+      "title": "Chapter 14 Heat and Heat Transfer Methods",
+      "page": 635
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 635
+    },
+    {
+      "level": 1,
+      "title": "Connection for AP® Courses",
+      "page": 635
+    },
+    {
+      "level": 1,
+      "title": "14.1 Heat",
+      "page": 636
+    },
+    {
+      "level": 1,
+      "title": "14.2 Temperature Change and Heat Capacity",
+      "page": 638
+    },
+    {
+      "level": 1,
+      "title": "14.3 Phase Change and Latent Heat",
+      "page": 644
+    },
+    {
+      "level": 1,
+      "title": "14.4 Heat Transfer Methods",
+      "page": 650
+    },
+    {
+      "level": 1,
+      "title": "14.5 Conduction",
+      "page": 651
+    },
+    {
+      "level": 1,
+      "title": "14.6 Convection",
+      "page": 657
+    },
+    {
+      "level": 1,
+      "title": "14.7 Radiation",
+      "page": 662
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 669
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 669
+    },
+    {
+      "level": 1,
+      "title": "Conceptual Questions",
+      "page": 670
+    },
+    {
+      "level": 1,
+      "title": "Problems & Exercises",
+      "page": 672
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 679
+    },
+    {
+      "level": 0,
+      "title": "Chapter 15 Thermodynamics",
+      "page": 681
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 681
+    },
+    {
+      "level": 1,
+      "title": "Connection for AP® Courses",
+      "page": 681
+    },
+    {
+      "level": 1,
+      "title": "15.1 The First Law of Thermodynamics",
+      "page": 683
+    },
+    {
+      "level": 1,
+      "title": "15.2 The First Law of Thermodynamics and Some Simple Processes",
+      "page": 688
+    },
+    {
+      "level": 1,
+      "title": "15.3 Introduction to the Second Law of Thermodynamics: Heat Engines and Their Efficiency",
+      "page": 696
+    },
+    {
+      "level": 1,
+      "title": "15.4 Carnot’s Perfect Heat Engine: The Second Law of Thermodynamics Restated",
+      "page": 703
+    },
+    {
+      "level": 1,
+      "title": "15.5 Applications of Thermodynamics: Heat Pumps and Refrigerators",
+      "page": 707
+    },
+    {
+      "level": 1,
+      "title": "15.6 Entropy and the Second Law of Thermodynamics: Disorder and the Unavailability of Energy",
+      "page": 712
+    },
+    {
+      "level": 1,
+      "title": "15.7 Statistical Interpretation of Entropy and the Second Law of Thermodynamics: The Underlying Explanation",
+      "page": 720
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 726
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 726
+    },
+    {
+      "level": 1,
+      "title": "Conceptual Questions",
+      "page": 727
+    },
+    {
+      "level": 1,
+      "title": "Problems & Exercises",
+      "page": 730
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 736
+    },
+    {
+      "level": 0,
+      "title": "Chapter 16 Oscillatory Motion and Waves",
+      "page": 739
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 739
+    },
+    {
+      "level": 1,
+      "title": "Connection for AP® Courses",
+      "page": 739
+    },
+    {
+      "level": 1,
+      "title": "16.1 Hooke’s Law: Stress and Strain Revisited",
+      "page": 741
+    },
+    {
+      "level": 1,
+      "title": "16.2 Period and Frequency in Oscillations",
+      "page": 746
+    },
+    {
+      "level": 1,
+      "title": "16.3 Simple Harmonic Motion: A Special Periodic Motion",
+      "page": 748
+    },
+    {
+      "level": 1,
+      "title": "16.4 The Simple Pendulum",
+      "page": 753
+    },
+    {
+      "level": 1,
+      "title": "16.5 Energy and the Simple Harmonic Oscillator",
+      "page": 755
+    },
+    {
+      "level": 1,
+      "title": "16.6 Uniform Circular Motion and Simple Harmonic Motion",
+      "page": 758
+    },
+    {
+      "level": 1,
+      "title": "16.7 Damped Harmonic Motion",
+      "page": 761
+    },
+    {
+      "level": 1,
+      "title": "16.8 Forced Oscillations and Resonance",
+      "page": 765
+    },
+    {
+      "level": 1,
+      "title": "16.9 Waves",
+      "page": 768
+    },
+    {
+      "level": 1,
+      "title": "16.10 Superposition and Interference",
+      "page": 771
+    },
+    {
+      "level": 1,
+      "title": "16.11 Energy in Waves: Intensity",
+      "page": 777
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 781
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 781
+    },
+    {
+      "level": 1,
+      "title": "Conceptual Questions",
+      "page": 783
+    },
+    {
+      "level": 1,
+      "title": "Problems & Exercises",
+      "page": 784
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 789
+    },
+    {
+      "level": 0,
+      "title": "Chapter 17 Physics of Hearing",
+      "page": 793
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 793
+    },
+    {
+      "level": 1,
+      "title": "Connection for AP® Courses",
+      "page": 793
+    },
+    {
+      "level": 1,
+      "title": "17.1 Sound",
+      "page": 794
+    },
+    {
+      "level": 1,
+      "title": "17.2 Speed of Sound, Frequency, and Wavelength",
+      "page": 796
+    },
+    {
+      "level": 1,
+      "title": "17.3 Sound Intensity and Sound Level",
+      "page": 801
+    },
+    {
+      "level": 1,
+      "title": "17.4 Doppler Effect and Sonic Booms",
+      "page": 806
+    },
+    {
+      "level": 1,
+      "title": "17.5 Sound Interference and Resonance: Standing Waves in Air Columns",
+      "page": 811
+    },
+    {
+      "level": 1,
+      "title": "17.6 Hearing",
+      "page": 818
+    },
+    {
+      "level": 1,
+      "title": "17.7 Ultrasound",
+      "page": 825
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 834
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 834
+    },
+    {
+      "level": 1,
+      "title": "Conceptual Questions",
+      "page": 835
+    },
+    {
+      "level": 1,
+      "title": "Problems & Exercises",
+      "page": 836
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 841
+    },
+    {
+      "level": 0,
+      "title": "Chapter 18 Electric Charge and Electric Field",
+      "page": 847
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 847
+    },
+    {
+      "level": 1,
+      "title": "Connection for AP® Courses",
+      "page": 847
+    },
+    {
+      "level": 1,
+      "title": "18.1 Static Electricity and Charge: Conservation of Charge",
+      "page": 851
+    },
+    {
+      "level": 1,
+      "title": "18.2 Conductors and Insulators",
+      "page": 856
+    },
+    {
+      "level": 1,
+      "title": "18.3 Conductors and Electric Fields in Static Equilibrium",
+      "page": 859
+    },
+    {
+      "level": 1,
+      "title": "18.4 Coulomb’s Law",
+      "page": 864
+    },
+    {
+      "level": 1,
+      "title": "18.5 Electric Field: Concept of a Field Revisited",
+      "page": 866
+    },
+    {
+      "level": 1,
+      "title": "18.6 Electric Field Lines: Multiple Charges",
+      "page": 868
+    },
+    {
+      "level": 1,
+      "title": "18.7 Electric Forces in Biology",
+      "page": 872
+    },
+    {
+      "level": 1,
+      "title": "18.8 Applications of Electrostatics",
+      "page": 873
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 880
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 881
+    },
+    {
+      "level": 1,
+      "title": "Conceptual Questions",
+      "page": 882
+    },
+    {
+      "level": 1,
+      "title": "Problems & Exercises",
+      "page": 885
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 891
+    },
+    {
+      "level": 0,
+      "title": "Chapter 19 Electric Potential and Electric Field",
+      "page": 897
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 897
+    },
+    {
+      "level": 1,
+      "title": "Connection for AP® Courses",
+      "page": 897
+    },
+    {
+      "level": 1,
+      "title": "19.1 Electric Potential Energy: Potential Difference",
+      "page": 899
+    },
+    {
+      "level": 1,
+      "title": "19.2 Electric Potential in a Uniform Electric Field",
+      "page": 905
+    },
+    {
+      "level": 1,
+      "title": "19.3 Electrical Potential Due to a Point Charge",
+      "page": 909
+    },
+    {
+      "level": 1,
+      "title": "19.4 Equipotential Lines",
+      "page": 911
+    },
+    {
+      "level": 1,
+      "title": "19.5 Capacitors and Dielectrics",
+      "page": 914
+    },
+    {
+      "level": 1,
+      "title": "19.6 Capacitors in Series and Parallel",
+      "page": 922
+    },
+    {
+      "level": 1,
+      "title": "19.7 Energy Stored in Capacitors",
+      "page": 926
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 929
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 929
+    },
+    {
+      "level": 1,
+      "title": "Conceptual Questions",
+      "page": 930
+    },
+    {
+      "level": 1,
+      "title": "Problems & Exercises",
+      "page": 931
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 936
+    },
+    {
+      "level": 0,
+      "title": "Chapter 20 Electric Current, Resistance, and Ohm's Law",
+      "page": 941
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 941
+    },
+    {
+      "level": 1,
+      "title": "Connection for AP® Courses",
+      "page": 941
+    },
+    {
+      "level": 1,
+      "title": "20.1 Current",
+      "page": 943
+    },
+    {
+      "level": 1,
+      "title": "20.2 Ohm’s Law: Resistance and Simple Circuits",
+      "page": 949
+    },
+    {
+      "level": 1,
+      "title": "20.3 Resistance and Resistivity",
+      "page": 952
+    },
+    {
+      "level": 1,
+      "title": "20.4 Electric Power and Energy",
+      "page": 957
+    },
+    {
+      "level": 1,
+      "title": "20.5 Alternating Current versus Direct Current",
+      "page": 961
+    },
+    {
+      "level": 1,
+      "title": "20.6 Electric Hazards and the Human Body",
+      "page": 966
+    },
+    {
+      "level": 1,
+      "title": "20.7 Nerve Conduction–Electrocardiograms",
+      "page": 970
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 978
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 978
+    },
+    {
+      "level": 1,
+      "title": "Conceptual Questions",
+      "page": 979
+    },
+    {
+      "level": 1,
+      "title": "Problems & Exercises",
+      "page": 981
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 987
+    },
+    {
+      "level": 0,
+      "title": "Chapter 21 Circuits and DC Instruments",
+      "page": 991
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 991
+    },
+    {
+      "level": 1,
+      "title": "Connection for AP® Courses",
+      "page": 991
+    },
+    {
+      "level": 1,
+      "title": "21.1 Resistors in Series and Parallel",
+      "page": 992
+    },
+    {
+      "level": 1,
+      "title": "21.2 Electromotive Force: Terminal Voltage",
+      "page": 1002
+    },
+    {
+      "level": 1,
+      "title": "21.3 Kirchhoff’s Rules",
+      "page": 1010
+    },
+    {
+      "level": 1,
+      "title": "21.4 DC Voltmeters and Ammeters",
+      "page": 1016
+    },
+    {
+      "level": 1,
+      "title": "21.5 Null Measurements",
+      "page": 1020
+    },
+    {
+      "level": 1,
+      "title": "21.6 DC Circuits Containing Resistors and Capacitors",
+      "page": 1023
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 1029
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 1030
+    },
+    {
+      "level": 1,
+      "title": "Conceptual Questions",
+      "page": 1031
+    },
+    {
+      "level": 1,
+      "title": "Problems & Exercises",
+      "page": 1034
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 1040
+    },
+    {
+      "level": 0,
+      "title": "Chapter 22 Magnetism",
+      "page": 1045
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1045
+    },
+    {
+      "level": 1,
+      "title": "Connection for AP® Courses",
+      "page": 1045
+    },
+    {
+      "level": 1,
+      "title": "22.1 Magnets",
+      "page": 1047
+    },
+    {
+      "level": 1,
+      "title": "22.2 Ferromagnets and Electromagnets",
+      "page": 1049
+    },
+    {
+      "level": 1,
+      "title": "22.3 Magnetic Fields and Magnetic Field Lines",
+      "page": 1053
+    },
+    {
+      "level": 1,
+      "title": "22.4 Magnetic Field Strength: Force on a Moving Charge in a Magnetic Field",
+      "page": 1054
+    },
+    {
+      "level": 1,
+      "title": "22.5 Force on a Moving Charge in a Magnetic Field: Examples and Applications",
+      "page": 1057
+    },
+    {
+      "level": 1,
+      "title": "22.6 The Hall Effect",
+      "page": 1061
+    },
+    {
+      "level": 1,
+      "title": "22.7 Magnetic Force on a Current-Carrying Conductor",
+      "page": 1064
+    },
+    {
+      "level": 1,
+      "title": "22.8 Torque on a Current Loop: Motors and Meters",
+      "page": 1066
+    },
+    {
+      "level": 1,
+      "title": "22.9 Magnetic Fields Produced by Currents: Ampere’s Law",
+      "page": 1070
+    },
+    {
+      "level": 1,
+      "title": "22.10 Magnetic Force between Two Parallel Conductors",
+      "page": 1074
+    },
+    {
+      "level": 1,
+      "title": "22.11 More Applications of Magnetism",
+      "page": 1076
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 1081
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 1082
+    },
+    {
+      "level": 1,
+      "title": "Conceptual Questions",
+      "page": 1083
+    },
+    {
+      "level": 1,
+      "title": "Problems & Exercises",
+      "page": 1086
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 1094
+    },
+    {
+      "level": 0,
+      "title": "Chapter 23 Electromagnetic Induction, AC Circuits, and Electrical Technologies",
+      "page": 1097
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1097
+    },
+    {
+      "level": 1,
+      "title": "Connection for AP® Courses",
+      "page": 1098
+    },
+    {
+      "level": 1,
+      "title": "23.1 Induced Emf and Magnetic Flux",
+      "page": 1099
+    },
+    {
+      "level": 1,
+      "title": "23.2 Faraday’s Law of Induction: Lenz’s Law",
+      "page": 1101
+    },
+    {
+      "level": 1,
+      "title": "23.3 Motional Emf",
+      "page": 1104
+    },
+    {
+      "level": 1,
+      "title": "23.4 Eddy Currents and Magnetic Damping",
+      "page": 1107
+    },
+    {
+      "level": 1,
+      "title": "23.5 Electric Generators",
+      "page": 1111
+    },
+    {
+      "level": 1,
+      "title": "23.6 Back Emf",
+      "page": 1115
+    },
+    {
+      "level": 1,
+      "title": "23.7 Transformers",
+      "page": 1116
+    },
+    {
+      "level": 1,
+      "title": "23.8 Electrical Safety: Systems and Devices",
+      "page": 1121
+    },
+    {
+      "level": 1,
+      "title": "23.9 Inductance",
+      "page": 1125
+    },
+    {
+      "level": 1,
+      "title": "23.10 RL Circuits",
+      "page": 1130
+    },
+    {
+      "level": 1,
+      "title": "23.11 Reactance, Inductive and Capacitive",
+      "page": 1132
+    },
+    {
+      "level": 1,
+      "title": "23.12 RLC Series AC Circuits",
+      "page": 1136
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 1143
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 1143
+    },
+    {
+      "level": 1,
+      "title": "Conceptual Questions",
+      "page": 1146
+    },
+    {
+      "level": 1,
+      "title": "Problems & Exercises",
+      "page": 1147
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 1155
+    },
+    {
+      "level": 0,
+      "title": "Chapter 24 Electromagnetic Waves",
+      "page": 1157
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1157
+    },
+    {
+      "level": 1,
+      "title": "Connection for AP® Courses",
+      "page": 1157
+    },
+    {
+      "level": 1,
+      "title": "24.1 Maxwell’s Equations: Electromagnetic Waves Predicted and Observed",
+      "page": 1159
+    },
+    {
+      "level": 1,
+      "title": "24.2 Production of Electromagnetic Waves",
+      "page": 1162
+    },
+    {
+      "level": 1,
+      "title": "24.3 The Electromagnetic Spectrum",
+      "page": 1165
+    },
+    {
+      "level": 1,
+      "title": "24.4 Energy in Electromagnetic Waves",
+      "page": 1181
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 1184
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 1185
+    },
+    {
+      "level": 1,
+      "title": "Conceptual Questions",
+      "page": 1186
+    },
+    {
+      "level": 1,
+      "title": "Problems & Exercises",
+      "page": 1187
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 1191
+    },
+    {
+      "level": 0,
+      "title": "Chapter 25 Geometric Optics",
+      "page": 1193
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1193
+    },
+    {
+      "level": 1,
+      "title": "Connection for AP® Courses",
+      "page": 1193
+    },
+    {
+      "level": 1,
+      "title": "25.1 The Ray Aspect of Light",
+      "page": 1194
+    },
+    {
+      "level": 1,
+      "title": "25.2 The Law of Reflection",
+      "page": 1195
+    },
+    {
+      "level": 1,
+      "title": "25.3 The Law of Refraction",
+      "page": 1198
+    },
+    {
+      "level": 1,
+      "title": "25.4 Total Internal Reflection",
+      "page": 1204
+    },
+    {
+      "level": 1,
+      "title": "25.5 Dispersion: The Rainbow and Prisms",
+      "page": 1210
+    },
+    {
+      "level": 1,
+      "title": "25.6 Image Formation by Lenses",
+      "page": 1214
+    },
+    {
+      "level": 1,
+      "title": "25.7 Image Formation by Mirrors",
+      "page": 1229
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 1238
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 1238
+    },
+    {
+      "level": 1,
+      "title": "Conceptual Questions",
+      "page": 1239
+    },
+    {
+      "level": 1,
+      "title": "Problems & Exercises",
+      "page": 1241
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 1246
+    },
+    {
+      "level": 0,
+      "title": "Chapter 26 Vision and Optical Instruments",
+      "page": 1249
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1249
+    },
+    {
+      "level": 1,
+      "title": "Connection for AP® Courses",
+      "page": 1249
+    },
+    {
+      "level": 1,
+      "title": "26.1 Physics of the Eye",
+      "page": 1251
+    },
+    {
+      "level": 1,
+      "title": "26.2 Vision Correction",
+      "page": 1255
+    },
+    {
+      "level": 1,
+      "title": "26.3 Color and Color Vision",
+      "page": 1260
+    },
+    {
+      "level": 1,
+      "title": "26.4 Microscopes",
+      "page": 1264
+    },
+    {
+      "level": 1,
+      "title": "26.5 Telescopes",
+      "page": 1271
+    },
+    {
+      "level": 1,
+      "title": "26.6 Aberrations",
+      "page": 1275
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 1278
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 1278
+    },
+    {
+      "level": 1,
+      "title": "Conceptual Questions",
+      "page": 1279
+    },
+    {
+      "level": 1,
+      "title": "Problems & Exercises",
+      "page": 1280
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 1283
+    },
+    {
+      "level": 0,
+      "title": "Chapter 27 Wave Optics",
+      "page": 1285
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1285
+    },
+    {
+      "level": 1,
+      "title": "Connection for AP® Courses",
+      "page": 1285
+    },
+    {
+      "level": 1,
+      "title": "27.1 The Wave Aspect of Light: Interference",
+      "page": 1287
+    },
+    {
+      "level": 1,
+      "title": "27.2 Huygens's Principle: Diffraction",
+      "page": 1288
+    },
+    {
+      "level": 1,
+      "title": "27.3 Young’s Double Slit Experiment",
+      "page": 1291
+    },
+    {
+      "level": 1,
+      "title": "27.4 Multiple Slit Diffraction",
+      "page": 1295
+    },
+    {
+      "level": 1,
+      "title": "27.5 Single Slit Diffraction",
+      "page": 1299
+    },
+    {
+      "level": 1,
+      "title": "27.6 Limits of Resolution: The Rayleigh Criterion",
+      "page": 1303
+    },
+    {
+      "level": 1,
+      "title": "27.7 Thin Film Interference",
+      "page": 1308
+    },
+    {
+      "level": 1,
+      "title": "27.8 Polarization",
+      "page": 1313
+    },
+    {
+      "level": 1,
+      "title": "27.9 *Extended Topic* Microscopy Enhanced by the Wave Characteristics of Light",
+      "page": 1323
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 1327
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 1327
+    },
+    {
+      "level": 1,
+      "title": "Conceptual Questions",
+      "page": 1329
+    },
+    {
+      "level": 1,
+      "title": "Problems & Exercises",
+      "page": 1331
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 1337
+    },
+    {
+      "level": 0,
+      "title": "Chapter 28 Special Relativity",
+      "page": 1341
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1341
+    },
+    {
+      "level": 1,
+      "title": "Connection for AP® Courses",
+      "page": 1341
+    },
+    {
+      "level": 1,
+      "title": "28.1 Einstein’s Postulates",
+      "page": 1343
+    },
+    {
+      "level": 1,
+      "title": "28.2 Simultaneity And Time Dilation",
+      "page": 1345
+    },
+    {
+      "level": 1,
+      "title": "28.3 Length Contraction",
+      "page": 1352
+    },
+    {
+      "level": 1,
+      "title": "28.4 Relativistic Addition of Velocities",
+      "page": 1356
+    },
+    {
+      "level": 1,
+      "title": "28.5 Relativistic Momentum",
+      "page": 1362
+    },
+    {
+      "level": 1,
+      "title": "28.6 Relativistic Energy",
+      "page": 1364
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 1373
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 1373
+    },
+    {
+      "level": 1,
+      "title": "Conceptual Questions",
+      "page": 1375
+    },
+    {
+      "level": 1,
+      "title": "Problems & Exercises",
+      "page": 1376
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 1380
+    },
+    {
+      "level": 0,
+      "title": "Chapter 29 Quantum Physics",
+      "page": 1383
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1383
+    },
+    {
+      "level": 1,
+      "title": "Connection for AP® Courses",
+      "page": 1383
+    },
+    {
+      "level": 1,
+      "title": "29.1 Quantization of Energy",
+      "page": 1385
+    },
+    {
+      "level": 1,
+      "title": "29.2 The Photoelectric Effect",
+      "page": 1388
+    },
+    {
+      "level": 1,
+      "title": "29.3 Photon Energies and the Electromagnetic Spectrum",
+      "page": 1392
+    },
+    {
+      "level": 1,
+      "title": "29.4 Photon Momentum",
+      "page": 1399
+    },
+    {
+      "level": 1,
+      "title": "29.5 The Particle-Wave Duality",
+      "page": 1403
+    },
+    {
+      "level": 1,
+      "title": "29.6 The Wave Nature of Matter",
+      "page": 1404
+    },
+    {
+      "level": 1,
+      "title": "29.7 Probability: The Heisenberg Uncertainty Principle",
+      "page": 1409
+    },
+    {
+      "level": 1,
+      "title": "29.8 The Particle-Wave Duality Reviewed",
+      "page": 1414
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 1418
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 1418
+    },
+    {
+      "level": 1,
+      "title": "Conceptual Questions",
+      "page": 1419
+    },
+    {
+      "level": 1,
+      "title": "Problems & Exercises",
+      "page": 1420
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 1425
+    },
+    {
+      "level": 0,
+      "title": "Chapter 30 Atomic Physics",
+      "page": 1429
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1429
+    },
+    {
+      "level": 1,
+      "title": "Connection for AP® Courses",
+      "page": 1429
+    },
+    {
+      "level": 1,
+      "title": "30.1 Discovery of the Atom",
+      "page": 1430
+    },
+    {
+      "level": 1,
+      "title": "30.2 Discovery of the Parts of the Atom: Electrons and Nuclei",
+      "page": 1432
+    },
+    {
+      "level": 1,
+      "title": "30.3 Bohr’s Theory of the Hydrogen Atom",
+      "page": 1440
+    },
+    {
+      "level": 1,
+      "title": "30.4 X Rays: Atomic Origins and Applications",
+      "page": 1447
+    },
+    {
+      "level": 1,
+      "title": "30.5 Applications of Atomic Excitations and De-Excitations",
+      "page": 1453
+    },
+    {
+      "level": 1,
+      "title": "30.6 The Wave Nature of Matter Causes Quantization",
+      "page": 1463
+    },
+    {
+      "level": 1,
+      "title": "30.7 Patterns in Spectra Reveal More Quantization",
+      "page": 1465
+    },
+    {
+      "level": 1,
+      "title": "30.8 Quantum Numbers and Rules",
+      "page": 1468
+    },
+    {
+      "level": 1,
+      "title": "30.9 The Pauli Exclusion Principle",
+      "page": 1473
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 1481
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 1482
+    },
+    {
+      "level": 1,
+      "title": "Conceptual Questions",
+      "page": 1484
+    },
+    {
+      "level": 1,
+      "title": "Problems & Exercises",
+      "page": 1485
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 1490
+    },
+    {
+      "level": 0,
+      "title": "Chapter 31 Radioactivity and Nuclear Physics",
+      "page": 1493
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1493
+    },
+    {
+      "level": 1,
+      "title": "Connection for AP® Courses",
+      "page": 1493
+    },
+    {
+      "level": 1,
+      "title": "31.1 Nuclear Radioactivity",
+      "page": 1494
+    },
+    {
+      "level": 1,
+      "title": "31.2 Radiation Detection and Detectors",
+      "page": 1499
+    },
+    {
+      "level": 1,
+      "title": "31.3 Substructure of the Nucleus",
+      "page": 1503
+    },
+    {
+      "level": 1,
+      "title": "31.4 Nuclear Decay and Conservation Laws",
+      "page": 1507
+    },
+    {
+      "level": 1,
+      "title": "31.5 Half-Life and Activity",
+      "page": 1514
+    },
+    {
+      "level": 1,
+      "title": "31.6 Binding Energy",
+      "page": 1520
+    },
+    {
+      "level": 1,
+      "title": "31.7 Tunneling",
+      "page": 1525
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 1528
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 1529
+    },
+    {
+      "level": 1,
+      "title": "Conceptual Questions",
+      "page": 1530
+    },
+    {
+      "level": 1,
+      "title": "Problems & Exercises",
+      "page": 1532
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 1537
+    },
+    {
+      "level": 0,
+      "title": "Chapter 32 Medical Applications of Nuclear Physics",
+      "page": 1539
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1539
+    },
+    {
+      "level": 1,
+      "title": "Connection for AP® Courses",
+      "page": 1539
+    },
+    {
+      "level": 1,
+      "title": "32.1 Diagnostics and Medical Imaging",
+      "page": 1540
+    },
+    {
+      "level": 1,
+      "title": "32.2 Biological Effects of Ionizing Radiation",
+      "page": 1545
+    },
+    {
+      "level": 1,
+      "title": "32.3 Therapeutic Uses of Ionizing Radiation",
+      "page": 1552
+    },
+    {
+      "level": 1,
+      "title": "32.4 Food Irradiation",
+      "page": 1555
+    },
+    {
+      "level": 1,
+      "title": "32.5 Fusion",
+      "page": 1556
+    },
+    {
+      "level": 1,
+      "title": "32.6 Fission",
+      "page": 1562
+    },
+    {
+      "level": 1,
+      "title": "32.7 Nuclear Weapons",
+      "page": 1568
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 1574
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 1574
+    },
+    {
+      "level": 1,
+      "title": "Conceptual Questions",
+      "page": 1576
+    },
+    {
+      "level": 1,
+      "title": "Problems & Exercises",
+      "page": 1578
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 1582
+    },
+    {
+      "level": 0,
+      "title": "Chapter 33 Particle Physics",
+      "page": 1585
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1585
+    },
+    {
+      "level": 1,
+      "title": "Connection for AP® Courses",
+      "page": 1585
+    },
+    {
+      "level": 1,
+      "title": "33.1 The Yukawa Particle and the Heisenberg Uncertainty Principle Revisited",
+      "page": 1587
+    },
+    {
+      "level": 1,
+      "title": "33.2 The Four Basic Forces",
+      "page": 1589
+    },
+    {
+      "level": 1,
+      "title": "33.3 Accelerators Create Matter from Energy",
+      "page": 1592
+    },
+    {
+      "level": 1,
+      "title": "33.4 Particles, Patterns, and Conservation Laws",
+      "page": 1595
+    },
+    {
+      "level": 1,
+      "title": "33.5 Quarks: Is That All There Is?",
+      "page": 1602
+    },
+    {
+      "level": 1,
+      "title": "33.6 GUTs: The Unification of Forces",
+      "page": 1609
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 1614
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 1615
+    },
+    {
+      "level": 1,
+      "title": "Conceptual Questions",
+      "page": 1616
+    },
+    {
+      "level": 1,
+      "title": "Problems & Exercises",
+      "page": 1617
+    },
+    {
+      "level": 1,
+      "title": "Test Prep for AP® Courses",
+      "page": 1621
+    },
+    {
+      "level": 0,
+      "title": "Chapter 34 Frontiers of Physics",
+      "page": 1625
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1625
+    },
+    {
+      "level": 1,
+      "title": "Connection for AP® Courses",
+      "page": 1625
+    },
+    {
+      "level": 1,
+      "title": "34.1 Cosmology and Particle Physics",
+      "page": 1626
+    },
+    {
+      "level": 1,
+      "title": "34.2 General Relativity and Quantum Gravity",
+      "page": 1634
+    },
+    {
+      "level": 1,
+      "title": "34.3 Superstrings",
+      "page": 1640
+    },
+    {
+      "level": 1,
+      "title": "34.4 Dark Matter and Closure",
+      "page": 1641
+    },
+    {
+      "level": 1,
+      "title": "34.5 Complexity and Chaos",
+      "page": 1645
+    },
+    {
+      "level": 1,
+      "title": "34.6 High-temperature Superconductors",
+      "page": 1647
+    },
+    {
+      "level": 1,
+      "title": "34.7 Some Questions We Know to Ask",
+      "page": 1649
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 1652
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 1652
+    },
+    {
+      "level": 1,
+      "title": "Conceptual Questions",
+      "page": 1654
+    },
+    {
+      "level": 1,
+      "title": "Problems & Exercises",
+      "page": 1656
+    },
+    {
+      "level": 0,
+      "title": "Appendix A Atomic Masses",
+      "page": 1659
+    },
+    {
+      "level": 0,
+      "title": "Appendix B Selected Radioactive Isotopes",
+      "page": 1671
+    },
+    {
+      "level": 0,
+      "title": "Appendix C Useful Information",
+      "page": 1675
+    },
+    {
+      "level": 0,
+      "title": "Appendix D Glossary of Key Symbols and Notation",
+      "page": 1681
+    },
+    {
+      "level": 0,
+      "title": "Answer Key",
+      "page": 1697
+    },
+    {
+      "level": 1,
+      "title": "Chapter 1",
+      "page": 1697
+    },
+    {
+      "level": 1,
+      "title": "Chapter 2",
+      "page": 1697
+    },
+    {
+      "level": 1,
+      "title": "Chapter 3",
+      "page": 1700
+    },
+    {
+      "level": 1,
+      "title": "Chapter 4",
+      "page": 1702
+    },
+    {
+      "level": 1,
+      "title": "Chapter 5",
+      "page": 1707
+    },
+    {
+      "level": 1,
+      "title": "Chapter 6",
+      "page": 1708
+    },
+    {
+      "level": 1,
+      "title": "Chapter 7",
+      "page": 1710
+    },
+    {
+      "level": 1,
+      "title": "Chapter 8",
+      "page": 1713
+    },
+    {
+      "level": 1,
+      "title": "Chapter 9",
+      "page": 1716
+    },
+    {
+      "level": 1,
+      "title": "Chapter 10",
+      "page": 1718
+    },
+    {
+      "level": 1,
+      "title": "Chapter 11",
+      "page": 1719
+    },
+    {
+      "level": 1,
+      "title": "Chapter 12",
+      "page": 1722
+    },
+    {
+      "level": 1,
+      "title": "Chapter 13",
+      "page": 1723
+    },
+    {
+      "level": 1,
+      "title": "Chapter 14",
+      "page": 1725
+    },
+    {
+      "level": 1,
+      "title": "Chapter 15",
+      "page": 1726
+    },
+    {
+      "level": 1,
+      "title": "Chapter 16",
+      "page": 1728
+    },
+    {
+      "level": 1,
+      "title": "Chapter 17",
+      "page": 1730
+    },
+    {
+      "level": 1,
+      "title": "Chapter 18",
+      "page": 1732
+    },
+    {
+      "level": 1,
+      "title": "Chapter 19",
+      "page": 1734
+    },
+    {
+      "level": 1,
+      "title": "Chapter 20",
+      "page": 1736
+    },
+    {
+      "level": 1,
+      "title": "Chapter 21",
+      "page": 1738
+    },
+    {
+      "level": 1,
+      "title": "Chapter 22",
+      "page": 1740
+    },
+    {
+      "level": 1,
+      "title": "Chapter 23",
+      "page": 1743
+    },
+    {
+      "level": 1,
+      "title": "Chapter 24",
+      "page": 1745
+    },
+    {
+      "level": 1,
+      "title": "Chapter 25",
+      "page": 1747
+    },
+    {
+      "level": 1,
+      "title": "Chapter 26",
+      "page": 1749
+    },
+    {
+      "level": 1,
+      "title": "Chapter 27",
+      "page": 1750
+    },
+    {
+      "level": 1,
+      "title": "Chapter 28",
+      "page": 1752
+    },
+    {
+      "level": 1,
+      "title": "Chapter 29",
+      "page": 1754
+    },
+    {
+      "level": 1,
+      "title": "Chapter 30",
+      "page": 1756
+    },
+    {
+      "level": 1,
+      "title": "Chapter 31",
+      "page": 1758
+    },
+    {
+      "level": 1,
+      "title": "Chapter 32",
+      "page": 1761
+    },
+    {
+      "level": 1,
+      "title": "Chapter 33",
+      "page": 1762
+    },
+    {
+      "level": 1,
+      "title": "Chapter 34",
+      "page": 1764
+    },
+    {
+      "level": 0,
+      "title": "Index",
+      "page": 1767
+    }
+  ],
+  "description": "College Physics for AP® Courses 2e is designed to engage students in their exploration of physics and help them apply these concepts to the Advanced Placement® test. Because physics is integral to modern technology and other sciences, the book also includes content that goes beyond the scope of the AP® course to further student understanding. The AP® Connection in each chapter directs students to the material they should focus on for the AP® exam, and what content — although interesting — is not necessarily part of the AP® curriculum. This book is Learning List-approved for AP® Physics courses and meets the scope and sequence for these courses.The first edition of College Physics for AP® Courses by OpenStax is available in web view here.",
+  "toc_source": "pdf_outline"
+}

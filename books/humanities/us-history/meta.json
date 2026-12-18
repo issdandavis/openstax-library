@@ -1,0 +1,2202 @@
+{
+  "title": "U.S. History",
+  "slug": "us-history",
+  "openstax_id": 44,
+  "language": "en",
+  "authors": [
+    "P. Scott Corbett",
+    "Volker Janssen",
+    "John M. Lund",
+    "Todd Pfannestiel",
+    "Sylvie Waskiewicz",
+    "Paul Vickery"
+  ],
+  "subjects": [
+    "Humanities"
+  ],
+  "primary_subject": "Humanities",
+  "k12_subjects": [
+    {
+      "category": "Social Studies",
+      "name": "U.S. History"
+    },
+    {
+      "category": "Social Studies",
+      "name": "Social Studies"
+    },
+    {
+      "category": "Career and Technical Education",
+      "name": "Career & Technical Education"
+    }
+  ],
+  "cte_pathways": [
+    "Career & Technical Education"
+  ],
+  "book_state": "live",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY-NC-SA 4.0",
+  "isbn_digital": "978-1-947172-08-1",
+  "isbn_print": "978-1-938168-36-9",
+  "official_web_url": "https://openstax.org/details/books/us-history",
+  "online_reader_url": "https://openstax.org/books/us-history/pages/1-introduction",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/US_History_-_WEB.pdf",
+  "pdf_filename": "us-history.pdf",
+  "pdf_bytes": 136400038,
+  "page_count": 987,
+  "word_count": 455400,
+  "text_paths": [
+    "books/humanities/us-history/text.txt"
+  ],
+  "markdown_paths": [
+    "books/humanities/us-history/book.md"
+  ],
+  "chapters": [
+    "Chapter 1 The Americas, Europe, and Africa Before 1492",
+    "Chapter 2 Early Globalization: The Atlantic World, 1492–1650",
+    "Chapter 3 Creating New Social Orders: Colonial Societies, 1500–1700",
+    "Chapter 4 Rule Britannia! The English Empire, 1660–1763",
+    "Chapter 5 Imperial Reforms and Colonial Protests, 1763-1774",
+    "Chapter 6 America's War for Independence, 1775-1783",
+    "Chapter 7 Creating Republican Governments, 1776–1790",
+    "Chapter 8 Growing Pains: The New Republic, 1790–1820",
+    "Chapter 9 Industrial Transformation in the North, 1800–1850",
+    "Chapter 10 Jacksonian Democracy, 1820–1840",
+    "Chapter 11 A Nation on the Move: Westward Expansion, 1800–1860",
+    "Chapter 12 Cotton is King: The Antebellum South, 1800–1860",
+    "Chapter 13 Antebellum Idealism and Reform Impulses, 1820–1860",
+    "Chapter 14 Troubled Times: the Tumultuous 1850s",
+    "Chapter 15 The Civil War, 1860–1865",
+    "Chapter 16 The Era of Reconstruction, 1865–1877",
+    "Chapter 17 Go West Young Man! Westward Expansion, 1840-1900",
+    "Chapter 18 Industrialization and the Rise of Big Business, 1870-1900",
+    "Chapter 19 The Growing Pains of Urbanization, 1870-1900",
+    "Chapter 20 Politics in the Gilded Age, 1870-1900",
+    "Chapter 21 Leading the Way: The Progressive Movement, 1890-1920",
+    "Chapter 22 Age of Empire: American Foreign Policy, 1890-1914",
+    "Chapter 23 Americans and the Great War, 1914-1919",
+    "Chapter 24 The Jazz Age: Redefining the Nation, 1919-1929",
+    "Chapter 25 Brother, Can You Spare a Dime? The Great Depression, 1929-1932",
+    "Chapter 26 Franklin Roosevelt and the New Deal, 1932-1941",
+    "Chapter 27 Fighting the Good Fight in World War II, 1941-1945",
+    "Chapter 28 Post-War Prosperity and Cold War Fears, 1945-1960",
+    "Chapter 29 Contesting Futures: America in the 1960s",
+    "Chapter 30 Political Storms at Home and Abroad, 1968-1980",
+    "Chapter 31 From Cold War to Culture Wars, 1980-2000",
+    "Chapter 32 The Challenges of the Twenty-First Century"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contents",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "About OpenStax",
+      "page": 17
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1 The Americas, Europe, and Africa Before 1492",
+      "page": 23
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 23
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 23
+    },
+    {
+      "level": 1,
+      "title": "1.1 The Americas",
+      "page": 24
+    },
+    {
+      "level": 1,
+      "title": "1.2 Europe on the Brink of Change",
+      "page": 33
+    },
+    {
+      "level": 1,
+      "title": "1.3 West Africa and the Role of Slavery",
+      "page": 39
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 44
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 44
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 45
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 46
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2 Early Globalization: The Atlantic World, 1492–1650",
+      "page": 47
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 47
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 47
+    },
+    {
+      "level": 1,
+      "title": "2.1 Portuguese Exploration and Spanish Conquest",
+      "page": 48
+    },
+    {
+      "level": 1,
+      "title": "2.2 Religious Upheavals in the Developing Atlantic World",
+      "page": 55
+    },
+    {
+      "level": 1,
+      "title": "2.3 Challenges to Spain’s Supremacy",
+      "page": 58
+    },
+    {
+      "level": 1,
+      "title": "2.4 New Worlds in the Americas: Labor, Commerce, and the Columbian Exchange",
+      "page": 63
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 69
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 69
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 70
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 71
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3 Creating New Social Orders: Colonial Societies, 1500–1700",
+      "page": 73
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 73
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 73
+    },
+    {
+      "level": 1,
+      "title": "3.1 Spanish Exploration and Colonial Society",
+      "page": 74
+    },
+    {
+      "level": 1,
+      "title": "3.2 Colonial Rivalries: Dutch and French Colonial Ambitions",
+      "page": 76
+    },
+    {
+      "level": 1,
+      "title": "3.3 English Settlements in America",
+      "page": 80
+    },
+    {
+      "level": 1,
+      "title": "3.4 The Impact of Colonization",
+      "page": 92
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 98
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 98
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 99
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 100
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4 Rule Britannia! The English Empire, 1660–1763",
+      "page": 101
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 101
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 101
+    },
+    {
+      "level": 1,
+      "title": "4.1 Charles II and the Restoration Colonies",
+      "page": 102
+    },
+    {
+      "level": 1,
+      "title": "4.2 The Glorious Revolution and the English Empire",
+      "page": 108
+    },
+    {
+      "level": 1,
+      "title": "4.3 An Empire of Slavery and the Consumer Revolution",
+      "page": 111
+    },
+    {
+      "level": 1,
+      "title": "4.4 Great Awakening and Enlightenment",
+      "page": 115
+    },
+    {
+      "level": 1,
+      "title": "4.5 Wars for Empire",
+      "page": 119
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 123
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 123
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 124
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 126
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5 Imperial Reforms and Colonial Protests, 1763-1774",
+      "page": 127
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 127
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 127
+    },
+    {
+      "level": 1,
+      "title": "5.1 Confronting the National Debt: The Aftermath of the French and Indian War",
+      "page": 128
+    },
+    {
+      "level": 1,
+      "title": "5.2 The Stamp Act and the Sons and Daughters of Liberty",
+      "page": 132
+    },
+    {
+      "level": 1,
+      "title": "5.3 The Townshend Acts and Colonial Protest",
+      "page": 138
+    },
+    {
+      "level": 1,
+      "title": "5.4 The Destruction of the Tea and the Coercive Acts",
+      "page": 144
+    },
+    {
+      "level": 1,
+      "title": "5.5 Disaffection: The First Continental Congress and American Identity",
+      "page": 147
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 150
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 150
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 151
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 152
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6 America's War for Independence, 1775-1783",
+      "page": 155
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 155
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 155
+    },
+    {
+      "level": 1,
+      "title": "6.1 Britain’s Law-and-Order Strategy and Its Consequences",
+      "page": 156
+    },
+    {
+      "level": 1,
+      "title": "6.2 The Early Years of the Revolution",
+      "page": 162
+    },
+    {
+      "level": 1,
+      "title": "6.3 War in the South",
+      "page": 168
+    },
+    {
+      "level": 1,
+      "title": "6.4 Identity during the American Revolution",
+      "page": 171
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 177
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 177
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 178
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 179
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7 Creating Republican Governments, 1776–1790",
+      "page": 181
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 181
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 181
+    },
+    {
+      "level": 1,
+      "title": "7.1 Common Sense: From Monarchy to an American Republic",
+      "page": 182
+    },
+    {
+      "level": 1,
+      "title": "7.2 How Much Revolutionary Change?",
+      "page": 185
+    },
+    {
+      "level": 1,
+      "title": "7.3 Debating Democracy",
+      "page": 192
+    },
+    {
+      "level": 1,
+      "title": "7.4 The Constitutional Convention and Federal Constitution",
+      "page": 198
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 205
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 205
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 206
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 207
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8 Growing Pains: The New Republic, 1790–1820",
+      "page": 209
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 209
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 209
+    },
+    {
+      "level": 1,
+      "title": "8.1 Competing Visions: Federalists and Democratic-Republicans",
+      "page": 210
+    },
+    {
+      "level": 1,
+      "title": "8.2 The New American Republic",
+      "page": 216
+    },
+    {
+      "level": 1,
+      "title": "8.3 Partisan Politics",
+      "page": 221
+    },
+    {
+      "level": 1,
+      "title": "8.4 The United States Goes Back to War",
+      "page": 228
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 233
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 233
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 234
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 235
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9 Industrial Transformation in the North, 1800–1850",
+      "page": 237
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 237
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 237
+    },
+    {
+      "level": 1,
+      "title": "9.1 Early Industrialization in the Northeast",
+      "page": 238
+    },
+    {
+      "level": 1,
+      "title": "9.2 A Vibrant Capitalist Republic",
+      "page": 246
+    },
+    {
+      "level": 1,
+      "title": "9.3 On the Move: The Transportation Revolution",
+      "page": 252
+    },
+    {
+      "level": 1,
+      "title": "9.4 A New Social Order: Class Divisions",
+      "page": 255
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 260
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 260
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 261
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 262
+    },
+    {
+      "level": 0,
+      "title": "Chapter 10 Jacksonian Democracy, 1820–1840",
+      "page": 263
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 263
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 263
+    },
+    {
+      "level": 1,
+      "title": "10.1 A New Political Style: From John Quincy Adams to Andrew Jackson",
+      "page": 264
+    },
+    {
+      "level": 1,
+      "title": "10.2 The Rise of American Democracy",
+      "page": 270
+    },
+    {
+      "level": 1,
+      "title": "10.3 The Nullification Crisis and the Bank War",
+      "page": 272
+    },
+    {
+      "level": 1,
+      "title": "10.4 Indian Removal",
+      "page": 276
+    },
+    {
+      "level": 1,
+      "title": "10.5 The Tyranny and Triumph of the Majority",
+      "page": 282
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 286
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 286
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 287
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 289
+    },
+    {
+      "level": 0,
+      "title": "Chapter 11 A Nation on the Move: Westward Expansion, 1800–1860",
+      "page": 291
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 291
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 291
+    },
+    {
+      "level": 1,
+      "title": "11.1 Lewis and Clark",
+      "page": 292
+    },
+    {
+      "level": 1,
+      "title": "11.2 The Missouri Crisis",
+      "page": 298
+    },
+    {
+      "level": 1,
+      "title": "11.3 Independence for Texas",
+      "page": 300
+    },
+    {
+      "level": 1,
+      "title": "11.4 The Mexican-American War, 1846–1848",
+      "page": 304
+    },
+    {
+      "level": 1,
+      "title": "11.5 Free or Slave Soil? The Dilemma of the West",
+      "page": 311
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 315
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 315
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 316
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 318
+    },
+    {
+      "level": 0,
+      "title": "Chapter 12 Cotton is King: The Antebellum South, 1800–1860",
+      "page": 319
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 319
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 319
+    },
+    {
+      "level": 1,
+      "title": "12.1 The Economics of Cotton",
+      "page": 320
+    },
+    {
+      "level": 1,
+      "title": "12.2 African Americans in the Antebellum United States",
+      "page": 325
+    },
+    {
+      "level": 1,
+      "title": "12.3 Wealth and Culture in the South",
+      "page": 333
+    },
+    {
+      "level": 1,
+      "title": "12.4 The Filibuster and the Quest for New Slave States",
+      "page": 342
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 345
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 345
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 346
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 347
+    },
+    {
+      "level": 0,
+      "title": "Chapter 13 Antebellum Idealism and Reform Impulses, 1820–1860",
+      "page": 349
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 349
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 349
+    },
+    {
+      "level": 1,
+      "title": "13.1 An Awakening of Religion and Individualism",
+      "page": 349
+    },
+    {
+      "level": 1,
+      "title": "13.2 Antebellum Communal Experiments",
+      "page": 356
+    },
+    {
+      "level": 1,
+      "title": "13.3 Reforms to Human Health",
+      "page": 361
+    },
+    {
+      "level": 1,
+      "title": "13.4 Addressing Slavery",
+      "page": 364
+    },
+    {
+      "level": 1,
+      "title": "13.5 Women’s Rights",
+      "page": 370
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 373
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 373
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 374
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 375
+    },
+    {
+      "level": 0,
+      "title": "Chapter 14 Troubled Times: the Tumultuous 1850s",
+      "page": 377
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 377
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 377
+    },
+    {
+      "level": 1,
+      "title": "14.1 The Compromise of 1850",
+      "page": 378
+    },
+    {
+      "level": 1,
+      "title": "14.2 The Kansas-Nebraska Act and the Republican Party",
+      "page": 386
+    },
+    {
+      "level": 1,
+      "title": "14.3 The Dred Scott Decision and Sectional Strife",
+      "page": 392
+    },
+    {
+      "level": 1,
+      "title": "14.4 John Brown and the Election of 1860",
+      "page": 395
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 399
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 399
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 400
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 401
+    },
+    {
+      "level": 0,
+      "title": "Chapter 15 The Civil War, 1860–1865",
+      "page": 403
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 403
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 403
+    },
+    {
+      "level": 1,
+      "title": "15.1 The Origins and Outbreak of the Civil War",
+      "page": 404
+    },
+    {
+      "level": 1,
+      "title": "15.2 Early Mobilization and War",
+      "page": 409
+    },
+    {
+      "level": 1,
+      "title": "15.3 1863: The Changing Nature of the War",
+      "page": 413
+    },
+    {
+      "level": 1,
+      "title": "15.4 The Union Triumphant",
+      "page": 422
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 428
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 428
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 429
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 430
+    },
+    {
+      "level": 0,
+      "title": "Chapter 16 The Era of Reconstruction, 1865–1877",
+      "page": 431
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 431
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 431
+    },
+    {
+      "level": 1,
+      "title": "16.1 Restoring the Union",
+      "page": 432
+    },
+    {
+      "level": 1,
+      "title": "16.2 Congress and the Remaking of the South, 1865–1866",
+      "page": 436
+    },
+    {
+      "level": 1,
+      "title": "16.3 Radical Reconstruction, 1867–1872",
+      "page": 440
+    },
+    {
+      "level": 1,
+      "title": "16.4 The Collapse of Reconstruction",
+      "page": 447
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 455
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 455
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 456
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 457
+    },
+    {
+      "level": 0,
+      "title": "Chapter 17 Go West Young Man! Westward Expansion, 1840-1900",
+      "page": 459
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 459
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 459
+    },
+    {
+      "level": 1,
+      "title": "17.1 The Westward Spirit",
+      "page": 460
+    },
+    {
+      "level": 1,
+      "title": "17.2 Homesteading: Dreams and Realities",
+      "page": 465
+    },
+    {
+      "level": 1,
+      "title": "17.3 Making a Living in Gold and Cattle",
+      "page": 468
+    },
+    {
+      "level": 1,
+      "title": "17.4 The Assault on American Indian Life and Culture",
+      "page": 473
+    },
+    {
+      "level": 1,
+      "title": "17.5 The Impact of Expansion on Chinese Immigrants and Hispanic Citizens",
+      "page": 478
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 482
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 482
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 484
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 485
+    },
+    {
+      "level": 0,
+      "title": "Chapter 18 Industrialization and the Rise of Big Business, 1870-1900",
+      "page": 487
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 487
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 487
+    },
+    {
+      "level": 1,
+      "title": "18.1 Inventors of the Age",
+      "page": 488
+    },
+    {
+      "level": 1,
+      "title": "18.2 From Invention to Industrial Growth",
+      "page": 493
+    },
+    {
+      "level": 1,
+      "title": "18.3 Building Industrial America on the Backs of Labor",
+      "page": 499
+    },
+    {
+      "level": 1,
+      "title": "18.4 A New American Consumer Culture",
+      "page": 508
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 511
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 511
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 512
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 513
+    },
+    {
+      "level": 0,
+      "title": "Chapter 19 The Growing Pains of Urbanization, 1870-1900",
+      "page": 515
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 515
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 515
+    },
+    {
+      "level": 1,
+      "title": "19.1 Urbanization and Its Challenges",
+      "page": 516
+    },
+    {
+      "level": 1,
+      "title": "19.2 The African American “Great Migration” and New European Immigration",
+      "page": 524
+    },
+    {
+      "level": 1,
+      "title": "19.3 Relief from the Chaos of Urban Life",
+      "page": 528
+    },
+    {
+      "level": 1,
+      "title": "19.4 Change Reflected in Thought and Writing",
+      "page": 535
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 541
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 541
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 542
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 543
+    },
+    {
+      "level": 0,
+      "title": "Chapter 20 Politics in the Gilded Age, 1870-1900",
+      "page": 545
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 545
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 545
+    },
+    {
+      "level": 1,
+      "title": "20.1 Political Corruption in Postbellum America",
+      "page": 546
+    },
+    {
+      "level": 1,
+      "title": "20.2 The Key Political Issues: Patronage, Tariffs, and Gold",
+      "page": 552
+    },
+    {
+      "level": 1,
+      "title": "20.3 Farmers Revolt in the Populist Era",
+      "page": 559
+    },
+    {
+      "level": 1,
+      "title": "20.4 Social and Labor Unrest in the 1890s",
+      "page": 563
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 569
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 569
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 570
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 571
+    },
+    {
+      "level": 0,
+      "title": "Chapter 21 Leading the Way: The Progressive Movement, 1890-1920",
+      "page": 573
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 573
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 573
+    },
+    {
+      "level": 1,
+      "title": "21.1 The Origins of the Progressive Spirit in America",
+      "page": 574
+    },
+    {
+      "level": 1,
+      "title": "21.2 Progressivism at the Grassroots Level",
+      "page": 576
+    },
+    {
+      "level": 1,
+      "title": "21.3 New Voices for Women and African Americans",
+      "page": 583
+    },
+    {
+      "level": 1,
+      "title": "21.4 Progressivism in the White House",
+      "page": 589
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 599
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 599
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 600
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 602
+    },
+    {
+      "level": 0,
+      "title": "Chapter 22 Age of Empire: American Foreign Policy, 1890-1914",
+      "page": 603
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 603
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 603
+    },
+    {
+      "level": 1,
+      "title": "22.1 Turner, Mahan, and the Roots of Empire",
+      "page": 604
+    },
+    {
+      "level": 1,
+      "title": "22.2 The Spanish-American War and Overseas Empire",
+      "page": 610
+    },
+    {
+      "level": 1,
+      "title": "22.3 Economic Imperialism in East Asia",
+      "page": 616
+    },
+    {
+      "level": 1,
+      "title": "22.4 Roosevelt’s “Big Stick” Foreign Policy",
+      "page": 618
+    },
+    {
+      "level": 1,
+      "title": "22.5 Taft’s “Dollar Diplomacy”",
+      "page": 623
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 625
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 625
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 626
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 627
+    },
+    {
+      "level": 0,
+      "title": "Chapter 23 Americans and the Great War, 1914-1919",
+      "page": 629
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 629
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 629
+    },
+    {
+      "level": 1,
+      "title": "23.1 American Isolationism and the European Origins of War",
+      "page": 630
+    },
+    {
+      "level": 1,
+      "title": "23.2 The United States Prepares for War",
+      "page": 636
+    },
+    {
+      "level": 1,
+      "title": "23.3 A New Home Front",
+      "page": 641
+    },
+    {
+      "level": 1,
+      "title": "23.4 From War to Peace",
+      "page": 646
+    },
+    {
+      "level": 1,
+      "title": "23.5 Demobilization and Its Difficult Aftermath",
+      "page": 651
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 657
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 657
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 658
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 660
+    },
+    {
+      "level": 0,
+      "title": "Chapter 24 The Jazz Age: Redefining the Nation, 1919-1929",
+      "page": 661
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 661
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 661
+    },
+    {
+      "level": 1,
+      "title": "24.1 Prosperity and the Production of Popular Entertainment",
+      "page": 662
+    },
+    {
+      "level": 1,
+      "title": "24.2 Transformation and Backlash",
+      "page": 667
+    },
+    {
+      "level": 1,
+      "title": "24.3 A New Generation",
+      "page": 674
+    },
+    {
+      "level": 1,
+      "title": "24.4 Republican Ascendancy: Politics in the 1920s",
+      "page": 680
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 684
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 684
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 685
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 686
+    },
+    {
+      "level": 0,
+      "title": "Chapter 25 Brother, Can You Spare a Dime? The Great Depression, 1929-1932",
+      "page": 689
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 689
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 689
+    },
+    {
+      "level": 1,
+      "title": "25.1 The Stock Market Crash of 1929",
+      "page": 690
+    },
+    {
+      "level": 1,
+      "title": "25.2 President Hoover’s Response",
+      "page": 699
+    },
+    {
+      "level": 1,
+      "title": "25.3 The Depths of the Great Depression",
+      "page": 704
+    },
+    {
+      "level": 1,
+      "title": "25.4 Assessing the Hoover Years on the Eve of the New Deal",
+      "page": 711
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 715
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 715
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 717
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 718
+    },
+    {
+      "level": 0,
+      "title": "Chapter 26 Franklin Roosevelt and the New Deal, 1932-1941",
+      "page": 719
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 719
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 719
+    },
+    {
+      "level": 1,
+      "title": "26.1 The Rise of Franklin Roosevelt",
+      "page": 720
+    },
+    {
+      "level": 1,
+      "title": "26.2 The First New Deal",
+      "page": 724
+    },
+    {
+      "level": 1,
+      "title": "26.3 The Second New Deal",
+      "page": 733
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 744
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 744
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 745
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 746
+    },
+    {
+      "level": 0,
+      "title": "Chapter 27 Fighting the Good Fight in World War II, 1941-1945",
+      "page": 747
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 747
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 747
+    },
+    {
+      "level": 1,
+      "title": "27.1 The Origins of War: Europe, Asia, and the United States",
+      "page": 748
+    },
+    {
+      "level": 1,
+      "title": "27.2 The Home Front",
+      "page": 754
+    },
+    {
+      "level": 1,
+      "title": "27.3 Victory in the European Theater",
+      "page": 765
+    },
+    {
+      "level": 1,
+      "title": "27.4 The Pacific Theater and the Atomic Bomb",
+      "page": 769
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 774
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 774
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 775
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 776
+    },
+    {
+      "level": 0,
+      "title": "Chapter 28 Post-War Prosperity and Cold War Fears, 1945-1960",
+      "page": 777
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 777
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 777
+    },
+    {
+      "level": 1,
+      "title": "28.1 The Challenges of Peacetime",
+      "page": 778
+    },
+    {
+      "level": 1,
+      "title": "28.2 The Cold War",
+      "page": 781
+    },
+    {
+      "level": 1,
+      "title": "28.3 The American Dream",
+      "page": 788
+    },
+    {
+      "level": 1,
+      "title": "28.4 Popular Culture and Mass Media",
+      "page": 794
+    },
+    {
+      "level": 1,
+      "title": "28.5 The African American Struggle for Civil Rights",
+      "page": 797
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 803
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 803
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 804
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 806
+    },
+    {
+      "level": 0,
+      "title": "Chapter 29 Contesting Futures: America in the 1960s",
+      "page": 807
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 807
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 807
+    },
+    {
+      "level": 1,
+      "title": "29.1 The Kennedy Promise",
+      "page": 808
+    },
+    {
+      "level": 1,
+      "title": "29.2 Lyndon Johnson and the Great Society",
+      "page": 815
+    },
+    {
+      "level": 1,
+      "title": "29.3 The Civil Rights Movement Marches On",
+      "page": 821
+    },
+    {
+      "level": 1,
+      "title": "29.4 Challenging the Status Quo",
+      "page": 829
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 834
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 834
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 835
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 836
+    },
+    {
+      "level": 0,
+      "title": "Chapter 30 Political Storms at Home and Abroad, 1968-1980",
+      "page": 837
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 837
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 837
+    },
+    {
+      "level": 1,
+      "title": "30.1 Identity Politics in a Fractured Society",
+      "page": 837
+    },
+    {
+      "level": 1,
+      "title": "30.2 Coming Apart, Coming Together",
+      "page": 845
+    },
+    {
+      "level": 1,
+      "title": "30.3 Vietnam: The Downward Spiral",
+      "page": 851
+    },
+    {
+      "level": 1,
+      "title": "30.4 Watergate: Nixon’s Domestic Nightmare",
+      "page": 856
+    },
+    {
+      "level": 1,
+      "title": "30.5 Jimmy Carter in the Aftermath of the Storm",
+      "page": 861
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 865
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 865
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 866
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 867
+    },
+    {
+      "level": 0,
+      "title": "Chapter 31 From Cold War to Culture Wars, 1980-2000",
+      "page": 869
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 869
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 869
+    },
+    {
+      "level": 1,
+      "title": "31.1 The Reagan Revolution",
+      "page": 870
+    },
+    {
+      "level": 1,
+      "title": "31.2 Political and Cultural Fusions",
+      "page": 874
+    },
+    {
+      "level": 1,
+      "title": "31.3 A New World Order",
+      "page": 880
+    },
+    {
+      "level": 1,
+      "title": "31.4 Bill Clinton and the New Economy",
+      "page": 886
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 896
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 896
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 897
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 898
+    },
+    {
+      "level": 0,
+      "title": "Chapter 32 The Challenges of the Twenty-First Century",
+      "page": 899
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 899
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 899
+    },
+    {
+      "level": 1,
+      "title": "32.1 The War on Terror",
+      "page": 900
+    },
+    {
+      "level": 1,
+      "title": "32.2 The Domestic Mission",
+      "page": 906
+    },
+    {
+      "level": 1,
+      "title": "32.3 New Century, Old Disputes",
+      "page": 912
+    },
+    {
+      "level": 1,
+      "title": "32.4 Hope and Change",
+      "page": 917
+    },
+    {
+      "level": 1,
+      "title": "32.5 Political Divides and Social Movements",
+      "page": 924
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 928
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 928
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 929
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 930
+    },
+    {
+      "level": 0,
+      "title": "Appendix A The Declaration of Independence",
+      "page": 933
+    },
+    {
+      "level": 0,
+      "title": "Appendix B The Constitution of the United States",
+      "page": 937
+    },
+    {
+      "level": 0,
+      "title": "Appendix C Presidents of the United States of America",
+      "page": 953
+    },
+    {
+      "level": 0,
+      "title": "Appendix D U.S. Political Map",
+      "page": 955
+    },
+    {
+      "level": 0,
+      "title": "Appendix E U.S. Topographical Map",
+      "page": 957
+    },
+    {
+      "level": 0,
+      "title": "Appendix F United States Population Chart",
+      "page": 959
+    },
+    {
+      "level": 0,
+      "title": "Appendix G Further Reading",
+      "page": 961
+    },
+    {
+      "level": 1,
+      "title": "THE PRE-COLUMBIAN WORLD AND EARLY GLOBALIZATION",
+      "page": 961
+    },
+    {
+      "level": 1,
+      "title": "THE COLONIAL AMERICAS",
+      "page": 961
+    },
+    {
+      "level": 1,
+      "title": "REFORM, PROTEST, AND REVOLUTION",
+      "page": 962
+    },
+    {
+      "level": 1,
+      "title": "THE EARLY REPUBLIC",
+      "page": 963
+    },
+    {
+      "level": 1,
+      "title": "INDUSTRIALIZATION AND TRANSFORMATION",
+      "page": 964
+    },
+    {
+      "level": 1,
+      "title": "JACKSONIAN DEMOCRACY",
+      "page": 964
+    },
+    {
+      "level": 1,
+      "title": "THE ANTEBELLUM SOUTH",
+      "page": 965
+    },
+    {
+      "level": 1,
+      "title": "REFORM AND ABOLITION",
+      "page": 965
+    },
+    {
+      "level": 1,
+      "title": "CIVIL WAR AND RECONSTRUCTION",
+      "page": 966
+    },
+    {
+      "level": 1,
+      "title": "WESTWARD EXPANSION",
+      "page": 967
+    },
+    {
+      "level": 1,
+      "title": "FROM THE GILDED AGE TO THE PROGRESSIVE ERA",
+      "page": 967
+    },
+    {
+      "level": 1,
+      "title": "IMPERIAL EXPANSION AND THE FIRST WORLD WAR",
+      "page": 969
+    },
+    {
+      "level": 1,
+      "title": "THE ROARING TWENTIES",
+      "page": 969
+    },
+    {
+      "level": 1,
+      "title": "THE GREAT DEPRESSION AND THE NEW DEAL",
+      "page": 969
+    },
+    {
+      "level": 1,
+      "title": "WORLD WAR, COLD WAR, AND AMERICAN PROSPERITY",
+      "page": 970
+    },
+    {
+      "level": 1,
+      "title": "FROM CAMELOT TO CULTURE WARS",
+      "page": 971
+    },
+    {
+      "level": 1,
+      "title": "TWENTY-FIRST-CENTURY PROBLEMS",
+      "page": 972
+    },
+    {
+      "level": 0,
+      "title": "Answer Key",
+      "page": 973
+    },
+    {
+      "level": 1,
+      "title": "Chapter 1",
+      "page": 973
+    },
+    {
+      "level": 1,
+      "title": "Chapter 2",
+      "page": 973
+    },
+    {
+      "level": 1,
+      "title": "Chapter 3",
+      "page": 973
+    },
+    {
+      "level": 1,
+      "title": "Chapter 4",
+      "page": 973
+    },
+    {
+      "level": 1,
+      "title": "Chapter 5",
+      "page": 973
+    },
+    {
+      "level": 1,
+      "title": "Chapter 6",
+      "page": 974
+    },
+    {
+      "level": 1,
+      "title": "Chapter 7",
+      "page": 974
+    },
+    {
+      "level": 1,
+      "title": "Chapter 8",
+      "page": 974
+    },
+    {
+      "level": 1,
+      "title": "Chapter 9",
+      "page": 974
+    },
+    {
+      "level": 1,
+      "title": "Chapter 10",
+      "page": 975
+    },
+    {
+      "level": 1,
+      "title": "Chapter 11",
+      "page": 975
+    },
+    {
+      "level": 1,
+      "title": "Chapter 12",
+      "page": 975
+    },
+    {
+      "level": 1,
+      "title": "Chapter 13",
+      "page": 975
+    },
+    {
+      "level": 1,
+      "title": "Chapter 14",
+      "page": 976
+    },
+    {
+      "level": 1,
+      "title": "Chapter 15",
+      "page": 976
+    },
+    {
+      "level": 1,
+      "title": "Chapter 16",
+      "page": 976
+    },
+    {
+      "level": 1,
+      "title": "Chapter 17",
+      "page": 976
+    },
+    {
+      "level": 1,
+      "title": "Chapter 18",
+      "page": 977
+    },
+    {
+      "level": 1,
+      "title": "Chapter 19",
+      "page": 977
+    },
+    {
+      "level": 1,
+      "title": "Chapter 20",
+      "page": 977
+    },
+    {
+      "level": 1,
+      "title": "Chapter 21",
+      "page": 978
+    },
+    {
+      "level": 1,
+      "title": "Chapter 22",
+      "page": 978
+    },
+    {
+      "level": 1,
+      "title": "Chapter 23",
+      "page": 978
+    },
+    {
+      "level": 1,
+      "title": "Chapter 24",
+      "page": 979
+    },
+    {
+      "level": 1,
+      "title": "Chapter 25",
+      "page": 979
+    },
+    {
+      "level": 1,
+      "title": "Chapter 26",
+      "page": 979
+    },
+    {
+      "level": 1,
+      "title": "Chapter 27",
+      "page": 980
+    },
+    {
+      "level": 1,
+      "title": "Chapter 28",
+      "page": 980
+    },
+    {
+      "level": 1,
+      "title": "Chapter 29",
+      "page": 980
+    },
+    {
+      "level": 1,
+      "title": "Chapter 30",
+      "page": 980
+    },
+    {
+      "level": 1,
+      "title": "Chapter 31",
+      "page": 981
+    },
+    {
+      "level": 1,
+      "title": "Chapter 32",
+      "page": 981
+    },
+    {
+      "level": 0,
+      "title": "Index",
+      "page": 983
+    }
+  ],
+  "description": "U.S. History is designed to meet the scope and sequence requirements of most introductory courses. The text provides a balanced approach to U.S. history, considering the people, events, and ideas that have shaped the United States from both the top down (politics, economics, diplomacy) and bottom up (eyewitness accounts, lived experience). U.S. History covers key forces that form the American experience, with particular attention to issues of race, class, and gender.",
+  "toc_source": "pdf_outline"
+}

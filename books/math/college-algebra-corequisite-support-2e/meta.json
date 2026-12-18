@@ -1,0 +1,649 @@
+{
+  "title": "College Algebra 2e with Corequisite Support",
+  "slug": "college-algebra-corequisite-support-2e",
+  "openstax_id": 554,
+  "language": "en",
+  "authors": [
+    "Jay Abramson",
+    "Sharon North"
+  ],
+  "subjects": [
+    "Math"
+  ],
+  "primary_subject": "Math",
+  "k12_subjects": [
+    {
+      "category": "Math",
+      "name": "Algebra"
+    },
+    {
+      "category": "Math",
+      "name": "Math"
+    }
+  ],
+  "cte_pathways": [],
+  "book_state": "live",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY-NC-SA 4.0",
+  "isbn_digital": "978-1-951693-46-6",
+  "isbn_print": null,
+  "official_web_url": "https://openstax.org/details/books/college-algebra-corequisite-support-2e",
+  "online_reader_url": "https://openstax.org/books/college-algebra-corequisite-support-2e/pages/1-introduction-to-prerequisites",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/college-algebra-corequisite-support-2e_-_WEB.pdf",
+  "pdf_filename": "college-algebra-corequisite-support-2e.pdf",
+  "pdf_bytes": 91254385,
+  "page_count": 1247,
+  "word_count": 298774,
+  "text_paths": [
+    "books/math/college-algebra-corequisite-support-2e/text.txt"
+  ],
+  "markdown_paths": [
+    "books/math/college-algebra-corequisite-support-2e/book.md"
+  ],
+  "chapters": [
+    "Chapter 1 Prerequisites",
+    "Chapter 2 Equations and Inequalities",
+    "Chapter 3 Functions",
+    "Chapter 4 Linear Functions",
+    "Chapter 5 Polynomial and Rational Functions",
+    "Chapter 6 Exponential and Logarithmic Functions",
+    "Chapter 7 Systems of Equations and Inequalities",
+    "Chapter 8 Analytic Geometry",
+    "Chapter 9 Sequences, Probability, and Counting Theory"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contents",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 11
+    },
+    {
+      "level": 1,
+      "title": "About OpenStax",
+      "page": 11
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1 Prerequisites",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "Introduction to Prerequisites",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "1.1 Real Numbers: Algebra Essentials",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "1.2 Exponents and Scientific Notation",
+      "page": 36
+    },
+    {
+      "level": 1,
+      "title": "1.3 Radicals and Rational Exponents",
+      "page": 54
+    },
+    {
+      "level": 1,
+      "title": "1.4 Polynomials",
+      "page": 65
+    },
+    {
+      "level": 1,
+      "title": "1.5 Factoring Polynomials",
+      "page": 76
+    },
+    {
+      "level": 1,
+      "title": "1.6 Rational Expressions",
+      "page": 87
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 98
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 101
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2 Equations and Inequalities",
+      "page": 105
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 105
+    },
+    {
+      "level": 1,
+      "title": "Introduction to Equations and Inequalities",
+      "page": 105
+    },
+    {
+      "level": 1,
+      "title": "2.1 The Rectangular Coordinate Systems and Graphs",
+      "page": 105
+    },
+    {
+      "level": 1,
+      "title": "2.2 Linear Equations in One Variable",
+      "page": 122
+    },
+    {
+      "level": 1,
+      "title": "2.3 Models and Applications",
+      "page": 140
+    },
+    {
+      "level": 1,
+      "title": "2.4 Complex Numbers",
+      "page": 152
+    },
+    {
+      "level": 1,
+      "title": "2.5 Quadratic Equations",
+      "page": 165
+    },
+    {
+      "level": 1,
+      "title": "2.6 Other Types of Equations",
+      "page": 181
+    },
+    {
+      "level": 1,
+      "title": "2.7 Linear Inequalities and Absolute Value Inequalities",
+      "page": 193
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 203
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 206
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3 Functions",
+      "page": 211
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 211
+    },
+    {
+      "level": 1,
+      "title": "Introduction to Functions",
+      "page": 211
+    },
+    {
+      "level": 1,
+      "title": "3.1 Functions and Function Notation",
+      "page": 211
+    },
+    {
+      "level": 1,
+      "title": "3.2 Domain and Range",
+      "page": 237
+    },
+    {
+      "level": 1,
+      "title": "3.3 Rates of Change and Behavior of Graphs",
+      "page": 258
+    },
+    {
+      "level": 1,
+      "title": "3.4 Composition of Functions",
+      "page": 277
+    },
+    {
+      "level": 1,
+      "title": "3.5 Transformation of Functions",
+      "page": 294
+    },
+    {
+      "level": 1,
+      "title": "3.6 Absolute Value Functions",
+      "page": 332
+    },
+    {
+      "level": 1,
+      "title": "3.7 Inverse Functions",
+      "page": 342
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 360
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 364
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4 Linear Functions",
+      "page": 373
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 373
+    },
+    {
+      "level": 1,
+      "title": "Introduction to Linear Functions",
+      "page": 373
+    },
+    {
+      "level": 1,
+      "title": "4.1 Linear Functions",
+      "page": 373
+    },
+    {
+      "level": 1,
+      "title": "4.2 Modeling with Linear Functions",
+      "page": 411
+    },
+    {
+      "level": 1,
+      "title": "4.3 Fitting Linear Models to Data",
+      "page": 427
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 443
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 444
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5 Polynomial and Rational Functions",
+      "page": 453
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 453
+    },
+    {
+      "level": 1,
+      "title": "Introduction to Polynomial and Rational Functions",
+      "page": 453
+    },
+    {
+      "level": 1,
+      "title": "5.1 Quadratic Functions",
+      "page": 453
+    },
+    {
+      "level": 1,
+      "title": "5.2 Power Functions and Polynomial Functions",
+      "page": 476
+    },
+    {
+      "level": 1,
+      "title": "5.3 Graphs of Polynomial Functions",
+      "page": 500
+    },
+    {
+      "level": 1,
+      "title": "5.4 Dividing Polynomials",
+      "page": 523
+    },
+    {
+      "level": 1,
+      "title": "5.5 Zeros of Polynomial Functions",
+      "page": 535
+    },
+    {
+      "level": 1,
+      "title": "5.6 Rational Functions",
+      "page": 550
+    },
+    {
+      "level": 1,
+      "title": "5.7 Inverses and Radical Functions",
+      "page": 578
+    },
+    {
+      "level": 1,
+      "title": "5.8 Modeling Using Variation",
+      "page": 594
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 606
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 609
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6 Exponential and Logarithmic Functions",
+      "page": 615
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 615
+    },
+    {
+      "level": 1,
+      "title": "Introduction to Exponential and Logarithmic Functions",
+      "page": 615
+    },
+    {
+      "level": 1,
+      "title": "6.1 Exponential Functions",
+      "page": 616
+    },
+    {
+      "level": 1,
+      "title": "6.2 Graphs of Exponential Functions",
+      "page": 637
+    },
+    {
+      "level": 1,
+      "title": "6.3 Logarithmic Functions",
+      "page": 653
+    },
+    {
+      "level": 1,
+      "title": "6.4 Graphs of Logarithmic Functions",
+      "page": 666
+    },
+    {
+      "level": 1,
+      "title": "6.5 Logarithmic Properties",
+      "page": 691
+    },
+    {
+      "level": 1,
+      "title": "6.6 Exponential and Logarithmic Equations",
+      "page": 707
+    },
+    {
+      "level": 1,
+      "title": "6.7 Exponential and Logarithmic Models",
+      "page": 722
+    },
+    {
+      "level": 1,
+      "title": "6.8 Fitting Exponential Models to Data",
+      "page": 745
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 766
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 771
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7 Systems of Equations and Inequalities",
+      "page": 781
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 781
+    },
+    {
+      "level": 1,
+      "title": "Introduction to Systems of Equations and Inequalities",
+      "page": 781
+    },
+    {
+      "level": 1,
+      "title": "7.1 Systems of Linear Equations: Two Variables",
+      "page": 782
+    },
+    {
+      "level": 1,
+      "title": "7.2 Systems of Linear Equations: Three Variables",
+      "page": 805
+    },
+    {
+      "level": 1,
+      "title": "7.3 Systems of Nonlinear Equations and Inequalities: Two Variables",
+      "page": 820
+    },
+    {
+      "level": 1,
+      "title": "7.4 Partial Fractions",
+      "page": 837
+    },
+    {
+      "level": 1,
+      "title": "7.5 Matrices and Matrix Operations",
+      "page": 851
+    },
+    {
+      "level": 1,
+      "title": "7.6 Solving Systems with Gaussian Elimination",
+      "page": 866
+    },
+    {
+      "level": 1,
+      "title": "7.7 Solving Systems with Inverses",
+      "page": 883
+    },
+    {
+      "level": 1,
+      "title": "7.8 Solving Systems with Cramer's Rule",
+      "page": 901
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 916
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 919
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8 Analytic Geometry",
+      "page": 925
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 925
+    },
+    {
+      "level": 1,
+      "title": "Introduction to Analytic Geometry",
+      "page": 925
+    },
+    {
+      "level": 1,
+      "title": "8.1 The Ellipse",
+      "page": 926
+    },
+    {
+      "level": 1,
+      "title": "8.2 The Hyperbola",
+      "page": 946
+    },
+    {
+      "level": 1,
+      "title": "8.3 The Parabola",
+      "page": 967
+    },
+    {
+      "level": 1,
+      "title": "8.4 Rotation of Axes",
+      "page": 987
+    },
+    {
+      "level": 1,
+      "title": "8.5 Conic Sections in Polar Coordinates",
+      "page": 1004
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 1016
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 1018
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9 Sequences, Probability, and Counting Theory",
+      "page": 1023
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1023
+    },
+    {
+      "level": 1,
+      "title": "Introduction to Sequences, Probability and Counting Theory",
+      "page": 1023
+    },
+    {
+      "level": 1,
+      "title": "9.1 Sequences and Their Notations",
+      "page": 1023
+    },
+    {
+      "level": 1,
+      "title": "9.2 Arithmetic Sequences",
+      "page": 1041
+    },
+    {
+      "level": 1,
+      "title": "9.3 Geometric Sequences",
+      "page": 1055
+    },
+    {
+      "level": 1,
+      "title": "9.4 Series and Their Notations",
+      "page": 1067
+    },
+    {
+      "level": 1,
+      "title": "9.5 Counting Principles",
+      "page": 1083
+    },
+    {
+      "level": 1,
+      "title": "9.6 Binomial Theorem",
+      "page": 1096
+    },
+    {
+      "level": 1,
+      "title": "9.7 Probability",
+      "page": 1105
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 1117
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 1120
+    },
+    {
+      "level": 0,
+      "title": "Answer Key",
+      "page": 1127
+    },
+    {
+      "level": 1,
+      "title": "Chapter 1",
+      "page": 1127
+    },
+    {
+      "level": 1,
+      "title": "Chapter 2",
+      "page": 1134
+    },
+    {
+      "level": 1,
+      "title": "Chapter 3",
+      "page": 1145
+    },
+    {
+      "level": 1,
+      "title": "Chapter 4",
+      "page": 1162
+    },
+    {
+      "level": 1,
+      "title": "Chapter 5",
+      "page": 1169
+    },
+    {
+      "level": 1,
+      "title": "Chapter 6",
+      "page": 1188
+    },
+    {
+      "level": 1,
+      "title": "Chapter 7",
+      "page": 1207
+    },
+    {
+      "level": 1,
+      "title": "Chapter 8",
+      "page": 1217
+    },
+    {
+      "level": 1,
+      "title": "Chapter 9",
+      "page": 1231
+    },
+    {
+      "level": 0,
+      "title": "Index",
+      "page": 1243
+    }
+  ],
+  "description": "College Algebra 2e with Corequisite Support integrates comprehensive algebraic principles with effective foundational review. Each textbook section is paired with a thoughtfully developed, topically aligned skills module that prepares students for the course material. The modules include conceptual overviews, worked examples, and guided practice; they incorporate relevant material from OpenStax’s Developmental Math series.To offer the most flexibility as possible, the material within College Algebra 2e with Corequisite Support will be available in several formats. The skills modules can be downloaded and/or printed for use in classes, workshops, or tutoring sessions, and will be provided as both Word and PDF files.The College Algebra 2e with Corequisite Support revision focused on improving relevance and representation as well as mathematical clarity and accuracy. Introductory narratives, examples, and problems were reviewed and revised using a diversity, equity, and inclusion framewor",
+  "toc_source": "pdf_outline"
+}

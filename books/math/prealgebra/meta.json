@@ -1,0 +1,607 @@
+{
+  "title": "Prealgebra",
+  "slug": "prealgebra",
+  "openstax_id": 46,
+  "language": "en",
+  "authors": [
+    "Lynn Marecek",
+    "MaryAnne Anthony-Smith"
+  ],
+  "subjects": [
+    "Math"
+  ],
+  "primary_subject": "Math",
+  "k12_subjects": [],
+  "cte_pathways": [],
+  "book_state": "retired",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_from_pdf": "CC BY 4.0",
+  "isbn_digital": "978-1-947172-00-5",
+  "isbn_print": "978-1-938168-99-4",
+  "official_web_url": "https://openstax.org/details/books/prealgebra",
+  "online_reader_url": "https://openstax.org/books/prealgebra/pages/1-introduction",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/Prealgebra-OP_oYhyXVE.pdf",
+  "pdf_filename": "prealgebra.pdf",
+  "pdf_bytes": 55557984,
+  "page_count": 1146,
+  "word_count": 282743,
+  "text_paths": [
+    "books/math/prealgebra/text.txt"
+  ],
+  "markdown_paths": [
+    "books/math/prealgebra/book.md"
+  ],
+  "chapters": [
+    "Chapter 1. Whole Numbers",
+    "Chapter 2. The Language of Algebra",
+    "Chapter 3. Integers",
+    "Chapter 4. Fractions",
+    "Chapter 5. Decimals",
+    "Chapter 6. Percents",
+    "Chapter 7. The Properties of Real Numbers",
+    "Chapter 8. Solving Linear Equations",
+    "Chapter 9. Math Models and Geometry",
+    "Chapter 10. Polynomials",
+    "Chapter 11. Graphs"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 9
+    },
+    {
+      "level": 1,
+      "title": "1. About OpenStax",
+      "page": 9
+    },
+    {
+      "level": 1,
+      "title": "2. About OpenStax Resources",
+      "page": 9
+    },
+    {
+      "level": 1,
+      "title": "3. About Prealgebra",
+      "page": 9
+    },
+    {
+      "level": 1,
+      "title": "4. Coverage and Scope",
+      "page": 9
+    },
+    {
+      "level": 1,
+      "title": "5. Accuracy of Content",
+      "page": 10
+    },
+    {
+      "level": 1,
+      "title": "6. Pedagogical Foundation and Features",
+      "page": 10
+    },
+    {
+      "level": 1,
+      "title": "7. Additional Resources",
+      "page": 12
+    },
+    {
+      "level": 1,
+      "title": "8. About the Authors",
+      "page": 12
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1. Whole Numbers",
+      "page": 15
+    },
+    {
+      "level": 1,
+      "title": "1.1. Introduction to Whole Numbers*",
+      "page": 15
+    },
+    {
+      "level": 1,
+      "title": "1.2. Add Whole Numbers*",
+      "page": 32
+    },
+    {
+      "level": 1,
+      "title": "1.3. Subtract Whole Numbers*",
+      "page": 48
+    },
+    {
+      "level": 1,
+      "title": "1.4. Multiply Whole Numbers*",
+      "page": 63
+    },
+    {
+      "level": 1,
+      "title": "1.5. Divide Whole Numbers*",
+      "page": 81
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 100
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2. The Language of Algebra",
+      "page": 109
+    },
+    {
+      "level": 1,
+      "title": "2.1. Use the Language of Algebra*",
+      "page": 109
+    },
+    {
+      "level": 1,
+      "title": "2.2. Evaluate, Simplify, and Translate Expressions*",
+      "page": 129
+    },
+    {
+      "level": 1,
+      "title": "2.3. Solving Equations Using the Subtraction and Addition Properties of Equality*",
+      "page": 143
+    },
+    {
+      "level": 1,
+      "title": "2.4. Find Multiples and Factors*",
+      "page": 157
+    },
+    {
+      "level": 1,
+      "title": "2.5. Prime Factorization and the Least Common Multiple*",
+      "page": 171
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 181
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3. Integers",
+      "page": 191
+    },
+    {
+      "level": 1,
+      "title": "3.1. Introduction to Integers*",
+      "page": 191
+    },
+    {
+      "level": 1,
+      "title": "3.2. Add Integers*",
+      "page": 209
+    },
+    {
+      "level": 1,
+      "title": "3.3. Subtract Integers*",
+      "page": 224
+    },
+    {
+      "level": 1,
+      "title": "3.4. Multiply and Divide Integers*",
+      "page": 244
+    },
+    {
+      "level": 1,
+      "title": "3.5. Solve Equations Using Integers; The Division Property of Equality*",
+      "page": 258
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 271
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4. Fractions",
+      "page": 281
+    },
+    {
+      "level": 1,
+      "title": "4.1. Visualize Fractions*",
+      "page": 281
+    },
+    {
+      "level": 1,
+      "title": "4.2. Multiply and Divide Fractions*",
+      "page": 305
+    },
+    {
+      "level": 1,
+      "title": "4.3. Multiply and Divide Mixed Numbers and Complex Fractions*",
+      "page": 325
+    },
+    {
+      "level": 1,
+      "title": "4.4. Add and Subtract Fractions with Common Denominators*",
+      "page": 338
+    },
+    {
+      "level": 1,
+      "title": "4.5. Add and Subtract Fractions with Different Denominators*",
+      "page": 350
+    },
+    {
+      "level": 1,
+      "title": "4.6. Add and Subtract Mixed Numbers*",
+      "page": 372
+    },
+    {
+      "level": 1,
+      "title": "4.7. Solve Equations with Fractions*",
+      "page": 388
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 404
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5. Decimals",
+      "page": 415
+    },
+    {
+      "level": 1,
+      "title": "5.1. Decimals*",
+      "page": 415
+    },
+    {
+      "level": 1,
+      "title": "5.2. Decimal Operations*",
+      "page": 434
+    },
+    {
+      "level": 1,
+      "title": "5.3. Decimals and Fractions*",
+      "page": 453
+    },
+    {
+      "level": 1,
+      "title": "5.4. Solve Equations with Decimals*",
+      "page": 467
+    },
+    {
+      "level": 1,
+      "title": "5.5. Averages and Probability*",
+      "page": 476
+    },
+    {
+      "level": 1,
+      "title": "5.6. Ratios and Rate*",
+      "page": 489
+    },
+    {
+      "level": 1,
+      "title": "5.7. Simplify and Use Square Roots*",
+      "page": 502
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 515
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6. Percents",
+      "page": 525
+    },
+    {
+      "level": 1,
+      "title": "6.1. Understand Percent*",
+      "page": 525
+    },
+    {
+      "level": 1,
+      "title": "6.2. Solve General Applications of Percent*",
+      "page": 542
+    },
+    {
+      "level": 1,
+      "title": "6.3. Solve Sales Tax, Commission, and Discount Applications*",
+      "page": 554
+    },
+    {
+      "level": 1,
+      "title": "6.4. Solve Simple Interest Applications*",
+      "page": 568
+    },
+    {
+      "level": 1,
+      "title": "6.5. Solve Proportions and their Applications*",
+      "page": 578
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 596
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7. The Properties of Real Numbers",
+      "page": 603
+    },
+    {
+      "level": 1,
+      "title": "7.1. Rational and Irrational Numbers*",
+      "page": 603
+    },
+    {
+      "level": 1,
+      "title": "7.2. Commutative and Associative Properties*",
+      "page": 612
+    },
+    {
+      "level": 1,
+      "title": "7.3. Distributive Property*",
+      "page": 625
+    },
+    {
+      "level": 1,
+      "title": "7.4. Properties of Identity, Inverses, and Zero*",
+      "page": 637
+    },
+    {
+      "level": 1,
+      "title": "7.5. Systems of Measurement*",
+      "page": 648
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 666
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8. Solving Linear Equations",
+      "page": 673
+    },
+    {
+      "level": 1,
+      "title": "8.1. Solve Equations Using the Subtraction and Addition Properties of Equality*",
+      "page": 673
+    },
+    {
+      "level": 1,
+      "title": "8.2. Solve Equations Using the Division and Multiplication Properties of Equality*",
+      "page": 687
+    },
+    {
+      "level": 1,
+      "title": "8.3. Solve Equations with Variables and Constants on Both Sides*",
+      "page": 695
+    },
+    {
+      "level": 1,
+      "title": "8.4. Solve Equations with Fraction or Decimal Coefficients*",
+      "page": 713
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 724
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9. Math Models and Geometry",
+      "page": 729
+    },
+    {
+      "level": 1,
+      "title": "9.1. Use a Problem Solving Strategy*",
+      "page": 729
+    },
+    {
+      "level": 1,
+      "title": "9.2. Solve Money Applications*",
+      "page": 744
+    },
+    {
+      "level": 1,
+      "title": "9.3. Use Properties of Angles, Triangles, and the Pythagorean Theorem*",
+      "page": 757
+    },
+    {
+      "level": 1,
+      "title": "9.4. Use Properties of Rectangles, Triangles, and Trapezoids*",
+      "page": 776
+    },
+    {
+      "level": 1,
+      "title": "9.5. Solve Geometry Applications: Circles and Irregular Figures*",
+      "page": 805
+    },
+    {
+      "level": 1,
+      "title": "9.6. Solve Geometry Applications: Volume and Surface Area*",
+      "page": 817
+    },
+    {
+      "level": 1,
+      "title": "9.7. Solve a Formula for a Specific Variable*",
+      "page": 838
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 849
+    },
+    {
+      "level": 0,
+      "title": "Chapter 10. Polynomials",
+      "page": 863
+    },
+    {
+      "level": 1,
+      "title": "10.1. Add and Subtract Polynomials*",
+      "page": 863
+    },
+    {
+      "level": 1,
+      "title": "10.2. Use Multiplication Properties of Exponents*",
+      "page": 874
+    },
+    {
+      "level": 1,
+      "title": "10.3. Multiply Polynomials*",
+      "page": 889
+    },
+    {
+      "level": 1,
+      "title": "10.4. Divide Monomials*",
+      "page": 903
+    },
+    {
+      "level": 1,
+      "title": "10.5. Integer Exponents and Scientific Notation*",
+      "page": 923
+    },
+    {
+      "level": 1,
+      "title": "10.6. Introduction to Factoring Polynomials*",
+      "page": 941
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 953
+    },
+    {
+      "level": 0,
+      "title": "Chapter 11. Graphs",
+      "page": 963
+    },
+    {
+      "level": 1,
+      "title": "11.1. Use the Rectangular Coordinate System*",
+      "page": 963
+    },
+    {
+      "level": 1,
+      "title": "11.2. Graphing Linear Equations*",
+      "page": 986
+    },
+    {
+      "level": 1,
+      "title": "11.3. Graphing with Intercepts*",
+      "page": 1004
+    },
+    {
+      "level": 1,
+      "title": "11.4. Understand Slope of a Line*",
+      "page": 1021
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 1050
+    },
+    {
+      "level": 0,
+      "title": "Appendix A. Cumulative Review*",
+      "page": 1059
+    },
+    {
+      "level": 0,
+      "title": "Appendix B. Powers and Roots Tables*",
+      "page": 1065
+    },
+    {
+      "level": 0,
+      "title": "Appendix C. Geometric Formulas*",
+      "page": 1069
+    },
+    {
+      "level": 0,
+      "title": "Solutions",
+      "page": 1073
+    },
+    {
+      "level": 1,
+      "title": "Chapter 1",
+      "page": 1073
+    },
+    {
+      "level": 1,
+      "title": "Chapter 2",
+      "page": 1081
+    },
+    {
+      "level": 1,
+      "title": "Chapter 3",
+      "page": 1085
+    },
+    {
+      "level": 1,
+      "title": "Chapter 4",
+      "page": 1092
+    },
+    {
+      "level": 1,
+      "title": "Chapter 5",
+      "page": 1102
+    },
+    {
+      "level": 1,
+      "title": "Chapter 6",
+      "page": 1107
+    },
+    {
+      "level": 1,
+      "title": "Chapter 7",
+      "page": 1111
+    },
+    {
+      "level": 1,
+      "title": "Chapter 8",
+      "page": 1115
+    },
+    {
+      "level": 1,
+      "title": "Chapter 9",
+      "page": 1118
+    },
+    {
+      "level": 1,
+      "title": "Chapter 10",
+      "page": 1122
+    },
+    {
+      "level": 1,
+      "title": "Chapter 11",
+      "page": 1127
+    },
+    {
+      "level": 1,
+      "title": "Index",
+      "page": 1145
+    },
+    {
+      "level": 0,
+      "title": "PrealgebraFM20170404.pdf",
+      "page": null
+    },
+    {
+      "level": 1,
+      "title": "Blank Page",
+      "page": 6
+    },
+    {
+      "level": 0,
+      "title": "Prealgebra.pdf",
+      "page": 1
+    },
+    {
+      "level": 1,
+      "title": "Blank Page",
+      "page": 2
+    }
+  ],
+  "description": "Prealgebra is designed to meet scope and sequence requirements for a one-semester prealgebra course. The book’s organization makes it easy to adapt to a variety of course syllabi. The text introduces the fundamental concepts of algebra while addressing the needs of students with diverse backgrounds and learning styles. Each topic builds upon previously developed material to demonstrate the cohesiveness and structure of mathematics.",
+  "toc_source": "pdf_outline"
+}

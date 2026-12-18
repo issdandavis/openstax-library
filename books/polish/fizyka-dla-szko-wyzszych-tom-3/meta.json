@@ -1,0 +1,735 @@
+{
+  "title": "Fizyka dla szkół wyższych. Tom 3",
+  "slug": "fizyka-dla-szko-wyzszych-tom-3",
+  "openstax_id": 245,
+  "language": "pl",
+  "authors": [
+    "Gabriela Statkiewicz-Barabach",
+    "Radosław Strzałka",
+    "Izabela Szyperska",
+    "Jakub Wagner",
+    "Klaudia Żerańska",
+    "William Moebs",
+    "Samuel J. Ling",
+    "Jeff Sanny",
+    "Adam Bednorz",
+    "Grzegorz Harań",
+    "Wojciech Kamiński",
+    "Dobrosława Kasprowicz",
+    "Paweł Machnikowski",
+    "Leszek Markowski",
+    "Jarosław Piskorski",
+    "Krzysztof Pomorski",
+    "Ewa Popko",
+    "Tomasz Runka",
+    "Paweł Scharoch",
+    "Kazimierz Sierański"
+  ],
+  "subjects": [
+    "Science"
+  ],
+  "primary_subject": "Polish",
+  "k12_subjects": [],
+  "cte_pathways": [],
+  "book_state": "unlisted",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY 4.0",
+  "isbn_digital": null,
+  "isbn_print": null,
+  "official_web_url": "https://openstax.org/details/books/fizyka-dla-szkół-wyższych-tom-3",
+  "online_reader_url": "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-3/pages/1-wstep",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/Fizyka_dla_szko%C5%82_wyzszych_Tom_3_4Go3H60.pdf",
+  "pdf_filename": "fizyka-dla-szko-wyzszych-tom-3.pdf",
+  "pdf_bytes": 46895779,
+  "page_count": 581,
+  "word_count": 204635,
+  "text_paths": [
+    "books/polish/fizyka-dla-szko-wyzszych-tom-3/text.txt"
+  ],
+  "markdown_paths": [
+    "books/polish/fizyka-dla-szko-wyzszych-tom-3/book.md"
+  ],
+  "chapters": [
+    "Rozdział 1 Natura światła",
+    "Rozdział 2 Optyka geometryczna i tworzenie obrazu",
+    "Rozdział 3 Interferencja",
+    "Rozdział 4 Dyfrakcja",
+    "Rozdział 5 Teoria względności",
+    "Rozdział 6 Fotony i fale materii",
+    "Rozdział 7 Mechanika kwantowa",
+    "Rozdział 8 Budowa atomu",
+    "Rozdział 9 Fizyka materii skondensowanej",
+    "Rozdział 10 Fizyka jądrowa",
+    "Rozdział 11 Fizyka cząstek elementarnych i kosmologia"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Spis treści",
+      "page": 5
+    },
+    {
+      "level": 0,
+      "title": "Przedmowa",
+      "page": 9
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 1 Natura światła",
+      "page": 15
+    },
+    {
+      "level": 1,
+      "title": "Wstęp",
+      "page": 15
+    },
+    {
+      "level": 1,
+      "title": "1.1 Rozchodzenie się światła",
+      "page": 16
+    },
+    {
+      "level": 1,
+      "title": "1.2 Prawo odbicia",
+      "page": 20
+    },
+    {
+      "level": 1,
+      "title": "1.3 Załamanie",
+      "page": 23
+    },
+    {
+      "level": 1,
+      "title": "1.4 Całkowite wewnętrzne odbicie",
+      "page": 26
+    },
+    {
+      "level": 1,
+      "title": "1.5 Rozszczepienie",
+      "page": 31
+    },
+    {
+      "level": 1,
+      "title": "1.6 Zasada Huygensa",
+      "page": 34
+    },
+    {
+      "level": 1,
+      "title": "1.7 Polaryzacja",
+      "page": 39
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie rozdziału",
+      "page": 49
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 2 Optyka geometryczna i tworzenie obrazu",
+      "page": 59
+    },
+    {
+      "level": 1,
+      "title": "Wstęp",
+      "page": 59
+    },
+    {
+      "level": 1,
+      "title": "2.1 Obrazy tworzone przez zwierciadła płaskie",
+      "page": 59
+    },
+    {
+      "level": 1,
+      "title": "2.2 Zwierciadła sferyczne",
+      "page": 61
+    },
+    {
+      "level": 1,
+      "title": "2.3 Obrazy tworzone przez załamanie promieni światła",
+      "page": 70
+    },
+    {
+      "level": 1,
+      "title": "2.4 Cienkie soczewki",
+      "page": 73
+    },
+    {
+      "level": 1,
+      "title": "2.5 Oko",
+      "page": 83
+    },
+    {
+      "level": 1,
+      "title": "2.6 Aparat fotograficzny",
+      "page": 89
+    },
+    {
+      "level": 1,
+      "title": "2.7 Proste przyrządy powiększające",
+      "page": 91
+    },
+    {
+      "level": 1,
+      "title": "2.8 Mikroskopy i teleskopy",
+      "page": 94
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie rozdziału",
+      "page": 102
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 3 Interferencja",
+      "page": 115
+    },
+    {
+      "level": 1,
+      "title": "Wstęp",
+      "page": 115
+    },
+    {
+      "level": 1,
+      "title": "3.1 Doświadczenie Younga z dwiema szczelinami",
+      "page": 115
+    },
+    {
+      "level": 1,
+      "title": "3.2 Matematyczny opis interferencji",
+      "page": 118
+    },
+    {
+      "level": 1,
+      "title": "3.3 Interferencja na wielu szczelinach",
+      "page": 121
+    },
+    {
+      "level": 1,
+      "title": "3.4 Interferencja w cienkich warstwach",
+      "page": 122
+    },
+    {
+      "level": 1,
+      "title": "3.5 Interferometr Michelsona",
+      "page": 128
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie rozdziału",
+      "page": 133
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 4 Dyfrakcja",
+      "page": 143
+    },
+    {
+      "level": 1,
+      "title": "Wstęp",
+      "page": 143
+    },
+    {
+      "level": 1,
+      "title": "4.1 Dyfrakcja na pojedynczej szczelinie",
+      "page": 144
+    },
+    {
+      "level": 1,
+      "title": "4.2 Natężenie światła w dyfrakcji na pojedynczej szczelinie",
+      "page": 147
+    },
+    {
+      "level": 1,
+      "title": "4.3 Dyfrakcja na podwójnej szczelinie",
+      "page": 151
+    },
+    {
+      "level": 1,
+      "title": "4.4 Siatki dyfrakcyjne",
+      "page": 154
+    },
+    {
+      "level": 1,
+      "title": "4.5 Otwory kołowe i rozdzielczość",
+      "page": 157
+    },
+    {
+      "level": 1,
+      "title": "4.6 Dyfrakcja rentgenowska",
+      "page": 162
+    },
+    {
+      "level": 1,
+      "title": "4.7 Holografia",
+      "page": 165
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie rozdziału",
+      "page": 167
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 5 Teoria względności",
+      "page": 179
+    },
+    {
+      "level": 1,
+      "title": "Wstęp",
+      "page": 179
+    },
+    {
+      "level": 1,
+      "title": "5.1 Niezmienność praw fizyki",
+      "page": 180
+    },
+    {
+      "level": 1,
+      "title": "5.2 Względność jednoczesności zdarzeń",
+      "page": 182
+    },
+    {
+      "level": 1,
+      "title": "5.3 Dylatacja czasu",
+      "page": 184
+    },
+    {
+      "level": 1,
+      "title": "5.4 Skrócenie długości w szczególnej teorii względności",
+      "page": 192
+    },
+    {
+      "level": 1,
+      "title": "5.5 Transformacja Lorentza",
+      "page": 197
+    },
+    {
+      "level": 1,
+      "title": "5.6 Względność prędkości w szczególnej teorii względności",
+      "page": 206
+    },
+    {
+      "level": 1,
+      "title": "5.7 Relatywistyczny efekt Dopplera",
+      "page": 210
+    },
+    {
+      "level": 1,
+      "title": "5.8 Pęd relatywistyczny",
+      "page": 212
+    },
+    {
+      "level": 1,
+      "title": "5.9 Energia relatywistyczna",
+      "page": 214
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie rozdziału",
+      "page": 223
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 6 Fotony i fale materii",
+      "page": 235
+    },
+    {
+      "level": 1,
+      "title": "Wstęp",
+      "page": 235
+    },
+    {
+      "level": 1,
+      "title": "6.1 Promieniowanie ciała doskonale czarnego",
+      "page": 235
+    },
+    {
+      "level": 1,
+      "title": "6.2 Efekt fotoelektryczny",
+      "page": 243
+    },
+    {
+      "level": 1,
+      "title": "6.3 Efekt Comptona",
+      "page": 248
+    },
+    {
+      "level": 1,
+      "title": "6.4 Model atomu wodoru Bohra",
+      "page": 252
+    },
+    {
+      "level": 1,
+      "title": "6.5 Fale de Broglie’a",
+      "page": 260
+    },
+    {
+      "level": 1,
+      "title": "6.6 Dualizm korpuskularno-falowy",
+      "page": 266
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie rozdziału",
+      "page": 271
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 7 Mechanika kwantowa",
+      "page": 283
+    },
+    {
+      "level": 1,
+      "title": "Wstęp",
+      "page": 283
+    },
+    {
+      "level": 1,
+      "title": "7.1 Funkcje falowe",
+      "page": 284
+    },
+    {
+      "level": 1,
+      "title": "7.2 Zasada nieoznaczoności Heisenberga",
+      "page": 297
+    },
+    {
+      "level": 1,
+      "title": "7.3 Równanie Schrӧdingera",
+      "page": 301
+    },
+    {
+      "level": 1,
+      "title": "7.4 Cząstka kwantowa w pudełku",
+      "page": 305
+    },
+    {
+      "level": 1,
+      "title": "7.5 Kwantowy oscylator harmoniczny",
+      "page": 312
+    },
+    {
+      "level": 1,
+      "title": "7.6 Tunelowanie cząstek przez bariery potencjału",
+      "page": 317
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie rozdziału",
+      "page": 327
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 8 Budowa atomu",
+      "page": 339
+    },
+    {
+      "level": 1,
+      "title": "Wstęp",
+      "page": 339
+    },
+    {
+      "level": 1,
+      "title": "8.1 Atom wodoru",
+      "page": 339
+    },
+    {
+      "level": 1,
+      "title": "8.2 Orbitalny magnetyczny moment dipolowy elektronu",
+      "page": 348
+    },
+    {
+      "level": 1,
+      "title": "8.3 Spin elektronu",
+      "page": 352
+    },
+    {
+      "level": 1,
+      "title": "8.4 Zakaz Pauliego i układ okresowy pierwiastków",
+      "page": 356
+    },
+    {
+      "level": 1,
+      "title": "8.5 Widma atomowe i promieniowanie rentgenowskie",
+      "page": 361
+    },
+    {
+      "level": 1,
+      "title": "8.6 Lasery",
+      "page": 371
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie rozdziału",
+      "page": 374
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 9 Fizyka materii skondensowanej",
+      "page": 383
+    },
+    {
+      "level": 1,
+      "title": "Wstęp",
+      "page": 383
+    },
+    {
+      "level": 1,
+      "title": "9.1 Rodzaje wiązań cząsteczkowych",
+      "page": 383
+    },
+    {
+      "level": 1,
+      "title": "9.2 Widma cząsteczkowe",
+      "page": 388
+    },
+    {
+      "level": 1,
+      "title": "9.3 Wiązania w ciałach stałych",
+      "page": 391
+    },
+    {
+      "level": 1,
+      "title": "9.4 Model elektronów swobodnych w metalach",
+      "page": 397
+    },
+    {
+      "level": 1,
+      "title": "9.5 Teoria pasmowa ciał stałych",
+      "page": 401
+    },
+    {
+      "level": 1,
+      "title": "9.6 Półprzewodniki i domieszkowanie",
+      "page": 404
+    },
+    {
+      "level": 1,
+      "title": "9.7 Przyrządy półprzewodnikowe",
+      "page": 407
+    },
+    {
+      "level": 1,
+      "title": "9.8 Nadprzewodnictwo",
+      "page": 411
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie rozdziału",
+      "page": 418
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 10 Fizyka jądrowa",
+      "page": 427
+    },
+    {
+      "level": 1,
+      "title": "Wstęp",
+      "page": 427
+    },
+    {
+      "level": 1,
+      "title": "10.1 Własności jądra atomowego",
+      "page": 428
+    },
+    {
+      "level": 1,
+      "title": "10.2 Energia wiązania jądra",
+      "page": 432
+    },
+    {
+      "level": 1,
+      "title": "10.3 Rozpad promieniotwórczy",
+      "page": 435
+    },
+    {
+      "level": 1,
+      "title": "10.4 Procesy rozpadu",
+      "page": 440
+    },
+    {
+      "level": 1,
+      "title": "10.5 Rozszczepienie jądra atomowego",
+      "page": 447
+    },
+    {
+      "level": 1,
+      "title": "10.6 Fuzja jądrowa",
+      "page": 452
+    },
+    {
+      "level": 1,
+      "title": "10.7 Skutki biologiczne i zastosowania medyczne promieniowania jądrowego",
+      "page": 457
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie rozdziału",
+      "page": 465
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 11 Fizyka cząstek elementarnych i kosmologia",
+      "page": 475
+    },
+    {
+      "level": 1,
+      "title": "Wstęp",
+      "page": 475
+    },
+    {
+      "level": 1,
+      "title": "11.1 Wstęp do fizyki cząstek elementarnych",
+      "page": 476
+    },
+    {
+      "level": 1,
+      "title": "11.2 Zasady zachowania w fizyce cząstek elementarnych",
+      "page": 481
+    },
+    {
+      "level": 1,
+      "title": "11.3 Kwarki",
+      "page": 486
+    },
+    {
+      "level": 1,
+      "title": "11.4 Akceleratory i detektory cząstek",
+      "page": 490
+    },
+    {
+      "level": 1,
+      "title": "11.5 Model standardowy",
+      "page": 498
+    },
+    {
+      "level": 1,
+      "title": "11.6 Wielki Wybuch",
+      "page": 503
+    },
+    {
+      "level": 1,
+      "title": "11.7 Ewolucja wczesnego Wszechświata",
+      "page": 508
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie rozdziału",
+      "page": 515
+    },
+    {
+      "level": 0,
+      "title": "Dodatek A Jednostki",
+      "page": 525
+    },
+    {
+      "level": 0,
+      "title": "Dodatek B Przeliczanie jednostek",
+      "page": 529
+    },
+    {
+      "level": 0,
+      "title": "Dodatek C Najważniejsze stałe fizyczne",
+      "page": 533
+    },
+    {
+      "level": 0,
+      "title": "Dodatek D Dane astronomiczne",
+      "page": 535
+    },
+    {
+      "level": 0,
+      "title": "Dodatek E Wzory matematyczne",
+      "page": 537
+    },
+    {
+      "level": 0,
+      "title": "Dodatek F Układ okresowy pierwiastków",
+      "page": 541
+    },
+    {
+      "level": 0,
+      "title": "Dodatek G Alfabet grecki",
+      "page": 543
+    },
+    {
+      "level": 0,
+      "title": "Rozwiązania zadań",
+      "page": 545
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 1",
+      "page": 545
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 2",
+      "page": 546
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 3",
+      "page": 551
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 4",
+      "page": 553
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 5",
+      "page": 554
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 6",
+      "page": 557
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 7",
+      "page": 559
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 8",
+      "page": 561
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 9",
+      "page": 565
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 10",
+      "page": 567
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 11",
+      "page": 569
+    },
+    {
+      "level": 0,
+      "title": "Skorowidz nazwisk",
+      "page": 572
+    },
+    {
+      "level": 0,
+      "title": "Skorowidz rzeczowy",
+      "page": 573
+    },
+    {
+      "level": 0,
+      "title": "Skorowidz terminów obcojęzycznych",
+      "page": 577
+    }
+  ],
+  "description": "Fizyka dla szkół wyższych. Tom 3 dopasowana jest pod względem zakresu i układu treści do typowych kursów wprowadzających z fizyki ogólnej opartych na analizie matematycznej. Podręcznik kładzie nacisk na powiązania między teorią a praktycznymi zastosowaniami, wyjaśniając zagadnienia fizyczne w ciekawy i zrozumiały sposób, lecz z zachowaniem niezbędnego rygoru matematycznego. Liczne, dobrze dobrane przykłady pokazują, jak podejść do zadania, jak wykorzystać wzory i wreszcie jak sprawdzić i uogólnić wynik. Pytania prosimy wysyłać na adres kontakt@openstax.pl.OpenStax has partnered with Katalyst Education to bring free, peer-reviewed, openly licensed textbooks to Poland as part of a new effort to internationalize OpenStax’s free open textbook model. Fizyka dla szkół wyższych is the first Polish title to be published under this agreement. Click here for the English version of University Physics Volume 3.",
+  "toc_source": "pdf_outline"
+}

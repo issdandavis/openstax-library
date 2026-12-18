@@ -1,0 +1,1025 @@
+{
+  "title": "Introductory Business Statistics 2e",
+  "slug": "introductory-business-statistics-2e",
+  "openstax_id": 751,
+  "language": "en",
+  "authors": [
+    "Alexander Holmes",
+    "Barbara Illowsky",
+    "Susan Dean",
+    "Nancy Foreman",
+    "Kevin Hadley"
+  ],
+  "subjects": [
+    "Business",
+    "Math"
+  ],
+  "primary_subject": "Business",
+  "k12_subjects": [
+    {
+      "category": "Career and Technical Education",
+      "name": "Career & Technical Education"
+    }
+  ],
+  "cte_pathways": [
+    "Career & Technical Education"
+  ],
+  "book_state": "live",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY-NC-SA 4.0",
+  "isbn_digital": "978-1-961584-33-4",
+  "isbn_print": "978-1-711472-59-1",
+  "official_web_url": "https://openstax.org/details/books/introductory-business-statistics-2e",
+  "online_reader_url": "https://openstax.org/books/introductory-business-statistics-2e/pages/1-introduction",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/introductory-business-statistics-2e_-_WEB.pdf",
+  "pdf_filename": "introductory-business-statistics-2e.pdf",
+  "pdf_bytes": 22795257,
+  "page_count": 627,
+  "word_count": 232787,
+  "text_paths": [
+    "books/business/introductory-business-statistics-2e/text.txt"
+  ],
+  "markdown_paths": [
+    "books/business/introductory-business-statistics-2e/book.md"
+  ],
+  "chapters": [
+    "Chapter 1 Sampling and Data",
+    "Chapter 2 Descriptive Statistics",
+    "Chapter 3 Probability Topics",
+    "Chapter 4 Discrete Random Variables",
+    "Chapter 5 Continuous Random Variables",
+    "Chapter 6 The Normal Distribution",
+    "Chapter 7 The Central Limit Theorem",
+    "Chapter 8 Confidence Intervals",
+    "Chapter 9 Hypothesis Testing with One Sample",
+    "Chapter 10 Hypothesis Testing with Two Samples",
+    "Chapter 11 The Chi-Square Distribution",
+    "Chapter 12 F Distribution and One-Way ANOVA",
+    "Chapter 13 Linear Regression and Correlation"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contents",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 13
+    },
+    {
+      "level": 1,
+      "title": "About OpenStax",
+      "page": 13
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1 Sampling and Data",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "1.1 Definitions of Statistics, Probability, and Key Terms",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "1.2 Data, Sampling, and Variation in Data and Sampling",
+      "page": 22
+    },
+    {
+      "level": 1,
+      "title": "1.3 Levels of Measurement",
+      "page": 34
+    },
+    {
+      "level": 1,
+      "title": "1.4 Experimental Design and Ethics",
+      "page": 42
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 45
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 46
+    },
+    {
+      "level": 1,
+      "title": "Homework",
+      "page": 47
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 53
+    },
+    {
+      "level": 1,
+      "title": "Solutions",
+      "page": 55
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2 Descriptive Statistics",
+      "page": 57
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 57
+    },
+    {
+      "level": 1,
+      "title": "2.1 Display Data",
+      "page": 58
+    },
+    {
+      "level": 1,
+      "title": "2.2 Measures of the Location of the Data",
+      "page": 77
+    },
+    {
+      "level": 1,
+      "title": "2.3 Measures of the Center of the Data",
+      "page": 86
+    },
+    {
+      "level": 1,
+      "title": "2.4 Sigma Notation and Calculating the Arithmetic Mean",
+      "page": 90
+    },
+    {
+      "level": 1,
+      "title": "2.5 Geometric Mean",
+      "page": 91
+    },
+    {
+      "level": 1,
+      "title": "2.6 Skewness and the Mean, Median, and Mode",
+      "page": 92
+    },
+    {
+      "level": 1,
+      "title": "2.7 Measures of the Spread of the Data",
+      "page": 94
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 102
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 102
+    },
+    {
+      "level": 1,
+      "title": "Formula Review",
+      "page": 103
+    },
+    {
+      "level": 1,
+      "title": "Practice",
+      "page": 104
+    },
+    {
+      "level": 1,
+      "title": "Homework",
+      "page": 120
+    },
+    {
+      "level": 1,
+      "title": "Bringing It Together: Homework",
+      "page": 131
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 136
+    },
+    {
+      "level": 1,
+      "title": "Solutions",
+      "page": 137
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3 Probability Topics",
+      "page": 149
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 149
+    },
+    {
+      "level": 1,
+      "title": "3.1 Terminology",
+      "page": 149
+    },
+    {
+      "level": 1,
+      "title": "3.2 Independent and Mutually Exclusive Events",
+      "page": 154
+    },
+    {
+      "level": 1,
+      "title": "3.3 Two Basic Rules of Probability",
+      "page": 161
+    },
+    {
+      "level": 1,
+      "title": "3.4 Contingency Tables and Probability Trees",
+      "page": 165
+    },
+    {
+      "level": 1,
+      "title": "3.5 Venn Diagrams",
+      "page": 176
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 186
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 186
+    },
+    {
+      "level": 1,
+      "title": "Formula Review",
+      "page": 187
+    },
+    {
+      "level": 1,
+      "title": "Practice",
+      "page": 187
+    },
+    {
+      "level": 1,
+      "title": "Bringing It Together: Practice",
+      "page": 191
+    },
+    {
+      "level": 1,
+      "title": "Homework",
+      "page": 193
+    },
+    {
+      "level": 1,
+      "title": "Bringing It Together: Homework",
+      "page": 202
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 203
+    },
+    {
+      "level": 1,
+      "title": "Solutions",
+      "page": 204
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4 Discrete Random Variables",
+      "page": 211
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 211
+    },
+    {
+      "level": 1,
+      "title": "4.1 Hypergeometric Distribution",
+      "page": 213
+    },
+    {
+      "level": 1,
+      "title": "4.2 Binomial Distribution",
+      "page": 215
+    },
+    {
+      "level": 1,
+      "title": "4.3 Geometric Distribution",
+      "page": 218
+    },
+    {
+      "level": 1,
+      "title": "4.4 Poisson Distribution",
+      "page": 224
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 231
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 232
+    },
+    {
+      "level": 1,
+      "title": "Formula Review",
+      "page": 233
+    },
+    {
+      "level": 1,
+      "title": "Practice",
+      "page": 234
+    },
+    {
+      "level": 1,
+      "title": "Homework",
+      "page": 237
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 245
+    },
+    {
+      "level": 1,
+      "title": "Solutions",
+      "page": 246
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5 Continuous Random Variables",
+      "page": 253
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 253
+    },
+    {
+      "level": 1,
+      "title": "5.1 Properties of Continuous Probability Density Functions",
+      "page": 253
+    },
+    {
+      "level": 1,
+      "title": "5.2 The Uniform Distribution",
+      "page": 257
+    },
+    {
+      "level": 1,
+      "title": "5.3 The Exponential Distribution",
+      "page": 259
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 271
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 271
+    },
+    {
+      "level": 1,
+      "title": "Formula Review",
+      "page": 272
+    },
+    {
+      "level": 1,
+      "title": "Practice",
+      "page": 272
+    },
+    {
+      "level": 1,
+      "title": "Homework",
+      "page": 279
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 283
+    },
+    {
+      "level": 1,
+      "title": "Solutions",
+      "page": 284
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6 The Normal Distribution",
+      "page": 289
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 289
+    },
+    {
+      "level": 1,
+      "title": "6.1 The Standard Normal Distribution",
+      "page": 290
+    },
+    {
+      "level": 1,
+      "title": "6.2 Using the Normal Distribution",
+      "page": 291
+    },
+    {
+      "level": 1,
+      "title": "6.3 Estimating the Binomial with the Normal Distribution",
+      "page": 297
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 301
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 301
+    },
+    {
+      "level": 1,
+      "title": "Formula Review",
+      "page": 301
+    },
+    {
+      "level": 1,
+      "title": "Practice",
+      "page": 301
+    },
+    {
+      "level": 1,
+      "title": "Homework",
+      "page": 305
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 310
+    },
+    {
+      "level": 1,
+      "title": "Solutions",
+      "page": 310
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7 The Central Limit Theorem",
+      "page": 315
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 315
+    },
+    {
+      "level": 1,
+      "title": "7.1 The Central Limit Theorem for Sample Means",
+      "page": 315
+    },
+    {
+      "level": 1,
+      "title": "7.2 Using the Central Limit Theorem",
+      "page": 317
+    },
+    {
+      "level": 1,
+      "title": "7.3 The Central Limit Theorem for Proportions",
+      "page": 323
+    },
+    {
+      "level": 1,
+      "title": "7.4 Finite Population Correction Factor",
+      "page": 325
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 327
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 327
+    },
+    {
+      "level": 1,
+      "title": "Formula Review",
+      "page": 327
+    },
+    {
+      "level": 1,
+      "title": "Practice",
+      "page": 328
+    },
+    {
+      "level": 1,
+      "title": "Homework",
+      "page": 330
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 333
+    },
+    {
+      "level": 1,
+      "title": "Solutions",
+      "page": 333
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8 Confidence Intervals",
+      "page": 337
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 337
+    },
+    {
+      "level": 1,
+      "title": "8.1 A Confidence Interval When the Population Standard Deviation Is Known or Large Sample Size",
+      "page": 338
+    },
+    {
+      "level": 1,
+      "title": "8.2 A Confidence Interval When the Population Standard Deviation Is Unknown and Small Sample Case",
+      "page": 345
+    },
+    {
+      "level": 1,
+      "title": "8.3 A Confidence Interval for A Population Proportion",
+      "page": 348
+    },
+    {
+      "level": 1,
+      "title": "8.4 Calculating the Sample Size n: Continuous and Binary Random Variables",
+      "page": 352
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 355
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 355
+    },
+    {
+      "level": 1,
+      "title": "Formula Review",
+      "page": 356
+    },
+    {
+      "level": 1,
+      "title": "Practice",
+      "page": 357
+    },
+    {
+      "level": 1,
+      "title": "Homework",
+      "page": 363
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 371
+    },
+    {
+      "level": 1,
+      "title": "Solutions",
+      "page": 373
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9 Hypothesis Testing with One Sample",
+      "page": 381
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 381
+    },
+    {
+      "level": 1,
+      "title": "9.1 Null and Alternative Hypotheses",
+      "page": 382
+    },
+    {
+      "level": 1,
+      "title": "9.2 Outcomes and the Type I and Type II Errors",
+      "page": 383
+    },
+    {
+      "level": 1,
+      "title": "9.3 Probability Distribution Needed for Hypothesis Testing",
+      "page": 387
+    },
+    {
+      "level": 1,
+      "title": "9.4 Full Hypothesis Test Examples",
+      "page": 392
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 401
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 401
+    },
+    {
+      "level": 1,
+      "title": "Formula Review",
+      "page": 402
+    },
+    {
+      "level": 1,
+      "title": "Practice",
+      "page": 403
+    },
+    {
+      "level": 1,
+      "title": "Homework",
+      "page": 405
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 410
+    },
+    {
+      "level": 1,
+      "title": "Solutions",
+      "page": 410
+    },
+    {
+      "level": 0,
+      "title": "Chapter 10 Hypothesis Testing with Two Samples",
+      "page": 417
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 417
+    },
+    {
+      "level": 1,
+      "title": "10.1 Comparing Two Independent Population Means",
+      "page": 417
+    },
+    {
+      "level": 1,
+      "title": "10.2 Cohen's Standards for Small, Medium, and Large Effect Sizes",
+      "page": 425
+    },
+    {
+      "level": 1,
+      "title": "10.3 Test for Differences in Means: Assuming Equal Population Variances",
+      "page": 426
+    },
+    {
+      "level": 1,
+      "title": "10.4 Comparing Two Independent Population Proportions",
+      "page": 427
+    },
+    {
+      "level": 1,
+      "title": "10.5 Two Population Means with Known Standard Deviations",
+      "page": 430
+    },
+    {
+      "level": 1,
+      "title": "10.6 Matched or Paired Samples",
+      "page": 432
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 438
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 438
+    },
+    {
+      "level": 1,
+      "title": "Formula Review",
+      "page": 438
+    },
+    {
+      "level": 1,
+      "title": "Practice",
+      "page": 439
+    },
+    {
+      "level": 1,
+      "title": "Homework",
+      "page": 444
+    },
+    {
+      "level": 1,
+      "title": "Bringing It Together: Homework",
+      "page": 452
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 454
+    },
+    {
+      "level": 1,
+      "title": "Solutions",
+      "page": 455
+    },
+    {
+      "level": 0,
+      "title": "Chapter 11 The Chi-Square Distribution",
+      "page": 463
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 463
+    },
+    {
+      "level": 1,
+      "title": "11.1 Facts About the Chi-Square Distribution",
+      "page": 463
+    },
+    {
+      "level": 1,
+      "title": "11.2 Test of a Single Variance",
+      "page": 464
+    },
+    {
+      "level": 1,
+      "title": "11.3 Goodness-of-Fit Test",
+      "page": 467
+    },
+    {
+      "level": 1,
+      "title": "11.4 Test of Independence",
+      "page": 476
+    },
+    {
+      "level": 1,
+      "title": "11.5 Test for Homogeneity",
+      "page": 480
+    },
+    {
+      "level": 1,
+      "title": "11.6 Comparison of the Chi-Square Tests",
+      "page": 482
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 483
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 483
+    },
+    {
+      "level": 1,
+      "title": "Formula Review",
+      "page": 484
+    },
+    {
+      "level": 1,
+      "title": "Practice",
+      "page": 484
+    },
+    {
+      "level": 1,
+      "title": "Homework",
+      "page": 490
+    },
+    {
+      "level": 1,
+      "title": "Bringing It Together: Homework",
+      "page": 502
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 502
+    },
+    {
+      "level": 1,
+      "title": "Solutions",
+      "page": 503
+    },
+    {
+      "level": 0,
+      "title": "Chapter 12 F Distribution and One-Way ANOVA",
+      "page": 511
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 511
+    },
+    {
+      "level": 1,
+      "title": "12.1 Test of Two Variances",
+      "page": 511
+    },
+    {
+      "level": 1,
+      "title": "12.2 One-Way ANOVA",
+      "page": 514
+    },
+    {
+      "level": 1,
+      "title": "12.3 The F Distribution and the F-Ratio",
+      "page": 515
+    },
+    {
+      "level": 1,
+      "title": "12.4 Facts About the F Distribution",
+      "page": 523
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 524
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 524
+    },
+    {
+      "level": 1,
+      "title": "Formula Review",
+      "page": 525
+    },
+    {
+      "level": 1,
+      "title": "Practice",
+      "page": 525
+    },
+    {
+      "level": 1,
+      "title": "Homework",
+      "page": 529
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 540
+    },
+    {
+      "level": 1,
+      "title": "Solutions",
+      "page": 541
+    },
+    {
+      "level": 0,
+      "title": "Chapter 13 Linear Regression and Correlation",
+      "page": 547
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 547
+    },
+    {
+      "level": 1,
+      "title": "13.1 The Correlation Coefficient r",
+      "page": 548
+    },
+    {
+      "level": 1,
+      "title": "13.2 Testing the Significance of the Correlation Coefficient",
+      "page": 550
+    },
+    {
+      "level": 1,
+      "title": "13.3 Linear Equations",
+      "page": 551
+    },
+    {
+      "level": 1,
+      "title": "13.4 The Regression Equation",
+      "page": 554
+    },
+    {
+      "level": 1,
+      "title": "13.5 Interpretation of Regression Coefficients: Elasticity and Logarithmic Transformation",
+      "page": 568
+    },
+    {
+      "level": 1,
+      "title": "13.6 Predicting with a Regression Equation",
+      "page": 571
+    },
+    {
+      "level": 1,
+      "title": "13.7 How to Use Microsoft Excel® for Regression Analysis",
+      "page": 573
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 582
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 582
+    },
+    {
+      "level": 1,
+      "title": "Practice",
+      "page": 583
+    },
+    {
+      "level": 1,
+      "title": "Solutions",
+      "page": 586
+    },
+    {
+      "level": 0,
+      "title": "Appendix A Statistical Tables",
+      "page": 589
+    },
+    {
+      "level": 1,
+      "title": "F Distribution",
+      "page": 589
+    },
+    {
+      "level": 1,
+      "title": "Standard Normal Probability Distribution: Z Table",
+      "page": 606
+    },
+    {
+      "level": 1,
+      "title": "Student's t Distribution",
+      "page": 607
+    },
+    {
+      "level": 1,
+      "title": "χ2 Probability Distribution",
+      "page": 609
+    },
+    {
+      "level": 1,
+      "title": "Data Sets",
+      "page": 611
+    },
+    {
+      "level": 0,
+      "title": "Appendix B Mathematical Phrases, Symbols, and Formulas",
+      "page": 615
+    },
+    {
+      "level": 1,
+      "title": "English Phrases Written Mathematically",
+      "page": 615
+    },
+    {
+      "level": 1,
+      "title": "Symbols and Their Meanings",
+      "page": 616
+    },
+    {
+      "level": 1,
+      "title": "Formulas",
+      "page": 619
+    },
+    {
+      "level": 0,
+      "title": "Index",
+      "page": 625
+    }
+  ],
+  "description": "Introductory Business Statistics 2e aligns with the topics and objectives of the typical one-semester statistics course for business, economics, and related majors. The text provides detailed and supportive explanations and extensive step-by-step walkthroughs. The author places a significant emphasis on the development and practical application of formulas so that students have a deeper understanding of their interpretation and application of data. Problems and exercises are largely centered on business topics, though other applications are provided in order to increase relevance and showcase the critical role of statistics in a number of fields and real-world contexts.The second edition retains the organization of the original text. Based on extensive feedback from adopters and students, the revision focused on improving currency and relevance, particularly in examples and problems. A detailed transition guide is available for instructors. The first edition of Introductory Business St",
+  "toc_source": "pdf_outline"
+}

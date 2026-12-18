@@ -1,0 +1,1675 @@
+{
+  "title": "Maternal-Newborn Nursing",
+  "slug": "maternal-newborn-nursing",
+  "openstax_id": 813,
+  "language": "en",
+  "authors": [
+    "Amy Giles",
+    "Regina Prusinski",
+    "Laura Wallace",
+    "Leah Elliott",
+    "Rachel Hill",
+    "Debra Hrelic",
+    "Kelly LaMonica",
+    "Emily Langley",
+    "Rachael Mooney",
+    "JoAnn Peterson",
+    "Courtney Watson",
+    "Nicole Wheeler"
+  ],
+  "subjects": [
+    "Nursing"
+  ],
+  "primary_subject": "Nursing",
+  "k12_subjects": [
+    {
+      "category": "Career and Technical Education",
+      "name": "Health Science"
+    }
+  ],
+  "cte_pathways": [
+    "Health Science"
+  ],
+  "book_state": "live",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY-NC-SA 4.0",
+  "isbn_digital": "978-1-961584-43-3",
+  "isbn_print": "978-1-711472-87-4",
+  "official_web_url": "https://openstax.org/details/books/maternal-newborn-nursing",
+  "online_reader_url": "https://openstax.org/books/maternal-newborn-nursing/pages/1-introduction",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/Maternal-Newborn_Nursing-WEB.pdf",
+  "pdf_filename": "maternal-newborn-nursing.pdf",
+  "pdf_bytes": 60793393,
+  "page_count": 1241,
+  "word_count": 565938,
+  "text_paths": [
+    "books/nursing/maternal-newborn-nursing/text.txt"
+  ],
+  "markdown_paths": [
+    "books/nursing/maternal-newborn-nursing/book.md"
+  ],
+  "chapters": [
+    "Chapter 1 Foundations in Maternal-Newborn and Women’s Health Nursing",
+    "Chapter 2 Culturally Competent Nursing Care",
+    "Chapter 3 Health Promotion, Disease and Injury Prevention, and Well-Person Care",
+    "Chapter 4 Influences on Fertility",
+    "Chapter 5 Family Planning",
+    "Chapter 6 Structural and Tissue Disorders of the Reproductive System",
+    "Chapter 7 Commonly Occurring Reproductive and Genitourinary System Infections",
+    "Chapter 8 Disorders of the Breast",
+    "Chapter 9 Violence Against Women",
+    "Chapter 10 Pregnancy",
+    "Chapter 11 Prenatal Care",
+    "Chapter 12 Pregnancy at Risk",
+    "Chapter 13 Prenatal Testing",
+    "Chapter 14 Childbirth Education Options",
+    "Chapter 15 Process of Labor and Birth",
+    "Chapter 16 Electronic Fetal and Uterine Contraction Monitoring",
+    "Chapter 17 Pain Management During Labor and Birth",
+    "Chapter 18 Nursing Care and Interventions During Labor and Birth",
+    "Chapter 19 Complications of Labor and Birth",
+    "Chapter 20 Postpartum Care",
+    "Chapter 21 Postpartum Complications",
+    "Chapter 22 Immediate Care of the Newborn",
+    "Chapter 23 Newborn Assessment",
+    "Chapter 24 Care of the Typical Newborn",
+    "Chapter 25 Care of the Newborn at Risk",
+    "Chapter 26 Perinatal Bereavement",
+    "Chapter 27 Unfolding Case Study: Applying Clinical Judgment"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contents",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 15
+    },
+    {
+      "level": 1,
+      "title": "About OpenStax",
+      "page": 15
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1 Foundations in Maternal-Newborn and Women’s Health Nursing",
+      "page": 23
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 23
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 23
+    },
+    {
+      "level": 1,
+      "title": "1.1 Current Trends in Women’s Health Care",
+      "page": 24
+    },
+    {
+      "level": 1,
+      "title": "1.2 Standards of Maternal, Newborn, and Gynecologic Nursing Care",
+      "page": 28
+    },
+    {
+      "level": 1,
+      "title": "1.3 Perinatal Care: Regional and Levels of Care and Transport",
+      "page": 32
+    },
+    {
+      "level": 1,
+      "title": "1.4 Ethical and Legal Concerns",
+      "page": 35
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 41
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 41
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 42
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 47
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2 Culturally Competent Nursing Care",
+      "page": 53
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 53
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 53
+    },
+    {
+      "level": 1,
+      "title": "2.1 Person- and Family-Centered Care",
+      "page": 54
+    },
+    {
+      "level": 1,
+      "title": "2.2 Family Health and Cultural Factors",
+      "page": 61
+    },
+    {
+      "level": 1,
+      "title": "2.3 Culturally Competent Care",
+      "page": 66
+    },
+    {
+      "level": 1,
+      "title": "2.4 Families at Higher Risk for Poor Health Outcomes",
+      "page": 69
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 74
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 74
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 75
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 79
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3 Health Promotion, Disease and Injury Prevention, and Well-Person Care",
+      "page": 85
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 85
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 85
+    },
+    {
+      "level": 1,
+      "title": "3.1 Factors Influencing the Health of Persons Assigned Female at Birth",
+      "page": 86
+    },
+    {
+      "level": 1,
+      "title": "3.2 Leading Causes of Death and Health Screenings",
+      "page": 94
+    },
+    {
+      "level": 1,
+      "title": "3.3 Health Promotion",
+      "page": 107
+    },
+    {
+      "level": 1,
+      "title": "3.4 Well-Person Care",
+      "page": 125
+    },
+    {
+      "level": 1,
+      "title": "3.5 Preconceptual Care",
+      "page": 133
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 144
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 145
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 146
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 153
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4 Influences on Fertility",
+      "page": 161
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 161
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 161
+    },
+    {
+      "level": 1,
+      "title": "4.1 Fertility and Conception",
+      "page": 161
+    },
+    {
+      "level": 1,
+      "title": "4.2 Genetics",
+      "page": 169
+    },
+    {
+      "level": 1,
+      "title": "4.3 Causes of Infertility",
+      "page": 178
+    },
+    {
+      "level": 1,
+      "title": "4.4 Treating Infertility",
+      "page": 187
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 202
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 202
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 204
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 208
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5 Family Planning",
+      "page": 215
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 215
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 215
+    },
+    {
+      "level": 1,
+      "title": "5.1 Contraception: The Nurse’s Role",
+      "page": 216
+    },
+    {
+      "level": 1,
+      "title": "5.2 Natural Methods of Contraception",
+      "page": 219
+    },
+    {
+      "level": 1,
+      "title": "5.3 Barrier Methods of Contraception",
+      "page": 224
+    },
+    {
+      "level": 1,
+      "title": "5.4 Short-Acting Reversible Hormonal Methods of Contraception",
+      "page": 233
+    },
+    {
+      "level": 1,
+      "title": "5.5 Long-Acting Reversible Contraception",
+      "page": 244
+    },
+    {
+      "level": 1,
+      "title": "5.6 Emergency Contraception",
+      "page": 250
+    },
+    {
+      "level": 1,
+      "title": "5.7 Sterilization",
+      "page": 253
+    },
+    {
+      "level": 1,
+      "title": "5.8 Induced Abortion",
+      "page": 256
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 260
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 261
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 262
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 270
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6 Structural and Tissue Disorders of the Reproductive System",
+      "page": 275
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 275
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 275
+    },
+    {
+      "level": 1,
+      "title": "6.1 Functional Disorders",
+      "page": 276
+    },
+    {
+      "level": 1,
+      "title": "6.2 Structural Disorders",
+      "page": 289
+    },
+    {
+      "level": 1,
+      "title": "6.3 Benign Growths",
+      "page": 293
+    },
+    {
+      "level": 1,
+      "title": "6.4 Malignant Neoplasms",
+      "page": 297
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 305
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 305
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 306
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 310
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7 Commonly Occurring Reproductive and Genitourinary System Infections",
+      "page": 315
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 315
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 315
+    },
+    {
+      "level": 1,
+      "title": "7.1 Sexually Transmitted Infections",
+      "page": 316
+    },
+    {
+      "level": 1,
+      "title": "7.2 Vaginal Infections and Other Conditions",
+      "page": 339
+    },
+    {
+      "level": 1,
+      "title": "7.3 Urinary Tract Infections",
+      "page": 346
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 352
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 352
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 353
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 355
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8 Disorders of the Breast",
+      "page": 359
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 359
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 359
+    },
+    {
+      "level": 1,
+      "title": "8.1 Benign Disorders of the Breast",
+      "page": 360
+    },
+    {
+      "level": 1,
+      "title": "8.2 Cancer of the Breast",
+      "page": 366
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 389
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 389
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 390
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 392
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9 Violence Against Women",
+      "page": 397
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 397
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 397
+    },
+    {
+      "level": 1,
+      "title": "9.1 Incidence, History, and Psychosocial Factors",
+      "page": 397
+    },
+    {
+      "level": 1,
+      "title": "9.2 Domestic and Intimate Partner Violence",
+      "page": 402
+    },
+    {
+      "level": 1,
+      "title": "9.3 Sexual Abuse and Assault",
+      "page": 405
+    },
+    {
+      "level": 1,
+      "title": "9.4 Human Trafficking",
+      "page": 411
+    },
+    {
+      "level": 1,
+      "title": "9.5 Social and Cultural Practices of Violence Against Women",
+      "page": 414
+    },
+    {
+      "level": 1,
+      "title": "9.6 Psychological Trauma of Violence Against Women",
+      "page": 417
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 421
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 421
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 422
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 428
+    },
+    {
+      "level": 0,
+      "title": "Chapter 10 Pregnancy",
+      "page": 435
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 435
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 435
+    },
+    {
+      "level": 1,
+      "title": "10.1 Physiologic Changes Due to Pregnancy",
+      "page": 436
+    },
+    {
+      "level": 1,
+      "title": "10.2 Psychosocial Aspects of Pregnancy",
+      "page": 454
+    },
+    {
+      "level": 1,
+      "title": "10.3 Common Discomforts of Pregnancy",
+      "page": 458
+    },
+    {
+      "level": 1,
+      "title": "10.4 Fetal Growth and Development",
+      "page": 467
+    },
+    {
+      "level": 1,
+      "title": "10.5 Choosing a Health Care Provider",
+      "page": 481
+    },
+    {
+      "level": 1,
+      "title": "10.6 Choosing a Birthing Place",
+      "page": 483
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 487
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 488
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 489
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 495
+    },
+    {
+      "level": 0,
+      "title": "Chapter 11 Prenatal Care",
+      "page": 499
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 499
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 499
+    },
+    {
+      "level": 1,
+      "title": "11.1 First Prenatal Visit",
+      "page": 500
+    },
+    {
+      "level": 1,
+      "title": "11.2 Care in the First Trimester of Pregnancy",
+      "page": 527
+    },
+    {
+      "level": 1,
+      "title": "11.3 Care in the Second Trimester of Pregnancy",
+      "page": 529
+    },
+    {
+      "level": 1,
+      "title": "11.4 Care in the Third Trimester of Pregnancy",
+      "page": 534
+    },
+    {
+      "level": 1,
+      "title": "11.5 Family Assessment and Nursing Interventions",
+      "page": 539
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 542
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 542
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 543
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 548
+    },
+    {
+      "level": 0,
+      "title": "Chapter 12 Pregnancy at Risk",
+      "page": 551
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 551
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 551
+    },
+    {
+      "level": 1,
+      "title": "12.1 Preconception Conditions Affecting Pregnancy",
+      "page": 552
+    },
+    {
+      "level": 1,
+      "title": "12.2 Conditions Limited to Pregnancy",
+      "page": 568
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 592
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 592
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 594
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 597
+    },
+    {
+      "level": 0,
+      "title": "Chapter 13 Prenatal Testing",
+      "page": 605
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 605
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 605
+    },
+    {
+      "level": 1,
+      "title": "13.1 Prenatal Testing during the First Trimester",
+      "page": 606
+    },
+    {
+      "level": 1,
+      "title": "13.2 Prenatal Testing during the Second Trimester",
+      "page": 613
+    },
+    {
+      "level": 1,
+      "title": "13.3 Prenatal Testing during the Third Trimester",
+      "page": 624
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 636
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 636
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 637
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 640
+    },
+    {
+      "level": 0,
+      "title": "Chapter 14 Childbirth Education Options",
+      "page": 645
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 645
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 645
+    },
+    {
+      "level": 1,
+      "title": "14.1 Lamaze International Childbirth Education",
+      "page": 646
+    },
+    {
+      "level": 1,
+      "title": "14.2 Bradley Method",
+      "page": 651
+    },
+    {
+      "level": 1,
+      "title": "14.3 Hypnobirthing: The Mongan Method",
+      "page": 653
+    },
+    {
+      "level": 1,
+      "title": "14.4 Alexander Technique",
+      "page": 656
+    },
+    {
+      "level": 1,
+      "title": "14.5 Birth Plans",
+      "page": 660
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 662
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 662
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 662
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 668
+    },
+    {
+      "level": 0,
+      "title": "Chapter 15 Process of Labor and Birth",
+      "page": 671
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 671
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 671
+    },
+    {
+      "level": 1,
+      "title": "15.1 Factors Influencing the Process of Labor and Birth",
+      "page": 672
+    },
+    {
+      "level": 1,
+      "title": "15.2 Stages of Labor",
+      "page": 685
+    },
+    {
+      "level": 1,
+      "title": "15.3 Physiologic Adaptations during Labor and Birth",
+      "page": 691
+    },
+    {
+      "level": 1,
+      "title": "15.4 Psychosocial Adaptations during Labor and Birth",
+      "page": 694
+    },
+    {
+      "level": 1,
+      "title": "15.5 Family Adaptations during Labor and Birth",
+      "page": 696
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 698
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 698
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 699
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 703
+    },
+    {
+      "level": 0,
+      "title": "Chapter 16 Electronic Fetal and Uterine Contraction Monitoring",
+      "page": 709
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 709
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 709
+    },
+    {
+      "level": 1,
+      "title": "16.1 Basic Terms of Fetal Heart Rate and Contraction Patterns",
+      "page": 710
+    },
+    {
+      "level": 1,
+      "title": "16.2 External and Internal Monitoring",
+      "page": 725
+    },
+    {
+      "level": 1,
+      "title": "16.3 Physiological Influences on Fetal Heart Rate Patterns",
+      "page": 738
+    },
+    {
+      "level": 1,
+      "title": "16.4 Nursing Interventions Based on Fetal Heart Rate and Uterine Contraction Patterns",
+      "page": 740
+    },
+    {
+      "level": 1,
+      "title": "16.5 Intrauterine Resuscitation",
+      "page": 743
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 744
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 744
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 745
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 752
+    },
+    {
+      "level": 0,
+      "title": "Chapter 17 Pain Management During Labor and Birth",
+      "page": 755
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 755
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 755
+    },
+    {
+      "level": 1,
+      "title": "17.1 Nonpharmacological Pain Management",
+      "page": 756
+    },
+    {
+      "level": 1,
+      "title": "17.2 Pharmacological Pain Management",
+      "page": 767
+    },
+    {
+      "level": 1,
+      "title": "17.3 Anesthesia",
+      "page": 769
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 776
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 776
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 777
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 780
+    },
+    {
+      "level": 0,
+      "title": "Chapter 18 Nursing Care and Interventions During Labor and Birth",
+      "page": 785
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 785
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 785
+    },
+    {
+      "level": 1,
+      "title": "18.1 Nursing Care During the First Stage of Labor",
+      "page": 785
+    },
+    {
+      "level": 1,
+      "title": "18.2 Nursing Care During the Second Stage of Labor",
+      "page": 799
+    },
+    {
+      "level": 1,
+      "title": "18.3 Nursing Care During the Third Stage of Labor",
+      "page": 806
+    },
+    {
+      "level": 1,
+      "title": "18.4 Nursing Care During the Fourth Stage of Labor",
+      "page": 813
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 819
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 819
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 820
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 823
+    },
+    {
+      "level": 0,
+      "title": "Chapter 19 Complications of Labor and Birth",
+      "page": 827
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 827
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 827
+    },
+    {
+      "level": 1,
+      "title": "19.1 Labor Dystocia",
+      "page": 828
+    },
+    {
+      "level": 1,
+      "title": "19.2 Medical Interventions During Labor",
+      "page": 834
+    },
+    {
+      "level": 1,
+      "title": "19.3 Obstetrical Conditions Affecting Labor and Birth",
+      "page": 841
+    },
+    {
+      "level": 1,
+      "title": "19.4 Preexisting Conditions of the Pregnant Person Placing the Delivery at Risk",
+      "page": 853
+    },
+    {
+      "level": 1,
+      "title": "19.5 Interventions During Birth",
+      "page": 854
+    },
+    {
+      "level": 1,
+      "title": "19.6 Cesarean Section",
+      "page": 856
+    },
+    {
+      "level": 1,
+      "title": "19.7 Obstetrical Emergencies",
+      "page": 862
+    },
+    {
+      "level": 1,
+      "title": "19.8 Complications of the Second Stage of Labor",
+      "page": 868
+    },
+    {
+      "level": 1,
+      "title": "19.9 Complications in the Third Stage of Labor",
+      "page": 869
+    },
+    {
+      "level": 1,
+      "title": "19.10 Monitoring the Person in Labor for Complications Developing During the Process of Labor and Birth",
+      "page": 873
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 876
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 877
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 878
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 885
+    },
+    {
+      "level": 0,
+      "title": "Chapter 20 Postpartum Care",
+      "page": 893
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 893
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 893
+    },
+    {
+      "level": 1,
+      "title": "20.1 Physiologic Changes During the Postpartum Period",
+      "page": 893
+    },
+    {
+      "level": 1,
+      "title": "20.2 Psychosocial Adaptation to Parenthood",
+      "page": 914
+    },
+    {
+      "level": 1,
+      "title": "20.3 Nursing Care During the Postpartum Period",
+      "page": 919
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 930
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 930
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 931
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 935
+    },
+    {
+      "level": 0,
+      "title": "Chapter 21 Postpartum Complications",
+      "page": 941
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 941
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 941
+    },
+    {
+      "level": 1,
+      "title": "21.1 Postpartum Infections",
+      "page": 942
+    },
+    {
+      "level": 1,
+      "title": "21.2 Postpartum Hemorrhage",
+      "page": 946
+    },
+    {
+      "level": 1,
+      "title": "21.3 Breasts and Breast-Feeding",
+      "page": 956
+    },
+    {
+      "level": 1,
+      "title": "21.4 Cesarean Birth Discomforts",
+      "page": 959
+    },
+    {
+      "level": 1,
+      "title": "21.5 Postpartum Mood Disorders and Psychiatric Disorders",
+      "page": 964
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 968
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 968
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 969
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 973
+    },
+    {
+      "level": 0,
+      "title": "Chapter 22 Immediate Care of the Newborn",
+      "page": 977
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 977
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 977
+    },
+    {
+      "level": 1,
+      "title": "22.1 Apgar Scoring",
+      "page": 977
+    },
+    {
+      "level": 1,
+      "title": "22.2 Physiological Adaptation and Transition",
+      "page": 985
+    },
+    {
+      "level": 1,
+      "title": "22.3 Neutral Thermal Environment",
+      "page": 994
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 1001
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1001
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 1002
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 1005
+    },
+    {
+      "level": 0,
+      "title": "Chapter 23 Newborn Assessment",
+      "page": 1009
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1009
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 1009
+    },
+    {
+      "level": 1,
+      "title": "23.1 Physical Assessment of the Newborn",
+      "page": 1010
+    },
+    {
+      "level": 1,
+      "title": "23.2 Estimation of Gestational Age of the Newborn and Newborn Behavioral Assessment",
+      "page": 1033
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 1039
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1039
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 1040
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 1045
+    },
+    {
+      "level": 0,
+      "title": "Chapter 24 Care of the Typical Newborn",
+      "page": 1049
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1049
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 1049
+    },
+    {
+      "level": 1,
+      "title": "24.1 Basic Newborn Care",
+      "page": 1049
+    },
+    {
+      "level": 1,
+      "title": "24.2 Care of Common Problems in the Newborn",
+      "page": 1079
+    },
+    {
+      "level": 1,
+      "title": "24.3 Newborn Discharge Planning and Parent Education",
+      "page": 1094
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 1104
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1105
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 1106
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 1110
+    },
+    {
+      "level": 0,
+      "title": "Chapter 25 Care of the Newborn at Risk",
+      "page": 1117
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1117
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 1117
+    },
+    {
+      "level": 1,
+      "title": "25.1 Birth-Related Complications",
+      "page": 1118
+    },
+    {
+      "level": 1,
+      "title": "25.2 Congenital, Genetic, and Acquired Complications",
+      "page": 1123
+    },
+    {
+      "level": 1,
+      "title": "25.3 Newborn Resuscitation",
+      "page": 1139
+    },
+    {
+      "level": 1,
+      "title": "25.4 Preterm Newborn",
+      "page": 1145
+    },
+    {
+      "level": 1,
+      "title": "25.5 Parent-Newborn Bonding and Attachment",
+      "page": 1154
+    },
+    {
+      "level": 1,
+      "title": "25.6 Discharge Planning",
+      "page": 1157
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 1162
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1162
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 1164
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 1168
+    },
+    {
+      "level": 0,
+      "title": "Chapter 26 Perinatal Bereavement",
+      "page": 1175
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1175
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 1175
+    },
+    {
+      "level": 1,
+      "title": "26.1 Pregnancy Loss",
+      "page": 1175
+    },
+    {
+      "level": 1,
+      "title": "26.2 Intrapartum Fetal Death",
+      "page": 1178
+    },
+    {
+      "level": 1,
+      "title": "26.3 Newborn Loss",
+      "page": 1183
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 1188
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1188
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 1189
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 1192
+    },
+    {
+      "level": 0,
+      "title": "Chapter 27 Unfolding Case Study: Applying Clinical Judgment",
+      "page": 1195
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1195
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 1195
+    },
+    {
+      "level": 1,
+      "title": "27.1 Clinical Judgment within the Nursing Process",
+      "page": 1195
+    },
+    {
+      "level": 1,
+      "title": "27.2 Measuring Clinical Judgment within Nursing Practice",
+      "page": 1200
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 1215
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1215
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 1215
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 1216
+    },
+    {
+      "level": 0,
+      "title": "Answer Key",
+      "page": 1217
+    },
+    {
+      "level": 1,
+      "title": "Chapter 11",
+      "page": 1217
+    },
+    {
+      "level": 1,
+      "title": "Chapter 12",
+      "page": 1217
+    },
+    {
+      "level": 1,
+      "title": "Chapter 13",
+      "page": 1217
+    },
+    {
+      "level": 1,
+      "title": "Chapter 18",
+      "page": 1218
+    },
+    {
+      "level": 1,
+      "title": "Chapter 19",
+      "page": 1219
+    },
+    {
+      "level": 1,
+      "title": "Chapter 21",
+      "page": 1220
+    },
+    {
+      "level": 1,
+      "title": "Chapter 22",
+      "page": 1220
+    },
+    {
+      "level": 1,
+      "title": "Chapter 23",
+      "page": 1221
+    },
+    {
+      "level": 1,
+      "title": "Chapter 25",
+      "page": 1221
+    },
+    {
+      "level": 0,
+      "title": "Index",
+      "page": 1223
+    }
+  ],
+  "description": "Maternal-Newborn Nursing introduces students to the concepts and skills related to pregnancy, birth, postpartum, newborn care, reproductive health, and social determinants related to those topics. Written and thoroughly reviewed by experienced nurse educators, the material focuses on patient safety, mental health, and inclusive care, and offers robust real-world scenarios and situational patient education experiences to apply concepts to practice.Maternal-Newborn Nursing builds on the students’ existing knowledge and skills and expands their learning to new concepts and considerations. Students will be able to implement the Clinical Judgement Measurement Model to recognize, analyze, prioritize, create, act on, and evaluate outcomes throughout the many conditions presented across the life stages. The offering integrates core frameworks such as QSEN, and its robust sets of practice questions, unfolding case studies, and additional resources support the Next Generation NCLEX.",
+  "toc_source": "pdf_outline"
+}

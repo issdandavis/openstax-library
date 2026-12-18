@@ -1,0 +1,719 @@
+{
+  "title": "Introduction to Sociology 2e",
+  "slug": "introduction-sociology-2e",
+  "openstax_id": 32,
+  "language": "en",
+  "authors": [
+    "Heather Griffiths",
+    "Nathan Keirns",
+    "Eric Strayer",
+    "Tommy Sadler",
+    "Susan Cody-Rydzewski",
+    "Gail Scaramuzzo",
+    "Sally Vyain",
+    "Jeff Bry",
+    "Faye Jones"
+  ],
+  "subjects": [
+    "Social Sciences"
+  ],
+  "primary_subject": "Social Sciences",
+  "k12_subjects": [],
+  "cte_pathways": [],
+  "book_state": "retired",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_from_pdf": "CC BY 4.0",
+  "isbn_digital": "978-1-947172-11-1",
+  "isbn_print": "978-1-938168-41-3",
+  "official_web_url": "https://openstax.org/details/books/introduction-sociology-2e",
+  "online_reader_url": "https://openstax.org/books/introduction-sociology-2e/pages/1-introduction-to-sociology",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/IntroductionToSociology2e-OP_tbTLqMj.pdf",
+  "pdf_filename": "introduction-sociology-2e.pdf",
+  "pdf_bytes": 39450399,
+  "page_count": 509,
+  "word_count": 264097,
+  "text_paths": [
+    "books/social-sciences/introduction-sociology-2e/text.txt"
+  ],
+  "markdown_paths": [
+    "books/social-sciences/introduction-sociology-2e/book.md"
+  ],
+  "chapters": [
+    "Chapter 1. An Introduction to Sociology",
+    "Chapter 2. Sociological Research",
+    "Chapter 3. Culture",
+    "Chapter 4. Society and Social Interaction",
+    "Chapter 5. Socialization",
+    "Chapter 6. Groups and Organization",
+    "Chapter 7. Deviance, Crime, and Social Control",
+    "Chapter 8. Media and Technology",
+    "Chapter 9. Social Stratification in the United States",
+    "Chapter 10. Global Inequality",
+    "Chapter 11. Race and Ethnicity",
+    "Chapter 12. Gender, Sex, and Sexuality",
+    "Chapter 13. Aging and the Elderly",
+    "Chapter 14. Marriage and Family",
+    "Chapter 15. Religion",
+    "Chapter 16. Education",
+    "Chapter 17. Government and Politics",
+    "Chapter 18. Work and the Economy",
+    "Chapter 19. Health and Medicine",
+    "Chapter 20. Population, Urbanization, and the Environment",
+    "Chapter 21. Social Movements and Social Change"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 9
+    },
+    {
+      "level": 1,
+      "title": "1. About OpenStax",
+      "page": 9
+    },
+    {
+      "level": 1,
+      "title": "2. About This Book",
+      "page": 9
+    },
+    {
+      "level": 1,
+      "title": "3. To the Student",
+      "page": 9
+    },
+    {
+      "level": 1,
+      "title": "4. To the Instructor",
+      "page": 9
+    },
+    {
+      "level": 1,
+      "title": "5. General Approach",
+      "page": 9
+    },
+    {
+      "level": 1,
+      "title": "6. Changes to the Second Edition",
+      "page": 9
+    },
+    {
+      "level": 1,
+      "title": "7. Features of OpenStax Introduction to Sociology 2e",
+      "page": 10
+    },
+    {
+      "level": 1,
+      "title": "8. Acknowledgements",
+      "page": 11
+    },
+    {
+      "level": 1,
+      "title": "9. Contributing Authors",
+      "page": 11
+    },
+    {
+      "level": 1,
+      "title": "10. Expert Reviewers",
+      "page": 11
+    },
+    {
+      "level": 1,
+      "title": "11. Supplements",
+      "page": 12
+    },
+    {
+      "level": 1,
+      "title": "12. Disclaimer",
+      "page": 12
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1. An Introduction to Sociology",
+      "page": 13
+    },
+    {
+      "level": 1,
+      "title": "1.1. What Is Sociology?*",
+      "page": 14
+    },
+    {
+      "level": 1,
+      "title": "1.2. The History of Sociology*",
+      "page": 18
+    },
+    {
+      "level": 1,
+      "title": "1.3. Theoretical Perspectives*",
+      "page": 22
+    },
+    {
+      "level": 1,
+      "title": "1.4. Why Study Sociology?*",
+      "page": 27
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 28
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2. Sociological Research",
+      "page": 37
+    },
+    {
+      "level": 1,
+      "title": "2.1. Approaches to Sociological Research*",
+      "page": 38
+    },
+    {
+      "level": 1,
+      "title": "2.2. Research Methods*",
+      "page": 41
+    },
+    {
+      "level": 1,
+      "title": "2.3. Ethical Concerns*",
+      "page": 51
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 52
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3. Culture",
+      "page": 59
+    },
+    {
+      "level": 1,
+      "title": "3.1. What Is Culture?*",
+      "page": 60
+    },
+    {
+      "level": 1,
+      "title": "3.2. Elements of Culture*",
+      "page": 64
+    },
+    {
+      "level": 1,
+      "title": "3.3. Pop Culture, Subculture, and Cultural Change*",
+      "page": 70
+    },
+    {
+      "level": 1,
+      "title": "3.4. Theoretical Perspectives on Culture*",
+      "page": 74
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 75
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4. Society and Social Interaction",
+      "page": 83
+    },
+    {
+      "level": 1,
+      "title": "4.1. Types of Societies*",
+      "page": 84
+    },
+    {
+      "level": 1,
+      "title": "4.2. Theoretical Perspectives on Society*",
+      "page": 87
+    },
+    {
+      "level": 1,
+      "title": "4.3. Social Constructions of Reality*",
+      "page": 92
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 95
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5. Socialization",
+      "page": 101
+    },
+    {
+      "level": 1,
+      "title": "5.1. Theories of Self-Development*",
+      "page": 103
+    },
+    {
+      "level": 1,
+      "title": "5.2. Why Socialization Matters*",
+      "page": 106
+    },
+    {
+      "level": 1,
+      "title": "5.3. Agents of Socialization*",
+      "page": 108
+    },
+    {
+      "level": 1,
+      "title": "5.4. Socialization Across the Life Course*",
+      "page": 112
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 115
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6. Groups and Organization",
+      "page": 123
+    },
+    {
+      "level": 1,
+      "title": "6.1. Types of Groups*",
+      "page": 125
+    },
+    {
+      "level": 1,
+      "title": "6.2. Group Size and Structure*",
+      "page": 129
+    },
+    {
+      "level": 1,
+      "title": "6.3. Formal Organizations*",
+      "page": 133
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 136
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7. Deviance, Crime, and Social Control",
+      "page": 143
+    },
+    {
+      "level": 1,
+      "title": "7.1. Deviance and Control*",
+      "page": 144
+    },
+    {
+      "level": 1,
+      "title": "7.2. Theoretical Perspectives on Deviance*",
+      "page": 146
+    },
+    {
+      "level": 1,
+      "title": "7.3. Crime and the Law*",
+      "page": 152
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 155
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8. Media and Technology",
+      "page": 163
+    },
+    {
+      "level": 1,
+      "title": "8.1. Technology Today*",
+      "page": 165
+    },
+    {
+      "level": 1,
+      "title": "8.2. Media and Technology in Society*",
+      "page": 168
+    },
+    {
+      "level": 1,
+      "title": "8.3. Global Implications of Media and Technology*",
+      "page": 173
+    },
+    {
+      "level": 1,
+      "title": "8.4. Theoretical Perspectives on Media and Technology*",
+      "page": 176
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 180
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9. Social Stratification in the United States",
+      "page": 191
+    },
+    {
+      "level": 1,
+      "title": "9.1. What Is Social Stratification?*",
+      "page": 192
+    },
+    {
+      "level": 1,
+      "title": "9.2. Social Stratification and Mobility in the United States*",
+      "page": 197
+    },
+    {
+      "level": 1,
+      "title": "9.3. Global Stratification and Inequality*",
+      "page": 202
+    },
+    {
+      "level": 1,
+      "title": "9.4. Theoretical Perspectives on Social Stratification*",
+      "page": 204
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 206
+    },
+    {
+      "level": 0,
+      "title": "Chapter 10. Global Inequality",
+      "page": 213
+    },
+    {
+      "level": 1,
+      "title": "10.1. Global Stratification and Classification*",
+      "page": 214
+    },
+    {
+      "level": 1,
+      "title": "10.2. Global Wealth and Poverty*",
+      "page": 219
+    },
+    {
+      "level": 1,
+      "title": "10.3. Theoretical Perspectives on Global Stratification*",
+      "page": 224
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 225
+    },
+    {
+      "level": 0,
+      "title": "Chapter 11. Race and Ethnicity",
+      "page": 233
+    },
+    {
+      "level": 1,
+      "title": "11.1. Racial, Ethnic, and Minority Groups*",
+      "page": 234
+    },
+    {
+      "level": 1,
+      "title": "11.2. Stereotypes, Prejudice, and Discrimination*",
+      "page": 235
+    },
+    {
+      "level": 1,
+      "title": "11.3. Theories of Race and Ethnicity*",
+      "page": 239
+    },
+    {
+      "level": 1,
+      "title": "11.4. Intergroup Relationships*",
+      "page": 240
+    },
+    {
+      "level": 1,
+      "title": "11.5. Race and Ethnicity in the United States*",
+      "page": 242
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 252
+    },
+    {
+      "level": 0,
+      "title": "Chapter 12. Gender, Sex, and Sexuality",
+      "page": 259
+    },
+    {
+      "level": 1,
+      "title": "12.1. Sex and Gender*",
+      "page": 260
+    },
+    {
+      "level": 1,
+      "title": "12.2. Gender*",
+      "page": 265
+    },
+    {
+      "level": 1,
+      "title": "12.3. Sex and Sexuality*",
+      "page": 270
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 274
+    },
+    {
+      "level": 0,
+      "title": "Chapter 13. Aging and the Elderly",
+      "page": 281
+    },
+    {
+      "level": 1,
+      "title": "13.1. Who Are the Elderly? Aging in Society*",
+      "page": 282
+    },
+    {
+      "level": 1,
+      "title": "13.2. The Process of Aging*",
+      "page": 289
+    },
+    {
+      "level": 1,
+      "title": "13.3. Challenges Facing the Elderly*",
+      "page": 295
+    },
+    {
+      "level": 1,
+      "title": "13.4. Theoretical Perspectives on Aging*",
+      "page": 299
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 303
+    },
+    {
+      "level": 0,
+      "title": "Chapter 14. Marriage and Family",
+      "page": 315
+    },
+    {
+      "level": 1,
+      "title": "14.1. What Is Marriage? What Is a Family?*",
+      "page": 317
+    },
+    {
+      "level": 1,
+      "title": "14.2. Variations in Family Life*",
+      "page": 321
+    },
+    {
+      "level": 1,
+      "title": "14.3. Challenges Families Face*",
+      "page": 326
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 332
+    },
+    {
+      "level": 0,
+      "title": "Chapter 15. Religion",
+      "page": 341
+    },
+    {
+      "level": 1,
+      "title": "15.1. The Sociological Approach to Religion*",
+      "page": 342
+    },
+    {
+      "level": 1,
+      "title": "15.2. World Religions*",
+      "page": 346
+    },
+    {
+      "level": 1,
+      "title": "15.3. Religion in the United States*",
+      "page": 351
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 354
+    },
+    {
+      "level": 0,
+      "title": "Chapter 16. Education",
+      "page": 361
+    },
+    {
+      "level": 1,
+      "title": "16.1. Education around the World*",
+      "page": 362
+    },
+    {
+      "level": 1,
+      "title": "16.2. Theoretical Perspectives on Education*",
+      "page": 367
+    },
+    {
+      "level": 1,
+      "title": "16.3. Issues in Education*",
+      "page": 371
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 376
+    },
+    {
+      "level": 0,
+      "title": "Chapter 17. Government and Politics",
+      "page": 383
+    },
+    {
+      "level": 1,
+      "title": "17.1. Power and Authority*",
+      "page": 384
+    },
+    {
+      "level": 1,
+      "title": "17.2. Forms of Government*",
+      "page": 388
+    },
+    {
+      "level": 1,
+      "title": "17.3. Politics in the United States*",
+      "page": 392
+    },
+    {
+      "level": 1,
+      "title": "17.4. Theoretical Perspectives on Government and Power*",
+      "page": 393
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 395
+    },
+    {
+      "level": 0,
+      "title": "Chapter 18. Work and the Economy",
+      "page": 403
+    },
+    {
+      "level": 1,
+      "title": "18.1. Economic Systems*",
+      "page": 405
+    },
+    {
+      "level": 1,
+      "title": "18.2. Globalization and the Economy*",
+      "page": 414
+    },
+    {
+      "level": 1,
+      "title": "18.3. Work in the United States*",
+      "page": 417
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 423
+    },
+    {
+      "level": 0,
+      "title": "Chapter 19. Health and Medicine",
+      "page": 431
+    },
+    {
+      "level": 1,
+      "title": "19.1. The Social Construction of Health*",
+      "page": 433
+    },
+    {
+      "level": 1,
+      "title": "19.2. Global Health*",
+      "page": 435
+    },
+    {
+      "level": 1,
+      "title": "19.3. Health in the United States*",
+      "page": 436
+    },
+    {
+      "level": 1,
+      "title": "19.4. Comparative Health and Medicine*",
+      "page": 441
+    },
+    {
+      "level": 1,
+      "title": "19.5. Theoretical Perspectives on Health and Medicine*",
+      "page": 444
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 446
+    },
+    {
+      "level": 0,
+      "title": "Chapter 20. Population, Urbanization, and the Environment",
+      "page": 457
+    },
+    {
+      "level": 1,
+      "title": "20.1. Demography and Population*",
+      "page": 460
+    },
+    {
+      "level": 1,
+      "title": "20.2. Urbanization*",
+      "page": 464
+    },
+    {
+      "level": 1,
+      "title": "20.3. The Environment and Society*",
+      "page": 468
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 474
+    },
+    {
+      "level": 0,
+      "title": "Chapter 21. Social Movements and Social Change",
+      "page": 483
+    },
+    {
+      "level": 1,
+      "title": "21.1. Collective Behavior*",
+      "page": 485
+    },
+    {
+      "level": 1,
+      "title": "21.2. Social Movements*",
+      "page": 488
+    },
+    {
+      "level": 1,
+      "title": "21.3. Social Change*",
+      "page": 494
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 498
+    },
+    {
+      "level": 1,
+      "title": "Index",
+      "page": 505
+    }
+  ],
+  "description": "Introduction to Sociology 2e adheres to the scope and sequence of a typical, one-semester introductory sociology course. It offers comprehensive coverage of core concepts, foundational scholars, and emerging theories. The textbook presents section reviews with rich questions, discussions that help students apply their knowledge, and features that draw learners into the discipline in meaningful ways. The second edition has been updated significantly to reflect the latest research and current, relevant examples.Changes made in Introduction to Sociology 2e are described in the preface to help instructors transition to the second edition. The first edition of Introduction to Sociology by OpenStax is available in web view here.",
+  "toc_source": "pdf_outline"
+}

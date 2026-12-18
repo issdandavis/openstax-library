@@ -1,0 +1,1582 @@
+{
+  "title": "Principles of Finance",
+  "slug": "principles-finance",
+  "openstax_id": 583,
+  "language": "en",
+  "authors": [
+    "Julie Dahlquist",
+    "Rainford Knight",
+    "Alan S. Adams",
+    "Curtis J. Bacon",
+    "Samantha T. Cooper",
+    "Michael P. Griffin",
+    "Kevin C. Higgins",
+    "Larry Musolino"
+  ],
+  "subjects": [
+    "Business"
+  ],
+  "primary_subject": "Business",
+  "k12_subjects": [],
+  "cte_pathways": [],
+  "book_state": "deprecated",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY-NC-SA 4.0",
+  "isbn_digital": "978-1-951693-54-1",
+  "isbn_print": "978-1-711470-53-5",
+  "official_web_url": "https://openstax.org/details/books/principles-finance",
+  "online_reader_url": "https://openstax.org/books/principles-finance/pages/1-why-it-matters",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/principles-finance_-_WEB.pdf",
+  "pdf_filename": "principles-finance.pdf",
+  "pdf_bytes": 31916668,
+  "page_count": 629,
+  "word_count": 260866,
+  "text_paths": [
+    "books/business/principles-finance/text.txt"
+  ],
+  "markdown_paths": [
+    "books/business/principles-finance/book.md"
+  ],
+  "chapters": [
+    "Chapter 1 Introduction to Finance",
+    "Chapter 2 Corporate Structure and Governance",
+    "Chapter 3 Economic Foundations: Money and Rates",
+    "Chapter 4 Accrual Accounting Process",
+    "Chapter 5 Financial Statements",
+    "Chapter 6 Measures of Financial Health",
+    "Chapter 7 Time Value of Money I: Single Payment Value",
+    "Chapter 8 Time Value of Money II: Equal Multiple Payments",
+    "Chapter 9 Time Value of Money III: Unequal Multiple Payment Values",
+    "Chapter 10 Bonds and Bond Valuation",
+    "Chapter 11 Stocks and Stock Valuation",
+    "Chapter 12 Historical Performance of US Markets",
+    "Chapter 13 Statistical Analysis in Finance",
+    "Chapter 14 Regression Analysis in Finance",
+    "Chapter 15 How to Think about Investing",
+    "Chapter 16 How Companies Think about Investing",
+    "Chapter 17 How Firms Raise Capital",
+    "Chapter 18 Financial Forecasting",
+    "Chapter 19 The Importance of Trade Credit and Working Capital in Planning",
+    "Chapter 20 Risk Management and the Financial Manager"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contents",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 15
+    },
+    {
+      "level": 1,
+      "title": "About OpenStax",
+      "page": 15
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1 Introduction to Finance",
+      "page": 21
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 21
+    },
+    {
+      "level": 1,
+      "title": "Why It Matters",
+      "page": 21
+    },
+    {
+      "level": 1,
+      "title": "1.1 What Is Finance?",
+      "page": 22
+    },
+    {
+      "level": 1,
+      "title": "1.2 The Role of Finance in an Organization",
+      "page": 28
+    },
+    {
+      "level": 1,
+      "title": "1.3 Importance of Data and Technology",
+      "page": 30
+    },
+    {
+      "level": 1,
+      "title": "1.4 Careers in Finance",
+      "page": 32
+    },
+    {
+      "level": 1,
+      "title": "1.5 Markets and Participants",
+      "page": 35
+    },
+    {
+      "level": 1,
+      "title": "1.6 Microeconomic and Macroeconomic Matters",
+      "page": 37
+    },
+    {
+      "level": 1,
+      "title": "1.7 Financial Instruments",
+      "page": 39
+    },
+    {
+      "level": 1,
+      "title": "1.8 Concepts of Time and Value",
+      "page": 42
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 45
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 46
+    },
+    {
+      "level": 1,
+      "title": "Multiple Choice",
+      "page": 47
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 49
+    },
+    {
+      "level": 1,
+      "title": "Video Activity",
+      "page": 50
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2 Corporate Structure and Governance",
+      "page": 51
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 51
+    },
+    {
+      "level": 1,
+      "title": "Why It Matters",
+      "page": 51
+    },
+    {
+      "level": 1,
+      "title": "2.1 Business Structures",
+      "page": 52
+    },
+    {
+      "level": 1,
+      "title": "2.2 Relationship between Shareholders and Company Management",
+      "page": 56
+    },
+    {
+      "level": 1,
+      "title": "2.3 Role of the Board of Directors",
+      "page": 58
+    },
+    {
+      "level": 1,
+      "title": "2.4 Agency Issues: Shareholders and Corporate Boards",
+      "page": 62
+    },
+    {
+      "level": 1,
+      "title": "2.5 Interacting with Investors, Intermediaries, and Other Market Participants",
+      "page": 66
+    },
+    {
+      "level": 1,
+      "title": "2.6 Companies in Domestic and Global Markets",
+      "page": 69
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 71
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 71
+    },
+    {
+      "level": 1,
+      "title": "CFA Institute",
+      "page": 73
+    },
+    {
+      "level": 1,
+      "title": "Multiple Choice",
+      "page": 73
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 76
+    },
+    {
+      "level": 1,
+      "title": "Video Activity",
+      "page": 76
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3 Economic Foundations: Money and Rates",
+      "page": 79
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 79
+    },
+    {
+      "level": 1,
+      "title": "Why It Matters",
+      "page": 79
+    },
+    {
+      "level": 1,
+      "title": "3.1 Microeconomics",
+      "page": 80
+    },
+    {
+      "level": 1,
+      "title": "3.2 Macroeconomics",
+      "page": 88
+    },
+    {
+      "level": 1,
+      "title": "3.3 Business Cycles and Economic Activity",
+      "page": 94
+    },
+    {
+      "level": 1,
+      "title": "3.4 Interest Rates",
+      "page": 98
+    },
+    {
+      "level": 1,
+      "title": "3.5 Foreign Exchange Rates",
+      "page": 101
+    },
+    {
+      "level": 1,
+      "title": "3.6 Sources and Characteristics of Economic Data",
+      "page": 103
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 107
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 107
+    },
+    {
+      "level": 1,
+      "title": "CFA Institute",
+      "page": 108
+    },
+    {
+      "level": 1,
+      "title": "Multiple Choice",
+      "page": 108
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 110
+    },
+    {
+      "level": 1,
+      "title": "Problems",
+      "page": 110
+    },
+    {
+      "level": 1,
+      "title": "Video Activity",
+      "page": 110
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4 Accrual Accounting Process",
+      "page": 113
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 113
+    },
+    {
+      "level": 1,
+      "title": "Why It Matters",
+      "page": 113
+    },
+    {
+      "level": 1,
+      "title": "4.1 Cash versus Accrual Accounting",
+      "page": 114
+    },
+    {
+      "level": 1,
+      "title": "4.2 Economic Basis for Accrual Accounting",
+      "page": 116
+    },
+    {
+      "level": 1,
+      "title": "4.3 How Does a Company Recognize a Sale and an Expense?",
+      "page": 119
+    },
+    {
+      "level": 1,
+      "title": "4.4 When Should a Company Capitalize or Expense an Item?",
+      "page": 123
+    },
+    {
+      "level": 1,
+      "title": "4.5 What Is “Profit” versus “Loss” for the Company?",
+      "page": 133
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 136
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 136
+    },
+    {
+      "level": 1,
+      "title": "Multiple Choice",
+      "page": 137
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 138
+    },
+    {
+      "level": 1,
+      "title": "Problems",
+      "page": 138
+    },
+    {
+      "level": 1,
+      "title": "Video Activity",
+      "page": 139
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5 Financial Statements",
+      "page": 141
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 141
+    },
+    {
+      "level": 1,
+      "title": "Why It Matters",
+      "page": 141
+    },
+    {
+      "level": 1,
+      "title": "5.1 The Income Statement",
+      "page": 142
+    },
+    {
+      "level": 1,
+      "title": "5.2 The Balance Sheet",
+      "page": 146
+    },
+    {
+      "level": 1,
+      "title": "5.3 The Relationship between the Balance Sheet and the Income Statement",
+      "page": 150
+    },
+    {
+      "level": 1,
+      "title": "5.4 The Statement of Owner’s Equity",
+      "page": 152
+    },
+    {
+      "level": 1,
+      "title": "5.5 The Statement of Cash Flows",
+      "page": 155
+    },
+    {
+      "level": 1,
+      "title": "5.6 Operating Cash Flow and Free Cash Flow to the Firm (FCFF)",
+      "page": 159
+    },
+    {
+      "level": 1,
+      "title": "5.7 Common-Size Statements",
+      "page": 161
+    },
+    {
+      "level": 1,
+      "title": "5.8 Reporting Financial Activity",
+      "page": 167
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 169
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 170
+    },
+    {
+      "level": 1,
+      "title": "CFA Institute",
+      "page": 170
+    },
+    {
+      "level": 1,
+      "title": "Multiple Choice",
+      "page": 171
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 171
+    },
+    {
+      "level": 1,
+      "title": "Problems",
+      "page": 172
+    },
+    {
+      "level": 1,
+      "title": "Video Activity",
+      "page": 173
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6 Measures of Financial Health",
+      "page": 175
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 175
+    },
+    {
+      "level": 1,
+      "title": "Why It Matters",
+      "page": 175
+    },
+    {
+      "level": 1,
+      "title": "6.1 Ratios: Condensing Information into Smaller Pieces",
+      "page": 176
+    },
+    {
+      "level": 1,
+      "title": "6.2 Operating Efficiency Ratios",
+      "page": 177
+    },
+    {
+      "level": 1,
+      "title": "6.3 Liquidity Ratios",
+      "page": 181
+    },
+    {
+      "level": 1,
+      "title": "6.4 Solvency Ratios",
+      "page": 184
+    },
+    {
+      "level": 1,
+      "title": "6.5 Market Value Ratios",
+      "page": 186
+    },
+    {
+      "level": 1,
+      "title": "6.6 Profitability Ratios and the DuPont Method",
+      "page": 191
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 196
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 196
+    },
+    {
+      "level": 1,
+      "title": "CFA Institute",
+      "page": 197
+    },
+    {
+      "level": 1,
+      "title": "Multiple Choice",
+      "page": 197
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 198
+    },
+    {
+      "level": 1,
+      "title": "Problems",
+      "page": 199
+    },
+    {
+      "level": 1,
+      "title": "Video Activity",
+      "page": 199
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7 Time Value of Money I: Single Payment Value",
+      "page": 201
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 201
+    },
+    {
+      "level": 1,
+      "title": "Why It Matters",
+      "page": 201
+    },
+    {
+      "level": 1,
+      "title": "7.1 Now versus Later Concepts",
+      "page": 202
+    },
+    {
+      "level": 1,
+      "title": "7.2 Time Value of Money (TVM) Basics",
+      "page": 203
+    },
+    {
+      "level": 1,
+      "title": "7.3 Methods for Solving Time Value of Money Problems",
+      "page": 206
+    },
+    {
+      "level": 1,
+      "title": "7.4 Applications of TVM in Finance",
+      "page": 224
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 232
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 232
+    },
+    {
+      "level": 1,
+      "title": "CFA Institute",
+      "page": 233
+    },
+    {
+      "level": 1,
+      "title": "Multiple Choice",
+      "page": 233
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 234
+    },
+    {
+      "level": 1,
+      "title": "Problems",
+      "page": 234
+    },
+    {
+      "level": 1,
+      "title": "Video Activity",
+      "page": 235
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8 Time Value of Money II: Equal Multiple Payments",
+      "page": 237
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 237
+    },
+    {
+      "level": 1,
+      "title": "Why It Matters",
+      "page": 237
+    },
+    {
+      "level": 1,
+      "title": "8.1 Perpetuities",
+      "page": 238
+    },
+    {
+      "level": 1,
+      "title": "8.2 Annuities",
+      "page": 241
+    },
+    {
+      "level": 1,
+      "title": "8.3 Loan Amortization",
+      "page": 249
+    },
+    {
+      "level": 1,
+      "title": "8.4 Stated versus Effective Rates",
+      "page": 253
+    },
+    {
+      "level": 1,
+      "title": "8.5 Equal Payments with a Financial Calculator and Excel",
+      "page": 256
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 266
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 266
+    },
+    {
+      "level": 1,
+      "title": "CFA Institute",
+      "page": 267
+    },
+    {
+      "level": 1,
+      "title": "Multiple Choice",
+      "page": 267
+    },
+    {
+      "level": 1,
+      "title": "Problems",
+      "page": 268
+    },
+    {
+      "level": 1,
+      "title": "Video Activity",
+      "page": 269
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9 Time Value of Money III: Unequal Multiple Payment Values",
+      "page": 271
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 271
+    },
+    {
+      "level": 1,
+      "title": "Why It Matters",
+      "page": 271
+    },
+    {
+      "level": 1,
+      "title": "9.1 Timing of Cash Flows",
+      "page": 272
+    },
+    {
+      "level": 1,
+      "title": "9.2 Unequal Payments Using a Financial Calculator or Microsoft Excel",
+      "page": 279
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 286
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 286
+    },
+    {
+      "level": 1,
+      "title": "CFA Institute",
+      "page": 286
+    },
+    {
+      "level": 1,
+      "title": "Multiple Choice",
+      "page": 286
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 287
+    },
+    {
+      "level": 1,
+      "title": "Problems",
+      "page": 287
+    },
+    {
+      "level": 1,
+      "title": "Video Activity",
+      "page": 289
+    },
+    {
+      "level": 0,
+      "title": "Chapter 10 Bonds and Bond Valuation",
+      "page": 291
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 291
+    },
+    {
+      "level": 1,
+      "title": "Why It Matters",
+      "page": 291
+    },
+    {
+      "level": 1,
+      "title": "10.1 Characteristics of Bonds",
+      "page": 292
+    },
+    {
+      "level": 1,
+      "title": "10.2 Bond Valuation",
+      "page": 296
+    },
+    {
+      "level": 1,
+      "title": "10.3 Using the Yield Curve",
+      "page": 304
+    },
+    {
+      "level": 1,
+      "title": "10.4 Risks of Interest Rates and Default",
+      "page": 309
+    },
+    {
+      "level": 1,
+      "title": "10.5 Using Spreadsheets to Solve Bond Problems",
+      "page": 314
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 321
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 321
+    },
+    {
+      "level": 1,
+      "title": "CFA Institute",
+      "page": 323
+    },
+    {
+      "level": 1,
+      "title": "Multiple Choice",
+      "page": 323
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 324
+    },
+    {
+      "level": 1,
+      "title": "Problems",
+      "page": 325
+    },
+    {
+      "level": 1,
+      "title": "Video Activity",
+      "page": 325
+    },
+    {
+      "level": 0,
+      "title": "Chapter 11 Stocks and Stock Valuation",
+      "page": 327
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 327
+    },
+    {
+      "level": 1,
+      "title": "Why It Matters",
+      "page": 327
+    },
+    {
+      "level": 1,
+      "title": "11.1 Multiple Approaches to Stock Valuation",
+      "page": 328
+    },
+    {
+      "level": 1,
+      "title": "11.2 Dividend Discount Models (DDMs)",
+      "page": 333
+    },
+    {
+      "level": 1,
+      "title": "11.3 Discounted Cash Flow (DCF) Model",
+      "page": 349
+    },
+    {
+      "level": 1,
+      "title": "11.4 Preferred Stock",
+      "page": 351
+    },
+    {
+      "level": 1,
+      "title": "11.5 Efficient Markets",
+      "page": 353
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 355
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 355
+    },
+    {
+      "level": 1,
+      "title": "CFA Institute",
+      "page": 357
+    },
+    {
+      "level": 1,
+      "title": "Multiple Choice",
+      "page": 357
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 358
+    },
+    {
+      "level": 1,
+      "title": "Problems",
+      "page": 358
+    },
+    {
+      "level": 1,
+      "title": "Video Activity",
+      "page": 359
+    },
+    {
+      "level": 0,
+      "title": "Chapter 12 Historical Performance of US Markets",
+      "page": 361
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 361
+    },
+    {
+      "level": 1,
+      "title": "Why It Matters",
+      "page": 361
+    },
+    {
+      "level": 1,
+      "title": "12.1 Overview of US Financial Markets",
+      "page": 362
+    },
+    {
+      "level": 1,
+      "title": "12.2 Historical Picture of Inflation",
+      "page": 370
+    },
+    {
+      "level": 1,
+      "title": "12.3 Historical Picture of Returns to Bonds",
+      "page": 374
+    },
+    {
+      "level": 1,
+      "title": "12.4 Historical Picture of Returns to Stocks",
+      "page": 377
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 383
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 383
+    },
+    {
+      "level": 1,
+      "title": "Multiple Choice",
+      "page": 384
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 384
+    },
+    {
+      "level": 1,
+      "title": "Video Activity",
+      "page": 386
+    },
+    {
+      "level": 0,
+      "title": "Chapter 13 Statistical Analysis in Finance",
+      "page": 387
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 387
+    },
+    {
+      "level": 1,
+      "title": "Why It Matters",
+      "page": 387
+    },
+    {
+      "level": 1,
+      "title": "13.1 Measures of Center",
+      "page": 388
+    },
+    {
+      "level": 1,
+      "title": "13.2 Measures of Spread",
+      "page": 391
+    },
+    {
+      "level": 1,
+      "title": "13.3 Measures of Position",
+      "page": 396
+    },
+    {
+      "level": 1,
+      "title": "13.4 Statistical Distributions",
+      "page": 398
+    },
+    {
+      "level": 1,
+      "title": "13.5 Probability Distributions",
+      "page": 402
+    },
+    {
+      "level": 1,
+      "title": "13.6 Data Visualization and Graphical Displays",
+      "page": 406
+    },
+    {
+      "level": 1,
+      "title": "13.7 The R Statistical Analysis Tool",
+      "page": 411
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 417
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 418
+    },
+    {
+      "level": 1,
+      "title": "CFA Institute",
+      "page": 419
+    },
+    {
+      "level": 1,
+      "title": "Multiple Choice",
+      "page": 419
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 420
+    },
+    {
+      "level": 1,
+      "title": "Problems",
+      "page": 421
+    },
+    {
+      "level": 1,
+      "title": "Video Activity",
+      "page": 421
+    },
+    {
+      "level": 0,
+      "title": "Chapter 14 Regression Analysis in Finance",
+      "page": 423
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 423
+    },
+    {
+      "level": 1,
+      "title": "Why It Matters",
+      "page": 423
+    },
+    {
+      "level": 1,
+      "title": "14.1 Correlation Analysis",
+      "page": 424
+    },
+    {
+      "level": 1,
+      "title": "14.2 Linear Regression Analysis",
+      "page": 430
+    },
+    {
+      "level": 1,
+      "title": "14.3 Best-Fit Linear Model",
+      "page": 433
+    },
+    {
+      "level": 1,
+      "title": "14.4 Regression Applications in Finance",
+      "page": 437
+    },
+    {
+      "level": 1,
+      "title": "14.5 Predictions and Prediction Intervals",
+      "page": 440
+    },
+    {
+      "level": 1,
+      "title": "14.6 Use of R Statistical Analysis Tool for Regression Analysis",
+      "page": 444
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 448
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 448
+    },
+    {
+      "level": 1,
+      "title": "Multiple Choice",
+      "page": 449
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 450
+    },
+    {
+      "level": 1,
+      "title": "Problems",
+      "page": 451
+    },
+    {
+      "level": 1,
+      "title": "Video Activity",
+      "page": 452
+    },
+    {
+      "level": 0,
+      "title": "Chapter 15 How to Think about Investing",
+      "page": 455
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 455
+    },
+    {
+      "level": 1,
+      "title": "Why It Matters",
+      "page": 455
+    },
+    {
+      "level": 1,
+      "title": "15.1 Risk and Return to an Individual Asset",
+      "page": 456
+    },
+    {
+      "level": 1,
+      "title": "15.2 Risk and Return to Multiple Assets",
+      "page": 464
+    },
+    {
+      "level": 1,
+      "title": "15.3 The Capital Asset Pricing Model (CAPM)",
+      "page": 467
+    },
+    {
+      "level": 1,
+      "title": "15.4 Applications in Performance Measurement",
+      "page": 470
+    },
+    {
+      "level": 1,
+      "title": "15.5 Using Excel to Make Investment Decisions",
+      "page": 472
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 477
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 477
+    },
+    {
+      "level": 1,
+      "title": "CFA Institute",
+      "page": 478
+    },
+    {
+      "level": 1,
+      "title": "Multiple Choice",
+      "page": 478
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 479
+    },
+    {
+      "level": 1,
+      "title": "Problems",
+      "page": 480
+    },
+    {
+      "level": 1,
+      "title": "Video Activity",
+      "page": 481
+    },
+    {
+      "level": 0,
+      "title": "Chapter 16 How Companies Think about Investing",
+      "page": 483
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 483
+    },
+    {
+      "level": 1,
+      "title": "Why It Matters",
+      "page": 483
+    },
+    {
+      "level": 1,
+      "title": "16.1 Payback Period Method",
+      "page": 484
+    },
+    {
+      "level": 1,
+      "title": "16.2 Net Present Value (NPV) Method",
+      "page": 486
+    },
+    {
+      "level": 1,
+      "title": "16.3 Internal Rate of Return (IRR) Method",
+      "page": 490
+    },
+    {
+      "level": 1,
+      "title": "16.4 Alternative Methods",
+      "page": 492
+    },
+    {
+      "level": 1,
+      "title": "16.5 Choosing between Projects",
+      "page": 494
+    },
+    {
+      "level": 1,
+      "title": "16.6 Using Excel to Make Company Investment Decisions",
+      "page": 500
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 505
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 505
+    },
+    {
+      "level": 1,
+      "title": "CFA Institute",
+      "page": 506
+    },
+    {
+      "level": 1,
+      "title": "Multiple Choice",
+      "page": 506
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 507
+    },
+    {
+      "level": 1,
+      "title": "Problems",
+      "page": 507
+    },
+    {
+      "level": 1,
+      "title": "Video Activity",
+      "page": 508
+    },
+    {
+      "level": 0,
+      "title": "Chapter 17 How Firms Raise Capital",
+      "page": 509
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 509
+    },
+    {
+      "level": 1,
+      "title": "Why It Matters",
+      "page": 509
+    },
+    {
+      "level": 1,
+      "title": "17.1 The Concept of Capital Structure",
+      "page": 510
+    },
+    {
+      "level": 1,
+      "title": "17.2 The Costs of Debt and Equity Capital",
+      "page": 511
+    },
+    {
+      "level": 1,
+      "title": "17.3 Calculating the Weighted Average Cost of Capital",
+      "page": 514
+    },
+    {
+      "level": 1,
+      "title": "17.4 Capital Structure Choices",
+      "page": 518
+    },
+    {
+      "level": 1,
+      "title": "17.5 Optimal Capital Structure",
+      "page": 523
+    },
+    {
+      "level": 1,
+      "title": "17.6 Alternative Sources of Funds",
+      "page": 525
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 531
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 531
+    },
+    {
+      "level": 1,
+      "title": "CFA Institute",
+      "page": 532
+    },
+    {
+      "level": 1,
+      "title": "Multiple Choice",
+      "page": 532
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 534
+    },
+    {
+      "level": 1,
+      "title": "Problems",
+      "page": 534
+    },
+    {
+      "level": 1,
+      "title": "Video Activity",
+      "page": 534
+    },
+    {
+      "level": 0,
+      "title": "Chapter 18 Financial Forecasting",
+      "page": 537
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 537
+    },
+    {
+      "level": 1,
+      "title": "Why It Matters",
+      "page": 537
+    },
+    {
+      "level": 1,
+      "title": "18.1 The Importance of Forecasting",
+      "page": 538
+    },
+    {
+      "level": 1,
+      "title": "18.2 Forecasting Sales",
+      "page": 543
+    },
+    {
+      "level": 1,
+      "title": "18.3 Pro Forma Financials",
+      "page": 546
+    },
+    {
+      "level": 1,
+      "title": "18.4 Generating the Complete Forecast",
+      "page": 549
+    },
+    {
+      "level": 1,
+      "title": "18.5 Forecasting Cash Flow and Assessing the Value of Growth",
+      "page": 552
+    },
+    {
+      "level": 1,
+      "title": "18.6 Using Excel to Create the Long-Term Forecast",
+      "page": 556
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 561
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 561
+    },
+    {
+      "level": 1,
+      "title": "Multiple Choice",
+      "page": 562
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 563
+    },
+    {
+      "level": 1,
+      "title": "Problems",
+      "page": 563
+    },
+    {
+      "level": 1,
+      "title": "Video Activity",
+      "page": 565
+    },
+    {
+      "level": 0,
+      "title": "Chapter 19 The Importance of Trade Credit and Working Capital in Planning",
+      "page": 567
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 567
+    },
+    {
+      "level": 1,
+      "title": "Why It Matters",
+      "page": 567
+    },
+    {
+      "level": 1,
+      "title": "19.1 What Is Working Capital?",
+      "page": 568
+    },
+    {
+      "level": 1,
+      "title": "19.2 What Is Trade Credit?",
+      "page": 577
+    },
+    {
+      "level": 1,
+      "title": "19.3 Cash Management",
+      "page": 579
+    },
+    {
+      "level": 1,
+      "title": "19.4 Receivables Management",
+      "page": 581
+    },
+    {
+      "level": 1,
+      "title": "19.5 Inventory Management",
+      "page": 584
+    },
+    {
+      "level": 1,
+      "title": "19.6 Using Excel to Create the Short-Term Plan",
+      "page": 585
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 591
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 591
+    },
+    {
+      "level": 1,
+      "title": "Multiple Choice",
+      "page": 593
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 595
+    },
+    {
+      "level": 1,
+      "title": "Video Activity",
+      "page": 598
+    },
+    {
+      "level": 0,
+      "title": "Chapter 20 Risk Management and the Financial Manager",
+      "page": 599
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 599
+    },
+    {
+      "level": 1,
+      "title": "Why It Matters",
+      "page": 599
+    },
+    {
+      "level": 1,
+      "title": "20.1 The Importance of Risk Management",
+      "page": 600
+    },
+    {
+      "level": 1,
+      "title": "20.2 Commodity Price Risk",
+      "page": 602
+    },
+    {
+      "level": 1,
+      "title": "20.3 Exchange Rates and Risk",
+      "page": 604
+    },
+    {
+      "level": 1,
+      "title": "20.4 Interest Rate Risk",
+      "page": 614
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 618
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 618
+    },
+    {
+      "level": 1,
+      "title": "CFA Institute",
+      "page": 619
+    },
+    {
+      "level": 1,
+      "title": "Multiple Choice",
+      "page": 619
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 621
+    },
+    {
+      "level": 1,
+      "title": "Problems",
+      "page": 621
+    },
+    {
+      "level": 1,
+      "title": "Video Activity",
+      "page": 621
+    },
+    {
+      "level": 0,
+      "title": "Index",
+      "page": 623
+    }
+  ],
+  "description": "Designed to meet the scope and sequence of your course, Principles of Finance provides a strong foundation in financial applications using an innovative use-case approach to explore their role in business decision-making. An array of financial calculator and downloadable Microsoft Excel data exercises also engage students in experiential learning throughout. With flexible integration of technical instruction and data, this title prepares students for current practice and continual evolution. If you have encountered a white screen while accessing your OpenStax textbook, our developers suggest closing all of your OpenStax.org tabs and then loading the book again.",
+  "toc_source": "pdf_outline"
+}

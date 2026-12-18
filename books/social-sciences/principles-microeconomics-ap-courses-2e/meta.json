@@ -1,0 +1,898 @@
+{
+  "title": "Principles of Microeconomics for AP® Courses 2e",
+  "slug": "principles-microeconomics-ap-courses-2e",
+  "openstax_id": 188,
+  "language": "en",
+  "authors": [
+    "Craig Richardson",
+    "Ralph Sonenshine",
+    "Diane Keenan",
+    "Dan MacDonald",
+    "Steven A. Greenlaw",
+    "David Shapiro",
+    "Eric Dodge",
+    "Cynthia Gamez",
+    "Andres Jauregui",
+    "Amyaz Moledina"
+  ],
+  "subjects": [
+    "Social Sciences"
+  ],
+  "primary_subject": "Social Sciences",
+  "k12_subjects": [
+    {
+      "category": "Social Studies",
+      "name": "Economics"
+    },
+    {
+      "category": "College Readiness",
+      "name": "College Success"
+    }
+  ],
+  "cte_pathways": [],
+  "book_state": "retired",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_from_pdf": "CC BY 4.0",
+  "isbn_digital": "978-1-947172-45-6",
+  "isbn_print": "978-1-947172-44-9",
+  "official_web_url": "https://openstax.org/details/books/principles-microeconomics-ap-courses-2e",
+  "online_reader_url": "https://openstax.org/books/principles-microeconomics-ap-courses-2e/pages/1-introduction",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/APMicroeconomics2e-OP_0CGY3xk.pdf",
+  "pdf_filename": "principles-microeconomics-ap-courses-2e.pdf",
+  "pdf_bytes": 30894376,
+  "page_count": 575,
+  "word_count": 278079,
+  "text_paths": [
+    "books/social-sciences/principles-microeconomics-ap-courses-2e/text.txt"
+  ],
+  "markdown_paths": [
+    "books/social-sciences/principles-microeconomics-ap-courses-2e/book.md"
+  ],
+  "chapters": [
+    "Chapter 1. Welcome to Economics!",
+    "Chapter 2. Choice in a World of Scarcity",
+    "Chapter 3. Demand and Supply",
+    "Chapter 4. Labor and Financial Markets",
+    "Chapter 5. Elasticity",
+    "Chapter 6. Consumer Choices",
+    "Chapter 7. Production, Costs and Industry Structure",
+    "Chapter 8. Perfect Competition",
+    "Chapter 9. Monopoly",
+    "Chapter 10. Monopolistic Competition and Oligopoly",
+    "Chapter 11. Monopoly and Antitrust Policy",
+    "Chapter 12. Environmental Protection and Negative Externalities",
+    "Chapter 13. Positive Externalities and Public Goods",
+    "Chapter 14. Poverty and Economic Inequality",
+    "Chapter 15. Labor Markets and Income",
+    "Chapter 16. Information, Risk, and Insurance",
+    "Chapter 17. Financial Markets",
+    "Chapter 18. Public Economy",
+    "Chapter 19. International Trade",
+    "Chapter 20. Globalization and Protectionism"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Principles of Microeconomics for AP® Courses 2e",
+      "page": 3
+    },
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 9
+    },
+    {
+      "level": 1,
+      "title": "1. About OpenStax",
+      "page": 9
+    },
+    {
+      "level": 1,
+      "title": "2. About OpenStax resources",
+      "page": 9
+    },
+    {
+      "level": 1,
+      "title": "3. About Principles of Microeconomics for AP® Courses 2e",
+      "page": 9
+    },
+    {
+      "level": 1,
+      "title": "4. Additional resources",
+      "page": 13
+    },
+    {
+      "level": 1,
+      "title": "5. About the authors",
+      "page": 14
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1. Welcome to Economics!",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "1.1. What Is Economics, and Why Is It Important?*",
+      "page": 18
+    },
+    {
+      "level": 1,
+      "title": "1.2. Microeconomics and Macroeconomics*",
+      "page": 22
+    },
+    {
+      "level": 1,
+      "title": "1.3. How Economists Use Theories and Models to Understand Economic Issues*",
+      "page": 23
+    },
+    {
+      "level": 1,
+      "title": "1.4. How To Organize Economies: An Overview of Economic Systems*",
+      "page": 26
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 31
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2. Choice in a World of Scarcity",
+      "page": 35
+    },
+    {
+      "level": 1,
+      "title": "2.1. How Individuals Make Choices Based on Their Budget Constraint*",
+      "page": 36
+    },
+    {
+      "level": 1,
+      "title": "2.2. The Production Possibilities Frontier and Social Choices*",
+      "page": 41
+    },
+    {
+      "level": 1,
+      "title": "2.3. Confronting Objections to the Economic Approach*",
+      "page": 46
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 50
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3. Demand and Supply",
+      "page": 53
+    },
+    {
+      "level": 1,
+      "title": "3.1. Demand, Supply, and Equilibrium in Markets for Goods and Services*",
+      "page": 54
+    },
+    {
+      "level": 1,
+      "title": "3.2. Shifts in Demand and Supply for Goods and Services*",
+      "page": 60
+    },
+    {
+      "level": 1,
+      "title": "3.3. Changes in Equilibrium Price and Quantity: The Four-Step Process*",
+      "page": 69
+    },
+    {
+      "level": 1,
+      "title": "3.4. Price Ceilings and Price Floors*",
+      "page": 75
+    },
+    {
+      "level": 1,
+      "title": "3.5. Demand, Supply, and Efficiency*",
+      "page": 79
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 83
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4. Labor and Financial Markets",
+      "page": 91
+    },
+    {
+      "level": 1,
+      "title": "4.1. Demand and Supply at Work in Labor Markets*",
+      "page": 92
+    },
+    {
+      "level": 1,
+      "title": "4.2. Demand and Supply in Financial Markets*",
+      "page": 100
+    },
+    {
+      "level": 1,
+      "title": "4.3. The Market System as an Efficient Mechanism for Information*",
+      "page": 106
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 111
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5. Elasticity",
+      "page": 115
+    },
+    {
+      "level": 1,
+      "title": "5.1. Price Elasticity of Demand and Price Elasticity of Supply*",
+      "page": 116
+    },
+    {
+      "level": 1,
+      "title": "5.2. Polar Cases of Elasticity and Constant Elasticity*",
+      "page": 121
+    },
+    {
+      "level": 1,
+      "title": "5.3. Elasticity and Pricing*",
+      "page": 123
+    },
+    {
+      "level": 1,
+      "title": "5.4. Elasticity in Areas Other Than Price*",
+      "page": 131
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 135
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6. Consumer Choices",
+      "page": 141
+    },
+    {
+      "level": 1,
+      "title": "6.1. Consumption Choices*",
+      "page": 142
+    },
+    {
+      "level": 1,
+      "title": "6.2. How Changes in Income and Prices Affect Consumption Choices*",
+      "page": 149
+    },
+    {
+      "level": 1,
+      "title": "6.3. Labor-Leisure Choices*",
+      "page": 154
+    },
+    {
+      "level": 1,
+      "title": "6.4. Intertemporal Choices in Financial Capital Markets*",
+      "page": 159
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 166
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7. Production, Costs and Industry Structure",
+      "page": 171
+    },
+    {
+      "level": 1,
+      "title": "7.1. Explicit and Implicit Costs, and Accounting and Economic Profit*",
+      "page": 173
+    },
+    {
+      "level": 1,
+      "title": "7.2. Production in the Short Run*",
+      "page": 174
+    },
+    {
+      "level": 1,
+      "title": "7.3. Costs in the Short Run*",
+      "page": 180
+    },
+    {
+      "level": 1,
+      "title": "7.4. Production in the Long Run*",
+      "page": 187
+    },
+    {
+      "level": 1,
+      "title": "7.5. Costs in the Long Run*",
+      "page": 188
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 197
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8. Perfect Competition",
+      "page": 203
+    },
+    {
+      "level": 1,
+      "title": "8.1. Perfect Competition and Why It Matters*",
+      "page": 204
+    },
+    {
+      "level": 1,
+      "title": "8.2. How Perfectly Competitive Firms Make Output Decisions*",
+      "page": 205
+    },
+    {
+      "level": 1,
+      "title": "8.3. Entry and Exit Decisions in the Long Run*",
+      "page": 220
+    },
+    {
+      "level": 1,
+      "title": "8.4. Efficiency in Perfectly Competitive Markets*",
+      "page": 222
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 225
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9. Monopoly",
+      "page": 231
+    },
+    {
+      "level": 1,
+      "title": "9.1. How Monopolies Form: Barriers to Entry*",
+      "page": 232
+    },
+    {
+      "level": 1,
+      "title": "9.2. How a Profit-Maximizing Monopoly Chooses Output and Price*",
+      "page": 236
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 247
+    },
+    {
+      "level": 0,
+      "title": "Chapter 10. Monopolistic Competition and Oligopoly",
+      "page": 251
+    },
+    {
+      "level": 1,
+      "title": "10.1. Monopolistic Competition*",
+      "page": 252
+    },
+    {
+      "level": 1,
+      "title": "10.2. Oligopoly*",
+      "page": 260
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 266
+    },
+    {
+      "level": 0,
+      "title": "Chapter 11. Monopoly and Antitrust Policy",
+      "page": 271
+    },
+    {
+      "level": 1,
+      "title": "11.1. Corporate Mergers*",
+      "page": 272
+    },
+    {
+      "level": 1,
+      "title": "11.2. Regulating Anticompetitive Behavior*",
+      "page": 278
+    },
+    {
+      "level": 1,
+      "title": "11.3. Regulating Natural Monopolies*",
+      "page": 280
+    },
+    {
+      "level": 1,
+      "title": "11.4. The Great Deregulation Experiment*",
+      "page": 283
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 286
+    },
+    {
+      "level": 0,
+      "title": "Chapter 12. Environmental Protection and Negative Externalities",
+      "page": 291
+    },
+    {
+      "level": 1,
+      "title": "12.1. The Economics of Pollution*",
+      "page": 292
+    },
+    {
+      "level": 1,
+      "title": "12.2. Command-and-Control Regulation*",
+      "page": 296
+    },
+    {
+      "level": 1,
+      "title": "12.3. Market-Oriented Environmental Tools*",
+      "page": 297
+    },
+    {
+      "level": 1,
+      "title": "12.4. The Benefits and Costs of U.S. Environmental Laws*",
+      "page": 301
+    },
+    {
+      "level": 1,
+      "title": "12.5. International Environmental Issues*",
+      "page": 304
+    },
+    {
+      "level": 1,
+      "title": "12.6. The Tradeoff between Economic Output and Environmental Protection*",
+      "page": 305
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 307
+    },
+    {
+      "level": 0,
+      "title": "Chapter 13. Positive Externalities and Public Goods",
+      "page": 317
+    },
+    {
+      "level": 1,
+      "title": "13.1. Why the Private Sector Underinvests in Innovation*",
+      "page": 319
+    },
+    {
+      "level": 1,
+      "title": "13.2. How Governments Can Encourage Innovation*",
+      "page": 322
+    },
+    {
+      "level": 1,
+      "title": "13.3. Public Goods*",
+      "page": 325
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 330
+    },
+    {
+      "level": 0,
+      "title": "Chapter 14. Poverty and Economic Inequality",
+      "page": 335
+    },
+    {
+      "level": 1,
+      "title": "14.1. Drawing the Poverty Line*",
+      "page": 336
+    },
+    {
+      "level": 1,
+      "title": "14.2. The Poverty Trap*",
+      "page": 339
+    },
+    {
+      "level": 1,
+      "title": "14.3. The Safety Net*",
+      "page": 342
+    },
+    {
+      "level": 1,
+      "title": "14.4. Income Inequality: Measurement and Causes*",
+      "page": 346
+    },
+    {
+      "level": 1,
+      "title": "14.5. Government Policies to Reduce Income Inequality*",
+      "page": 352
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 357
+    },
+    {
+      "level": 0,
+      "title": "Chapter 15. Labor Markets and Income",
+      "page": 363
+    },
+    {
+      "level": 1,
+      "title": "15.1. Market Power on the Supply Side of Labor Markets: Unions*",
+      "page": 364
+    },
+    {
+      "level": 1,
+      "title": "15.2. Employment Discrimination*",
+      "page": 371
+    },
+    {
+      "level": 1,
+      "title": "15.3. Immigration*",
+      "page": 377
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 381
+    },
+    {
+      "level": 0,
+      "title": "Chapter 16. Information, Risk, and Insurance",
+      "page": 385
+    },
+    {
+      "level": 1,
+      "title": "16.1. The Problem of Imperfect Information and Asymmetric Information*",
+      "page": 386
+    },
+    {
+      "level": 1,
+      "title": "16.2. Insurance and Imperfect Information*",
+      "page": 392
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 400
+    },
+    {
+      "level": 0,
+      "title": "Chapter 17. Financial Markets",
+      "page": 405
+    },
+    {
+      "level": 1,
+      "title": "17.1. How Businesses Raise Financial Capital*",
+      "page": 407
+    },
+    {
+      "level": 1,
+      "title": "17.2. How Households Supply Financial Capital*",
+      "page": 410
+    },
+    {
+      "level": 1,
+      "title": "17.3. How to Accumulate Personal Wealth*",
+      "page": 422
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 427
+    },
+    {
+      "level": 0,
+      "title": "Chapter 18. Public Economy",
+      "page": 433
+    },
+    {
+      "level": 1,
+      "title": "18.1. Voter Participation and Costs of Elections*",
+      "page": 434
+    },
+    {
+      "level": 1,
+      "title": "18.2. Special Interest Politics*",
+      "page": 436
+    },
+    {
+      "level": 1,
+      "title": "18.3. Flaws in the Democratic System of Government*",
+      "page": 439
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 444
+    },
+    {
+      "level": 0,
+      "title": "Chapter 19. International Trade",
+      "page": 447
+    },
+    {
+      "level": 1,
+      "title": "19.1. What Happens When a Country Has an Absolute Advantage in All Goods*",
+      "page": 448
+    },
+    {
+      "level": 1,
+      "title": "19.2. Intra-industry Trade between Similar Economies*",
+      "page": 453
+    },
+    {
+      "level": 1,
+      "title": "19.3. The Benefits of Reducing Barriers to International Trade*",
+      "page": 456
+    },
+    {
+      "level": 1,
+      "title": "19.4. What Happens When a Country Has an Absolute Advantage in All Goods*",
+      "page": 458
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 463
+    },
+    {
+      "level": 0,
+      "title": "Chapter 20. Globalization and Protectionism",
+      "page": 469
+    },
+    {
+      "level": 1,
+      "title": "20.1. Protectionism: An Indirect Subsidy from Consumers to Producers*",
+      "page": 470
+    },
+    {
+      "level": 1,
+      "title": "20.2. International Trade and Its Effects on Jobs, Wages, and Working Conditions*",
+      "page": 477
+    },
+    {
+      "level": 1,
+      "title": "20.3. Arguments in Support of Restricting Imports*",
+      "page": 480
+    },
+    {
+      "level": 1,
+      "title": "20.4. How Governments Enact Trade Policy: Globally, Regionally, and Nationally*",
+      "page": 485
+    },
+    {
+      "level": 1,
+      "title": "20.5. The Tradeoffs of Trade Policy*",
+      "page": 489
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 492
+    },
+    {
+      "level": 0,
+      "title": "Appendix A. The Use of Mathematics in Principles of Economics*",
+      "page": 497
+    },
+    {
+      "level": 1,
+      "title": "A.1. Algebraic Models",
+      "page": 497
+    },
+    {
+      "level": 1,
+      "title": "A.2. Growth Rates",
+      "page": 501
+    },
+    {
+      "level": 1,
+      "title": "A.3. Displaying Data Graphically and Interpreting the Graph",
+      "page": 501
+    },
+    {
+      "level": 1,
+      "title": "A.4. Key Concepts and Summary",
+      "page": 512
+    },
+    {
+      "level": 1,
+      "title": "A.5. Review Questions",
+      "page": 512
+    },
+    {
+      "level": 0,
+      "title": "Appendix B. Indifference Curves*",
+      "page": 513
+    },
+    {
+      "level": 1,
+      "title": "B.1. What Is an Indifference Curve?",
+      "page": 513
+    },
+    {
+      "level": 1,
+      "title": "B.2. Utility-Maximizing with Indifference Curves",
+      "page": 515
+    },
+    {
+      "level": 1,
+      "title": "B.3. Changes in Income",
+      "page": 516
+    },
+    {
+      "level": 1,
+      "title": "B.4. Responses to Price Changes: Substitution and Income Effects",
+      "page": 517
+    },
+    {
+      "level": 1,
+      "title": "B.5. Indifference Curves with Labor-Leisure and Intertemporal Choices",
+      "page": 518
+    },
+    {
+      "level": 1,
+      "title": "B.6. Sketching Substitution and Income Effects",
+      "page": 521
+    },
+    {
+      "level": 1,
+      "title": "B.7. Key Concepts and Summary",
+      "page": 524
+    },
+    {
+      "level": 1,
+      "title": "B.8. Review Questions",
+      "page": 525
+    },
+    {
+      "level": 0,
+      "title": "Appendix C. Present Discounted Value*",
+      "page": 527
+    },
+    {
+      "level": 1,
+      "title": "C.1. Applying Present Discounted Value to a Stock",
+      "page": 527
+    },
+    {
+      "level": 1,
+      "title": "C.2. Applying Present Discounted Value to a Bond",
+      "page": 528
+    },
+    {
+      "level": 1,
+      "title": "C.3. Other Applications",
+      "page": 528
+    },
+    {
+      "level": 0,
+      "title": "Solutions",
+      "page": 531
+    },
+    {
+      "level": 1,
+      "title": "Chapter 1",
+      "page": 531
+    },
+    {
+      "level": 1,
+      "title": "Chapter 2",
+      "page": 531
+    },
+    {
+      "level": 1,
+      "title": "Chapter 3",
+      "page": 532
+    },
+    {
+      "level": 1,
+      "title": "Chapter 4",
+      "page": 534
+    },
+    {
+      "level": 1,
+      "title": "Chapter 5",
+      "page": 537
+    },
+    {
+      "level": 1,
+      "title": "Chapter 6",
+      "page": 539
+    },
+    {
+      "level": 1,
+      "title": "Chapter 7",
+      "page": 542
+    },
+    {
+      "level": 1,
+      "title": "Chapter 8",
+      "page": 543
+    },
+    {
+      "level": 1,
+      "title": "Chapter 9",
+      "page": 544
+    },
+    {
+      "level": 1,
+      "title": "Chapter 10",
+      "page": 544
+    },
+    {
+      "level": 1,
+      "title": "Chapter 11",
+      "page": 545
+    },
+    {
+      "level": 1,
+      "title": "Chapter 12",
+      "page": 546
+    },
+    {
+      "level": 1,
+      "title": "Chapter 13",
+      "page": 550
+    },
+    {
+      "level": 1,
+      "title": "Chapter 14",
+      "page": 551
+    },
+    {
+      "level": 1,
+      "title": "Chapter 15",
+      "page": 555
+    },
+    {
+      "level": 1,
+      "title": "Chapter 16",
+      "page": 556
+    },
+    {
+      "level": 1,
+      "title": "Chapter 17",
+      "page": 556
+    },
+    {
+      "level": 1,
+      "title": "Chapter 18",
+      "page": 557
+    },
+    {
+      "level": 1,
+      "title": "Chapter 19",
+      "page": 557
+    },
+    {
+      "level": 1,
+      "title": "Chapter 20",
+      "page": 559
+    },
+    {
+      "level": 0,
+      "title": "References",
+      "page": 561
+    },
+    {
+      "level": 1,
+      "title": "Index",
+      "page": 571
+    },
+    {
+      "level": 0,
+      "title": "Blank Page",
+      "page": 2
+    }
+  ],
+  "description": "Principles of Microeconomics for AP® Courses 2e covers the scope and sequence requirements for an Advanced Placement® microeconomics course and is listed on the College Board’s AP® example textbook list. The second edition includes many current examples and recent data from FRED (Federal Reserve Economic Data), which are presented in a politically equitable way. The outcome is a balanced approach to the theory and application of economics concepts.The second edition was developed with significant feedback from current users. In nearly all chapters, it follows the same basic structure of the first edition. General descriptions of the edits are provided in the preface, and a chapter-by-chapter transition guide is available for instructors. The first edition of Principles of Microeconomics for AP® Courses by OpenStax is available in web view here.",
+  "toc_source": "pdf_outline"
+}

@@ -1,0 +1,1190 @@
+{
+  "title": "Introduction to Political Science",
+  "slug": "introduction-political-science",
+  "openstax_id": 598,
+  "language": "en",
+  "authors": [
+    "Mark Carl Rom",
+    "Masaki Hidaka",
+    "Rachel Bzostek Walker",
+    "Emilia B. Carvalho",
+    "Rebecca Eissler",
+    "Terri Susan Fine",
+    "Cassandra Khatri",
+    "Timothy Lim",
+    "Brenda Norton",
+    "Robert Postic",
+    "Joseph Prud’homme",
+    "Shyam Krishnan Sriram",
+    "Victoria Williams"
+  ],
+  "subjects": [
+    "Social Sciences"
+  ],
+  "primary_subject": "Social Sciences",
+  "k12_subjects": [
+    {
+      "category": "Career and Technical Education",
+      "name": "Career & Technical Education"
+    }
+  ],
+  "cte_pathways": [
+    "Career & Technical Education"
+  ],
+  "book_state": "live",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY-NC-SA 4.0",
+  "isbn_digital": "978-1-951693-56-5",
+  "isbn_print": "978-1-711470-68-9",
+  "official_web_url": "https://openstax.org/details/books/introduction-political-science",
+  "online_reader_url": "https://openstax.org/books/introduction-political-science/pages/1-introduction",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/Introduction_to_Political_Science_-_WEB.pdf",
+  "pdf_filename": "introduction-political-science.pdf",
+  "pdf_bytes": 78449891,
+  "page_count": 643,
+  "word_count": 300225,
+  "text_paths": [
+    "books/social-sciences/introduction-political-science/text.txt"
+  ],
+  "markdown_paths": [
+    "books/social-sciences/introduction-political-science/book.md"
+  ],
+  "chapters": [
+    "Chapter 1 What Is Politics and What Is Political Science?",
+    "Chapter 2 Political Behavior Is Human Behavior",
+    "Chapter 3 Political Ideology",
+    "Chapter 4 Civil Liberties",
+    "Chapter 5 Political Participation and Public Opinion",
+    "Chapter 6 The Fundamentals of Group Political Activity",
+    "Chapter 7 Civil Rights",
+    "Chapter 8 Interest Groups, Political Parties, and Elections",
+    "Chapter 9 Legislatures",
+    "Chapter 10 Executives, Cabinets, and Bureaucracies",
+    "Chapter 11 Courts and Law",
+    "Chapter 12 The Media",
+    "Chapter 13 Governing Regimes",
+    "Chapter 14 International Relations",
+    "Chapter 15 International Law and International Organizations",
+    "Chapter 16 International Political Economy"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contents",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 13
+    },
+    {
+      "level": 1,
+      "title": "About OpenStax",
+      "page": 13
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1 What Is Politics and What Is Political Science?",
+      "page": 21
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 21
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 21
+    },
+    {
+      "level": 1,
+      "title": "1.1 Defining Politics: Who Gets What, When, Where, How, and Why?",
+      "page": 23
+    },
+    {
+      "level": 1,
+      "title": "1.2 Public Policy, Public Interest, and Power",
+      "page": 27
+    },
+    {
+      "level": 1,
+      "title": "1.3 Political Science: The Systematic Study of Politics",
+      "page": 32
+    },
+    {
+      "level": 1,
+      "title": "1.4 Normative Political Science",
+      "page": 34
+    },
+    {
+      "level": 1,
+      "title": "1.5 Empirical Political Science",
+      "page": 36
+    },
+    {
+      "level": 1,
+      "title": "1.6 Individuals, Groups, Institutions, and International Relations",
+      "page": 40
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 45
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 46
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 47
+    },
+    {
+      "level": 1,
+      "title": "Suggested Readings",
+      "page": 50
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2 Political Behavior Is Human Behavior",
+      "page": 51
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 51
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 51
+    },
+    {
+      "level": 1,
+      "title": "2.1 What Goals Should We Seek in Politics?",
+      "page": 52
+    },
+    {
+      "level": 1,
+      "title": "2.2 Why Do Humans Make the Political Choices That They Do?",
+      "page": 63
+    },
+    {
+      "level": 1,
+      "title": "2.3 Human Behavior Is Partially Predictable",
+      "page": 70
+    },
+    {
+      "level": 1,
+      "title": "2.4 The Importance of Context for Political Decisions",
+      "page": 74
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 77
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 78
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 79
+    },
+    {
+      "level": 1,
+      "title": "Suggested Readings",
+      "page": 80
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3 Political Ideology",
+      "page": 81
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 81
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 81
+    },
+    {
+      "level": 1,
+      "title": "3.1 The Classical Origins of Western Political Ideologies",
+      "page": 82
+    },
+    {
+      "level": 1,
+      "title": "3.2 The Laws of Nature and the Social Contract",
+      "page": 84
+    },
+    {
+      "level": 1,
+      "title": "3.3 The Development of Varieties of Liberalism",
+      "page": 88
+    },
+    {
+      "level": 1,
+      "title": "3.4 Nationalism, Communism, Fascism, and Authoritarianism",
+      "page": 90
+    },
+    {
+      "level": 1,
+      "title": "3.5 Contemporary Democratic Liberalism",
+      "page": 96
+    },
+    {
+      "level": 1,
+      "title": "3.6 Contemporary Ideologies Further to the Political Left",
+      "page": 100
+    },
+    {
+      "level": 1,
+      "title": "3.7 Contemporary Ideologies Further to the Political Right",
+      "page": 107
+    },
+    {
+      "level": 1,
+      "title": "3.8 Political Ideologies That Reject Political Ideology: Scientific Socialism, Burkeanism, and Religious Extremism",
+      "page": 111
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 113
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 114
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 116
+    },
+    {
+      "level": 1,
+      "title": "Suggested Readings",
+      "page": 118
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4 Civil Liberties",
+      "page": 121
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 121
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 121
+    },
+    {
+      "level": 1,
+      "title": "4.1 The Freedom of the Individual",
+      "page": 122
+    },
+    {
+      "level": 1,
+      "title": "4.2 Constitutions and Individual Liberties",
+      "page": 126
+    },
+    {
+      "level": 1,
+      "title": "4.3 The Right to Privacy, Self-Determination, and the Freedom of Ideas",
+      "page": 131
+    },
+    {
+      "level": 1,
+      "title": "4.4 Freedom of Movement",
+      "page": 140
+    },
+    {
+      "level": 1,
+      "title": "4.5 The Rights of the Accused",
+      "page": 142
+    },
+    {
+      "level": 1,
+      "title": "4.6 The Right to a Healthy Environment",
+      "page": 143
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 145
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 146
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 147
+    },
+    {
+      "level": 1,
+      "title": "Suggested Readings",
+      "page": 149
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5 Political Participation and Public Opinion",
+      "page": 151
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 151
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 151
+    },
+    {
+      "level": 1,
+      "title": "5.1 What Is Political Participation?",
+      "page": 152
+    },
+    {
+      "level": 1,
+      "title": "5.2 What Limits Voter Participation in the United States?",
+      "page": 156
+    },
+    {
+      "level": 1,
+      "title": "5.3 How Do Individuals Participate Other Than Voting?",
+      "page": 161
+    },
+    {
+      "level": 1,
+      "title": "5.4 What Is Public Opinion and Where Does It Come From?",
+      "page": 170
+    },
+    {
+      "level": 1,
+      "title": "5.5 How Do We Measure Public Opinion?",
+      "page": 172
+    },
+    {
+      "level": 1,
+      "title": "5.6 Why Is Public Opinion Important?",
+      "page": 175
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 178
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 179
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 180
+    },
+    {
+      "level": 1,
+      "title": "Suggested Readings",
+      "page": 182
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6 The Fundamentals of Group Political Activity",
+      "page": 183
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 183
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 183
+    },
+    {
+      "level": 1,
+      "title": "6.1 Political Socialization: The Ways People Become Political",
+      "page": 185
+    },
+    {
+      "level": 1,
+      "title": "6.2 Political Culture: How People Express Their Political Identity",
+      "page": 190
+    },
+    {
+      "level": 1,
+      "title": "6.3 Collective Dilemmas: Making Group Decisions",
+      "page": 195
+    },
+    {
+      "level": 1,
+      "title": "6.4 Collective Action Problems: The Problem of Incentives",
+      "page": 201
+    },
+    {
+      "level": 1,
+      "title": "6.5 Resolving Collective Action Problems",
+      "page": 205
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 212
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 213
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 214
+    },
+    {
+      "level": 1,
+      "title": "Suggested Readings",
+      "page": 215
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7 Civil Rights",
+      "page": 217
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 217
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 217
+    },
+    {
+      "level": 1,
+      "title": "7.1 Civil Rights and Constitutionalism",
+      "page": 218
+    },
+    {
+      "level": 1,
+      "title": "7.2 Political Culture and Majority-Minority Relations",
+      "page": 221
+    },
+    {
+      "level": 1,
+      "title": "7.3 Civil Rights Abuses",
+      "page": 224
+    },
+    {
+      "level": 1,
+      "title": "7.4 Civil Rights Movements",
+      "page": 232
+    },
+    {
+      "level": 1,
+      "title": "7.5 How Do Governments Bring About Civil Rights Change?",
+      "page": 238
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 245
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 246
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 247
+    },
+    {
+      "level": 1,
+      "title": "Suggested Readings",
+      "page": 249
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8 Interest Groups, Political Parties, and Elections",
+      "page": 251
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 251
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 251
+    },
+    {
+      "level": 1,
+      "title": "8.1 What Is an Interest Group?",
+      "page": 252
+    },
+    {
+      "level": 1,
+      "title": "8.2 What Are the Pros and Cons of Interest Groups?",
+      "page": 255
+    },
+    {
+      "level": 1,
+      "title": "8.3 Political Parties",
+      "page": 259
+    },
+    {
+      "level": 1,
+      "title": "8.4 What Are the Limits of Parties?",
+      "page": 262
+    },
+    {
+      "level": 1,
+      "title": "8.5 What Are Elections and Who Participates?",
+      "page": 264
+    },
+    {
+      "level": 1,
+      "title": "8.6 How Do People Participate in Elections?",
+      "page": 269
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 274
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 275
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 277
+    },
+    {
+      "level": 1,
+      "title": "Suggested Readings",
+      "page": 280
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9 Legislatures",
+      "page": 281
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 281
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 281
+    },
+    {
+      "level": 1,
+      "title": "9.1 What Do Legislatures Do?",
+      "page": 282
+    },
+    {
+      "level": 1,
+      "title": "9.2 What Is the Difference between Parliamentary and Presidential Systems?",
+      "page": 296
+    },
+    {
+      "level": 1,
+      "title": "9.3 What Is the Difference between Unicameral and Bicameral Systems?",
+      "page": 302
+    },
+    {
+      "level": 1,
+      "title": "9.4 The Decline of Legislative Influence",
+      "page": 304
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 308
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 308
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 310
+    },
+    {
+      "level": 1,
+      "title": "Suggested Readings",
+      "page": 312
+    },
+    {
+      "level": 0,
+      "title": "Chapter 10 Executives, Cabinets, and Bureaucracies",
+      "page": 313
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 313
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 313
+    },
+    {
+      "level": 1,
+      "title": "10.1 Democracies: Parliamentary, Presidential, and Semi-Presidential Regimes",
+      "page": 314
+    },
+    {
+      "level": 1,
+      "title": "10.2 The Executive in Presidential Regimes",
+      "page": 318
+    },
+    {
+      "level": 1,
+      "title": "10.3 The Executive in Parliamentary Regimes",
+      "page": 322
+    },
+    {
+      "level": 1,
+      "title": "10.4 Advantages, Disadvantages, and Challenges of Presidential and Parliamentary Regimes",
+      "page": 324
+    },
+    {
+      "level": 1,
+      "title": "10.5 Semi-Presidential Regimes",
+      "page": 328
+    },
+    {
+      "level": 1,
+      "title": "10.6 How Do Cabinets Function in Presidential and Parliamentary Regimes?",
+      "page": 331
+    },
+    {
+      "level": 1,
+      "title": "10.7 What Are the Purpose and Function of Bureaucracies?",
+      "page": 335
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 342
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 343
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 344
+    },
+    {
+      "level": 1,
+      "title": "Suggested Readings",
+      "page": 350
+    },
+    {
+      "level": 0,
+      "title": "Chapter 11 Courts and Law",
+      "page": 351
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 351
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 351
+    },
+    {
+      "level": 1,
+      "title": "11.1 What Is the Judiciary?",
+      "page": 352
+    },
+    {
+      "level": 1,
+      "title": "11.2 How Does the Judiciary Take Action?",
+      "page": 358
+    },
+    {
+      "level": 1,
+      "title": "11.3 Types of Legal Systems around the World",
+      "page": 361
+    },
+    {
+      "level": 1,
+      "title": "11.4 Criminal versus Civil Laws",
+      "page": 366
+    },
+    {
+      "level": 1,
+      "title": "11.5 Due Process and Judicial Fairness",
+      "page": 376
+    },
+    {
+      "level": 1,
+      "title": "11.6 Judicial Review versus Executive Sovereignty",
+      "page": 380
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 382
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 384
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 385
+    },
+    {
+      "level": 1,
+      "title": "Suggested Readings",
+      "page": 388
+    },
+    {
+      "level": 0,
+      "title": "Chapter 12 The Media",
+      "page": 389
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 389
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 389
+    },
+    {
+      "level": 1,
+      "title": "12.1 The Media as a Political Institution: Why Does It Matter?",
+      "page": 390
+    },
+    {
+      "level": 1,
+      "title": "12.2 Types of Media and the Changing Media Landscape",
+      "page": 396
+    },
+    {
+      "level": 1,
+      "title": "12.3 How Do Media and Elections Interact?",
+      "page": 402
+    },
+    {
+      "level": 1,
+      "title": "12.4 The Internet and Social Media",
+      "page": 407
+    },
+    {
+      "level": 1,
+      "title": "12.5 Declining Global Trust in the Media",
+      "page": 412
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 416
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 417
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 418
+    },
+    {
+      "level": 1,
+      "title": "Suggested Readings",
+      "page": 419
+    },
+    {
+      "level": 0,
+      "title": "Chapter 13 Governing Regimes",
+      "page": 421
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 421
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 421
+    },
+    {
+      "level": 1,
+      "title": "13.1 Contemporary Government Regimes: Power, Legitimacy, and Authority",
+      "page": 422
+    },
+    {
+      "level": 1,
+      "title": "13.2 Categorizing Contemporary Regimes",
+      "page": 434
+    },
+    {
+      "level": 1,
+      "title": "13.3 Recent Trends: Illiberal Representative Regimes",
+      "page": 443
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 445
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 446
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 447
+    },
+    {
+      "level": 1,
+      "title": "Suggested Readings",
+      "page": 449
+    },
+    {
+      "level": 0,
+      "title": "Chapter 14 International Relations",
+      "page": 451
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 451
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 451
+    },
+    {
+      "level": 1,
+      "title": "14.1 What Is Power, and How Do We Measure It?",
+      "page": 452
+    },
+    {
+      "level": 1,
+      "title": "14.2 Understanding the Different Types of Actors in the International System",
+      "page": 456
+    },
+    {
+      "level": 1,
+      "title": "14.3 Sovereignty and Anarchy",
+      "page": 459
+    },
+    {
+      "level": 1,
+      "title": "14.4 Using Levels of Analysis to Understand Conflict",
+      "page": 461
+    },
+    {
+      "level": 1,
+      "title": "14.5 The Realist Worldview",
+      "page": 465
+    },
+    {
+      "level": 1,
+      "title": "14.6 The Liberal and Social Worldview",
+      "page": 470
+    },
+    {
+      "level": 1,
+      "title": "14.7 Critical Worldviews",
+      "page": 473
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 476
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 477
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 478
+    },
+    {
+      "level": 1,
+      "title": "Suggested Readings",
+      "page": 481
+    },
+    {
+      "level": 0,
+      "title": "Chapter 15 International Law and International Organizations",
+      "page": 483
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 483
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 483
+    },
+    {
+      "level": 1,
+      "title": "15.1 The Problem of Global Governance",
+      "page": 484
+    },
+    {
+      "level": 1,
+      "title": "15.2 International Law",
+      "page": 485
+    },
+    {
+      "level": 1,
+      "title": "15.3 The United Nations and Global Intergovernmental Organizations (IGOs)",
+      "page": 489
+    },
+    {
+      "level": 1,
+      "title": "15.4 How Do Regional IGOs Contribute to Global Governance?",
+      "page": 496
+    },
+    {
+      "level": 1,
+      "title": "15.5 Non-state Actors: Nongovernmental Organizations (NGOs)",
+      "page": 503
+    },
+    {
+      "level": 1,
+      "title": "15.6 Non-state Actors beyond NGOs",
+      "page": 507
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 515
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 515
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 516
+    },
+    {
+      "level": 1,
+      "title": "Suggested Readings",
+      "page": 520
+    },
+    {
+      "level": 0,
+      "title": "Chapter 16 International Political Economy",
+      "page": 521
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 521
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 521
+    },
+    {
+      "level": 1,
+      "title": "16.1 The Origins of International Political Economy",
+      "page": 523
+    },
+    {
+      "level": 1,
+      "title": "16.2 The Advent of the Liberal Economy",
+      "page": 525
+    },
+    {
+      "level": 1,
+      "title": "16.3 The Bretton Woods Institutions",
+      "page": 527
+    },
+    {
+      "level": 1,
+      "title": "16.4 The Post–Cold War Period and Modernization Theory",
+      "page": 535
+    },
+    {
+      "level": 1,
+      "title": "16.5 From the 1990s to the 2020s: Current Issues in IPE",
+      "page": 537
+    },
+    {
+      "level": 1,
+      "title": "16.6 Considering Poverty, Inequality, and the Environmental Crisis",
+      "page": 543
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 548
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 549
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 551
+    },
+    {
+      "level": 1,
+      "title": "Suggested Readings",
+      "page": 553
+    },
+    {
+      "level": 0,
+      "title": "References",
+      "page": 555
+    },
+    {
+      "level": 1,
+      "title": "1 What Is Politics and What Is Political Science?",
+      "page": 555
+    },
+    {
+      "level": 1,
+      "title": "2 Political Behavior Is Human Behavior",
+      "page": 557
+    },
+    {
+      "level": 1,
+      "title": "3 Political Ideology",
+      "page": 560
+    },
+    {
+      "level": 1,
+      "title": "4 Civil Liberties",
+      "page": 563
+    },
+    {
+      "level": 1,
+      "title": "5 Political Participation and Public Opinion",
+      "page": 569
+    },
+    {
+      "level": 1,
+      "title": "6 The Fundamentals of Group Political Activity",
+      "page": 576
+    },
+    {
+      "level": 1,
+      "title": "7 Civil Rights",
+      "page": 581
+    },
+    {
+      "level": 1,
+      "title": "8 Interest Groups, Political Parties, and Elections",
+      "page": 587
+    },
+    {
+      "level": 1,
+      "title": "9 Legislatures",
+      "page": 592
+    },
+    {
+      "level": 1,
+      "title": "10 Executives, Cabinets, and Bureaucracies",
+      "page": 595
+    },
+    {
+      "level": 1,
+      "title": "11 Courts and Law",
+      "page": 599
+    },
+    {
+      "level": 1,
+      "title": "12 The Media",
+      "page": 605
+    },
+    {
+      "level": 1,
+      "title": "13 Governing Regimes",
+      "page": 613
+    },
+    {
+      "level": 1,
+      "title": "14 International Relations",
+      "page": 618
+    },
+    {
+      "level": 1,
+      "title": "15 International Law and International Organizations",
+      "page": 620
+    },
+    {
+      "level": 1,
+      "title": "16 International Political Economy",
+      "page": 625
+    },
+    {
+      "level": 0,
+      "title": "Index",
+      "page": 631
+    }
+  ],
+  "description": "Designed to meet the scope and sequence of your course, OpenStax Introduction to Political Science provides a strong foundation in global political systems, exploring how and why political realities unfold. Rich with examples of individual and national social action, this text emphasizes students’ role in the political sphere and equips them to be active and informed participants in civil society. Learn more about what this free, openly-licensed textbook has to offer you and your students.If you have encountered a white screen while accessing your OpenStax textbook, our developers suggest closing all of your OpenStax.org tabs and then loading the book again.",
+  "toc_source": "pdf_outline"
+}

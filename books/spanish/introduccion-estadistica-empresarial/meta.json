@@ -1,0 +1,1012 @@
+{
+  "title": "Introducción a la estadística empresarial",
+  "slug": "introduccion-estadistica-empresarial",
+  "openstax_id": 565,
+  "language": "es",
+  "authors": [
+    "Alexander Holmes",
+    "Barbara Illowsky",
+    "Susan Dean",
+    "Kevin Hadley, Analista"
+  ],
+  "subjects": [
+    "Math",
+    "Business"
+  ],
+  "primary_subject": "Spanish",
+  "k12_subjects": [],
+  "cte_pathways": [],
+  "book_state": "live",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_from_pdf": "CC BY 4.0",
+  "isbn_digital": "978-1-951693-49-7",
+  "isbn_print": "978-1-711494-67-8",
+  "official_web_url": "https://openstax.org/details/books/introducción-estadística-empresarial",
+  "online_reader_url": "https://openstax.org/books/introducci%C3%B3n-estad%C3%ADstica-empresarial/pages/1-introduccion",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/Introduccion_al_la_estadistica_empresarial_-_WEB.pdf",
+  "pdf_filename": "introduccion-estadistica-empresarial.pdf",
+  "pdf_bytes": 23170999,
+  "page_count": 673,
+  "word_count": 241040,
+  "text_paths": [
+    "books/spanish/introduccion-estadistica-empresarial/text.txt"
+  ],
+  "markdown_paths": [
+    "books/spanish/introduccion-estadistica-empresarial/book.md"
+  ],
+  "chapters": [
+    "Capítulo 1 Muestreo y datos",
+    "Capítulo 2 Estadística descriptiva",
+    "Capítulo 3 Temas de probabilidad",
+    "Capítulo 4 Variables aleatorias discretas",
+    "Capítulo 5 Variables aleatorias continuas",
+    "Capítulo 6 La distribución normal",
+    "Capítulo 7 El teorema del límite central",
+    "Capítulo 8 Intervalos de confianza",
+    "Capítulo 9 Pruebas de hipótesis con una muestra",
+    "Capítulo 10 Pruebas de hipótesis con dos muestras",
+    "Capítulo 11 La distribución chi-cuadrado",
+    "Capítulo 12 La distribución F y el anova de una vía",
+    "Capítulo 13 Regresión lineal y correlación"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contenido",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Prefacio",
+      "page": 13
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 1 Muestreo y datos",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "1.1 Definiciones de estadística, probabilidad y términos clave",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "1.2 Datos, muestreo y variación de datos y muestreo",
+      "page": 20
+    },
+    {
+      "level": 1,
+      "title": "1.3 Niveles de medición",
+      "page": 33
+    },
+    {
+      "level": 1,
+      "title": "1.4 Diseño experimental y ética",
+      "page": 40
+    },
+    {
+      "level": 1,
+      "title": "Términos clave",
+      "page": 42
+    },
+    {
+      "level": 1,
+      "title": "Repaso del capítulo",
+      "page": 43
+    },
+    {
+      "level": 1,
+      "title": "Tarea para la casa",
+      "page": 44
+    },
+    {
+      "level": 1,
+      "title": "Referencias",
+      "page": 53
+    },
+    {
+      "level": 1,
+      "title": "Soluciones",
+      "page": 55
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 2 Estadística descriptiva",
+      "page": 59
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 59
+    },
+    {
+      "level": 1,
+      "title": "2.1 Datos mostrados",
+      "page": 60
+    },
+    {
+      "level": 1,
+      "title": "2.2 Medidas de la ubicación de los datos",
+      "page": 78
+    },
+    {
+      "level": 1,
+      "title": "2.3 Medidas del centro de los datos",
+      "page": 85
+    },
+    {
+      "level": 1,
+      "title": "2.4 Notación sigma y cálculo de la media aritmética",
+      "page": 89
+    },
+    {
+      "level": 1,
+      "title": "2.5 Media geométrica",
+      "page": 90
+    },
+    {
+      "level": 1,
+      "title": "2.6 Distorsión y media, mediana y moda",
+      "page": 91
+    },
+    {
+      "level": 1,
+      "title": "2.7 Medidas de la dispersión de los datos",
+      "page": 93
+    },
+    {
+      "level": 1,
+      "title": "Términos clave",
+      "page": 101
+    },
+    {
+      "level": 1,
+      "title": "Repaso del capítulo",
+      "page": 101
+    },
+    {
+      "level": 1,
+      "title": "Repaso de fórmulas",
+      "page": 102
+    },
+    {
+      "level": 1,
+      "title": "Práctica",
+      "page": 103
+    },
+    {
+      "level": 1,
+      "title": "Tarea para la casa",
+      "page": 124
+    },
+    {
+      "level": 1,
+      "title": "Resúmalo todo: tarea para la casa",
+      "page": 137
+    },
+    {
+      "level": 1,
+      "title": "Referencias",
+      "page": 142
+    },
+    {
+      "level": 1,
+      "title": "Soluciones",
+      "page": 144
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 3 Temas de probabilidad",
+      "page": 157
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 157
+    },
+    {
+      "level": 1,
+      "title": "3.1 Terminología",
+      "page": 157
+    },
+    {
+      "level": 1,
+      "title": "3.2 Eventos mutuamente excluyentes e independientes",
+      "page": 161
+    },
+    {
+      "level": 1,
+      "title": "3.3 Dos reglas básicas de la probabilidad",
+      "page": 168
+    },
+    {
+      "level": 1,
+      "title": "3.4 Tablas de contingencia y árboles de probabilidad",
+      "page": 172
+    },
+    {
+      "level": 1,
+      "title": "3.5 Diagramas de Venn",
+      "page": 183
+    },
+    {
+      "level": 1,
+      "title": "Términos clave",
+      "page": 192
+    },
+    {
+      "level": 1,
+      "title": "Repaso del capítulo",
+      "page": 192
+    },
+    {
+      "level": 1,
+      "title": "Repaso de fórmulas",
+      "page": 193
+    },
+    {
+      "level": 1,
+      "title": "Práctica",
+      "page": 194
+    },
+    {
+      "level": 1,
+      "title": "Uniéndolo todo: Práctica",
+      "page": 199
+    },
+    {
+      "level": 1,
+      "title": "Tarea para la casa",
+      "page": 201
+    },
+    {
+      "level": 1,
+      "title": "Resúmalo todo: tarea para la casa",
+      "page": 212
+    },
+    {
+      "level": 1,
+      "title": "Referencias",
+      "page": 213
+    },
+    {
+      "level": 1,
+      "title": "Soluciones",
+      "page": 214
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 4 Variables aleatorias discretas",
+      "page": 223
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 223
+    },
+    {
+      "level": 1,
+      "title": "4.1 Distribución hipergeométrica",
+      "page": 225
+    },
+    {
+      "level": 1,
+      "title": "4.2 Distribución binomial",
+      "page": 226
+    },
+    {
+      "level": 1,
+      "title": "4.3 Distribución geométrica",
+      "page": 229
+    },
+    {
+      "level": 1,
+      "title": "4.4 Distribución de Poisson",
+      "page": 233
+    },
+    {
+      "level": 1,
+      "title": "Términos clave",
+      "page": 238
+    },
+    {
+      "level": 1,
+      "title": "Repaso del capítulo",
+      "page": 239
+    },
+    {
+      "level": 1,
+      "title": "Repaso de fórmulas",
+      "page": 240
+    },
+    {
+      "level": 1,
+      "title": "Práctica",
+      "page": 241
+    },
+    {
+      "level": 1,
+      "title": "Tarea para la casa",
+      "page": 245
+    },
+    {
+      "level": 1,
+      "title": "Referencias",
+      "page": 255
+    },
+    {
+      "level": 1,
+      "title": "Soluciones",
+      "page": 256
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 5 Variables aleatorias continuas",
+      "page": 263
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 263
+    },
+    {
+      "level": 1,
+      "title": "5.1 Propiedades de las funciones de densidad de probabilidad continuas",
+      "page": 264
+    },
+    {
+      "level": 1,
+      "title": "5.2 La distribución uniforme",
+      "page": 268
+    },
+    {
+      "level": 1,
+      "title": "5.3 La distribución exponencial",
+      "page": 270
+    },
+    {
+      "level": 1,
+      "title": "Términos clave",
+      "page": 278
+    },
+    {
+      "level": 1,
+      "title": "Repaso del capítulo",
+      "page": 278
+    },
+    {
+      "level": 1,
+      "title": "Repaso de fórmulas",
+      "page": 279
+    },
+    {
+      "level": 1,
+      "title": "Práctica",
+      "page": 280
+    },
+    {
+      "level": 1,
+      "title": "Tarea para la casa",
+      "page": 288
+    },
+    {
+      "level": 1,
+      "title": "Referencias",
+      "page": 293
+    },
+    {
+      "level": 1,
+      "title": "Soluciones",
+      "page": 293
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 6 La distribución normal",
+      "page": 299
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 299
+    },
+    {
+      "level": 1,
+      "title": "6.1 La distribución normal estándar",
+      "page": 300
+    },
+    {
+      "level": 1,
+      "title": "6.2 Uso de la distribución normal",
+      "page": 301
+    },
+    {
+      "level": 1,
+      "title": "6.3 Estimación de la binomial con la distribución normal",
+      "page": 308
+    },
+    {
+      "level": 1,
+      "title": "Términos clave",
+      "page": 312
+    },
+    {
+      "level": 1,
+      "title": "Repaso del capítulo",
+      "page": 312
+    },
+    {
+      "level": 1,
+      "title": "Repaso de fórmulas",
+      "page": 312
+    },
+    {
+      "level": 1,
+      "title": "Práctica",
+      "page": 312
+    },
+    {
+      "level": 1,
+      "title": "Tarea para la casa",
+      "page": 318
+    },
+    {
+      "level": 1,
+      "title": "Referencias",
+      "page": 324
+    },
+    {
+      "level": 1,
+      "title": "Soluciones",
+      "page": 324
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 7 El teorema del límite central",
+      "page": 329
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 329
+    },
+    {
+      "level": 1,
+      "title": "7.1 Teorema del límite central de las medias muestrales",
+      "page": 330
+    },
+    {
+      "level": 1,
+      "title": "7.2 Uso del teorema del límite central",
+      "page": 332
+    },
+    {
+      "level": 1,
+      "title": "7.3 Teorema del límite central de las proporciones",
+      "page": 339
+    },
+    {
+      "level": 1,
+      "title": "7.4 Factor de corrección de población finita",
+      "page": 341
+    },
+    {
+      "level": 1,
+      "title": "Términos clave",
+      "page": 343
+    },
+    {
+      "level": 1,
+      "title": "Repaso del capítulo",
+      "page": 343
+    },
+    {
+      "level": 1,
+      "title": "Repaso de fórmulas",
+      "page": 343
+    },
+    {
+      "level": 1,
+      "title": "Práctica",
+      "page": 344
+    },
+    {
+      "level": 1,
+      "title": "Tarea para la casa",
+      "page": 347
+    },
+    {
+      "level": 1,
+      "title": "Referencias",
+      "page": 351
+    },
+    {
+      "level": 1,
+      "title": "Soluciones",
+      "page": 351
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 8 Intervalos de confianza",
+      "page": 355
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 355
+    },
+    {
+      "level": 1,
+      "title": "8.1 Un intervalo de confianza para una desviación típica de la población, con un tamaño de muestra conocido o grande",
+      "page": 356
+    },
+    {
+      "level": 1,
+      "title": "8.2 Un intervalo de confianza para una desviación típica de población desconocida, caso de una muestra pequeña",
+      "page": 364
+    },
+    {
+      "level": 1,
+      "title": "8.3 Un intervalo de confianza para una proporción de población",
+      "page": 368
+    },
+    {
+      "level": 1,
+      "title": "8.4 Cálculo del tamaño de la muestra n: variables aleatorias continuas y binarias",
+      "page": 371
+    },
+    {
+      "level": 1,
+      "title": "Términos clave",
+      "page": 374
+    },
+    {
+      "level": 1,
+      "title": "Repaso del capítulo",
+      "page": 374
+    },
+    {
+      "level": 1,
+      "title": "Repaso de fórmulas",
+      "page": 375
+    },
+    {
+      "level": 1,
+      "title": "Práctica",
+      "page": 376
+    },
+    {
+      "level": 1,
+      "title": "Tarea para la casa",
+      "page": 384
+    },
+    {
+      "level": 1,
+      "title": "Referencias",
+      "page": 395
+    },
+    {
+      "level": 1,
+      "title": "Soluciones",
+      "page": 397
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 9 Pruebas de hipótesis con una muestra",
+      "page": 407
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 407
+    },
+    {
+      "level": 1,
+      "title": "9.1 Hipótesis nula y alternativa",
+      "page": 408
+    },
+    {
+      "level": 1,
+      "title": "9.2 Resultados y errores de tipo I y II",
+      "page": 409
+    },
+    {
+      "level": 1,
+      "title": "9.3 Distribución necesaria para la comprobación de la hipótesis",
+      "page": 412
+    },
+    {
+      "level": 1,
+      "title": "9.4 Ejemplos de pruebas de hipótesis completas",
+      "page": 418
+    },
+    {
+      "level": 1,
+      "title": "Términos clave",
+      "page": 427
+    },
+    {
+      "level": 1,
+      "title": "Repaso del capítulo",
+      "page": 427
+    },
+    {
+      "level": 1,
+      "title": "Repaso de fórmulas",
+      "page": 429
+    },
+    {
+      "level": 1,
+      "title": "Práctica",
+      "page": 429
+    },
+    {
+      "level": 1,
+      "title": "Tarea para la casa",
+      "page": 432
+    },
+    {
+      "level": 1,
+      "title": "Referencias",
+      "page": 439
+    },
+    {
+      "level": 1,
+      "title": "Soluciones",
+      "page": 439
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 10 Pruebas de hipótesis con dos muestras",
+      "page": 447
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 447
+    },
+    {
+      "level": 1,
+      "title": "10.1 Comparación de las medias de dos poblaciones independientes",
+      "page": 448
+    },
+    {
+      "level": 1,
+      "title": "10.2 Criterios de Cohen para efectos de tamaño pequeño, mediano y grande",
+      "page": 454
+    },
+    {
+      "level": 1,
+      "title": "10.3 Prueba de diferencias de medias: suponer varianzas de población iguales",
+      "page": 455
+    },
+    {
+      "level": 1,
+      "title": "10.4 Comparación de dos proporciones de población independientes",
+      "page": 456
+    },
+    {
+      "level": 1,
+      "title": "10.5 Dos medias poblacionales con desviaciones típicas conocidas",
+      "page": 459
+    },
+    {
+      "level": 1,
+      "title": "10.6 Muestras coincidentes o emparejadas",
+      "page": 461
+    },
+    {
+      "level": 1,
+      "title": "Términos clave",
+      "page": 467
+    },
+    {
+      "level": 1,
+      "title": "Repaso del capítulo",
+      "page": 467
+    },
+    {
+      "level": 1,
+      "title": "Repaso de fórmulas",
+      "page": 467
+    },
+    {
+      "level": 1,
+      "title": "Práctica",
+      "page": 468
+    },
+    {
+      "level": 1,
+      "title": "Tarea para la casa",
+      "page": 474
+    },
+    {
+      "level": 1,
+      "title": "Resúmalo todo: tarea para la casa",
+      "page": 485
+    },
+    {
+      "level": 1,
+      "title": "Referencias",
+      "page": 487
+    },
+    {
+      "level": 1,
+      "title": "Soluciones",
+      "page": 489
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 11 La distribución chi-cuadrado",
+      "page": 497
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 497
+    },
+    {
+      "level": 1,
+      "title": "11.1 Datos sobre la distribución chi-cuadrado",
+      "page": 497
+    },
+    {
+      "level": 1,
+      "title": "11.2 Prueba de una sola varianza",
+      "page": 498
+    },
+    {
+      "level": 1,
+      "title": "11.3 Prueba de bondad de ajuste",
+      "page": 501
+    },
+    {
+      "level": 1,
+      "title": "11.4 Prueba de independencia",
+      "page": 509
+    },
+    {
+      "level": 1,
+      "title": "11.5 Prueba de homogeneidad",
+      "page": 514
+    },
+    {
+      "level": 1,
+      "title": "11.6 Comparación de las pruebas chi-cuadrado",
+      "page": 516
+    },
+    {
+      "level": 1,
+      "title": "Términos clave",
+      "page": 517
+    },
+    {
+      "level": 1,
+      "title": "Repaso del capítulo",
+      "page": 517
+    },
+    {
+      "level": 1,
+      "title": "Repaso de fórmulas",
+      "page": 518
+    },
+    {
+      "level": 1,
+      "title": "Práctica",
+      "page": 518
+    },
+    {
+      "level": 1,
+      "title": "Tarea para la casa",
+      "page": 525
+    },
+    {
+      "level": 1,
+      "title": "Resúmalo todo: tarea para la casa",
+      "page": 540
+    },
+    {
+      "level": 1,
+      "title": "Referencias",
+      "page": 540
+    },
+    {
+      "level": 1,
+      "title": "Soluciones",
+      "page": 541
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 12 La distribución F y el anova de una vía",
+      "page": 549
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 549
+    },
+    {
+      "level": 1,
+      "title": "12.1 Prueba de dos varianzas",
+      "page": 549
+    },
+    {
+      "level": 1,
+      "title": "12.2 ANOVA de una vía",
+      "page": 553
+    },
+    {
+      "level": 1,
+      "title": "12.3 La distribución F y el cociente F",
+      "page": 553
+    },
+    {
+      "level": 1,
+      "title": "12.4 Datos sobre la distribución F",
+      "page": 562
+    },
+    {
+      "level": 1,
+      "title": "Términos clave",
+      "page": 563
+    },
+    {
+      "level": 1,
+      "title": "Repaso del capítulo",
+      "page": 563
+    },
+    {
+      "level": 1,
+      "title": "Repaso de fórmulas",
+      "page": 564
+    },
+    {
+      "level": 1,
+      "title": "Práctica",
+      "page": 564
+    },
+    {
+      "level": 1,
+      "title": "Tarea para la casa",
+      "page": 570
+    },
+    {
+      "level": 1,
+      "title": "Referencias",
+      "page": 583
+    },
+    {
+      "level": 1,
+      "title": "Soluciones",
+      "page": 584
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 13 Regresión lineal y correlación",
+      "page": 591
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 591
+    },
+    {
+      "level": 1,
+      "title": "13.1 El coeficiente de correlación r",
+      "page": 592
+    },
+    {
+      "level": 1,
+      "title": "13.2 Comprobación de la importancia del coeficiente de correlación",
+      "page": 594
+    },
+    {
+      "level": 1,
+      "title": "13.3 Ecuaciones lineales",
+      "page": 596
+    },
+    {
+      "level": 1,
+      "title": "13.4 La ecuación de regresión",
+      "page": 598
+    },
+    {
+      "level": 1,
+      "title": "13.5 Interpretación de los coeficientes de regresión: elasticidad y transformación logarítmica",
+      "page": 612
+    },
+    {
+      "level": 1,
+      "title": "13.6 Predicción con una ecuación de regresión",
+      "page": 615
+    },
+    {
+      "level": 1,
+      "title": "13.7 Cómo utilizar Microsoft Excel® para el análisis de regresión",
+      "page": 618
+    },
+    {
+      "level": 1,
+      "title": "Términos clave",
+      "page": 627
+    },
+    {
+      "level": 1,
+      "title": "Repaso del capítulo",
+      "page": 627
+    },
+    {
+      "level": 1,
+      "title": "Práctica",
+      "page": 628
+    },
+    {
+      "level": 1,
+      "title": "Soluciones",
+      "page": 633
+    },
+    {
+      "level": 0,
+      "title": "Apéndice A Cuadros estadísticos",
+      "page": 637
+    },
+    {
+      "level": 1,
+      "title": "Distribución F",
+      "page": 637
+    },
+    {
+      "level": 1,
+      "title": "Distribución de probabilidad normal estándar: tabla Z",
+      "page": 652
+    },
+    {
+      "level": 1,
+      "title": "Distribución de la t de Student",
+      "page": 654
+    },
+    {
+      "level": 1,
+      "title": "Distribución de la probabilidad χ2",
+      "page": 656
+    },
+    {
+      "level": 1,
+      "title": "Conjuntos de datos",
+      "page": 657
+    },
+    {
+      "level": 0,
+      "title": "Apéndice B Oraciones, símbolos y fórmulas matemáticas",
+      "page": 661
+    },
+    {
+      "level": 1,
+      "title": "Oraciones en español escritas matemáticamente",
+      "page": 661
+    },
+    {
+      "level": 1,
+      "title": "Símbolos y su significado",
+      "page": 662
+    },
+    {
+      "level": 1,
+      "title": "Fórmulas",
+      "page": 666
+    },
+    {
+      "level": 0,
+      "title": "Índice",
+      "page": 671
+    }
+  ],
+  "description": "Introducción a la estadística empresarial está diseñado para cumplir con los requisitos de alcance y secuencia del curso de estadística de un semestre en las carreras de negocios, economía y afines. Los conceptos y conocimientos estadísticos básicos se han ampliado con ejemplos prácticos de negocios, situaciones y ejercicios. El resultado es la comprensión significativa de la disciplina, que servirá a los estudiantes en sus carreras empresariales y en sus experiencias en el mundo real.Si se encuentra con una pantalla blanca mientras intenta acceder a su libro de texto de Openstax, nuestros desarrolladores sugieren que cierre todas las pestañas abiertas de Openstax.org e intente recargar el libro.",
+  "toc_source": "pdf_outline"
+}

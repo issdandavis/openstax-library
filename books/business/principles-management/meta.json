@@ -1,0 +1,1475 @@
+{
+  "title": "Principles of Management",
+  "slug": "principles-management",
+  "openstax_id": 304,
+  "language": "en",
+  "authors": [
+    "David S. Bright",
+    "Anastasia H. Cortes",
+    "Eva Hartmann",
+    "K. Praveen Parboteeah",
+    "Jon L. Pierce",
+    "Monique Reece",
+    "Amit Shah",
+    "Siri Terjesen",
+    "Joseph Weiss",
+    "Margaret A. White",
+    "Donald G. Gardner",
+    "Jason Lambert",
+    "Laura M. Leduc",
+    "Joy Leopold",
+    "Jeffrey Muldoon",
+    "James S. O’Rourke"
+  ],
+  "subjects": [
+    "Business"
+  ],
+  "primary_subject": "Business",
+  "k12_subjects": [
+    {
+      "category": "Career and Technical Education",
+      "name": "Business"
+    },
+    {
+      "category": "Career and Technical Education",
+      "name": "Career & Technical Education"
+    }
+  ],
+  "cte_pathways": [
+    "Business",
+    "Career & Technical Education"
+  ],
+  "book_state": "live",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY-NC-SA 4.0",
+  "isbn_digital": "978-0-9986257-7-5",
+  "isbn_print": "978-0-9986257-6-8",
+  "official_web_url": "https://openstax.org/details/books/principles-management",
+  "online_reader_url": "https://openstax.org/books/principles-management/pages/1-introduction",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/principles-management_-_WEB.pdf",
+  "pdf_filename": "principles-management.pdf",
+  "pdf_bytes": 65629502,
+  "page_count": 605,
+  "word_count": 286864,
+  "text_paths": [
+    "books/business/principles-management/text.txt"
+  ],
+  "markdown_paths": [
+    "books/business/principles-management/book.md"
+  ],
+  "chapters": [
+    "Chapter 1 Managing and Performing",
+    "Chapter 2 Managerial Decision-Making",
+    "Chapter 3 The History of Management",
+    "Chapter 4 External and Internal Organizational Environments and Corporate Culture",
+    "Chapter 5 Ethics, Corporate Responsibility, and Sustainability",
+    "Chapter 6 International Management",
+    "Chapter 7 Entrepreneurship",
+    "Chapter 8 Strategic Analysis: Understanding a Firm’s Competitive Environment",
+    "Chapter 9 The Strategic Management Process: Achieving and Sustaining Competitive Advantage",
+    "Chapter 10 Organizational Structure and Change",
+    "Chapter 11 Human Resource Management",
+    "Chapter 12 Diversity in Organizations",
+    "Chapter 13 Leadership",
+    "Chapter 14 Work Motivation for Performance",
+    "Chapter 15 Managing Teams",
+    "Chapter 16 Managerial Communication",
+    "Chapter 17 Organizational Planning and Controlling",
+    "Chapter 18 Management of Technology and Innovation"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contents",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 15
+    },
+    {
+      "level": 1,
+      "title": "About OpenStax",
+      "page": 15
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1 Managing and Performing",
+      "page": 21
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 21
+    },
+    {
+      "level": 1,
+      "title": "1.1 What Do Managers Do?",
+      "page": 22
+    },
+    {
+      "level": 1,
+      "title": "1.2 The Roles Managers Play",
+      "page": 23
+    },
+    {
+      "level": 1,
+      "title": "1.3 Major Characteristics of the Manager's Job",
+      "page": 26
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 31
+    },
+    {
+      "level": 1,
+      "title": "Summary of Learning Outcomes",
+      "page": 31
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review Questions",
+      "page": 31
+    },
+    {
+      "level": 1,
+      "title": "Management Skills Application Exercises",
+      "page": 32
+    },
+    {
+      "level": 1,
+      "title": "Managerial Decision Exercises",
+      "page": 32
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Case",
+      "page": 32
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2 Managerial Decision-Making",
+      "page": 35
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 35
+    },
+    {
+      "level": 1,
+      "title": "2.1 Overview of Managerial Decision-Making",
+      "page": 37
+    },
+    {
+      "level": 1,
+      "title": "2.2 How the Brain Processes Information to Make Decisions: Reflective and Reactive Systems",
+      "page": 40
+    },
+    {
+      "level": 1,
+      "title": "2.3 Programmed and Nonprogrammed Decisions",
+      "page": 41
+    },
+    {
+      "level": 1,
+      "title": "2.4 Barriers to Effective Decision-Making",
+      "page": 43
+    },
+    {
+      "level": 1,
+      "title": "2.5 Improving the Quality of Decision-Making",
+      "page": 47
+    },
+    {
+      "level": 1,
+      "title": "2.6 Group Decision-Making",
+      "page": 56
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 59
+    },
+    {
+      "level": 1,
+      "title": "Summary of Learning Outcomes",
+      "page": 59
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review Questions",
+      "page": 61
+    },
+    {
+      "level": 1,
+      "title": "Management Skills Application Exercises",
+      "page": 61
+    },
+    {
+      "level": 1,
+      "title": "Managerial Decision Exercises",
+      "page": 61
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Case",
+      "page": 62
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3 The History of Management",
+      "page": 65
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 65
+    },
+    {
+      "level": 1,
+      "title": "3.1 The Early Origins of Management",
+      "page": 67
+    },
+    {
+      "level": 1,
+      "title": "3.2 The Italian Renaissance",
+      "page": 70
+    },
+    {
+      "level": 1,
+      "title": "3.3 The Industrial Revolution",
+      "page": 71
+    },
+    {
+      "level": 1,
+      "title": "3.4 Taylor-Made Management",
+      "page": 72
+    },
+    {
+      "level": 1,
+      "title": "3.5 Administrative and Bureaucratic Management",
+      "page": 77
+    },
+    {
+      "level": 1,
+      "title": "3.6 Human Relations Movement",
+      "page": 80
+    },
+    {
+      "level": 1,
+      "title": "3.7 Contingency and System Management",
+      "page": 83
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 86
+    },
+    {
+      "level": 1,
+      "title": "Summary of Learning Outcomes",
+      "page": 87
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review Questions",
+      "page": 88
+    },
+    {
+      "level": 1,
+      "title": "Managerial Decision Exercises",
+      "page": 88
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4 External and Internal Organizational Environments and Corporate Culture",
+      "page": 89
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 89
+    },
+    {
+      "level": 1,
+      "title": "4.1 The Organization's External Environment",
+      "page": 91
+    },
+    {
+      "level": 1,
+      "title": "4.2 External Environments and Industries",
+      "page": 95
+    },
+    {
+      "level": 1,
+      "title": "4.3 Organizational Designs and Structures",
+      "page": 98
+    },
+    {
+      "level": 1,
+      "title": "4.4 The Internal Organization and External Environments",
+      "page": 107
+    },
+    {
+      "level": 1,
+      "title": "4.5 Corporate Cultures",
+      "page": 111
+    },
+    {
+      "level": 1,
+      "title": "4.6 Organizing for Change in the 21st Century",
+      "page": 113
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 115
+    },
+    {
+      "level": 1,
+      "title": "Summary of Learning Outcomes",
+      "page": 116
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review Questions",
+      "page": 117
+    },
+    {
+      "level": 1,
+      "title": "Management Skills Application Exercises",
+      "page": 117
+    },
+    {
+      "level": 1,
+      "title": "Managerial Decision Exercises",
+      "page": 118
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Case",
+      "page": 118
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5 Ethics, Corporate Responsibility, and Sustainability",
+      "page": 121
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 121
+    },
+    {
+      "level": 1,
+      "title": "5.1 Ethics and Business Ethics Defined",
+      "page": 122
+    },
+    {
+      "level": 1,
+      "title": "5.2 Dimensions of Ethics: The Individual Level",
+      "page": 124
+    },
+    {
+      "level": 1,
+      "title": "5.3 Ethical Principles and Responsible Decision-Making",
+      "page": 127
+    },
+    {
+      "level": 1,
+      "title": "5.4 Leadership: Ethics at the Organizational Level",
+      "page": 131
+    },
+    {
+      "level": 1,
+      "title": "5.5 Ethics, Corporate Culture, and Compliance",
+      "page": 137
+    },
+    {
+      "level": 1,
+      "title": "5.6 Corporate Social Responsibility (CSR)",
+      "page": 139
+    },
+    {
+      "level": 1,
+      "title": "5.7 Ethics around the Globe",
+      "page": 142
+    },
+    {
+      "level": 1,
+      "title": "5.8 Emerging Trends in Ethics, CSR, and Compliance",
+      "page": 146
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 149
+    },
+    {
+      "level": 1,
+      "title": "Summary of Learning Outcomes",
+      "page": 149
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review Questions",
+      "page": 150
+    },
+    {
+      "level": 1,
+      "title": "Management Skills Application Exercises",
+      "page": 151
+    },
+    {
+      "level": 1,
+      "title": "Managerial Decision Exercises",
+      "page": 151
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Case",
+      "page": 152
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6 International Management",
+      "page": 153
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 153
+    },
+    {
+      "level": 1,
+      "title": "6.1 Importance of International Management",
+      "page": 155
+    },
+    {
+      "level": 1,
+      "title": "6.2 Hofstede's Cultural Framework",
+      "page": 158
+    },
+    {
+      "level": 1,
+      "title": "6.3 The GLOBE Framework",
+      "page": 166
+    },
+    {
+      "level": 1,
+      "title": "6.4 Cultural Stereotyping and Social Institutions",
+      "page": 170
+    },
+    {
+      "level": 1,
+      "title": "6.5 Cross-Cultural Assignments",
+      "page": 175
+    },
+    {
+      "level": 1,
+      "title": "6.6 Strategies for Expanding Globally",
+      "page": 178
+    },
+    {
+      "level": 1,
+      "title": "6.7 The Necessity of Global Markets",
+      "page": 181
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 190
+    },
+    {
+      "level": 1,
+      "title": "Summary of Learning Outcomes",
+      "page": 191
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review Questions",
+      "page": 193
+    },
+    {
+      "level": 1,
+      "title": "Management Skills Application Exercises",
+      "page": 193
+    },
+    {
+      "level": 1,
+      "title": "Managerial Decision Exercises",
+      "page": 194
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Case",
+      "page": 194
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7 Entrepreneurship",
+      "page": 197
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 197
+    },
+    {
+      "level": 1,
+      "title": "7.1 Entrepreneurship",
+      "page": 199
+    },
+    {
+      "level": 1,
+      "title": "7.2 Characteristics of Successful Entrepreneurs",
+      "page": 205
+    },
+    {
+      "level": 1,
+      "title": "7.3 Small Business",
+      "page": 207
+    },
+    {
+      "level": 1,
+      "title": "7.4 Start Your Own Business",
+      "page": 210
+    },
+    {
+      "level": 1,
+      "title": "7.5 Managing a Small Business",
+      "page": 219
+    },
+    {
+      "level": 1,
+      "title": "7.6 The Large Impact of Small Business",
+      "page": 221
+    },
+    {
+      "level": 1,
+      "title": "7.7 The Small Business Administration",
+      "page": 223
+    },
+    {
+      "level": 1,
+      "title": "7.8 Trends in Entrepreneurship and Small-Business Ownership",
+      "page": 224
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 228
+    },
+    {
+      "level": 1,
+      "title": "Summary of Learning Outcomes",
+      "page": 228
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review Questions",
+      "page": 229
+    },
+    {
+      "level": 1,
+      "title": "Management Skills Application Exercises",
+      "page": 230
+    },
+    {
+      "level": 1,
+      "title": "Managerial Decision Exercises",
+      "page": 230
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Case",
+      "page": 231
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8 Strategic Analysis: Understanding a Firm’s Competitive Environment",
+      "page": 233
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 233
+    },
+    {
+      "level": 1,
+      "title": "8.1 Gaining Advantages by Understanding the Competitive Environment",
+      "page": 234
+    },
+    {
+      "level": 1,
+      "title": "8.2 Using SWOT for Strategic Analysis",
+      "page": 235
+    },
+    {
+      "level": 1,
+      "title": "8.3 A Firm's External Macro Environment: PESTEL",
+      "page": 237
+    },
+    {
+      "level": 1,
+      "title": "8.4 A Firm's Micro Environment: Porter's Five Forces",
+      "page": 242
+    },
+    {
+      "level": 1,
+      "title": "8.5 The Internal Environment",
+      "page": 245
+    },
+    {
+      "level": 1,
+      "title": "8.6 Competition, Strategy, and Competitive Advantage",
+      "page": 249
+    },
+    {
+      "level": 1,
+      "title": "8.7 Strategic Positioning",
+      "page": 252
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 254
+    },
+    {
+      "level": 1,
+      "title": "Summary of Learning Outcomes",
+      "page": 255
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review Questions",
+      "page": 257
+    },
+    {
+      "level": 1,
+      "title": "Management Skills Application Exercises",
+      "page": 257
+    },
+    {
+      "level": 1,
+      "title": "Managerial Decision Exercises",
+      "page": 258
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Case",
+      "page": 259
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9 The Strategic Management Process: Achieving and Sustaining Competitive Advantage",
+      "page": 261
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 261
+    },
+    {
+      "level": 1,
+      "title": "9.1 Strategic Management",
+      "page": 262
+    },
+    {
+      "level": 1,
+      "title": "9.2 Firm Vision and Mission",
+      "page": 263
+    },
+    {
+      "level": 1,
+      "title": "9.3 The Role of Strategic Analysis in Formulating a Strategy",
+      "page": 264
+    },
+    {
+      "level": 1,
+      "title": "9.4 Strategic Objectives and Levels of Strategy",
+      "page": 265
+    },
+    {
+      "level": 1,
+      "title": "9.5 Planning Firm Actions to Implement Strategies",
+      "page": 269
+    },
+    {
+      "level": 1,
+      "title": "9.6 Measuring and Evaluating Strategic Performance",
+      "page": 277
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 280
+    },
+    {
+      "level": 1,
+      "title": "Summary of Learning Outcomes",
+      "page": 280
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review Questions",
+      "page": 282
+    },
+    {
+      "level": 1,
+      "title": "Management Skills Application Exercises",
+      "page": 282
+    },
+    {
+      "level": 1,
+      "title": "Managerial Decision Exercises",
+      "page": 283
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Case",
+      "page": 283
+    },
+    {
+      "level": 0,
+      "title": "Chapter 10 Organizational Structure and Change",
+      "page": 285
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 285
+    },
+    {
+      "level": 1,
+      "title": "10.1 Organizational Structures and Design",
+      "page": 286
+    },
+    {
+      "level": 1,
+      "title": "10.2 Organizational Change",
+      "page": 292
+    },
+    {
+      "level": 1,
+      "title": "10.3 Managing Change",
+      "page": 296
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 308
+    },
+    {
+      "level": 1,
+      "title": "Summary of Learning Outcomes",
+      "page": 309
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review Questions",
+      "page": 310
+    },
+    {
+      "level": 1,
+      "title": "Management Skills Application Exercises",
+      "page": 310
+    },
+    {
+      "level": 1,
+      "title": "Managerial Decision Exercises",
+      "page": 311
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Case",
+      "page": 312
+    },
+    {
+      "level": 0,
+      "title": "Chapter 11 Human Resource Management",
+      "page": 313
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 313
+    },
+    {
+      "level": 1,
+      "title": "11.1 An Introduction to Human Resource Management",
+      "page": 314
+    },
+    {
+      "level": 1,
+      "title": "11.2 Human Resource Management and Compliance",
+      "page": 316
+    },
+    {
+      "level": 1,
+      "title": "11.3 Performance Management",
+      "page": 319
+    },
+    {
+      "level": 1,
+      "title": "11.4 Influencing Employee Performance and Motivation",
+      "page": 322
+    },
+    {
+      "level": 1,
+      "title": "11.5 Building an Organization for the Future",
+      "page": 325
+    },
+    {
+      "level": 1,
+      "title": "11.6 Talent Development and Succession Planning",
+      "page": 329
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 335
+    },
+    {
+      "level": 1,
+      "title": "Summary of Learning Outcomes",
+      "page": 336
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review Questions",
+      "page": 337
+    },
+    {
+      "level": 1,
+      "title": "Management Skills Application Exercises",
+      "page": 338
+    },
+    {
+      "level": 1,
+      "title": "Managerial Decision Exercises",
+      "page": 338
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Case",
+      "page": 338
+    },
+    {
+      "level": 0,
+      "title": "Chapter 12 Diversity in Organizations",
+      "page": 341
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 341
+    },
+    {
+      "level": 1,
+      "title": "12.1 An Introduction to Workplace Diversity",
+      "page": 342
+    },
+    {
+      "level": 1,
+      "title": "12.2 Diversity and the Workforce",
+      "page": 343
+    },
+    {
+      "level": 1,
+      "title": "12.3 Diversity and Its Impact on Companies",
+      "page": 352
+    },
+    {
+      "level": 1,
+      "title": "12.4 Challenges of Diversity",
+      "page": 356
+    },
+    {
+      "level": 1,
+      "title": "12.5 Key Diversity Theories",
+      "page": 360
+    },
+    {
+      "level": 1,
+      "title": "12.6 Benefits and Challenges of Workplace Diversity",
+      "page": 363
+    },
+    {
+      "level": 1,
+      "title": "12.7 Recommendations for Managing Diversity",
+      "page": 365
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 368
+    },
+    {
+      "level": 1,
+      "title": "Summary of Learning Outcomes",
+      "page": 370
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review Questions",
+      "page": 371
+    },
+    {
+      "level": 1,
+      "title": "Management Skills Application Exercises",
+      "page": 371
+    },
+    {
+      "level": 1,
+      "title": "Managerial Decision Exercises",
+      "page": 372
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Case",
+      "page": 373
+    },
+    {
+      "level": 0,
+      "title": "Chapter 13 Leadership",
+      "page": 375
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 375
+    },
+    {
+      "level": 1,
+      "title": "13.1 The Nature of Leadership",
+      "page": 376
+    },
+    {
+      "level": 1,
+      "title": "13.2 The Leadership Process",
+      "page": 378
+    },
+    {
+      "level": 1,
+      "title": "13.3 Leader Emergence",
+      "page": 382
+    },
+    {
+      "level": 1,
+      "title": "13.4 The Trait Approach to Leadership",
+      "page": 387
+    },
+    {
+      "level": 1,
+      "title": "13.5 Behavioral Approaches to Leadership",
+      "page": 390
+    },
+    {
+      "level": 1,
+      "title": "13.6 Situational (Contingency) Approaches to Leadership",
+      "page": 393
+    },
+    {
+      "level": 1,
+      "title": "13.7 Substitutes for and Neutralizers of Leadership",
+      "page": 397
+    },
+    {
+      "level": 1,
+      "title": "13.8 Transformational, Visionary, and Charismatic Leadership",
+      "page": 400
+    },
+    {
+      "level": 1,
+      "title": "13.9 Leadership Needs in the 21st Century",
+      "page": 404
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 406
+    },
+    {
+      "level": 1,
+      "title": "Summary of Learning Outcomes",
+      "page": 406
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review Questions",
+      "page": 408
+    },
+    {
+      "level": 1,
+      "title": "Management Skills Application Exercises",
+      "page": 408
+    },
+    {
+      "level": 1,
+      "title": "Managerial Decision Exercises",
+      "page": 408
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Case",
+      "page": 409
+    },
+    {
+      "level": 0,
+      "title": "Chapter 14 Work Motivation for Performance",
+      "page": 413
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 413
+    },
+    {
+      "level": 1,
+      "title": "14.1 Motivation: Direction and Intensity",
+      "page": 415
+    },
+    {
+      "level": 1,
+      "title": "14.2 Content Theories of Motivation",
+      "page": 418
+    },
+    {
+      "level": 1,
+      "title": "14.3 Process Theories of Motivation",
+      "page": 431
+    },
+    {
+      "level": 1,
+      "title": "14.4 Recent Research on Motivation Theories",
+      "page": 446
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 449
+    },
+    {
+      "level": 1,
+      "title": "Summary of Learning Outcomes",
+      "page": 450
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review Questions",
+      "page": 451
+    },
+    {
+      "level": 1,
+      "title": "Management Skills Application Exercises",
+      "page": 452
+    },
+    {
+      "level": 1,
+      "title": "Managerial Decision Exercises",
+      "page": 452
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Case",
+      "page": 452
+    },
+    {
+      "level": 0,
+      "title": "Chapter 15 Managing Teams",
+      "page": 455
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 455
+    },
+    {
+      "level": 1,
+      "title": "15.1 Teamwork in the Workplace",
+      "page": 456
+    },
+    {
+      "level": 1,
+      "title": "15.2 Team Development Over Time",
+      "page": 458
+    },
+    {
+      "level": 1,
+      "title": "15.3 Things to Consider When Managing Teams",
+      "page": 461
+    },
+    {
+      "level": 1,
+      "title": "15.4 Opportunities and Challenges to Team Building",
+      "page": 465
+    },
+    {
+      "level": 1,
+      "title": "15.5 Team Diversity",
+      "page": 466
+    },
+    {
+      "level": 1,
+      "title": "15.6 Multicultural Teams",
+      "page": 468
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 473
+    },
+    {
+      "level": 1,
+      "title": "Summary of Learning Outcomes",
+      "page": 473
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review Questions",
+      "page": 475
+    },
+    {
+      "level": 1,
+      "title": "Management Skills Application Exercises",
+      "page": 475
+    },
+    {
+      "level": 1,
+      "title": "Managerial Decision Exercises",
+      "page": 475
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Case",
+      "page": 476
+    },
+    {
+      "level": 0,
+      "title": "Chapter 16 Managerial Communication",
+      "page": 477
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 477
+    },
+    {
+      "level": 1,
+      "title": "16.1 The Process of Managerial Communication",
+      "page": 478
+    },
+    {
+      "level": 1,
+      "title": "16.2 Types of Communications in Organizations",
+      "page": 480
+    },
+    {
+      "level": 1,
+      "title": "16.3 Factors Affecting Communications and the Roles of Managers",
+      "page": 484
+    },
+    {
+      "level": 1,
+      "title": "16.4 Managerial Communication and Corporate Reputation",
+      "page": 486
+    },
+    {
+      "level": 1,
+      "title": "16.5 The Major Channels of Management Communication Are Talking, Listening, Reading, and Writing",
+      "page": 487
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 495
+    },
+    {
+      "level": 1,
+      "title": "Summary of Learning Outcomes",
+      "page": 495
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review Questions",
+      "page": 496
+    },
+    {
+      "level": 1,
+      "title": "Management Skills Application Exercises",
+      "page": 496
+    },
+    {
+      "level": 1,
+      "title": "Managerial Decision Exercises",
+      "page": 497
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Case",
+      "page": 497
+    },
+    {
+      "level": 0,
+      "title": "Chapter 17 Organizational Planning and Controlling",
+      "page": 501
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 501
+    },
+    {
+      "level": 1,
+      "title": "17.1 Is Planning Important",
+      "page": 502
+    },
+    {
+      "level": 1,
+      "title": "17.2 The Planning Process",
+      "page": 504
+    },
+    {
+      "level": 1,
+      "title": "17.3 Types of Plans",
+      "page": 509
+    },
+    {
+      "level": 1,
+      "title": "17.4 Goals or Outcome Statements",
+      "page": 513
+    },
+    {
+      "level": 1,
+      "title": "17.5 Formal Organizational Planning in Practice",
+      "page": 515
+    },
+    {
+      "level": 1,
+      "title": "17.6 Employees' Responses to Planning",
+      "page": 518
+    },
+    {
+      "level": 1,
+      "title": "17.7 Management by Objectives: A Planning and Control Technique",
+      "page": 529
+    },
+    {
+      "level": 1,
+      "title": "17.8 The Control- and Involvement-Oriented Approaches to Planning and Controlling",
+      "page": 532
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 536
+    },
+    {
+      "level": 1,
+      "title": "Summary of Learning Outcomes",
+      "page": 536
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review Questions",
+      "page": 538
+    },
+    {
+      "level": 1,
+      "title": "Management Skills Application Exercises",
+      "page": 538
+    },
+    {
+      "level": 1,
+      "title": "Managerial Decision Exercises",
+      "page": 539
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Case",
+      "page": 539
+    },
+    {
+      "level": 0,
+      "title": "Chapter 18 Management of Technology and Innovation",
+      "page": 543
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 543
+    },
+    {
+      "level": 1,
+      "title": "18.1 MTI—Its Importance Now and In the Future",
+      "page": 546
+    },
+    {
+      "level": 1,
+      "title": "18.2 Developing Technology and Innovation",
+      "page": 551
+    },
+    {
+      "level": 1,
+      "title": "18.3 External Sources of Technology and Innovation",
+      "page": 554
+    },
+    {
+      "level": 1,
+      "title": "18.4 Internal Sources of Technology and Innovation",
+      "page": 555
+    },
+    {
+      "level": 1,
+      "title": "18.5 Management Entrepreneurship Skills for Technology and Innovation",
+      "page": 557
+    },
+    {
+      "level": 1,
+      "title": "18.6 Skills Needed for MTI",
+      "page": 558
+    },
+    {
+      "level": 1,
+      "title": "18.7 Managing Now for Future Technology and Innovation",
+      "page": 561
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 562
+    },
+    {
+      "level": 1,
+      "title": "Summary of Learning Outcomes",
+      "page": 562
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review Questions",
+      "page": 563
+    },
+    {
+      "level": 1,
+      "title": "Management Skills Application Exercises",
+      "page": 564
+    },
+    {
+      "level": 1,
+      "title": "Managerial Decision Exercises",
+      "page": 564
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Case",
+      "page": 564
+    },
+    {
+      "level": 0,
+      "title": "References",
+      "page": 567
+    },
+    {
+      "level": 1,
+      "title": "Managing and Performing",
+      "page": 567
+    },
+    {
+      "level": 1,
+      "title": "Managerial Decision-Making",
+      "page": 567
+    },
+    {
+      "level": 1,
+      "title": "The History of Management",
+      "page": 568
+    },
+    {
+      "level": 1,
+      "title": "External and Internal Organizational Environments and Corporate Culture",
+      "page": 570
+    },
+    {
+      "level": 1,
+      "title": "Ethics, Corporate Responsibility, and Sustainability",
+      "page": 572
+    },
+    {
+      "level": 1,
+      "title": "International Management",
+      "page": 576
+    },
+    {
+      "level": 1,
+      "title": "Entrepreneurship",
+      "page": 578
+    },
+    {
+      "level": 1,
+      "title": "Strategic Analysis: Understanding a Firm’s Competitive Environment",
+      "page": 579
+    },
+    {
+      "level": 1,
+      "title": "The Strategic Management Process: Achieving and Sustaining Competitive Advantage",
+      "page": 580
+    },
+    {
+      "level": 1,
+      "title": "Organizational Structure and Change",
+      "page": 580
+    },
+    {
+      "level": 1,
+      "title": "Human Resource Management",
+      "page": 581
+    },
+    {
+      "level": 1,
+      "title": "Diversity in Organizations",
+      "page": 581
+    },
+    {
+      "level": 1,
+      "title": "Leadership",
+      "page": 588
+    },
+    {
+      "level": 1,
+      "title": "Work Motivation for Performance",
+      "page": 593
+    },
+    {
+      "level": 1,
+      "title": "Managing Teams",
+      "page": 594
+    },
+    {
+      "level": 1,
+      "title": "Managerial Communication",
+      "page": 595
+    },
+    {
+      "level": 1,
+      "title": "Organizational Planning and Controlling",
+      "page": 596
+    },
+    {
+      "level": 1,
+      "title": "Management of Technology and Innovation",
+      "page": 598
+    },
+    {
+      "level": 0,
+      "title": "Index",
+      "page": 601
+    }
+  ],
+  "description": "Principles of Management is designed to meet the scope and sequence requirements of the introductory course on management. This is a traditional approach to management using the leading, planning, organizing, and controlling approach. Management is a broad business discipline, and the Principles of Management course covers many management areas such as human resource management and strategic management, as well as behavioral areas such as motivation. No one individual can be an expert in all areas of management, so an additional benefit of this text is that specialists in a variety of areas have authored individual chapters.",
+  "toc_source": "pdf_outline"
+}

@@ -1,0 +1,940 @@
+{
+  "title": "Fizyka dla szkół wyższych. Tom 2",
+  "slug": "fizyka-dla-szko-wyzszych-tom-2",
+  "openstax_id": 219,
+  "language": "pl",
+  "authors": [
+    "William Moebs",
+    "Samuel J. Ling",
+    "Robert Chudek",
+    "Piotr Grygiel",
+    "Krzysztof Grygiel",
+    "Marian Grynberg",
+    "Katarzyna Gwóźdź",
+    "Andrzej Janutka",
+    "Jacek Majewski",
+    "Ewa Popko",
+    "Andrzej Radosz",
+    "Włodzimierz Salejda",
+    "Piotr Sitarek",
+    "Radosław Strzałka",
+    "Jeff Sanny",
+    "Tomasz Błachowicz",
+    "Juliusz Braun",
+    "Roman Bukowski",
+    "Zbigniew Kąkol",
+    "Adam Lipowski",
+    "Brygida Mielewska",
+    "Krzysztof Pomorski",
+    "Dominika Trefon-Radziejewska",
+    "Mateusz Wlazło",
+    "Antoni Wójcik"
+  ],
+  "subjects": [
+    "Science"
+  ],
+  "primary_subject": "Polish",
+  "k12_subjects": [],
+  "cte_pathways": [],
+  "book_state": "unlisted",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY 4.0",
+  "isbn_digital": "978-83-948838-2-9",
+  "isbn_print": null,
+  "official_web_url": "https://openstax.org/details/books/fizyka-dla-szkół-wyższych-tom-2",
+  "online_reader_url": "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-2/pages/1-wstep",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/Fizyka_dla_szko%C5%82_wyzszych_Tom_2_uUY52zU.pdf",
+  "pdf_filename": "fizyka-dla-szko-wyzszych-tom-2.pdf",
+  "pdf_bytes": 57133524,
+  "page_count": 772,
+  "word_count": 259201,
+  "text_paths": [
+    "books/polish/fizyka-dla-szko-wyzszych-tom-2/text.txt"
+  ],
+  "markdown_paths": [
+    "books/polish/fizyka-dla-szko-wyzszych-tom-2/book.md"
+  ],
+  "chapters": [
+    "Rozdział 1 Temperatura i ciepło",
+    "Rozdział 2 Kinetyczna teoria gazów",
+    "Rozdział 3 Pierwsza zasada termodynamiki",
+    "Rozdział 4 Druga zasada termodynamiki",
+    "Rozdział 5 Ładunki i pola elektryczne",
+    "Rozdział 6 Prawo Gaussa",
+    "Rozdział 7 Potencjał elektryczny",
+    "Rozdział 8 Pojemność elektryczna",
+    "Rozdział 9 Prąd i rezystancja",
+    "Rozdział 10 Obwody prądu stałego",
+    "Rozdział 11 Siła i pole magnetyczne",
+    "Rozdział 12 Źródła pola magnetycznego",
+    "Rozdział 13 Indukcja elektromagnetyczna",
+    "Rozdział 14 Indukcyjność",
+    "Rozdział 15 Obwody prądu zmiennego",
+    "Rozdział 16 Fale elektromagnetyczne"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Spis treści",
+      "page": 5
+    },
+    {
+      "level": 0,
+      "title": "Przedmowa",
+      "page": 9
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 1 Temperatura i ciepło",
+      "page": 15
+    },
+    {
+      "level": 1,
+      "title": "Wstęp",
+      "page": 15
+    },
+    {
+      "level": 1,
+      "title": "1.1 Temperatura i równowaga termiczna",
+      "page": 15
+    },
+    {
+      "level": 1,
+      "title": "1.2 Termometry i skale temperatur",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "1.3 Rozszerzalność cieplna",
+      "page": 19
+    },
+    {
+      "level": 1,
+      "title": "1.4 Przekazywanie ciepła, ciepło właściwe i kalorymetria",
+      "page": 26
+    },
+    {
+      "level": 1,
+      "title": "1.5 Przemiany fazowe",
+      "page": 33
+    },
+    {
+      "level": 1,
+      "title": "1.6 Mechanizmy przekazywania ciepła",
+      "page": 41
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie rozdziału",
+      "page": 57
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 2 Kinetyczna teoria gazów",
+      "page": 73
+    },
+    {
+      "level": 1,
+      "title": "Wstęp",
+      "page": 73
+    },
+    {
+      "level": 1,
+      "title": "2.1 Model cząsteczkowy gazu doskonałego",
+      "page": 74
+    },
+    {
+      "level": 1,
+      "title": "2.2 Ciśnienie, temperatura i średnia prędkość kwadratowa cząsteczek",
+      "page": 83
+    },
+    {
+      "level": 1,
+      "title": "2.3 Ciepło właściwe i zasada ekwipartycji energii",
+      "page": 94
+    },
+    {
+      "level": 1,
+      "title": "2.4 Rozkład prędkości cząsteczek gazu doskonałego",
+      "page": 98
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie rozdziału",
+      "page": 103
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 3 Pierwsza zasada termodynamiki",
+      "page": 115
+    },
+    {
+      "level": 1,
+      "title": "Wstęp",
+      "page": 115
+    },
+    {
+      "level": 1,
+      "title": "3.1 Układy termodynamiczne",
+      "page": 116
+    },
+    {
+      "level": 1,
+      "title": "3.2 Praca, ciepło i energia wewnętrzna",
+      "page": 118
+    },
+    {
+      "level": 1,
+      "title": "3.3 Pierwsza zasada termodynamiki",
+      "page": 121
+    },
+    {
+      "level": 1,
+      "title": "3.4 Procesy termodynamiczne",
+      "page": 127
+    },
+    {
+      "level": 1,
+      "title": "3.5 Pojemność cieplna gazu doskonałego",
+      "page": 130
+    },
+    {
+      "level": 1,
+      "title": "3.6 Proces adiabatyczny gazu doskonałego",
+      "page": 131
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie rozdziału",
+      "page": 136
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 4 Druga zasada termodynamiki",
+      "page": 149
+    },
+    {
+      "level": 1,
+      "title": "Wstęp",
+      "page": 149
+    },
+    {
+      "level": 1,
+      "title": "4.1 Procesy odwracalne i nieodwracalne",
+      "page": 150
+    },
+    {
+      "level": 1,
+      "title": "4.2 Silniki cieplne",
+      "page": 151
+    },
+    {
+      "level": 1,
+      "title": "4.3 Chłodziarki i pompy ciepła",
+      "page": 153
+    },
+    {
+      "level": 1,
+      "title": "4.4 Sformułowania drugiej zasady termodynamiki",
+      "page": 155
+    },
+    {
+      "level": 1,
+      "title": "4.5 Cykl Carnota",
+      "page": 157
+    },
+    {
+      "level": 1,
+      "title": "4.6 Entropia",
+      "page": 162
+    },
+    {
+      "level": 1,
+      "title": "4.7 Entropia w skali mikroskopowej",
+      "page": 167
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie rozdziału",
+      "page": 172
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 5 Ładunki i pola elektryczne",
+      "page": 183
+    },
+    {
+      "level": 1,
+      "title": "Wstęp",
+      "page": 183
+    },
+    {
+      "level": 1,
+      "title": "5.1 Ładunek elektryczny",
+      "page": 184
+    },
+    {
+      "level": 1,
+      "title": "5.2 Przewodniki, izolatory i elektryzowanie przez indukcję",
+      "page": 188
+    },
+    {
+      "level": 1,
+      "title": "5.3 Prawo Coulomba",
+      "page": 192
+    },
+    {
+      "level": 1,
+      "title": "5.4 Pole elektryczne",
+      "page": 196
+    },
+    {
+      "level": 1,
+      "title": "5.5 Wyznaczanie natężenia pola elektrycznego rozkładu ładunków",
+      "page": 202
+    },
+    {
+      "level": 1,
+      "title": "5.6 Linie pola elektrycznego",
+      "page": 210
+    },
+    {
+      "level": 1,
+      "title": "5.7 Dipole elektryczne",
+      "page": 214
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie rozdziału",
+      "page": 217
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 6 Prawo Gaussa",
+      "page": 231
+    },
+    {
+      "level": 1,
+      "title": "Wstęp",
+      "page": 231
+    },
+    {
+      "level": 1,
+      "title": "6.1 Strumień pola elektrycznego",
+      "page": 232
+    },
+    {
+      "level": 1,
+      "title": "6.2 Wyjaśnienie prawa Gaussa",
+      "page": 239
+    },
+    {
+      "level": 1,
+      "title": "6.3 Stosowanie prawa Gaussa",
+      "page": 244
+    },
+    {
+      "level": 1,
+      "title": "6.4 Przewodniki w stanie równowagi elektrostatycznej",
+      "page": 255
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie rozdziału",
+      "page": 263
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 7 Potencjał elektryczny",
+      "page": 277
+    },
+    {
+      "level": 1,
+      "title": "Wstęp",
+      "page": 277
+    },
+    {
+      "level": 1,
+      "title": "7.1 Elektryczna energia potencjalna",
+      "page": 278
+    },
+    {
+      "level": 1,
+      "title": "7.2 Potencjał elektryczny i różnica potencjałów",
+      "page": 285
+    },
+    {
+      "level": 1,
+      "title": "7.3 Obliczanie potencjału elektrycznego",
+      "page": 296
+    },
+    {
+      "level": 1,
+      "title": "7.4 Obliczanie natężenia na podstawie potencjału",
+      "page": 306
+    },
+    {
+      "level": 1,
+      "title": "7.5 Powierzchnie ekwipotencjalne i przewodniki",
+      "page": 309
+    },
+    {
+      "level": 1,
+      "title": "7.6 Zastosowanie elektrostatyki",
+      "page": 318
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie rozdziału",
+      "page": 322
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 8 Pojemność elektryczna",
+      "page": 333
+    },
+    {
+      "level": 1,
+      "title": "Wstęp",
+      "page": 333
+    },
+    {
+      "level": 1,
+      "title": "8.1 Kondensatory i pojemność elektryczna",
+      "page": 333
+    },
+    {
+      "level": 1,
+      "title": "8.2 Łączenie szeregowe i równoległe kondensatorów",
+      "page": 342
+    },
+    {
+      "level": 1,
+      "title": "8.3 Energia zgromadzona w kondensatorze",
+      "page": 347
+    },
+    {
+      "level": 1,
+      "title": "8.4 Kondensator z dielektrykiem",
+      "page": 350
+    },
+    {
+      "level": 1,
+      "title": "8.5 Mikroskopowy model dielektryka",
+      "page": 353
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie rozdziału",
+      "page": 360
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 9 Prąd i rezystancja",
+      "page": 369
+    },
+    {
+      "level": 1,
+      "title": "Wstęp",
+      "page": 369
+    },
+    {
+      "level": 1,
+      "title": "9.1 Prąd elektryczny",
+      "page": 370
+    },
+    {
+      "level": 1,
+      "title": "9.2 Model przewodnictwa w metalach",
+      "page": 374
+    },
+    {
+      "level": 1,
+      "title": "9.3 Rezystywność i rezystancja",
+      "page": 379
+    },
+    {
+      "level": 1,
+      "title": "9.4 Prawo Ohma",
+      "page": 387
+    },
+    {
+      "level": 1,
+      "title": "9.5 Energia i moc elektryczna",
+      "page": 390
+    },
+    {
+      "level": 1,
+      "title": "9.6 Nadprzewodniki",
+      "page": 396
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie rozdziału",
+      "page": 401
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 10 Obwody prądu stałego",
+      "page": 411
+    },
+    {
+      "level": 1,
+      "title": "Wstęp",
+      "page": 411
+    },
+    {
+      "level": 1,
+      "title": "10.1 Siła elektromotoryczna",
+      "page": 411
+    },
+    {
+      "level": 1,
+      "title": "10.2 Oporniki połączone szeregowo i równolegle",
+      "page": 418
+    },
+    {
+      "level": 1,
+      "title": "10.3 Prawa Kirchhoffa",
+      "page": 428
+    },
+    {
+      "level": 1,
+      "title": "10.4 Elektryczne przyrządy pomiarowe",
+      "page": 438
+    },
+    {
+      "level": 1,
+      "title": "10.5 Obwody RC",
+      "page": 441
+    },
+    {
+      "level": 1,
+      "title": "10.6 Instalacja elektryczna w domu i bezpieczeństwo elektryczne",
+      "page": 446
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie rozdziału",
+      "page": 450
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 11 Siła i pole magnetyczne",
+      "page": 465
+    },
+    {
+      "level": 1,
+      "title": "Wstęp",
+      "page": 465
+    },
+    {
+      "level": 1,
+      "title": "11.1 Odkrywanie magnetyzmu",
+      "page": 465
+    },
+    {
+      "level": 1,
+      "title": "11.2 Pola magnetyczne i ich linie",
+      "page": 468
+    },
+    {
+      "level": 1,
+      "title": "11.3 Ruch cząstki naładowanej w polu magnetycznym",
+      "page": 472
+    },
+    {
+      "level": 1,
+      "title": "11.4 Siła magnetyczna działająca na przewodnik z prądem",
+      "page": 476
+    },
+    {
+      "level": 1,
+      "title": "11.5 Wypadkowa sił i moment sił działających na pętlę z prądem",
+      "page": 481
+    },
+    {
+      "level": 1,
+      "title": "11.6 Efekt Halla",
+      "page": 483
+    },
+    {
+      "level": 1,
+      "title": "11.7 Zastosowania sił i pól magnetycznych",
+      "page": 486
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie rozdziału",
+      "page": 490
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 12 Źródła pola magnetycznego",
+      "page": 505
+    },
+    {
+      "level": 1,
+      "title": "Wstęp",
+      "page": 505
+    },
+    {
+      "level": 1,
+      "title": "12.1 Prawo Biota-Savarta",
+      "page": 506
+    },
+    {
+      "level": 1,
+      "title": "12.2 Pole magnetyczne cienkiego, prostoliniowego przewodu z prądem",
+      "page": 509
+    },
+    {
+      "level": 1,
+      "title": "12.3 Oddziaływanie magnetyczne dwóch równoległych przewodów z prądem",
+      "page": 513
+    },
+    {
+      "level": 1,
+      "title": "12.4 Pole magnetyczne pętli z prądem",
+      "page": 515
+    },
+    {
+      "level": 1,
+      "title": "12.5 Prawo Ampère’a",
+      "page": 518
+    },
+    {
+      "level": 1,
+      "title": "12.6 Solenoidy i toroidy",
+      "page": 524
+    },
+    {
+      "level": 1,
+      "title": "12.7 Magnetyzm materii",
+      "page": 529
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie rozdziału",
+      "page": 536
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 13 Indukcja elektromagnetyczna",
+      "page": 551
+    },
+    {
+      "level": 1,
+      "title": "Wstęp",
+      "page": 551
+    },
+    {
+      "level": 1,
+      "title": "13.1 Prawo Faradaya",
+      "page": 552
+    },
+    {
+      "level": 1,
+      "title": "13.2 Reguła Lenza",
+      "page": 555
+    },
+    {
+      "level": 1,
+      "title": "13.3 Siła elektromotoryczna wywołana ruchem",
+      "page": 560
+    },
+    {
+      "level": 1,
+      "title": "13.4 Indukowane pola elektryczne",
+      "page": 567
+    },
+    {
+      "level": 1,
+      "title": "13.5 Prądy wirowe",
+      "page": 571
+    },
+    {
+      "level": 1,
+      "title": "13.6 Generatory elektryczne i siła przeciwelektromotoryczna",
+      "page": 575
+    },
+    {
+      "level": 1,
+      "title": "13.7 Zastosowania indukcji elektromagnetycznej",
+      "page": 580
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie rozdziału",
+      "page": 583
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 14 Indukcyjność",
+      "page": 599
+    },
+    {
+      "level": 1,
+      "title": "Wstęp",
+      "page": 599
+    },
+    {
+      "level": 1,
+      "title": "14.1 Indukcyjność wzajemna",
+      "page": 600
+    },
+    {
+      "level": 1,
+      "title": "14.2 Samoindukcja i cewki indukcyjne",
+      "page": 602
+    },
+    {
+      "level": 1,
+      "title": "14.3 Energia magazynowana w polu magnetycznym",
+      "page": 607
+    },
+    {
+      "level": 1,
+      "title": "14.4 Obwody RL",
+      "page": 609
+    },
+    {
+      "level": 1,
+      "title": "14.5 Oscylacje obwodów LC",
+      "page": 614
+    },
+    {
+      "level": 1,
+      "title": "14.6 Obwody RLC",
+      "page": 617
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie rozdziału",
+      "page": 619
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 15 Obwody prądu zmiennego",
+      "page": 629
+    },
+    {
+      "level": 1,
+      "title": "Wstęp",
+      "page": 629
+    },
+    {
+      "level": 1,
+      "title": "15.1 Źródła prądu zmiennego",
+      "page": 630
+    },
+    {
+      "level": 1,
+      "title": "15.2 Proste obwody prądu zmiennego",
+      "page": 631
+    },
+    {
+      "level": 1,
+      "title": "15.3 Obwody szeregowe RLC prądu zmiennego",
+      "page": 637
+    },
+    {
+      "level": 1,
+      "title": "15.4 Moc w obwodzie prądu zmiennego",
+      "page": 642
+    },
+    {
+      "level": 1,
+      "title": "15.5 Rezonans w obwodzie prądu zmiennego",
+      "page": 645
+    },
+    {
+      "level": 1,
+      "title": "15.6 Transformatory",
+      "page": 650
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie rozdziału",
+      "page": 654
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 16 Fale elektromagnetyczne",
+      "page": 663
+    },
+    {
+      "level": 1,
+      "title": "Wstęp",
+      "page": 663
+    },
+    {
+      "level": 1,
+      "title": "16.1 Równania Maxwella i fale elektromagnetyczne",
+      "page": 664
+    },
+    {
+      "level": 1,
+      "title": "16.2 Płaskie fale elektromagnetyczne",
+      "page": 669
+    },
+    {
+      "level": 1,
+      "title": "16.3 Energia niesiona przez fale elektromagnetyczne",
+      "page": 676
+    },
+    {
+      "level": 1,
+      "title": "16.4 Pęd i ciśnienie promieniowania elektromagnetycznego",
+      "page": 680
+    },
+    {
+      "level": 1,
+      "title": "16.5 Widmo promieniowania elektromagnetycznego",
+      "page": 685
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie rozdziału",
+      "page": 692
+    },
+    {
+      "level": 0,
+      "title": "Dodatek A Jednostki",
+      "page": 705
+    },
+    {
+      "level": 0,
+      "title": "Dodatek B Przeliczanie jednostek",
+      "page": 709
+    },
+    {
+      "level": 0,
+      "title": "Dodatek C Najważniejsze stałe fizyczne",
+      "page": 713
+    },
+    {
+      "level": 0,
+      "title": "Dodatek D Dane astronomiczne",
+      "page": 715
+    },
+    {
+      "level": 0,
+      "title": "Dodatek E Wzory matematyczne",
+      "page": 717
+    },
+    {
+      "level": 0,
+      "title": "Dodatek F Układ okresowy pierwiastków",
+      "page": 721
+    },
+    {
+      "level": 0,
+      "title": "Dodatek G Alfabet grecki",
+      "page": 723
+    },
+    {
+      "level": 0,
+      "title": "Rozwiązania zadań",
+      "page": 725
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 1",
+      "page": 725
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 2",
+      "page": 728
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 3",
+      "page": 730
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 4",
+      "page": 733
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 5",
+      "page": 734
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 6",
+      "page": 739
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 7",
+      "page": 741
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 8",
+      "page": 744
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 9",
+      "page": 745
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 10",
+      "page": 748
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 11",
+      "page": 751
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 12",
+      "page": 753
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 13",
+      "page": 755
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 14",
+      "page": 757
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 15",
+      "page": 758
+    },
+    {
+      "level": 1,
+      "title": "Rozdział 16",
+      "page": 759
+    },
+    {
+      "level": 0,
+      "title": "Skorowidz nazwisk",
+      "page": 764
+    },
+    {
+      "level": 0,
+      "title": "Skorowidz rzeczowy",
+      "page": 764
+    },
+    {
+      "level": 0,
+      "title": "Skorowidz terminów obcojęzycznych",
+      "page": 768
+    }
+  ],
+  "description": "Fizyka dla szkół wyższych. Tom 2 dopasowana jest pod względem zakresu i układu treści do typowych kursów wprowadzających z fizyki ogólnej opartych na analizie matematycznej. Podręcznik kładzie nacisk na powiązania między teorią a praktycznymi zastosowaniami, wyjaśniając zagadnienia fizyczne w ciekawy i zrozumiały sposób, lecz z zachowaniem niezbędnego rygoru matematycznego. Liczne, dobrze dobrane przykłady pokazują, jak podejść do zadania, jak wykorzystać wzory i wreszcie jak sprawdzić i uogólnić wynik. Pytania prosimy wysyłać na adres kontakt@openstax.pl.OpenStax has partnered with Katalyst Education to bring free, peer-reviewed, openly licensed textbooks to Poland as part of a new effort to internationalize OpenStax’s free open textbook model. Fizyka dla szkół wyższych is the first Polish title to be published under this agreement. Click here for the English version of University Physics Volume 2.",
+  "toc_source": "pdf_outline"
+}

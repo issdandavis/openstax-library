@@ -1,0 +1,1398 @@
+{
+  "title": "Concepts of Biology",
+  "slug": "concepts-biology",
+  "openstax_id": 34,
+  "language": "en",
+  "authors": [
+    "Nick Reeves",
+    "Jean DeSaix",
+    "Barbara Kuehner",
+    "Brenda Leady",
+    "Lisa Boggs",
+    "Sherryl Broverman",
+    "David Byres",
+    "Bernie Marcus",
+    "Flora Mhlanga",
+    "Madeline Mignone",
+    "Elizabeth Nash",
+    "Mark Newton",
+    "Diana Oliveras",
+    "Joel Piperberg",
+    "Ann Reisenauer",
+    "Lynn Rumfelt",
+    "Samantha Fowler",
+    "Rebecca Roush",
+    "James Wise",
+    "Mark Belk",
+    "Aaron Cassill",
+    "Karen Champ",
+    "Sue Chaplin",
+    "Diane Day",
+    "Michael Rutledge",
+    "Ann Paterson",
+    "Donald Slish",
+    "David Hunnicutt",
+    "Edward Saiff",
+    "Brian Shmaefsky",
+    "Gary Shultz",
+    "Anh-Hue Tu",
+    "Elena Zoubina"
+  ],
+  "subjects": [
+    "Science"
+  ],
+  "primary_subject": "Science",
+  "k12_subjects": [
+    {
+      "category": "Science",
+      "name": "Biology"
+    },
+    {
+      "category": "Science",
+      "name": "Science"
+    },
+    {
+      "category": "Career and Technical Education",
+      "name": "Career & Technical Education"
+    }
+  ],
+  "cte_pathways": [
+    "Career & Technical Education"
+  ],
+  "book_state": "live",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY-NC-SA 4.0",
+  "isbn_digital": "978-1-947172-03-6",
+  "isbn_print": "978-1-938168-11-6",
+  "official_web_url": "https://openstax.org/details/books/concepts-biology",
+  "online_reader_url": "https://openstax.org/books/concepts-biology/pages/1-introduction",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/Concepts-Biology_-_WEB.pdf",
+  "pdf_filename": "concepts-biology.pdf",
+  "pdf_bytes": 185858638,
+  "page_count": 613,
+  "word_count": 253496,
+  "text_paths": [
+    "books/science/concepts-biology/text.txt"
+  ],
+  "markdown_paths": [
+    "books/science/concepts-biology/book.md"
+  ],
+  "chapters": [
+    "Chapter 1 Introduction to Biology",
+    "Chapter 2 Chemistry of Life",
+    "Chapter 3 Cell Structure and Function",
+    "Chapter 4 How Cells Obtain Energy",
+    "Chapter 5 Photosynthesis",
+    "Chapter 6 Reproduction at the Cellular Level",
+    "Chapter 7 The Cellular Basis of Inheritance",
+    "Chapter 8 Patterns of Inheritance",
+    "Chapter 9 Molecular Biology",
+    "Chapter 10 Biotechnology",
+    "Chapter 11 Evolution and Its Processes",
+    "Chapter 12 Diversity of Life",
+    "Chapter 13 Diversity of Microbes, Fungi, and Protists",
+    "Chapter 14 Diversity of Plants",
+    "Chapter 15 Diversity of Animals",
+    "Chapter 16 The Body’s Systems",
+    "Chapter 17 The Immune System and Disease",
+    "Chapter 18 Animal Reproduction and Development",
+    "Chapter 19 Population and Community Ecology",
+    "Chapter 20 Ecosystems and the Biosphere",
+    "Chapter 21 Conservation and Biodiversity"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contents",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 15
+    },
+    {
+      "level": 1,
+      "title": "About OpenStax",
+      "page": 15
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1 Introduction to Biology",
+      "page": 21
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 21
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 21
+    },
+    {
+      "level": 1,
+      "title": "1.1 Themes and Concepts of Biology",
+      "page": 21
+    },
+    {
+      "level": 1,
+      "title": "1.2 The Process of Science",
+      "page": 31
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 39
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 39
+    },
+    {
+      "level": 1,
+      "title": "Visual Connection Questions",
+      "page": 40
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 40
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 41
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2 Chemistry of Life",
+      "page": 43
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 43
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 43
+    },
+    {
+      "level": 1,
+      "title": "2.1 The Building Blocks of Molecules",
+      "page": 44
+    },
+    {
+      "level": 1,
+      "title": "2.2 Water",
+      "page": 50
+    },
+    {
+      "level": 1,
+      "title": "2.3 Biological Molecules",
+      "page": 54
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 67
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 68
+    },
+    {
+      "level": 1,
+      "title": "Visual Connection Questions",
+      "page": 69
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 69
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 70
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3 Cell Structure and Function",
+      "page": 71
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 71
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 71
+    },
+    {
+      "level": 1,
+      "title": "3.1 How Cells Are Studied",
+      "page": 71
+    },
+    {
+      "level": 1,
+      "title": "3.2 Comparing Prokaryotic and Eukaryotic Cells",
+      "page": 75
+    },
+    {
+      "level": 1,
+      "title": "3.3 Eukaryotic Cells",
+      "page": 76
+    },
+    {
+      "level": 1,
+      "title": "3.4 The Cell Membrane",
+      "page": 89
+    },
+    {
+      "level": 1,
+      "title": "3.5 Passive Transport",
+      "page": 91
+    },
+    {
+      "level": 1,
+      "title": "3.6 Active Transport",
+      "page": 95
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 99
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 100
+    },
+    {
+      "level": 1,
+      "title": "Visual Connection Questions",
+      "page": 102
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 102
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 103
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4 How Cells Obtain Energy",
+      "page": 105
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 105
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 105
+    },
+    {
+      "level": 1,
+      "title": "4.1 Energy and Metabolism",
+      "page": 106
+    },
+    {
+      "level": 1,
+      "title": "4.2 Glycolysis",
+      "page": 116
+    },
+    {
+      "level": 1,
+      "title": "4.3 Citric Acid Cycle and Oxidative Phosphorylation",
+      "page": 117
+    },
+    {
+      "level": 1,
+      "title": "4.4 Fermentation",
+      "page": 121
+    },
+    {
+      "level": 1,
+      "title": "4.5 Connections to Other Metabolic Pathways",
+      "page": 124
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 126
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 127
+    },
+    {
+      "level": 1,
+      "title": "Visual Connection Questions",
+      "page": 128
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 128
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 129
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5 Photosynthesis",
+      "page": 131
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 131
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 131
+    },
+    {
+      "level": 1,
+      "title": "5.1 Overview of Photosynthesis",
+      "page": 131
+    },
+    {
+      "level": 1,
+      "title": "5.2 The Light-Dependent Reactions of Photosynthesis",
+      "page": 136
+    },
+    {
+      "level": 1,
+      "title": "5.3 The Calvin Cycle",
+      "page": 140
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 145
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 145
+    },
+    {
+      "level": 1,
+      "title": "Visual Connection Questions",
+      "page": 146
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 146
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 146
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6 Reproduction at the Cellular Level",
+      "page": 149
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 149
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 149
+    },
+    {
+      "level": 1,
+      "title": "6.1 The Genome",
+      "page": 149
+    },
+    {
+      "level": 1,
+      "title": "6.2 The Cell Cycle",
+      "page": 151
+    },
+    {
+      "level": 1,
+      "title": "6.3 Cancer and the Cell Cycle",
+      "page": 157
+    },
+    {
+      "level": 1,
+      "title": "6.4 Prokaryotic Cell Division",
+      "page": 158
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 162
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 163
+    },
+    {
+      "level": 1,
+      "title": "Visual Connection Questions",
+      "page": 163
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 163
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 164
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7 The Cellular Basis of Inheritance",
+      "page": 165
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 165
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 165
+    },
+    {
+      "level": 1,
+      "title": "7.1 Sexual Reproduction",
+      "page": 166
+    },
+    {
+      "level": 1,
+      "title": "7.2 Meiosis",
+      "page": 169
+    },
+    {
+      "level": 1,
+      "title": "7.3 Variations in Meiosis",
+      "page": 174
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 181
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 181
+    },
+    {
+      "level": 1,
+      "title": "Visual Connection Questions",
+      "page": 182
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 182
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 183
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8 Patterns of Inheritance",
+      "page": 185
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 185
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 185
+    },
+    {
+      "level": 1,
+      "title": "8.1 Mendel’s Experiments",
+      "page": 186
+    },
+    {
+      "level": 1,
+      "title": "8.2 Laws of Inheritance",
+      "page": 190
+    },
+    {
+      "level": 1,
+      "title": "8.3 Extensions of the Laws of Inheritance",
+      "page": 197
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 206
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 206
+    },
+    {
+      "level": 1,
+      "title": "Visual Connection Questions",
+      "page": 207
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 208
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 208
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9 Molecular Biology",
+      "page": 211
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 211
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 211
+    },
+    {
+      "level": 1,
+      "title": "9.1 The Structure of DNA",
+      "page": 212
+    },
+    {
+      "level": 1,
+      "title": "9.2 DNA Replication",
+      "page": 216
+    },
+    {
+      "level": 1,
+      "title": "9.3 Transcription",
+      "page": 223
+    },
+    {
+      "level": 1,
+      "title": "9.4 Translation",
+      "page": 226
+    },
+    {
+      "level": 1,
+      "title": "9.5 How Genes Are Regulated",
+      "page": 229
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 233
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 234
+    },
+    {
+      "level": 1,
+      "title": "Visual Connection Questions",
+      "page": 235
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 235
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 236
+    },
+    {
+      "level": 0,
+      "title": "Chapter 10 Biotechnology",
+      "page": 237
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 237
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 237
+    },
+    {
+      "level": 1,
+      "title": "10.1 Cloning and Genetic Engineering",
+      "page": 237
+    },
+    {
+      "level": 1,
+      "title": "10.2 Biotechnology in Medicine and Agriculture",
+      "page": 245
+    },
+    {
+      "level": 1,
+      "title": "10.3 Genomics and Proteomics",
+      "page": 248
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 257
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 257
+    },
+    {
+      "level": 1,
+      "title": "Visual Connection Questions",
+      "page": 258
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 258
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 259
+    },
+    {
+      "level": 0,
+      "title": "Chapter 11 Evolution and Its Processes",
+      "page": 261
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 261
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 261
+    },
+    {
+      "level": 1,
+      "title": "11.1 Discovering How Populations Change",
+      "page": 262
+    },
+    {
+      "level": 1,
+      "title": "11.2 Mechanisms of Evolution",
+      "page": 268
+    },
+    {
+      "level": 1,
+      "title": "11.3 Evidence of Evolution",
+      "page": 270
+    },
+    {
+      "level": 1,
+      "title": "11.4 Speciation",
+      "page": 273
+    },
+    {
+      "level": 1,
+      "title": "11.5 Common Misconceptions about Evolution",
+      "page": 278
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 282
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 282
+    },
+    {
+      "level": 1,
+      "title": "Visual Connection Questions",
+      "page": 283
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 283
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 285
+    },
+    {
+      "level": 0,
+      "title": "Chapter 12 Diversity of Life",
+      "page": 287
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 287
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 287
+    },
+    {
+      "level": 1,
+      "title": "12.1 Organizing Life on Earth",
+      "page": 287
+    },
+    {
+      "level": 1,
+      "title": "12.2 Determining Evolutionary Relationships",
+      "page": 292
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 299
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 299
+    },
+    {
+      "level": 1,
+      "title": "Visual Connection Questions",
+      "page": 300
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 300
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 300
+    },
+    {
+      "level": 0,
+      "title": "Chapter 13 Diversity of Microbes, Fungi, and Protists",
+      "page": 301
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 301
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 301
+    },
+    {
+      "level": 1,
+      "title": "13.1 Prokaryotic Diversity",
+      "page": 302
+    },
+    {
+      "level": 1,
+      "title": "13.2 Eukaryotic Origins",
+      "page": 312
+    },
+    {
+      "level": 1,
+      "title": "13.3 Protists",
+      "page": 314
+    },
+    {
+      "level": 1,
+      "title": "13.4 Fungi",
+      "page": 320
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 329
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 330
+    },
+    {
+      "level": 1,
+      "title": "Visual Connection Questions",
+      "page": 331
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 331
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 332
+    },
+    {
+      "level": 0,
+      "title": "Chapter 14 Diversity of Plants",
+      "page": 333
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 333
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 334
+    },
+    {
+      "level": 1,
+      "title": "14.1 The Plant Kingdom",
+      "page": 334
+    },
+    {
+      "level": 1,
+      "title": "14.2 Seedless Plants",
+      "page": 340
+    },
+    {
+      "level": 1,
+      "title": "14.3 Seed Plants: Gymnosperms",
+      "page": 346
+    },
+    {
+      "level": 1,
+      "title": "14.4 Seed Plants: Angiosperms",
+      "page": 351
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 360
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 361
+    },
+    {
+      "level": 1,
+      "title": "Visual Connection Questions",
+      "page": 361
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 362
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 362
+    },
+    {
+      "level": 0,
+      "title": "Chapter 15 Diversity of Animals",
+      "page": 363
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 363
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 363
+    },
+    {
+      "level": 1,
+      "title": "15.1 Features of the Animal Kingdom",
+      "page": 364
+    },
+    {
+      "level": 1,
+      "title": "15.2 Sponges and Cnidarians",
+      "page": 369
+    },
+    {
+      "level": 1,
+      "title": "15.3 Flatworms, Nematodes, and Arthropods",
+      "page": 375
+    },
+    {
+      "level": 1,
+      "title": "15.4 Mollusks and Annelids",
+      "page": 382
+    },
+    {
+      "level": 1,
+      "title": "15.5 Echinoderms and Chordates",
+      "page": 388
+    },
+    {
+      "level": 1,
+      "title": "15.6 Vertebrates",
+      "page": 392
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 402
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 404
+    },
+    {
+      "level": 1,
+      "title": "Visual Connection Questions",
+      "page": 405
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 406
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 407
+    },
+    {
+      "level": 0,
+      "title": "Chapter 16 The Body’s Systems",
+      "page": 409
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 409
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 409
+    },
+    {
+      "level": 1,
+      "title": "16.1 Homeostasis and Osmoregulation",
+      "page": 410
+    },
+    {
+      "level": 1,
+      "title": "16.2 Digestive System",
+      "page": 414
+    },
+    {
+      "level": 1,
+      "title": "16.3 Circulatory and Respiratory Systems",
+      "page": 420
+    },
+    {
+      "level": 1,
+      "title": "16.4 Endocrine System",
+      "page": 426
+    },
+    {
+      "level": 1,
+      "title": "16.5 Musculoskeletal System",
+      "page": 432
+    },
+    {
+      "level": 1,
+      "title": "16.6 Nervous System",
+      "page": 438
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 448
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 450
+    },
+    {
+      "level": 1,
+      "title": "Visual Connection Questions",
+      "page": 453
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 453
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 455
+    },
+    {
+      "level": 0,
+      "title": "Chapter 17 The Immune System and Disease",
+      "page": 457
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 457
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 457
+    },
+    {
+      "level": 1,
+      "title": "17.1 Viruses",
+      "page": 458
+    },
+    {
+      "level": 1,
+      "title": "17.2 Innate Immunity",
+      "page": 465
+    },
+    {
+      "level": 1,
+      "title": "17.3 Adaptive Immunity",
+      "page": 468
+    },
+    {
+      "level": 1,
+      "title": "17.4 Disruptions in the Immune System",
+      "page": 477
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 481
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 482
+    },
+    {
+      "level": 1,
+      "title": "Visual Connection Questions",
+      "page": 483
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 483
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 484
+    },
+    {
+      "level": 0,
+      "title": "Chapter 18 Animal Reproduction and Development",
+      "page": 485
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 485
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 485
+    },
+    {
+      "level": 1,
+      "title": "18.1 How Animals Reproduce",
+      "page": 486
+    },
+    {
+      "level": 1,
+      "title": "18.2 Development and Organogenesis",
+      "page": 490
+    },
+    {
+      "level": 1,
+      "title": "18.3 Human Reproduction",
+      "page": 492
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 503
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 504
+    },
+    {
+      "level": 1,
+      "title": "Visual Connection Questions",
+      "page": 505
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 505
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 506
+    },
+    {
+      "level": 0,
+      "title": "Chapter 19 Population and Community Ecology",
+      "page": 507
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 507
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 507
+    },
+    {
+      "level": 1,
+      "title": "19.1 Population Demographics and Dynamics",
+      "page": 508
+    },
+    {
+      "level": 1,
+      "title": "19.2 Population Growth and Regulation",
+      "page": 512
+    },
+    {
+      "level": 1,
+      "title": "19.3 The Human Population",
+      "page": 518
+    },
+    {
+      "level": 1,
+      "title": "19.4 Community Ecology",
+      "page": 522
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 532
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 533
+    },
+    {
+      "level": 1,
+      "title": "Visual Connection Questions",
+      "page": 533
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 533
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 534
+    },
+    {
+      "level": 0,
+      "title": "Chapter 20 Ecosystems and the Biosphere",
+      "page": 537
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 537
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 537
+    },
+    {
+      "level": 1,
+      "title": "20.1 Energy Flow through Ecosystems",
+      "page": 538
+    },
+    {
+      "level": 1,
+      "title": "20.2 Biogeochemical Cycles",
+      "page": 545
+    },
+    {
+      "level": 1,
+      "title": "20.3 Terrestrial Biomes",
+      "page": 555
+    },
+    {
+      "level": 1,
+      "title": "20.4 Aquatic and Marine Biomes",
+      "page": 562
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 571
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 572
+    },
+    {
+      "level": 1,
+      "title": "Visual Connection Questions",
+      "page": 573
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 573
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 574
+    },
+    {
+      "level": 0,
+      "title": "Chapter 21 Conservation and Biodiversity",
+      "page": 575
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 575
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 575
+    },
+    {
+      "level": 1,
+      "title": "21.1 Importance of Biodiversity",
+      "page": 576
+    },
+    {
+      "level": 1,
+      "title": "21.2 Threats to Biodiversity",
+      "page": 583
+    },
+    {
+      "level": 1,
+      "title": "21.3 Preserving Biodiversity",
+      "page": 590
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 598
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 598
+    },
+    {
+      "level": 1,
+      "title": "Visual Connection Questions",
+      "page": 599
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 599
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 600
+    },
+    {
+      "level": 0,
+      "title": "Appendix A The Periodic Table of Elements",
+      "page": 601
+    },
+    {
+      "level": 0,
+      "title": "Appendix B Geological Time",
+      "page": 603
+    },
+    {
+      "level": 0,
+      "title": "Appendix C Measurements and the Metric System",
+      "page": 605
+    },
+    {
+      "level": 1,
+      "title": "Measurements and the Metric System",
+      "page": 605
+    },
+    {
+      "level": 0,
+      "title": "Index",
+      "page": 607
+    }
+  ],
+  "description": "Concepts of Biology is designed for the typical introductory biology course for nonmajors, covering standard scope and sequence requirements. The text includes interesting applications and conveys the major themes of biology, with content that is meaningful and easy to understand. The book is designed to demonstrate biology concepts and to promote scientific literacy.",
+  "toc_source": "pdf_outline"
+}

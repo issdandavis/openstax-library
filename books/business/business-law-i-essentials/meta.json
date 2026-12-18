@@ -1,0 +1,665 @@
+{
+  "title": "Business Law I Essentials",
+  "slug": "business-law-i-essentials",
+  "openstax_id": 340,
+  "language": "en",
+  "authors": [
+    "Mirande Valbrune",
+    "Renee De Assis",
+    "Suzanne Cardell",
+    "Tess C. Taylor",
+    "Dr. Natalie Sappleton",
+    "C. M. Mitchell",
+    "Kenneth Mitchell-Phillips"
+  ],
+  "subjects": [
+    "Business"
+  ],
+  "primary_subject": "Business",
+  "k12_subjects": [],
+  "cte_pathways": [],
+  "book_state": "deprecated",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY-NC-SA 4.0",
+  "isbn_digital": "978-1-947172-78-4",
+  "isbn_print": null,
+  "official_web_url": "https://openstax.org/details/books/business-law-i-essentials",
+  "online_reader_url": "https://openstax.org/books/business-law-i-essentials/pages/1-introduction",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/business-law-i-essentials-WEB.pdf",
+  "pdf_filename": "business-law-i-essentials.pdf",
+  "pdf_bytes": 12906008,
+  "page_count": 165,
+  "word_count": 57086,
+  "text_paths": [
+    "books/business/business-law-i-essentials/text.txt"
+  ],
+  "markdown_paths": [
+    "books/business/business-law-i-essentials/book.md"
+  ],
+  "chapters": [
+    "Chapter 1 American Law, Legal Reasoning, and the Legal System",
+    "Chapter 2 Disputes and Dispute Settlement",
+    "Chapter 3 Business Ethics and Social Responsibility",
+    "Chapter 4 Business and the United States Constitution",
+    "Chapter 5 Criminal Liability",
+    "Chapter 6 The Tort System",
+    "Chapter 7 Contract Law",
+    "Chapter 8 Sales Contracts",
+    "Chapter 9 Employment and Labor Law",
+    "Chapter 10 Government Regulation",
+    "Chapter 11 Antitrust Law",
+    "Chapter 12 Unfair Trade Practices and the Federal Trade Commission",
+    "Chapter 13 International Law",
+    "Chapter 14 Securities Regulation"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contents",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 11
+    },
+    {
+      "level": 1,
+      "title": "About OpenStax",
+      "page": 11
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1 American Law, Legal Reasoning, and the Legal System",
+      "page": 13
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 13
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 13
+    },
+    {
+      "level": 1,
+      "title": "1.1 Basic American Legal Principles",
+      "page": 13
+    },
+    {
+      "level": 1,
+      "title": "1.2 Sources and Types of Law",
+      "page": 15
+    },
+    {
+      "level": 1,
+      "title": "1.3 Important Business Laws and Regulations",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "Assessment Questions",
+      "page": 20
+    },
+    {
+      "level": 1,
+      "title": "Endnotes",
+      "page": 21
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2 Disputes and Dispute Settlement",
+      "page": 23
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 23
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 23
+    },
+    {
+      "level": 1,
+      "title": "2.1 Negotiation",
+      "page": 23
+    },
+    {
+      "level": 1,
+      "title": "2.2 Mediation",
+      "page": 26
+    },
+    {
+      "level": 1,
+      "title": "2.3 Arbitration",
+      "page": 29
+    },
+    {
+      "level": 1,
+      "title": "Assessment Questions",
+      "page": 33
+    },
+    {
+      "level": 1,
+      "title": "Endnotes",
+      "page": 34
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3 Business Ethics and Social Responsibility",
+      "page": 37
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 37
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 37
+    },
+    {
+      "level": 1,
+      "title": "3.1 Business Ethics",
+      "page": 37
+    },
+    {
+      "level": 1,
+      "title": "3.2 Social Responsibility",
+      "page": 41
+    },
+    {
+      "level": 1,
+      "title": "Assessment Questions",
+      "page": 45
+    },
+    {
+      "level": 1,
+      "title": "Endnotes",
+      "page": 45
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4 Business and the United States Constitution",
+      "page": 47
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 47
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 47
+    },
+    {
+      "level": 1,
+      "title": "4.1 Commerce Clause",
+      "page": 47
+    },
+    {
+      "level": 1,
+      "title": "4.2 Constitutional Protections",
+      "page": 51
+    },
+    {
+      "level": 1,
+      "title": "Assessment Questions",
+      "page": 55
+    },
+    {
+      "level": 1,
+      "title": "Endnotes",
+      "page": 56
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5 Criminal Liability",
+      "page": 57
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 57
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 57
+    },
+    {
+      "level": 1,
+      "title": "5.1 Common Business Crimes",
+      "page": 57
+    },
+    {
+      "level": 1,
+      "title": "5.2 Civil vs. Criminal Liability",
+      "page": 61
+    },
+    {
+      "level": 1,
+      "title": "Assessment Questions",
+      "page": 65
+    },
+    {
+      "level": 1,
+      "title": "Endnotes",
+      "page": 65
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6 The Tort System",
+      "page": 67
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 67
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 67
+    },
+    {
+      "level": 1,
+      "title": "6.1 Intentional Torts and Negligence",
+      "page": 67
+    },
+    {
+      "level": 1,
+      "title": "6.2 Product and Strict Liability",
+      "page": 71
+    },
+    {
+      "level": 1,
+      "title": "Assessment Questions",
+      "page": 76
+    },
+    {
+      "level": 1,
+      "title": "Endnotes",
+      "page": 77
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7 Contract Law",
+      "page": 79
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 79
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 79
+    },
+    {
+      "level": 1,
+      "title": "7.1 Agreement, Consideration, and Promissory Estoppel",
+      "page": 79
+    },
+    {
+      "level": 1,
+      "title": "7.2 Capacity and Legality",
+      "page": 81
+    },
+    {
+      "level": 1,
+      "title": "7.3 Breach of Contract and Remedies",
+      "page": 83
+    },
+    {
+      "level": 1,
+      "title": "Assessment Questions",
+      "page": 85
+    },
+    {
+      "level": 1,
+      "title": "Endnotes",
+      "page": 86
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8 Sales Contracts",
+      "page": 87
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 87
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 87
+    },
+    {
+      "level": 1,
+      "title": "8.1 The Nature and Origins of Sales Contracts",
+      "page": 87
+    },
+    {
+      "level": 1,
+      "title": "8.2 Warranties and Sales Contracts",
+      "page": 92
+    },
+    {
+      "level": 1,
+      "title": "Assessment Questions",
+      "page": 96
+    },
+    {
+      "level": 1,
+      "title": "Endnotes",
+      "page": 96
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9 Employment and Labor Law",
+      "page": 97
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 97
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 97
+    },
+    {
+      "level": 1,
+      "title": "9.1 Employment, Worker Protection, and Immigration Law",
+      "page": 97
+    },
+    {
+      "level": 1,
+      "title": "9.2 Labor Law",
+      "page": 101
+    },
+    {
+      "level": 1,
+      "title": "9.3 Equal Opportunity in Employment",
+      "page": 104
+    },
+    {
+      "level": 1,
+      "title": "Assessment Questions",
+      "page": 109
+    },
+    {
+      "level": 1,
+      "title": "Endnotes",
+      "page": 110
+    },
+    {
+      "level": 0,
+      "title": "Chapter 10 Government Regulation",
+      "page": 111
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 111
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 111
+    },
+    {
+      "level": 1,
+      "title": "10.1 Administrative Law",
+      "page": 111
+    },
+    {
+      "level": 1,
+      "title": "10.2 Regulatory Agencies",
+      "page": 114
+    },
+    {
+      "level": 1,
+      "title": "Assessment Questions",
+      "page": 117
+    },
+    {
+      "level": 1,
+      "title": "Endnotes",
+      "page": 117
+    },
+    {
+      "level": 0,
+      "title": "Chapter 11 Antitrust Law",
+      "page": 119
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 119
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 119
+    },
+    {
+      "level": 1,
+      "title": "11.1 History of Antitrust Law",
+      "page": 119
+    },
+    {
+      "level": 1,
+      "title": "11.2 Antitrust Laws",
+      "page": 123
+    },
+    {
+      "level": 1,
+      "title": "Assessment Questions",
+      "page": 127
+    },
+    {
+      "level": 1,
+      "title": "Endnotes",
+      "page": 128
+    },
+    {
+      "level": 0,
+      "title": "Chapter 12 Unfair Trade Practices and the Federal Trade Commission",
+      "page": 129
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 129
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 129
+    },
+    {
+      "level": 1,
+      "title": "12.1 Unfair Trade Practices",
+      "page": 129
+    },
+    {
+      "level": 1,
+      "title": "12.2 The Federal Trade Commission",
+      "page": 132
+    },
+    {
+      "level": 1,
+      "title": "Assessment Questions",
+      "page": 134
+    },
+    {
+      "level": 1,
+      "title": "Endnotes",
+      "page": 134
+    },
+    {
+      "level": 0,
+      "title": "Chapter 13 International Law",
+      "page": 135
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 135
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 135
+    },
+    {
+      "level": 1,
+      "title": "13.1 Introduction to International Law",
+      "page": 135
+    },
+    {
+      "level": 1,
+      "title": "13.2 Sources and Practice of International Law",
+      "page": 139
+    },
+    {
+      "level": 1,
+      "title": "Assessment Questions",
+      "page": 143
+    },
+    {
+      "level": 1,
+      "title": "Endnotes",
+      "page": 143
+    },
+    {
+      "level": 0,
+      "title": "Chapter 14 Securities Regulation",
+      "page": 145
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 145
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 145
+    },
+    {
+      "level": 1,
+      "title": "14.1 Liability Under the Securities Act",
+      "page": 145
+    },
+    {
+      "level": 1,
+      "title": "14.2 The Framework of Securities Regulation",
+      "page": 148
+    },
+    {
+      "level": 1,
+      "title": "Assessment Questions",
+      "page": 153
+    },
+    {
+      "level": 1,
+      "title": "Endnotes",
+      "page": 153
+    },
+    {
+      "level": 0,
+      "title": "Answer Key",
+      "page": 155
+    },
+    {
+      "level": 1,
+      "title": "Chapter 1",
+      "page": 155
+    },
+    {
+      "level": 1,
+      "title": "Chapter 2",
+      "page": 155
+    },
+    {
+      "level": 1,
+      "title": "Chapter 3",
+      "page": 156
+    },
+    {
+      "level": 1,
+      "title": "Chapter 4",
+      "page": 156
+    },
+    {
+      "level": 1,
+      "title": "Chapter 5",
+      "page": 157
+    },
+    {
+      "level": 1,
+      "title": "Chapter 6",
+      "page": 157
+    },
+    {
+      "level": 1,
+      "title": "Chapter 7",
+      "page": 157
+    },
+    {
+      "level": 1,
+      "title": "Chapter 8",
+      "page": 157
+    },
+    {
+      "level": 1,
+      "title": "Chapter 9",
+      "page": 158
+    },
+    {
+      "level": 1,
+      "title": "Chapter 10",
+      "page": 158
+    },
+    {
+      "level": 1,
+      "title": "Chapter 11",
+      "page": 158
+    },
+    {
+      "level": 1,
+      "title": "Chapter 12",
+      "page": 159
+    },
+    {
+      "level": 1,
+      "title": "Chapter 13",
+      "page": 159
+    },
+    {
+      "level": 1,
+      "title": "Chapter 14",
+      "page": 159
+    },
+    {
+      "level": 0,
+      "title": "Index",
+      "page": 161
+    }
+  ],
+  "description": "Business Law I Essentials is a brief introductory textbook designed to meet the scope and sequence requirements of courses on Business Law or the Legal Environment of Business. The concepts are presented in a streamlined manner, and cover the key concepts necessary to establish a strong foundation in the subject. The textbook follows a traditional approach to the study of business law. Each chapter contains learning objectives, explanatory narrative and concepts, references for further reading, and end-of-chapter questions.Business Law I Essentials may need to be supplemented with additional content, cases, or related materials, and is offered as a foundational resource that focuses on the baseline concepts, issues, and approaches.",
+  "toc_source": "pdf_outline"
+}

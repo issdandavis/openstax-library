@@ -1,0 +1,1097 @@
+{
+  "title": "World History, Volume 1: to 1500",
+  "slug": "world-history-volume-1",
+  "openstax_id": 690,
+  "language": "en",
+  "authors": [
+    "Ann Kordas",
+    "Ryan J. Lynch",
+    "Brooke Nelson",
+    "Julie Tatlock",
+    "Chris Bingley",
+    "Celeste Chamberland",
+    "Scott Corbett",
+    "Rick Gianni",
+    "Jennifer Lawrence",
+    "Jamie McCandless",
+    "Cristina Mehrtens",
+    "Anthony Miller",
+    "Abigail Owen",
+    "David Price",
+    "Kim Richardson",
+    "Christopher S Rose",
+    "Joseph Snyder",
+    "Christopher Thrasher",
+    "David Toye",
+    "Alexander Wathen",
+    "Grace Hunt Watkinson",
+    "Joel Webb"
+  ],
+  "subjects": [
+    "Humanities"
+  ],
+  "primary_subject": "Humanities",
+  "k12_subjects": [
+    {
+      "category": "Social Studies",
+      "name": "World History"
+    },
+    {
+      "category": "Social Studies",
+      "name": "Social Studies"
+    }
+  ],
+  "cte_pathways": [],
+  "book_state": "live",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY-NC-SA 4.0",
+  "isbn_digital": "978-1-951693-67-1",
+  "isbn_print": "978-1-711471-41-9",
+  "official_web_url": "https://openstax.org/details/books/world-history-volume-1",
+  "online_reader_url": "https://openstax.org/books/world-history-volume-1/pages/1-introduction",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/World_History_Volume_1-WEB.pdf",
+  "pdf_filename": "world-history-volume-1.pdf",
+  "pdf_bytes": 201039307,
+  "page_count": 791,
+  "word_count": 338105,
+  "text_paths": [
+    "books/humanities/world-history-volume-1/text.txt"
+  ],
+  "markdown_paths": [
+    "books/humanities/world-history-volume-1/book.md"
+  ],
+  "chapters": [
+    "Chapter 1 Understanding the Past",
+    "Chapter 2 Early Humans",
+    "Chapter 3 Early Civilizations and Urban Societies",
+    "Chapter 4 The Near East",
+    "Chapter 5 Asia in Ancient Times",
+    "Chapter 6 Mediterranean Peoples",
+    "Chapter 7 Experiencing the Roman Empire",
+    "Chapter 8 The Americas in Ancient Times",
+    "Chapter 9 Africa in Ancient Times",
+    "Chapter 10 Empires of Faith",
+    "Chapter 11 The Rise of Islam and the Caliphates",
+    "Chapter 12 India, the Indian Ocean Basin, and East Asia",
+    "Chapter 13 The Post-Roman West and the Crusading Movement",
+    "Chapter 14 Pax Mongolica: The Steppe Empire of the Mongols",
+    "Chapter 15 States and Societies in Sub-Saharan Africa",
+    "Chapter 16 Climate Change and Plague in the Fourteenth Century",
+    "Chapter 17 The Ottomans, the Mamluks, and the Ming"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contents",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 11
+    },
+    {
+      "level": 1,
+      "title": "About OpenStax",
+      "page": 11
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1 Understanding the Past",
+      "page": 19
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 19
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 19
+    },
+    {
+      "level": 1,
+      "title": "1.1 Developing a Global Perspective",
+      "page": 20
+    },
+    {
+      "level": 1,
+      "title": "1.2 Primary Sources",
+      "page": 24
+    },
+    {
+      "level": 1,
+      "title": "1.3 Causation and Interpretation in History",
+      "page": 35
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 41
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 41
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 42
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2 Early Humans",
+      "page": 45
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 45
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 45
+    },
+    {
+      "level": 1,
+      "title": "2.1 Early Human Evolution and Migration",
+      "page": 46
+    },
+    {
+      "level": 1,
+      "title": "2.2 People in the Paleolithic Age",
+      "page": 58
+    },
+    {
+      "level": 1,
+      "title": "2.3 The Neolithic Revolution",
+      "page": 65
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 74
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 74
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 75
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3 Early Civilizations and Urban Societies",
+      "page": 79
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 79
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 79
+    },
+    {
+      "level": 1,
+      "title": "3.1 Early Civilizations",
+      "page": 81
+    },
+    {
+      "level": 1,
+      "title": "3.2 Ancient Mesopotamia",
+      "page": 86
+    },
+    {
+      "level": 1,
+      "title": "3.3 Ancient Egypt",
+      "page": 98
+    },
+    {
+      "level": 1,
+      "title": "3.4 The Indus Valley Civilization",
+      "page": 109
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 117
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 117
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 118
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4 The Near East",
+      "page": 123
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 123
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 123
+    },
+    {
+      "level": 1,
+      "title": "4.1 From Old Babylon to the Medes",
+      "page": 125
+    },
+    {
+      "level": 1,
+      "title": "4.2 Egypt’s New Kingdom",
+      "page": 140
+    },
+    {
+      "level": 1,
+      "title": "4.3 The Persian Empire",
+      "page": 152
+    },
+    {
+      "level": 1,
+      "title": "4.4 The Hebrews",
+      "page": 161
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 170
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 170
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 171
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5 Asia in Ancient Times",
+      "page": 175
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 175
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 175
+    },
+    {
+      "level": 1,
+      "title": "5.1 Ancient China",
+      "page": 177
+    },
+    {
+      "level": 1,
+      "title": "5.2 The Steppes",
+      "page": 190
+    },
+    {
+      "level": 1,
+      "title": "5.3 Korea, Japan, and Southeast Asia",
+      "page": 195
+    },
+    {
+      "level": 1,
+      "title": "5.4 Vedic India to the Fall of the Maurya Empire",
+      "page": 211
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 222
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 222
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 223
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6 Mediterranean Peoples",
+      "page": 227
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 227
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 227
+    },
+    {
+      "level": 1,
+      "title": "6.1 Early Mediterranean Peoples",
+      "page": 229
+    },
+    {
+      "level": 1,
+      "title": "6.2 Ancient Greece",
+      "page": 235
+    },
+    {
+      "level": 1,
+      "title": "6.3 The Hellenistic Era",
+      "page": 252
+    },
+    {
+      "level": 1,
+      "title": "6.4 The Roman Republic",
+      "page": 259
+    },
+    {
+      "level": 1,
+      "title": "6.5 The Age of Augustus",
+      "page": 270
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 276
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 276
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 278
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7 Experiencing the Roman Empire",
+      "page": 283
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 283
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 283
+    },
+    {
+      "level": 1,
+      "title": "7.1 The Daily Life of a Roman Family",
+      "page": 284
+    },
+    {
+      "level": 1,
+      "title": "7.2 Slavery in the Roman Empire",
+      "page": 290
+    },
+    {
+      "level": 1,
+      "title": "7.3 The Roman Economy: Trade, Taxes, and Conquest",
+      "page": 296
+    },
+    {
+      "level": 1,
+      "title": "7.4 Religion in the Roman Empire",
+      "page": 299
+    },
+    {
+      "level": 1,
+      "title": "7.5 The Regions of Rome",
+      "page": 306
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 313
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 313
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 314
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8 The Americas in Ancient Times",
+      "page": 319
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 319
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 319
+    },
+    {
+      "level": 1,
+      "title": "8.1 Populating and Settling the Americas",
+      "page": 321
+    },
+    {
+      "level": 1,
+      "title": "8.2 Early Cultures and Civilizations in the Americas",
+      "page": 333
+    },
+    {
+      "level": 1,
+      "title": "8.3 The Age of Empires in the Americas",
+      "page": 352
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 371
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 371
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 372
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9 Africa in Ancient Times",
+      "page": 377
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 377
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 377
+    },
+    {
+      "level": 1,
+      "title": "9.1 Africa’s Geography and Climate",
+      "page": 379
+    },
+    {
+      "level": 1,
+      "title": "9.2 The Emergence of Farming and the Bantu Migrations",
+      "page": 389
+    },
+    {
+      "level": 1,
+      "title": "9.3 The Kingdom of Kush",
+      "page": 395
+    },
+    {
+      "level": 1,
+      "title": "9.4 North Africa’s Mediterranean and Trans-Saharan Connections",
+      "page": 404
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 415
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 415
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 416
+    },
+    {
+      "level": 0,
+      "title": "Chapter 10 Empires of Faith",
+      "page": 421
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 421
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 421
+    },
+    {
+      "level": 1,
+      "title": "10.1 The Eastward Shift",
+      "page": 423
+    },
+    {
+      "level": 1,
+      "title": "10.2 The Byzantine Empire and Persia",
+      "page": 434
+    },
+    {
+      "level": 1,
+      "title": "10.3 The Kingdoms of Aksum and Himyar",
+      "page": 441
+    },
+    {
+      "level": 1,
+      "title": "10.4 The Margins of Empire",
+      "page": 447
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 454
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 454
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 455
+    },
+    {
+      "level": 0,
+      "title": "Chapter 11 The Rise of Islam and the Caliphates",
+      "page": 459
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 459
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 459
+    },
+    {
+      "level": 1,
+      "title": "11.1 The Rise and Message of Islam",
+      "page": 461
+    },
+    {
+      "level": 1,
+      "title": "11.2 The Arab-Islamic Conquests and the First Islamic States",
+      "page": 475
+    },
+    {
+      "level": 1,
+      "title": "11.3 Islamization and Religious Rule under Islam",
+      "page": 484
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 492
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 492
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 493
+    },
+    {
+      "level": 0,
+      "title": "Chapter 12 India, the Indian Ocean Basin, and East Asia",
+      "page": 497
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 497
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 497
+    },
+    {
+      "level": 1,
+      "title": "12.1 The Indian Ocean World in the Early Middle Ages",
+      "page": 498
+    },
+    {
+      "level": 1,
+      "title": "12.2 East-West Interactions in the Early Middle Ages",
+      "page": 512
+    },
+    {
+      "level": 1,
+      "title": "12.3 Border States: Sogdiana, Korea, and Japan",
+      "page": 526
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 538
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 538
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 539
+    },
+    {
+      "level": 0,
+      "title": "Chapter 13 The Post-Roman West and the Crusading Movement",
+      "page": 543
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 543
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 543
+    },
+    {
+      "level": 1,
+      "title": "13.1 The Post-Roman West in the Early Middle Ages",
+      "page": 545
+    },
+    {
+      "level": 1,
+      "title": "13.2 The Seljuk Migration and the Call from the East",
+      "page": 559
+    },
+    {
+      "level": 1,
+      "title": "13.3 Patriarch and Papacy: The Church and the Call to Crusade",
+      "page": 568
+    },
+    {
+      "level": 1,
+      "title": "13.4 The Crusading Movement",
+      "page": 573
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 584
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 584
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 585
+    },
+    {
+      "level": 0,
+      "title": "Chapter 14 Pax Mongolica: The Steppe Empire of the Mongols",
+      "page": 589
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 589
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 589
+    },
+    {
+      "level": 1,
+      "title": "14.1 Song China and the Steppe Peoples",
+      "page": 591
+    },
+    {
+      "level": 1,
+      "title": "14.2 Chinggis Khan and the Early Mongol Empire",
+      "page": 600
+    },
+    {
+      "level": 1,
+      "title": "14.3 The Mongol Empire Fragments",
+      "page": 608
+    },
+    {
+      "level": 1,
+      "title": "14.4 Christianity and Islam outside Central Asia",
+      "page": 615
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 625
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 625
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 626
+    },
+    {
+      "level": 0,
+      "title": "Chapter 15 States and Societies in Sub-Saharan Africa",
+      "page": 631
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 631
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 631
+    },
+    {
+      "level": 1,
+      "title": "15.1 Culture and Society in Medieval Africa",
+      "page": 633
+    },
+    {
+      "level": 1,
+      "title": "15.2 Medieval Sub-Saharan Africa",
+      "page": 644
+    },
+    {
+      "level": 1,
+      "title": "15.3 The People of the Sahel",
+      "page": 657
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 666
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 666
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 667
+    },
+    {
+      "level": 0,
+      "title": "Chapter 16 Climate Change and Plague in the Fourteenth Century",
+      "page": 671
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 671
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 671
+    },
+    {
+      "level": 1,
+      "title": "16.1 Asia, North Africa, and Europe in the Early Fourteenth Century",
+      "page": 672
+    },
+    {
+      "level": 1,
+      "title": "16.2 Famine, Climate Change, and Migration",
+      "page": 682
+    },
+    {
+      "level": 1,
+      "title": "16.3 The Black Death from East to West",
+      "page": 689
+    },
+    {
+      "level": 1,
+      "title": "16.4 The Long-Term Effects of Global Transformation",
+      "page": 697
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 702
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 702
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 703
+    },
+    {
+      "level": 0,
+      "title": "Chapter 17 The Ottomans, the Mamluks, and the Ming",
+      "page": 707
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 707
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 707
+    },
+    {
+      "level": 1,
+      "title": "17.1 The Ottomans and the Mongols",
+      "page": 709
+    },
+    {
+      "level": 1,
+      "title": "17.2 From the Mamluks to Ming China",
+      "page": 730
+    },
+    {
+      "level": 1,
+      "title": "17.3 Gunpowder and Nomads in a Transitional Age",
+      "page": 743
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 752
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 752
+    },
+    {
+      "level": 1,
+      "title": "Assessments",
+      "page": 753
+    },
+    {
+      "level": 0,
+      "title": "Appendix A Glossary",
+      "page": 757
+    },
+    {
+      "level": 1,
+      "title": "A",
+      "page": 757
+    },
+    {
+      "level": 0,
+      "title": "Appendix B World History, Volume 1, to 1500: Maps and Timelines",
+      "page": 763
+    },
+    {
+      "level": 1,
+      "title": "Chapter 1: Understanding the Past",
+      "page": 763
+    },
+    {
+      "level": 1,
+      "title": "Chapter 2: Early Humans",
+      "page": 763
+    },
+    {
+      "level": 1,
+      "title": "Chapter 3: Early Civilizations and Urban Societies",
+      "page": 763
+    },
+    {
+      "level": 1,
+      "title": "Chapter 4: The Near East",
+      "page": 763
+    },
+    {
+      "level": 1,
+      "title": "Chapter 5: Asia in Ancient Times",
+      "page": 763
+    },
+    {
+      "level": 1,
+      "title": "Chapter 6: Mediterranean Peoples",
+      "page": 763
+    },
+    {
+      "level": 1,
+      "title": "Chapter 7: Experiencing the Roman Empire",
+      "page": 764
+    },
+    {
+      "level": 1,
+      "title": "Chapter 8: The Americas in Ancient Times",
+      "page": 764
+    },
+    {
+      "level": 1,
+      "title": "Chapter 9: Africa in Ancient Times",
+      "page": 764
+    },
+    {
+      "level": 1,
+      "title": "Chapter 10: Empires of Faith",
+      "page": 764
+    },
+    {
+      "level": 1,
+      "title": "Chapter 11: The Rise of Islam and the Caliphates",
+      "page": 765
+    },
+    {
+      "level": 1,
+      "title": "Chapter 12: India, the Indian Ocean Basin, and East Asia",
+      "page": 765
+    },
+    {
+      "level": 1,
+      "title": "Chapter 13: The Post-Roman West and the Crusading Movement",
+      "page": 765
+    },
+    {
+      "level": 1,
+      "title": "Chapter 14: Pax Mongolica: The Steppe Empire of the Mongols",
+      "page": 765
+    },
+    {
+      "level": 1,
+      "title": "Chapter 15: States and Societies in Sub-Saharan Africa",
+      "page": 765
+    },
+    {
+      "level": 1,
+      "title": "Chapter 16: Climate Change and Plague in the Fourteenth Century",
+      "page": 766
+    },
+    {
+      "level": 1,
+      "title": "Chapter 17: The Ottomans, the Mamluks, and the Ming",
+      "page": 766
+    },
+    {
+      "level": 1,
+      "title": "Timelines in Volume 1, to 1500",
+      "page": 766
+    },
+    {
+      "level": 0,
+      "title": "Appendix C World Maps",
+      "page": 767
+    },
+    {
+      "level": 0,
+      "title": "Appendix D Recommended Resources for the Study of World History",
+      "page": 775
+    },
+    {
+      "level": 1,
+      "title": "How to Study World History",
+      "page": 775
+    },
+    {
+      "level": 1,
+      "title": "Resources for Primary Sources",
+      "page": 775
+    },
+    {
+      "level": 1,
+      "title": "Resources for Maps",
+      "page": 775
+    },
+    {
+      "level": 1,
+      "title": "Resources for Videos",
+      "page": 775
+    },
+    {
+      "level": 1,
+      "title": "Website Collections",
+      "page": 775
+    },
+    {
+      "level": 1,
+      "title": "Resources for Art History",
+      "page": 775
+    },
+    {
+      "level": 1,
+      "title": "Magazine Articles",
+      "page": 776
+    },
+    {
+      "level": 1,
+      "title": "Podcasts",
+      "page": 776
+    },
+    {
+      "level": 1,
+      "title": "3D Tours",
+      "page": 776
+    },
+    {
+      "level": 1,
+      "title": "Virtual Museum Content",
+      "page": 776
+    },
+    {
+      "level": 0,
+      "title": "Index",
+      "page": 777
+    }
+  ],
+  "description": "World History, Volume 1: to 1500 is designed to meet the scope and sequence of a world history course to 1500 offered at both two-year and four-year institutions. Suitable for both majors and non majors World History, Volume 1: to 1500 introduces students to a global perspective of history couched in an engaging narrative. Concepts and assessments help students think critically about the issues they encounter so they can broaden their perspective of global history. A special effort has been made to introduce and juxtapose people’s experiences of history for a rich and nuanced discussion. Primary source material represents the cultures being discussed from a firsthand perspective whenever possible. World History, Volume 1: to 1500 also includes the work of diverse and underrepresented scholars to ensure a full range of perspectives.",
+  "toc_source": "pdf_outline"
+}

@@ -1,0 +1,1184 @@
+{
+  "title": "Psychologia",
+  "slug": "psychologia-polska",
+  "openstax_id": 470,
+  "language": "pl",
+  "authors": [
+    "Rose M. Spielman",
+    "William J. Jenkins",
+    "Marilyn D. Lovett",
+    "Joanna Czarnota-Bojarska"
+  ],
+  "subjects": [
+    "Social Sciences"
+  ],
+  "primary_subject": "Polish",
+  "k12_subjects": [],
+  "cte_pathways": [],
+  "book_state": "unlisted",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY 4.0",
+  "isbn_digital": "978-83-948838-8-1",
+  "isbn_print": null,
+  "official_web_url": "https://openstax.org/details/books/psychologia-polska",
+  "online_reader_url": "https://openstax.org/books/psychologia-polska/pages/1-wprowadzenie",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/Psychologia_OENL2rt.pdf",
+  "pdf_filename": "psychologia-polska.pdf",
+  "pdf_bytes": 44211687,
+  "page_count": 788,
+  "word_count": 316179,
+  "text_paths": [
+    "books/polish/psychologia-polska/text.txt"
+  ],
+  "markdown_paths": [
+    "books/polish/psychologia-polska/book.md"
+  ],
+  "chapters": [
+    "Rozdział 1 Wstęp do psychologii",
+    "Rozdział 2 Prowadzenie badań",
+    "Rozdział 3 Biopsychologia",
+    "Rozdział 4 Stany świadomości",
+    "Rozdział 5 Wrażenia zmysłowe i spostrzeganie",
+    "Rozdział 6 Uczenie się",
+    "Rozdział 7 Myślenie i inteligencja",
+    "Rozdział 8 Pamięć",
+    "Rozdział 9 Psychologia rozwojowa",
+    "Rozdział 10 Emocje i motywacje",
+    "Rozdział 11 Osobowość",
+    "Rozdział 12 Psychologia społeczna",
+    "Rozdział 13 Psychologia pracy i organizacji",
+    "Rozdział 14 Stres",
+    "Rozdział 15 Zaburzenia psychiczne",
+    "Rozdział 16 Terapia i leczenie"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Spis treści",
+      "page": 5
+    },
+    {
+      "level": 0,
+      "title": "Przedmowa",
+      "page": 11
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 1 Wstęp do psychologii",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "Wprowadzenie",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "1.1 Czym jest psychologia",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "1.2 Historia psychologii",
+      "page": 19
+    },
+    {
+      "level": 1,
+      "title": "1.3 Psychologia współczesna",
+      "page": 31
+    },
+    {
+      "level": 1,
+      "title": "1.4 Kariera zawodowa psychologa",
+      "page": 40
+    },
+    {
+      "level": 1,
+      "title": "Kluczowe pojęcia",
+      "page": 45
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie",
+      "page": 46
+    },
+    {
+      "level": 1,
+      "title": "Sprawdź wiedzę",
+      "page": 47
+    },
+    {
+      "level": 1,
+      "title": "Ćwicz myślenie krytyczne",
+      "page": 49
+    },
+    {
+      "level": 1,
+      "title": "Rozwijaj się",
+      "page": 50
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 2 Prowadzenie badań",
+      "page": 51
+    },
+    {
+      "level": 1,
+      "title": "Wprowadzenie",
+      "page": 51
+    },
+    {
+      "level": 1,
+      "title": "2.1 Dlaczego badania są ważne?",
+      "page": 52
+    },
+    {
+      "level": 1,
+      "title": "2.2 Metody badawcze",
+      "page": 56
+    },
+    {
+      "level": 1,
+      "title": "2.3 Analiza wyników",
+      "page": 62
+    },
+    {
+      "level": 1,
+      "title": "2.4 Etyka",
+      "page": 73
+    },
+    {
+      "level": 1,
+      "title": "Kluczowe pojęcia",
+      "page": 78
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie",
+      "page": 80
+    },
+    {
+      "level": 1,
+      "title": "Sprawdź wiedzę",
+      "page": 81
+    },
+    {
+      "level": 1,
+      "title": "Ćwicz myślenie krytyczne",
+      "page": 84
+    },
+    {
+      "level": 1,
+      "title": "Rozwijaj się",
+      "page": 86
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 3 Biopsychologia",
+      "page": 87
+    },
+    {
+      "level": 1,
+      "title": "Wprowadzenie",
+      "page": 87
+    },
+    {
+      "level": 1,
+      "title": "3.1 Genetyka człowieka",
+      "page": 87
+    },
+    {
+      "level": 1,
+      "title": "3.2 Komórki układu nerwowego",
+      "page": 94
+    },
+    {
+      "level": 1,
+      "title": "3.3 Składowe układu nerwowego",
+      "page": 101
+    },
+    {
+      "level": 1,
+      "title": "3.4 Mózg i rdzeń kręgowy",
+      "page": 103
+    },
+    {
+      "level": 1,
+      "title": "3.5 Układ hormonalny",
+      "page": 114
+    },
+    {
+      "level": 1,
+      "title": "Kluczowe pojęcia",
+      "page": 118
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie",
+      "page": 121
+    },
+    {
+      "level": 1,
+      "title": "Sprawdź wiedzę",
+      "page": 122
+    },
+    {
+      "level": 1,
+      "title": "Ćwicz myślenie krytyczne",
+      "page": 125
+    },
+    {
+      "level": 1,
+      "title": "Rozwijaj się",
+      "page": 125
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 4 Stany świadomości",
+      "page": 127
+    },
+    {
+      "level": 1,
+      "title": "Wprowadzenie",
+      "page": 127
+    },
+    {
+      "level": 1,
+      "title": "4.1 Czym jest świadomość?",
+      "page": 127
+    },
+    {
+      "level": 1,
+      "title": "4.2 Rola snu",
+      "page": 133
+    },
+    {
+      "level": 1,
+      "title": "4.3 Fazy snu",
+      "page": 136
+    },
+    {
+      "level": 1,
+      "title": "4.4 Zaburzenia snu",
+      "page": 140
+    },
+    {
+      "level": 1,
+      "title": "4.5 Używanie substancji psychoaktywnych",
+      "page": 144
+    },
+    {
+      "level": 1,
+      "title": "4.6 Inne stany świadomości",
+      "page": 153
+    },
+    {
+      "level": 1,
+      "title": "Kluczowe pojęcia",
+      "page": 156
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie",
+      "page": 158
+    },
+    {
+      "level": 1,
+      "title": "Sprawdź wiedzę",
+      "page": 159
+    },
+    {
+      "level": 1,
+      "title": "Ćwicz myślenie krytyczne",
+      "page": 162
+    },
+    {
+      "level": 1,
+      "title": "Rozwijaj się",
+      "page": 163
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 5 Wrażenia zmysłowe i spostrzeganie",
+      "page": 165
+    },
+    {
+      "level": 1,
+      "title": "Wprowadzenie",
+      "page": 165
+    },
+    {
+      "level": 1,
+      "title": "5.1 Czym różnią się wrażenia zmysłowe i spostrzeganie",
+      "page": 165
+    },
+    {
+      "level": 1,
+      "title": "5.2 Fale i długości fal",
+      "page": 169
+    },
+    {
+      "level": 1,
+      "title": "5.3 Wzrok",
+      "page": 173
+    },
+    {
+      "level": 1,
+      "title": "5.4 Słuch",
+      "page": 181
+    },
+    {
+      "level": 1,
+      "title": "5.5 Inne zmysły",
+      "page": 185
+    },
+    {
+      "level": 1,
+      "title": "5.6 Zasady postrzegania w psychologii Gestalt",
+      "page": 189
+    },
+    {
+      "level": 1,
+      "title": "Kluczowe pojęcia",
+      "page": 193
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie",
+      "page": 195
+    },
+    {
+      "level": 1,
+      "title": "Sprawdź wiedzę",
+      "page": 197
+    },
+    {
+      "level": 1,
+      "title": "Ćwicz myślenie krytyczne",
+      "page": 200
+    },
+    {
+      "level": 1,
+      "title": "Rozwijaj się",
+      "page": 201
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 6 Uczenie się",
+      "page": 203
+    },
+    {
+      "level": 1,
+      "title": "Wprowadzenie",
+      "page": 203
+    },
+    {
+      "level": 1,
+      "title": "6.1 Na czym polega proces uczenia się?",
+      "page": 203
+    },
+    {
+      "level": 1,
+      "title": "6.2 Warunkowanie klasyczne",
+      "page": 205
+    },
+    {
+      "level": 1,
+      "title": "6.3 Warunkowanie sprawcze",
+      "page": 214
+    },
+    {
+      "level": 1,
+      "title": "6.4 Uczenie się przez obserwację (modelowanie)",
+      "page": 227
+    },
+    {
+      "level": 1,
+      "title": "Kluczowe pojęcia",
+      "page": 231
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie",
+      "page": 232
+    },
+    {
+      "level": 1,
+      "title": "Sprawdź wiedzę",
+      "page": 233
+    },
+    {
+      "level": 1,
+      "title": "Ćwicz myślenie krytyczne",
+      "page": 235
+    },
+    {
+      "level": 1,
+      "title": "Rozwijaj się",
+      "page": 235
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 7 Myślenie i inteligencja",
+      "page": 237
+    },
+    {
+      "level": 1,
+      "title": "Wprowadzenie",
+      "page": 237
+    },
+    {
+      "level": 1,
+      "title": "7.1 Czym jest poznanie?",
+      "page": 237
+    },
+    {
+      "level": 1,
+      "title": "7.2 Język",
+      "page": 242
+    },
+    {
+      "level": 1,
+      "title": "7.3 Rozwiązywanie problemów",
+      "page": 247
+    },
+    {
+      "level": 1,
+      "title": "7.4 Czym jest inteligencja i twórczość?",
+      "page": 252
+    },
+    {
+      "level": 1,
+      "title": "7.5 Pomiar inteligencji",
+      "page": 257
+    },
+    {
+      "level": 1,
+      "title": "7.6 Źródła inteligencji",
+      "page": 263
+    },
+    {
+      "level": 1,
+      "title": "Kluczowe pojęcia",
+      "page": 267
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie",
+      "page": 269
+    },
+    {
+      "level": 1,
+      "title": "Sprawdź wiedzę",
+      "page": 270
+    },
+    {
+      "level": 1,
+      "title": "Ćwicz myślenie krytyczne",
+      "page": 273
+    },
+    {
+      "level": 1,
+      "title": "Rozwijaj się",
+      "page": 273
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 8 Pamięć",
+      "page": 275
+    },
+    {
+      "level": 1,
+      "title": "Wprowadzenie",
+      "page": 275
+    },
+    {
+      "level": 1,
+      "title": "8.1 Jak działa pamięć",
+      "page": 275
+    },
+    {
+      "level": 1,
+      "title": "8.2 Obszary mózgu zaangażowane w procesy pamięciowe",
+      "page": 284
+    },
+    {
+      "level": 1,
+      "title": "8.3 Kłopoty z pamięcią",
+      "page": 287
+    },
+    {
+      "level": 1,
+      "title": "8.4 Sposoby na poprawę pamięci",
+      "page": 297
+    },
+    {
+      "level": 1,
+      "title": "Kluczowe pojęcia",
+      "page": 301
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie",
+      "page": 302
+    },
+    {
+      "level": 1,
+      "title": "Sprawdź wiedzę",
+      "page": 303
+    },
+    {
+      "level": 1,
+      "title": "Ćwicz myślenie krytyczne",
+      "page": 305
+    },
+    {
+      "level": 1,
+      "title": "Rozwijaj się",
+      "page": 305
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 9 Psychologia rozwojowa",
+      "page": 307
+    },
+    {
+      "level": 1,
+      "title": "Wprowadzenie",
+      "page": 307
+    },
+    {
+      "level": 1,
+      "title": "9.1 Co to jest psychologia rozwojowa?",
+      "page": 307
+    },
+    {
+      "level": 1,
+      "title": "9.2 Teorie psychologii rozwojowej",
+      "page": 312
+    },
+    {
+      "level": 1,
+      "title": "9.3 Stadia rozwoju",
+      "page": 321
+    },
+    {
+      "level": 1,
+      "title": "9.4 Kres życia",
+      "page": 343
+    },
+    {
+      "level": 1,
+      "title": "Kluczowe pojęcia",
+      "page": 346
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie",
+      "page": 348
+    },
+    {
+      "level": 1,
+      "title": "Sprawdź wiedzę",
+      "page": 349
+    },
+    {
+      "level": 1,
+      "title": "Ćwicz myślenie krytyczne",
+      "page": 351
+    },
+    {
+      "level": 1,
+      "title": "Rozwijaj się",
+      "page": 352
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 10 Emocje i motywacje",
+      "page": 353
+    },
+    {
+      "level": 1,
+      "title": "Wprowadzenie",
+      "page": 353
+    },
+    {
+      "level": 1,
+      "title": "10.1 Emocje",
+      "page": 353
+    },
+    {
+      "level": 1,
+      "title": "10.2 Biologia emocji",
+      "page": 363
+    },
+    {
+      "level": 1,
+      "title": "10.3 Motywacja",
+      "page": 367
+    },
+    {
+      "level": 1,
+      "title": "10.4 Sfera seksualna",
+      "page": 374
+    },
+    {
+      "level": 1,
+      "title": "Kluczowe pojęcia",
+      "page": 383
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie",
+      "page": 384
+    },
+    {
+      "level": 1,
+      "title": "Sprawdź wiedzę",
+      "page": 385
+    },
+    {
+      "level": 1,
+      "title": "Ćwicz myślenie krytyczne",
+      "page": 386
+    },
+    {
+      "level": 1,
+      "title": "Rozwijaj się",
+      "page": 387
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 11 Osobowość",
+      "page": 389
+    },
+    {
+      "level": 1,
+      "title": "Wprowadzenie",
+      "page": 389
+    },
+    {
+      "level": 1,
+      "title": "11.1 Czym jest osobowość?",
+      "page": 389
+    },
+    {
+      "level": 1,
+      "title": "11.2 Freud i perspektywa psychodynamiczna",
+      "page": 392
+    },
+    {
+      "level": 1,
+      "title": "11.3 Neofreudyści: Adler, Erikson, Jung i Horney",
+      "page": 398
+    },
+    {
+      "level": 1,
+      "title": "11.4 Podejście poznawcze",
+      "page": 403
+    },
+    {
+      "level": 1,
+      "title": "11.5 Podejścia humanistyczne",
+      "page": 407
+    },
+    {
+      "level": 1,
+      "title": "11.6 Teorie cech",
+      "page": 408
+    },
+    {
+      "level": 1,
+      "title": "11.7 Socjobiologiczna koncepcja osobowości",
+      "page": 412
+    },
+    {
+      "level": 1,
+      "title": "11.8 Kulturowe uwarunkowania osobowości",
+      "page": 416
+    },
+    {
+      "level": 1,
+      "title": "11.9 Temperament",
+      "page": 418
+    },
+    {
+      "level": 1,
+      "title": "11.10 Ocena osobowości",
+      "page": 420
+    },
+    {
+      "level": 1,
+      "title": "Kluczowe pojęcia",
+      "page": 425
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie",
+      "page": 427
+    },
+    {
+      "level": 1,
+      "title": "Sprawdź wiedzę",
+      "page": 429
+    },
+    {
+      "level": 1,
+      "title": "Ćwicz myślenie krytyczne",
+      "page": 432
+    },
+    {
+      "level": 1,
+      "title": "Rozwijaj się",
+      "page": 432
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 12 Psychologia społeczna",
+      "page": 435
+    },
+    {
+      "level": 1,
+      "title": "Wprowadzenie",
+      "page": 435
+    },
+    {
+      "level": 1,
+      "title": "12.1 Czym zajmuje się psychologia społeczna?",
+      "page": 436
+    },
+    {
+      "level": 1,
+      "title": "12.2 Atrybucje",
+      "page": 437
+    },
+    {
+      "level": 1,
+      "title": "12.3 Role i normy społeczne",
+      "page": 443
+    },
+    {
+      "level": 1,
+      "title": "12.4 Postawy i ich zmiana",
+      "page": 446
+    },
+    {
+      "level": 1,
+      "title": "12.5 Konformizm, zgodność, posłuszeństwo",
+      "page": 454
+    },
+    {
+      "level": 1,
+      "title": "12.6 Uprzedzenia i dyskryminacja",
+      "page": 462
+    },
+    {
+      "level": 1,
+      "title": "12.7 Agresja",
+      "page": 470
+    },
+    {
+      "level": 1,
+      "title": "12.8 Zachowania pomocne",
+      "page": 474
+    },
+    {
+      "level": 1,
+      "title": "12.9 Tworzenie relacji",
+      "page": 477
+    },
+    {
+      "level": 1,
+      "title": "Kluczowe pojęcia",
+      "page": 481
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie",
+      "page": 483
+    },
+    {
+      "level": 1,
+      "title": "Sprawdź wiedzę",
+      "page": 485
+    },
+    {
+      "level": 1,
+      "title": "Ćwicz myślenie krytyczne",
+      "page": 489
+    },
+    {
+      "level": 1,
+      "title": "Rozwijaj się",
+      "page": 490
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 13 Psychologia pracy i organizacji",
+      "page": 493
+    },
+    {
+      "level": 1,
+      "title": "Wprowadzenie",
+      "page": 493
+    },
+    {
+      "level": 1,
+      "title": "13.1 Dopasowanie człowiek–organizacja",
+      "page": 493
+    },
+    {
+      "level": 1,
+      "title": "13.2 Postawy wobec organizacji i relacje w pracy",
+      "page": 497
+    },
+    {
+      "level": 1,
+      "title": "13.3 Stres w pracy",
+      "page": 502
+    },
+    {
+      "level": 1,
+      "title": "13.4 Motywacja do pracy",
+      "page": 508
+    },
+    {
+      "level": 1,
+      "title": "Kluczowe pojęcia",
+      "page": 514
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie",
+      "page": 515
+    },
+    {
+      "level": 1,
+      "title": "Sprawdź wiedzę",
+      "page": 516
+    },
+    {
+      "level": 1,
+      "title": "Ćwicz myślenie krytyczne",
+      "page": 518
+    },
+    {
+      "level": 1,
+      "title": "Rozwijaj się",
+      "page": 519
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 14 Stres",
+      "page": 521
+    },
+    {
+      "level": 1,
+      "title": "Wprowadzenie",
+      "page": 521
+    },
+    {
+      "level": 1,
+      "title": "14.1 Czym jest stres?",
+      "page": 521
+    },
+    {
+      "level": 1,
+      "title": "14.2 Stresory",
+      "page": 532
+    },
+    {
+      "level": 1,
+      "title": "14.3 Stres a choroby",
+      "page": 538
+    },
+    {
+      "level": 1,
+      "title": "14.4 Kontrolowanie stresu",
+      "page": 551
+    },
+    {
+      "level": 1,
+      "title": "14.5 Dążenie do szczęścia",
+      "page": 558
+    },
+    {
+      "level": 1,
+      "title": "Kluczowe pojęcia",
+      "page": 567
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie",
+      "page": 568
+    },
+    {
+      "level": 1,
+      "title": "Sprawdź wiedzę",
+      "page": 570
+    },
+    {
+      "level": 1,
+      "title": "Ćwicz myślenie krytyczne",
+      "page": 572
+    },
+    {
+      "level": 1,
+      "title": "Rozwijaj się",
+      "page": 573
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 15 Zaburzenia psychiczne",
+      "page": 575
+    },
+    {
+      "level": 1,
+      "title": "Wprowadzenie",
+      "page": 575
+    },
+    {
+      "level": 1,
+      "title": "15.1 Czym są zaburzenia psychiczne?",
+      "page": 575
+    },
+    {
+      "level": 1,
+      "title": "15.2 Diagnostyka i klasyfikacja zaburzeń psychicznych",
+      "page": 580
+    },
+    {
+      "level": 1,
+      "title": "15.3 Poglądy na przyczyny zaburzeń psychicznych",
+      "page": 583
+    },
+    {
+      "level": 1,
+      "title": "15.4 Zaburzenia lękowe",
+      "page": 586
+    },
+    {
+      "level": 1,
+      "title": "15.5 Zaburzenia obsesyjno-kompulsywne i pokrewne",
+      "page": 592
+    },
+    {
+      "level": 1,
+      "title": "15.6 Zespół stresu pourazowego",
+      "page": 596
+    },
+    {
+      "level": 1,
+      "title": "15.7 Zaburzenia nastroju",
+      "page": 599
+    },
+    {
+      "level": 1,
+      "title": "15.8 Schizofrenia",
+      "page": 608
+    },
+    {
+      "level": 1,
+      "title": "15.9 Zaburzenia dysocjacyjne",
+      "page": 613
+    },
+    {
+      "level": 1,
+      "title": "15.10 Zaburzenia występujące u dzieci",
+      "page": 614
+    },
+    {
+      "level": 1,
+      "title": "15.11 Zaburzenia osobowości",
+      "page": 621
+    },
+    {
+      "level": 1,
+      "title": "Kluczowe pojęcia",
+      "page": 628
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie",
+      "page": 631
+    },
+    {
+      "level": 1,
+      "title": "Sprawdź wiedzę",
+      "page": 634
+    },
+    {
+      "level": 1,
+      "title": "Ćwicz myślenie krytyczne",
+      "page": 637
+    },
+    {
+      "level": 1,
+      "title": "Rozwijaj się",
+      "page": 637
+    },
+    {
+      "level": 0,
+      "title": "Rozdział 16 Terapia i leczenie",
+      "page": 639
+    },
+    {
+      "level": 1,
+      "title": "Wprowadzenie",
+      "page": 639
+    },
+    {
+      "level": 1,
+      "title": "16.1 Terapia zaburzeń psychicznych teraz i kiedyś",
+      "page": 640
+    },
+    {
+      "level": 1,
+      "title": "16.2 Techniki terapeutyczne",
+      "page": 645
+    },
+    {
+      "level": 1,
+      "title": "16.3 Sposoby leczenia",
+      "page": 658
+    },
+    {
+      "level": 1,
+      "title": "16.4 Uzależnienia i zaburzenia związane z zażywaniem środków odurzających",
+      "page": 662
+    },
+    {
+      "level": 1,
+      "title": "16.5 Wykorzystanie paradygmatu społeczno-kulturowego w terapii﻿",
+      "page": 664
+    },
+    {
+      "level": 1,
+      "title": "Kluczowe pojęcia",
+      "page": 667
+    },
+    {
+      "level": 1,
+      "title": "Podsumowanie",
+      "page": 669
+    },
+    {
+      "level": 1,
+      "title": "Sprawdź wiedzę",
+      "page": 670
+    },
+    {
+      "level": 1,
+      "title": "Ćwicz myślenie krytyczne",
+      "page": 672
+    },
+    {
+      "level": 1,
+      "title": "Rozwijaj się",
+      "page": 673
+    },
+    {
+      "level": 0,
+      "title": "Bibliografia",
+      "page": 675
+    },
+    {
+      "level": 1,
+      "title": "Wstęp do psychologii",
+      "page": 675
+    },
+    {
+      "level": 1,
+      "title": "Prowadzenie badań",
+      "page": 678
+    },
+    {
+      "level": 1,
+      "title": "Biopsychologia",
+      "page": 680
+    },
+    {
+      "level": 1,
+      "title": "Stany świadomości",
+      "page": 681
+    },
+    {
+      "level": 1,
+      "title": "Wrażenia zmysłowe i spostrzeganie",
+      "page": 688
+    },
+    {
+      "level": 1,
+      "title": "Uczenie się",
+      "page": 691
+    },
+    {
+      "level": 1,
+      "title": "Myślenie i inteligencja",
+      "page": 694
+    },
+    {
+      "level": 1,
+      "title": "Pamięć",
+      "page": 698
+    },
+    {
+      "level": 1,
+      "title": "Psychologia rozwojowa",
+      "page": 701
+    },
+    {
+      "level": 1,
+      "title": "Emocje i motywacje",
+      "page": 709
+    },
+    {
+      "level": 1,
+      "title": "Osobowość",
+      "page": 716
+    },
+    {
+      "level": 1,
+      "title": "Psychologia społeczna",
+      "page": 722
+    },
+    {
+      "level": 1,
+      "title": "Psychologia pracy i organizacji",
+      "page": 729
+    },
+    {
+      "level": 1,
+      "title": "Stres",
+      "page": 730
+    },
+    {
+      "level": 1,
+      "title": "Zaburzenia psychiczne",
+      "page": 743
+    },
+    {
+      "level": 1,
+      "title": "Terapia i leczenie",
+      "page": 758
+    },
+    {
+      "level": 0,
+      "title": "Skorowidz nazwisk",
+      "page": 766
+    },
+    {
+      "level": 0,
+      "title": "Skorowidz rzeczowy",
+      "page": 769
+    },
+    {
+      "level": 0,
+      "title": "Skorowidz terminów obcojęzycznych",
+      "page": 779
+    }
+  ],
+  "description": "Psychologia powstała z myślą o studentach jednosemestralnego kursu wstęp do psychologii. Podręcznik jest obszernym omówieniem wszystkich podstawowych zagadnień w ujęciu klasycznym z uwzględnieniem wiedzy najnowszej. Książka zawiera również opis zaburzeń psychicznych i wprowadza terminologię zgodną z DSM-5 oraz ICD. Wydanie jest polską adaptacją wydania drugiego aktualizowanego Psychology 2e OpenStax.Publikacja została dostosowana do potrzeb polskich studentów i wymogów na uczelniach w Polsce. Uwzględniona została potrzeba lokalizacji kulturowej. Szersze modyfikacje wprowadzono w rozdziałach „Badania”, „Emocje i motywacje”, „Osobowość” oraz „Psychologia społeczna”, a rozdział poświęcony psychologii pracy i organizacji został stworzony w całości na potrzeby polskiego czytelnika.",
+  "toc_source": "pdf_outline"
+}

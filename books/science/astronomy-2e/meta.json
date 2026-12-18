@@ -1,0 +1,2207 @@
+{
+  "title": "Astronomy 2e",
+  "slug": "astronomy-2e",
+  "openstax_id": 576,
+  "language": "en",
+  "authors": [
+    "Andrew Fraknoi",
+    "David Morrison",
+    "Sidney Wolff"
+  ],
+  "subjects": [
+    "Science"
+  ],
+  "primary_subject": "Science",
+  "k12_subjects": [
+    {
+      "category": "Science",
+      "name": "Astronomy"
+    },
+    {
+      "category": "Science",
+      "name": "Science"
+    },
+    {
+      "category": "Career and Technical Education",
+      "name": "Career & Technical Education"
+    }
+  ],
+  "cte_pathways": [
+    "Career & Technical Education"
+  ],
+  "book_state": "live",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY-NC-SA 4.0",
+  "isbn_digital": "978-1-951693-50-3",
+  "isbn_print": "978-1-711470-57-3",
+  "official_web_url": "https://openstax.org/details/books/astronomy-2e",
+  "online_reader_url": "https://openstax.org/books/astronomy-2e/pages/1-introduction",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/astronomy-2e_-_WEB.pdf",
+  "pdf_filename": "astronomy-2e.pdf",
+  "pdf_bytes": 162975061,
+  "page_count": 1151,
+  "word_count": 517964,
+  "text_paths": [
+    "books/science/astronomy-2e/text.txt"
+  ],
+  "markdown_paths": [
+    "books/science/astronomy-2e/book.md"
+  ],
+  "chapters": [
+    "Chapter 1 Science and the Universe: A Brief Tour",
+    "Chapter 2 Observing the Sky: The Birth of Astronomy",
+    "Chapter 3 Orbits and Gravity",
+    "Chapter 4 Earth, Moon, and Sky",
+    "Chapter 5 Radiation and Spectra",
+    "Chapter 6 Astronomical Instruments",
+    "Chapter 7 Other Worlds: An Introduction to the Solar System",
+    "Chapter 8 Earth as a Planet",
+    "Chapter 9 Cratered Worlds",
+    "Chapter 10 Earthlike Planets: Venus and Mars",
+    "Chapter 11 The Giant Planets",
+    "Chapter 12 Rings, Moons, and Pluto",
+    "Chapter 13 Comets and Asteroids: Debris of the Solar System",
+    "Chapter 14 Cosmic Samples and the Origin of the Solar System",
+    "Chapter 15 The Sun: A Garden-Variety Star",
+    "Chapter 16 The Sun: A Nuclear Powerhouse",
+    "Chapter 17 Analyzing Starlight",
+    "Chapter 18 The Stars: A Celestial Census",
+    "Chapter 19 Celestial Distances",
+    "Chapter 20 Between the Stars: Gas and Dust in Space",
+    "Chapter 21 The Birth of Stars and the Discovery of Planets outside the Solar System",
+    "Chapter 22 Stars from Adolescence to Old Age",
+    "Chapter 23 The Death of Stars",
+    "Chapter 24 Black Holes and Curved Spacetime",
+    "Chapter 25 The Milky Way Galaxy",
+    "Chapter 26 Galaxies",
+    "Chapter 27 Active Galaxies, Quasars, and Supermassive Black Holes",
+    "Chapter 28 The Evolution and Distribution of Galaxies",
+    "Chapter 29 The Big Bang",
+    "Chapter 30 Life in the Universe"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contents",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 19
+    },
+    {
+      "level": 1,
+      "title": "About OpenStax",
+      "page": 19
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1 Science and the Universe: A Brief Tour",
+      "page": 29
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 29
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 29
+    },
+    {
+      "level": 1,
+      "title": "1.1 The Nature of Astronomy",
+      "page": 31
+    },
+    {
+      "level": 1,
+      "title": "1.2 The Nature of Science",
+      "page": 31
+    },
+    {
+      "level": 1,
+      "title": "1.3 The Laws of Nature",
+      "page": 33
+    },
+    {
+      "level": 1,
+      "title": "1.4 Numbers in Astronomy",
+      "page": 33
+    },
+    {
+      "level": 1,
+      "title": "1.5 Consequences of Light Travel Time",
+      "page": 35
+    },
+    {
+      "level": 1,
+      "title": "1.6 A Tour of the Universe",
+      "page": 36
+    },
+    {
+      "level": 1,
+      "title": "1.7 The Universe on the Large Scale",
+      "page": 41
+    },
+    {
+      "level": 1,
+      "title": "1.8 The Universe of the Very Small",
+      "page": 45
+    },
+    {
+      "level": 1,
+      "title": "1.9 A Conclusion and a Beginning",
+      "page": 46
+    },
+    {
+      "level": 1,
+      "title": "For Further Exploration",
+      "page": 48
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2 Observing the Sky: The Birth of Astronomy",
+      "page": 49
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 49
+    },
+    {
+      "level": 1,
+      "title": "Thinking Ahead",
+      "page": 49
+    },
+    {
+      "level": 1,
+      "title": "2.1 The Sky Above",
+      "page": 50
+    },
+    {
+      "level": 1,
+      "title": "2.2 Ancient Astronomy",
+      "page": 59
+    },
+    {
+      "level": 1,
+      "title": "2.3 Astrology and Astronomy",
+      "page": 66
+    },
+    {
+      "level": 1,
+      "title": "2.4 The Birth of Modern Astronomy",
+      "page": 70
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 77
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 77
+    },
+    {
+      "level": 1,
+      "title": "For Further Exploration",
+      "page": 78
+    },
+    {
+      "level": 1,
+      "title": "Collaborative Group Activities",
+      "page": 80
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 81
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3 Orbits and Gravity",
+      "page": 85
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 85
+    },
+    {
+      "level": 1,
+      "title": "Thinking Ahead",
+      "page": 85
+    },
+    {
+      "level": 1,
+      "title": "3.1 The Laws of Planetary Motion",
+      "page": 86
+    },
+    {
+      "level": 1,
+      "title": "3.2 Newton’s Great Synthesis",
+      "page": 91
+    },
+    {
+      "level": 1,
+      "title": "3.3 Newton’s Universal Law of Gravitation",
+      "page": 96
+    },
+    {
+      "level": 1,
+      "title": "3.4 Orbits in the Solar System",
+      "page": 101
+    },
+    {
+      "level": 1,
+      "title": "3.5 Motions of Satellites and Spacecraft",
+      "page": 103
+    },
+    {
+      "level": 1,
+      "title": "3.6 Gravity with More Than Two Bodies",
+      "page": 106
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 110
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 111
+    },
+    {
+      "level": 1,
+      "title": "For Further Exploration",
+      "page": 112
+    },
+    {
+      "level": 1,
+      "title": "Collaborative Group Activities",
+      "page": 113
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 114
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4 Earth, Moon, and Sky",
+      "page": 117
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 117
+    },
+    {
+      "level": 1,
+      "title": "Thinking Ahead",
+      "page": 117
+    },
+    {
+      "level": 1,
+      "title": "4.1 Earth and Sky",
+      "page": 118
+    },
+    {
+      "level": 1,
+      "title": "4.2 The Seasons",
+      "page": 121
+    },
+    {
+      "level": 1,
+      "title": "4.3 Keeping Time",
+      "page": 127
+    },
+    {
+      "level": 1,
+      "title": "4.4 The Calendar",
+      "page": 130
+    },
+    {
+      "level": 1,
+      "title": "4.5 Phases and Motions of the Moon",
+      "page": 133
+    },
+    {
+      "level": 1,
+      "title": "4.6 Ocean Tides and the Moon",
+      "page": 138
+    },
+    {
+      "level": 1,
+      "title": "4.7 Eclipses of the Sun and Moon",
+      "page": 141
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 148
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 148
+    },
+    {
+      "level": 1,
+      "title": "For Further Exploration",
+      "page": 149
+    },
+    {
+      "level": 1,
+      "title": "Collaborative Group Activities",
+      "page": 151
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 152
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5 Radiation and Spectra",
+      "page": 157
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 157
+    },
+    {
+      "level": 1,
+      "title": "Thinking Ahead",
+      "page": 157
+    },
+    {
+      "level": 1,
+      "title": "5.1 The Behavior of Light",
+      "page": 158
+    },
+    {
+      "level": 1,
+      "title": "5.2 The Electromagnetic Spectrum",
+      "page": 165
+    },
+    {
+      "level": 1,
+      "title": "5.3 Spectroscopy in Astronomy",
+      "page": 172
+    },
+    {
+      "level": 1,
+      "title": "5.4 The Structure of the Atom",
+      "page": 176
+    },
+    {
+      "level": 1,
+      "title": "5.5 Formation of Spectral Lines",
+      "page": 181
+    },
+    {
+      "level": 1,
+      "title": "5.6 The Doppler Effect",
+      "page": 185
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 190
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 191
+    },
+    {
+      "level": 1,
+      "title": "For Further Exploration",
+      "page": 192
+    },
+    {
+      "level": 1,
+      "title": "Collaborative Group Activities",
+      "page": 193
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 194
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6 Astronomical Instruments",
+      "page": 197
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 197
+    },
+    {
+      "level": 1,
+      "title": "Thinking Ahead",
+      "page": 197
+    },
+    {
+      "level": 1,
+      "title": "6.1 Telescopes",
+      "page": 198
+    },
+    {
+      "level": 1,
+      "title": "6.2 Telescopes Today",
+      "page": 204
+    },
+    {
+      "level": 1,
+      "title": "6.3 Visible-Light Detectors and Instruments",
+      "page": 214
+    },
+    {
+      "level": 1,
+      "title": "6.4 Radio Telescopes",
+      "page": 217
+    },
+    {
+      "level": 1,
+      "title": "6.5 Observations outside Earth’s Atmosphere",
+      "page": 224
+    },
+    {
+      "level": 1,
+      "title": "6.6 The Future of Large Telescopes",
+      "page": 230
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 232
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 232
+    },
+    {
+      "level": 1,
+      "title": "For Further Exploration",
+      "page": 233
+    },
+    {
+      "level": 1,
+      "title": "Collaborative Group Activities",
+      "page": 235
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 236
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7 Other Worlds: An Introduction to the Solar System",
+      "page": 239
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 239
+    },
+    {
+      "level": 1,
+      "title": "Thinking Ahead",
+      "page": 239
+    },
+    {
+      "level": 1,
+      "title": "7.1 Overview of Our Planetary System",
+      "page": 240
+    },
+    {
+      "level": 1,
+      "title": "7.2 Composition and Structure of Planets",
+      "page": 251
+    },
+    {
+      "level": 1,
+      "title": "7.3 Dating Planetary Surfaces",
+      "page": 255
+    },
+    {
+      "level": 1,
+      "title": "7.4 Origin of the Solar System",
+      "page": 259
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 262
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 262
+    },
+    {
+      "level": 1,
+      "title": "For Further Exploration",
+      "page": 263
+    },
+    {
+      "level": 1,
+      "title": "Collaborative Group Activities",
+      "page": 264
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 265
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8 Earth as a Planet",
+      "page": 269
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 269
+    },
+    {
+      "level": 1,
+      "title": "Thinking Ahead",
+      "page": 269
+    },
+    {
+      "level": 1,
+      "title": "8.1 The Global Perspective",
+      "page": 270
+    },
+    {
+      "level": 1,
+      "title": "8.2 Earth’s Crust",
+      "page": 274
+    },
+    {
+      "level": 1,
+      "title": "8.3 Earth’s Atmosphere",
+      "page": 281
+    },
+    {
+      "level": 1,
+      "title": "8.4 Life, Chemical Evolution, and Climate Change",
+      "page": 285
+    },
+    {
+      "level": 1,
+      "title": "8.5 Cosmic Influences on the Evolution of Earth",
+      "page": 290
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 296
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 297
+    },
+    {
+      "level": 1,
+      "title": "For Further Exploration",
+      "page": 297
+    },
+    {
+      "level": 1,
+      "title": "Collaborative Group Activities",
+      "page": 300
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 300
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9 Cratered Worlds",
+      "page": 303
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 303
+    },
+    {
+      "level": 1,
+      "title": "Thinking Ahead",
+      "page": 303
+    },
+    {
+      "level": 1,
+      "title": "9.1 General Properties of the Moon",
+      "page": 303
+    },
+    {
+      "level": 1,
+      "title": "9.2 The Lunar Surface",
+      "page": 309
+    },
+    {
+      "level": 1,
+      "title": "9.3 Impact Craters",
+      "page": 314
+    },
+    {
+      "level": 1,
+      "title": "9.4 The Origin of the Moon",
+      "page": 320
+    },
+    {
+      "level": 1,
+      "title": "9.5 Mercury",
+      "page": 321
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 328
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 328
+    },
+    {
+      "level": 1,
+      "title": "For Further Exploration",
+      "page": 328
+    },
+    {
+      "level": 1,
+      "title": "Collaborative Group Activities",
+      "page": 331
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 332
+    },
+    {
+      "level": 0,
+      "title": "Chapter 10 Earthlike Planets: Venus and Mars",
+      "page": 335
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 335
+    },
+    {
+      "level": 1,
+      "title": "Thinking Ahead",
+      "page": 335
+    },
+    {
+      "level": 1,
+      "title": "10.1 The Nearest Planets: An Overview",
+      "page": 335
+    },
+    {
+      "level": 1,
+      "title": "10.2 The Geology of Venus",
+      "page": 341
+    },
+    {
+      "level": 1,
+      "title": "10.3 The Massive Atmosphere of Venus",
+      "page": 346
+    },
+    {
+      "level": 1,
+      "title": "10.4 The Geology of Mars",
+      "page": 349
+    },
+    {
+      "level": 1,
+      "title": "10.5 Water and Life on Mars",
+      "page": 358
+    },
+    {
+      "level": 1,
+      "title": "10.6 Divergent Planetary Evolution",
+      "page": 369
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 371
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 371
+    },
+    {
+      "level": 1,
+      "title": "For Further Exploration",
+      "page": 372
+    },
+    {
+      "level": 1,
+      "title": "Collaborative Group Activities",
+      "page": 374
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 375
+    },
+    {
+      "level": 0,
+      "title": "Chapter 11 The Giant Planets",
+      "page": 377
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 377
+    },
+    {
+      "level": 1,
+      "title": "Thinking Ahead",
+      "page": 377
+    },
+    {
+      "level": 1,
+      "title": "11.1 Exploring the Outer Planets",
+      "page": 378
+    },
+    {
+      "level": 1,
+      "title": "11.2 The Giant Planets",
+      "page": 383
+    },
+    {
+      "level": 1,
+      "title": "11.3 Atmospheres of the Giant Planets",
+      "page": 389
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 399
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 399
+    },
+    {
+      "level": 1,
+      "title": "For Further Exploration",
+      "page": 399
+    },
+    {
+      "level": 1,
+      "title": "Collaborative Group Activities",
+      "page": 402
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 402
+    },
+    {
+      "level": 0,
+      "title": "Chapter 12 Rings, Moons, and Pluto",
+      "page": 405
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 405
+    },
+    {
+      "level": 1,
+      "title": "Thinking Ahead",
+      "page": 405
+    },
+    {
+      "level": 1,
+      "title": "12.1 Ring and Moon Systems Introduced",
+      "page": 406
+    },
+    {
+      "level": 1,
+      "title": "12.2 The Galilean Moons of Jupiter",
+      "page": 407
+    },
+    {
+      "level": 1,
+      "title": "12.3 Titan and Triton",
+      "page": 416
+    },
+    {
+      "level": 1,
+      "title": "12.4 Pluto and Charon",
+      "page": 421
+    },
+    {
+      "level": 1,
+      "title": "12.5 Planetary Rings (and Enceladus)",
+      "page": 428
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 438
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 438
+    },
+    {
+      "level": 1,
+      "title": "For Further Exploration",
+      "page": 439
+    },
+    {
+      "level": 1,
+      "title": "Collaborative Group Activities",
+      "page": 442
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 443
+    },
+    {
+      "level": 0,
+      "title": "Chapter 13 Comets and Asteroids: Debris of the Solar System",
+      "page": 445
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 445
+    },
+    {
+      "level": 1,
+      "title": "Thinking Ahead",
+      "page": 445
+    },
+    {
+      "level": 1,
+      "title": "13.1 Asteroids",
+      "page": 446
+    },
+    {
+      "level": 1,
+      "title": "13.2 Asteroids and Planetary Defense",
+      "page": 456
+    },
+    {
+      "level": 1,
+      "title": "13.3 The “Long-Haired” Comets",
+      "page": 460
+    },
+    {
+      "level": 1,
+      "title": "13.4 The Origin and Fate of Comets and Related Objects",
+      "page": 469
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 477
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 477
+    },
+    {
+      "level": 1,
+      "title": "For Further Exploration",
+      "page": 478
+    },
+    {
+      "level": 1,
+      "title": "Collaborative Group Activities",
+      "page": 481
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 482
+    },
+    {
+      "level": 0,
+      "title": "Chapter 14 Cosmic Samples and the Origin of the Solar System",
+      "page": 485
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 485
+    },
+    {
+      "level": 1,
+      "title": "Thinking Ahead",
+      "page": 485
+    },
+    {
+      "level": 1,
+      "title": "14.1 Meteors",
+      "page": 486
+    },
+    {
+      "level": 1,
+      "title": "14.2 Meteorites: Stones from Heaven",
+      "page": 491
+    },
+    {
+      "level": 1,
+      "title": "14.3 Formation of the Solar System",
+      "page": 496
+    },
+    {
+      "level": 1,
+      "title": "14.4 Comparison with Other Planetary Systems",
+      "page": 502
+    },
+    {
+      "level": 1,
+      "title": "14.5 Planetary Evolution",
+      "page": 506
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 512
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 512
+    },
+    {
+      "level": 1,
+      "title": "For Further Exploration",
+      "page": 513
+    },
+    {
+      "level": 1,
+      "title": "Collaborative Group Activities",
+      "page": 515
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 516
+    },
+    {
+      "level": 0,
+      "title": "Chapter 15 The Sun: A Garden-Variety Star",
+      "page": 519
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 519
+    },
+    {
+      "level": 1,
+      "title": "Thinking Ahead",
+      "page": 519
+    },
+    {
+      "level": 1,
+      "title": "15.1 The Structure and Composition of the Sun",
+      "page": 520
+    },
+    {
+      "level": 1,
+      "title": "15.2 The Solar Cycle",
+      "page": 530
+    },
+    {
+      "level": 1,
+      "title": "15.3 Solar Activity above the Photosphere",
+      "page": 535
+    },
+    {
+      "level": 1,
+      "title": "15.4 Space Weather",
+      "page": 539
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 546
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 546
+    },
+    {
+      "level": 1,
+      "title": "For Further Exploration",
+      "page": 547
+    },
+    {
+      "level": 1,
+      "title": "Collaborative Group Activities",
+      "page": 549
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 550
+    },
+    {
+      "level": 0,
+      "title": "Chapter 16 The Sun: A Nuclear Powerhouse",
+      "page": 553
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 553
+    },
+    {
+      "level": 1,
+      "title": "Thinking Ahead",
+      "page": 553
+    },
+    {
+      "level": 1,
+      "title": "16.1 Sources of Sunshine: Thermal and Gravitational Energy",
+      "page": 553
+    },
+    {
+      "level": 1,
+      "title": "16.2 Mass, Energy, and the Theory of Relativity",
+      "page": 556
+    },
+    {
+      "level": 1,
+      "title": "16.3 The Solar Interior: Theory",
+      "page": 565
+    },
+    {
+      "level": 1,
+      "title": "16.4 The Solar Interior: Observations",
+      "page": 571
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 577
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 577
+    },
+    {
+      "level": 1,
+      "title": "For Further Exploration",
+      "page": 578
+    },
+    {
+      "level": 1,
+      "title": "Collaborative Group Activities",
+      "page": 579
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 580
+    },
+    {
+      "level": 0,
+      "title": "Chapter 17 Analyzing Starlight",
+      "page": 583
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 583
+    },
+    {
+      "level": 1,
+      "title": "Thinking Ahead",
+      "page": 583
+    },
+    {
+      "level": 1,
+      "title": "17.1 The Brightness of Stars",
+      "page": 583
+    },
+    {
+      "level": 1,
+      "title": "17.2 Colors of Stars",
+      "page": 587
+    },
+    {
+      "level": 1,
+      "title": "17.3 The Spectra of Stars (and Brown Dwarfs)",
+      "page": 589
+    },
+    {
+      "level": 1,
+      "title": "17.4 Using Spectra to Measure Stellar Radius, Composition, and Motion",
+      "page": 596
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 605
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 605
+    },
+    {
+      "level": 1,
+      "title": "For Further Exploration",
+      "page": 606
+    },
+    {
+      "level": 1,
+      "title": "Collaborative Group Activities",
+      "page": 607
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 608
+    },
+    {
+      "level": 0,
+      "title": "Chapter 18 The Stars: A Celestial Census",
+      "page": 611
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 611
+    },
+    {
+      "level": 1,
+      "title": "Thinking Ahead",
+      "page": 611
+    },
+    {
+      "level": 1,
+      "title": "18.1 A Stellar Census",
+      "page": 611
+    },
+    {
+      "level": 1,
+      "title": "18.2 Measuring Stellar Masses",
+      "page": 615
+    },
+    {
+      "level": 1,
+      "title": "18.3 Diameters of Stars",
+      "page": 622
+    },
+    {
+      "level": 1,
+      "title": "18.4 The H–R Diagram",
+      "page": 627
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 636
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 636
+    },
+    {
+      "level": 1,
+      "title": "For Further Exploration",
+      "page": 637
+    },
+    {
+      "level": 1,
+      "title": "Collaborative Group Activities",
+      "page": 638
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 639
+    },
+    {
+      "level": 0,
+      "title": "Chapter 19 Celestial Distances",
+      "page": 643
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 643
+    },
+    {
+      "level": 1,
+      "title": "Thinking Ahead",
+      "page": 643
+    },
+    {
+      "level": 1,
+      "title": "19.1 Fundamental Units of Distance",
+      "page": 644
+    },
+    {
+      "level": 1,
+      "title": "19.2 Surveying the Stars",
+      "page": 647
+    },
+    {
+      "level": 1,
+      "title": "19.3 Variable Stars: One Key to Cosmic Distances",
+      "page": 656
+    },
+    {
+      "level": 1,
+      "title": "19.4 The H–R Diagram and Cosmic Distances",
+      "page": 662
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 666
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 666
+    },
+    {
+      "level": 1,
+      "title": "For Further Exploration",
+      "page": 667
+    },
+    {
+      "level": 1,
+      "title": "Collaborative Group Activities",
+      "page": 668
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 669
+    },
+    {
+      "level": 0,
+      "title": "Chapter 20 Between the Stars: Gas and Dust in Space",
+      "page": 673
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 673
+    },
+    {
+      "level": 1,
+      "title": "Thinking Ahead",
+      "page": 673
+    },
+    {
+      "level": 1,
+      "title": "20.1 The Interstellar Medium",
+      "page": 674
+    },
+    {
+      "level": 1,
+      "title": "20.2 Interstellar Gas",
+      "page": 677
+    },
+    {
+      "level": 1,
+      "title": "20.3 Cosmic Dust",
+      "page": 685
+    },
+    {
+      "level": 1,
+      "title": "20.4 Cosmic Rays",
+      "page": 692
+    },
+    {
+      "level": 1,
+      "title": "20.5 The Life Cycle of Cosmic Material",
+      "page": 694
+    },
+    {
+      "level": 1,
+      "title": "20.6 Interstellar Matter around the Sun",
+      "page": 696
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 698
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 698
+    },
+    {
+      "level": 1,
+      "title": "For Further Exploration",
+      "page": 699
+    },
+    {
+      "level": 1,
+      "title": "Collaborative Group Activities",
+      "page": 701
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 701
+    },
+    {
+      "level": 0,
+      "title": "Chapter 21 The Birth of Stars and the Discovery of Planets outside the Solar System",
+      "page": 705
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 705
+    },
+    {
+      "level": 1,
+      "title": "Thinking Ahead",
+      "page": 705
+    },
+    {
+      "level": 1,
+      "title": "21.1 Star Formation",
+      "page": 706
+    },
+    {
+      "level": 1,
+      "title": "21.2 The H–R Diagram and the Study of Stellar Evolution",
+      "page": 715
+    },
+    {
+      "level": 1,
+      "title": "21.3 Evidence That Planets Form around Other Stars",
+      "page": 718
+    },
+    {
+      "level": 1,
+      "title": "21.4 Planets beyond the Solar System: Search and Discovery",
+      "page": 722
+    },
+    {
+      "level": 1,
+      "title": "21.5 Exoplanets Everywhere: What We Are Learning",
+      "page": 730
+    },
+    {
+      "level": 1,
+      "title": "21.6 New Perspectives on Planet Formation",
+      "page": 736
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 740
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 740
+    },
+    {
+      "level": 1,
+      "title": "For Further Exploration",
+      "page": 741
+    },
+    {
+      "level": 1,
+      "title": "Collaborative Group Activities",
+      "page": 743
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 744
+    },
+    {
+      "level": 0,
+      "title": "Chapter 22 Stars from Adolescence to Old Age",
+      "page": 747
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 747
+    },
+    {
+      "level": 1,
+      "title": "Thinking Ahead",
+      "page": 747
+    },
+    {
+      "level": 1,
+      "title": "22.1 Evolution from the Main Sequence to Red Giants",
+      "page": 748
+    },
+    {
+      "level": 1,
+      "title": "22.2 Star Clusters",
+      "page": 754
+    },
+    {
+      "level": 1,
+      "title": "22.3 Checking Out the Theory",
+      "page": 757
+    },
+    {
+      "level": 1,
+      "title": "22.4 Further Evolution of Stars",
+      "page": 763
+    },
+    {
+      "level": 1,
+      "title": "22.5 The Evolution of More Massive Stars",
+      "page": 771
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 775
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 775
+    },
+    {
+      "level": 1,
+      "title": "For Further Exploration",
+      "page": 776
+    },
+    {
+      "level": 1,
+      "title": "Collaborative Group Activities",
+      "page": 778
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 778
+    },
+    {
+      "level": 0,
+      "title": "Chapter 23 The Death of Stars",
+      "page": 783
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 783
+    },
+    {
+      "level": 1,
+      "title": "Thinking Ahead",
+      "page": 783
+    },
+    {
+      "level": 1,
+      "title": "23.1 The Death of Low-Mass Stars",
+      "page": 784
+    },
+    {
+      "level": 1,
+      "title": "23.2 Evolution of Massive Stars: An Explosive Finish",
+      "page": 789
+    },
+    {
+      "level": 1,
+      "title": "23.3 Supernova Observations",
+      "page": 796
+    },
+    {
+      "level": 1,
+      "title": "23.4 Pulsars and the Discovery of Neutron Stars",
+      "page": 803
+    },
+    {
+      "level": 1,
+      "title": "23.5 The Evolution of Binary Star Systems",
+      "page": 809
+    },
+    {
+      "level": 1,
+      "title": "23.6 The Mystery of the Gamma-Ray Bursts",
+      "page": 812
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 821
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 821
+    },
+    {
+      "level": 1,
+      "title": "For Further Exploration",
+      "page": 822
+    },
+    {
+      "level": 1,
+      "title": "Collaborative Group Activities",
+      "page": 824
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 825
+    },
+    {
+      "level": 0,
+      "title": "Chapter 24 Black Holes and Curved Spacetime",
+      "page": 829
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 829
+    },
+    {
+      "level": 1,
+      "title": "Thinking Ahead",
+      "page": 829
+    },
+    {
+      "level": 1,
+      "title": "24.1 Introducing General Relativity",
+      "page": 830
+    },
+    {
+      "level": 1,
+      "title": "24.2 Spacetime and Gravity",
+      "page": 835
+    },
+    {
+      "level": 1,
+      "title": "24.3 Tests of General Relativity",
+      "page": 838
+    },
+    {
+      "level": 1,
+      "title": "24.4 Time in General Relativity",
+      "page": 841
+    },
+    {
+      "level": 1,
+      "title": "24.5 Black Holes",
+      "page": 843
+    },
+    {
+      "level": 1,
+      "title": "24.6 Evidence for Black Holes",
+      "page": 850
+    },
+    {
+      "level": 1,
+      "title": "24.7 Gravitational Wave Astronomy",
+      "page": 854
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 860
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 860
+    },
+    {
+      "level": 1,
+      "title": "For Further Exploration",
+      "page": 861
+    },
+    {
+      "level": 1,
+      "title": "Collaborative Group Activities",
+      "page": 863
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 864
+    },
+    {
+      "level": 0,
+      "title": "Chapter 25 The Milky Way Galaxy",
+      "page": 867
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 867
+    },
+    {
+      "level": 1,
+      "title": "Thinking Ahead",
+      "page": 867
+    },
+    {
+      "level": 1,
+      "title": "25.1 The Architecture of the Galaxy",
+      "page": 868
+    },
+    {
+      "level": 1,
+      "title": "25.2 Spiral Structure",
+      "page": 876
+    },
+    {
+      "level": 1,
+      "title": "25.3 The Mass of the Galaxy",
+      "page": 880
+    },
+    {
+      "level": 1,
+      "title": "25.4 The Center of the Galaxy",
+      "page": 883
+    },
+    {
+      "level": 1,
+      "title": "25.5 Stellar Populations in the Galaxy",
+      "page": 889
+    },
+    {
+      "level": 1,
+      "title": "25.6 The Formation of the Galaxy",
+      "page": 891
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 897
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 897
+    },
+    {
+      "level": 1,
+      "title": "For Further Exploration",
+      "page": 898
+    },
+    {
+      "level": 1,
+      "title": "Collaborative Group Activities",
+      "page": 900
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 900
+    },
+    {
+      "level": 0,
+      "title": "Chapter 26 Galaxies",
+      "page": 903
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 903
+    },
+    {
+      "level": 1,
+      "title": "Thinking Ahead",
+      "page": 903
+    },
+    {
+      "level": 1,
+      "title": "26.1 The Discovery of Galaxies",
+      "page": 904
+    },
+    {
+      "level": 1,
+      "title": "26.2 Types of Galaxies",
+      "page": 907
+    },
+    {
+      "level": 1,
+      "title": "26.3 Properties of Galaxies",
+      "page": 912
+    },
+    {
+      "level": 1,
+      "title": "26.4 The Extragalactic Distance Scale",
+      "page": 915
+    },
+    {
+      "level": 1,
+      "title": "26.5 The Expanding Universe",
+      "page": 919
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 927
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 927
+    },
+    {
+      "level": 1,
+      "title": "For Further Exploration",
+      "page": 928
+    },
+    {
+      "level": 1,
+      "title": "Collaborative Group Activities",
+      "page": 930
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 930
+    },
+    {
+      "level": 0,
+      "title": "Chapter 27 Active Galaxies, Quasars, and Supermassive Black Holes",
+      "page": 933
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 933
+    },
+    {
+      "level": 1,
+      "title": "Thinking Ahead",
+      "page": 933
+    },
+    {
+      "level": 1,
+      "title": "27.1 Quasars",
+      "page": 933
+    },
+    {
+      "level": 1,
+      "title": "27.2 Supermassive Black Holes: What Quasars Really Are",
+      "page": 941
+    },
+    {
+      "level": 1,
+      "title": "27.3 Quasars as Probes of Evolution in the Universe",
+      "page": 949
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 956
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 956
+    },
+    {
+      "level": 1,
+      "title": "For Further Exploration",
+      "page": 956
+    },
+    {
+      "level": 1,
+      "title": "Collaborative Group Activities",
+      "page": 958
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 958
+    },
+    {
+      "level": 0,
+      "title": "Chapter 28 The Evolution and Distribution of Galaxies",
+      "page": 961
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 961
+    },
+    {
+      "level": 1,
+      "title": "Thinking Ahead",
+      "page": 961
+    },
+    {
+      "level": 1,
+      "title": "28.1 Observations of Distant Galaxies",
+      "page": 962
+    },
+    {
+      "level": 1,
+      "title": "28.2 Galaxy Mergers and Active Galactic Nuclei",
+      "page": 970
+    },
+    {
+      "level": 1,
+      "title": "28.3 The Distribution of Galaxies in Space",
+      "page": 976
+    },
+    {
+      "level": 1,
+      "title": "28.4 The Challenge of Dark Matter",
+      "page": 989
+    },
+    {
+      "level": 1,
+      "title": "28.5 The Formation and Evolution of Galaxies and Structure in the Universe",
+      "page": 996
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1003
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 1003
+    },
+    {
+      "level": 1,
+      "title": "For Further Exploration",
+      "page": 1004
+    },
+    {
+      "level": 1,
+      "title": "Collaborative Group Activities",
+      "page": 1007
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 1008
+    },
+    {
+      "level": 0,
+      "title": "Chapter 29 The Big Bang",
+      "page": 1011
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1011
+    },
+    {
+      "level": 1,
+      "title": "Thinking Ahead",
+      "page": 1011
+    },
+    {
+      "level": 1,
+      "title": "29.1 The Age of the Universe",
+      "page": 1012
+    },
+    {
+      "level": 1,
+      "title": "29.2 A Model of the Universe",
+      "page": 1019
+    },
+    {
+      "level": 1,
+      "title": "29.3 The Beginning of the Universe",
+      "page": 1027
+    },
+    {
+      "level": 1,
+      "title": "29.4 The Cosmic Microwave Background",
+      "page": 1033
+    },
+    {
+      "level": 1,
+      "title": "29.5 What Is the Universe Really Made Of?",
+      "page": 1040
+    },
+    {
+      "level": 1,
+      "title": "29.6 The Inflationary Universe",
+      "page": 1046
+    },
+    {
+      "level": 1,
+      "title": "29.7 The Anthropic Principle",
+      "page": 1050
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1053
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 1053
+    },
+    {
+      "level": 1,
+      "title": "For Further Exploration",
+      "page": 1055
+    },
+    {
+      "level": 1,
+      "title": "Collaborative Group Activities",
+      "page": 1057
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 1058
+    },
+    {
+      "level": 0,
+      "title": "Chapter 30 Life in the Universe",
+      "page": 1061
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1061
+    },
+    {
+      "level": 1,
+      "title": "Thinking Ahead",
+      "page": 1061
+    },
+    {
+      "level": 1,
+      "title": "30.1 The Cosmic Context for Life",
+      "page": 1062
+    },
+    {
+      "level": 1,
+      "title": "30.2 Astrobiology",
+      "page": 1064
+    },
+    {
+      "level": 1,
+      "title": "30.3 Searching for Life beyond Earth",
+      "page": 1073
+    },
+    {
+      "level": 1,
+      "title": "30.4 The Search for Extraterrestrial Intelligence",
+      "page": 1081
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1093
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 1093
+    },
+    {
+      "level": 1,
+      "title": "For Further Exploration",
+      "page": 1094
+    },
+    {
+      "level": 1,
+      "title": "Collaborative Group Activities",
+      "page": 1097
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 1098
+    },
+    {
+      "level": 0,
+      "title": "Appendix A How to Study for an Introductory Astronomy Class",
+      "page": 1101
+    },
+    {
+      "level": 0,
+      "title": "Appendix B Astronomy Websites, Images, and Apps",
+      "page": 1103
+    },
+    {
+      "level": 1,
+      "title": "Websites for Exploring Astronomy in General",
+      "page": 1103
+    },
+    {
+      "level": 1,
+      "title": "Selected Websites for Viewing and Downloading Astronomical Images",
+      "page": 1105
+    },
+    {
+      "level": 1,
+      "title": "Astronomy Apps for Smartphones and Tablets",
+      "page": 1106
+    },
+    {
+      "level": 0,
+      "title": "Appendix C Scientific Notation",
+      "page": 1109
+    },
+    {
+      "level": 1,
+      "title": "Writing Large Numbers",
+      "page": 1109
+    },
+    {
+      "level": 1,
+      "title": "Writing Small Numbers",
+      "page": 1109
+    },
+    {
+      "level": 1,
+      "title": "Multiplication and Division",
+      "page": 1110
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 1110
+    },
+    {
+      "level": 1,
+      "title": "Answers",
+      "page": 1111
+    },
+    {
+      "level": 0,
+      "title": "Appendix D Units Used in Science",
+      "page": 1113
+    },
+    {
+      "level": 1,
+      "title": "Length",
+      "page": 1113
+    },
+    {
+      "level": 1,
+      "title": "Mass",
+      "page": 1113
+    },
+    {
+      "level": 1,
+      "title": "Temperature",
+      "page": 1114
+    },
+    {
+      "level": 0,
+      "title": "Appendix E Some Useful Constants for Astronomy",
+      "page": 1115
+    },
+    {
+      "level": 0,
+      "title": "Appendix F Physical and Orbital Data for the Planets",
+      "page": 1117
+    },
+    {
+      "level": 0,
+      "title": "Appendix G Selected Moons of the Planets",
+      "page": 1119
+    },
+    {
+      "level": 0,
+      "title": "Appendix H Future Total Eclipses",
+      "page": 1123
+    },
+    {
+      "level": 1,
+      "title": "Future Total Solar Eclipses",
+      "page": 1123
+    },
+    {
+      "level": 1,
+      "title": "Future Total Lunar Eclipses",
+      "page": 1123
+    },
+    {
+      "level": 1,
+      "title": "Additional Resources",
+      "page": 1124
+    },
+    {
+      "level": 0,
+      "title": "Appendix I The Nearest Stars, Brown Dwarfs, and White Dwarfs",
+      "page": 1125
+    },
+    {
+      "level": 0,
+      "title": "Appendix J The Brightest Twenty Stars",
+      "page": 1129
+    },
+    {
+      "level": 0,
+      "title": "Appendix K The Chemical Elements",
+      "page": 1131
+    },
+    {
+      "level": 0,
+      "title": "Appendix L The Constellations",
+      "page": 1137
+    },
+    {
+      "level": 0,
+      "title": "Appendix M Star Chart and Sky Event Resources",
+      "page": 1143
+    },
+    {
+      "level": 1,
+      "title": "Star Charts",
+      "page": 1143
+    },
+    {
+      "level": 1,
+      "title": "Calendars of Night Sky Events",
+      "page": 1143
+    },
+    {
+      "level": 0,
+      "title": "Index",
+      "page": 1145
+    }
+  ],
+  "description": "Designed to meet the scope and sequence of your course, Astronomy 2e is written in clear non-technical language, with the occasional touch of humor and a wide range of clarifying illustrations. It has many analogies drawn from everyday life to help non-science majors appreciate, on their own terms, what our modern exploration of the universe is revealing. The book can be used for either a one-semester or two-semester introductory course.The second edition has been updated according to new exploration and discoveries. The second edition also includes a significant amount of new art and images. The first edition of Astronomy by OpenStax is available in web view here.If you have encountered a white screen while accessing your OpenStax textbook, our developers suggest closing all of your OpenStax.org tabs and then loading the book again.",
+  "toc_source": "pdf_outline"
+}

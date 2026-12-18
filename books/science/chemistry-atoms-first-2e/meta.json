@@ -1,0 +1,1599 @@
+{
+  "title": "Chemistry: Atoms First 2e",
+  "slug": "chemistry-atoms-first-2e",
+  "openstax_id": 299,
+  "language": "en",
+  "authors": [
+    "Jennifer Look",
+    "Paul Flowers",
+    "Allison Soult",
+    "Simon Bott",
+    "Donald Carpenetti",
+    "Andrew Eklund",
+    "Emad El-Giar",
+    "Don Frantz",
+    "Paul Hooker",
+    "Carol Martinez",
+    "Troy Milliken",
+    "Vicki Moravec",
+    "Edward J. Neth",
+    "William R. Robinson, PhD",
+    "George Kaminski",
+    "Mark Blaser",
+    "Klaus Theopold",
+    "Richard Langley",
+    "Jason Powell",
+    "Thomas Sorensen"
+  ],
+  "subjects": [
+    "Science"
+  ],
+  "primary_subject": "Science",
+  "k12_subjects": [
+    {
+      "category": "Science",
+      "name": "Chemistry"
+    },
+    {
+      "category": "Science",
+      "name": "Science"
+    }
+  ],
+  "cte_pathways": [],
+  "book_state": "live",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY-NC-SA 4.0",
+  "isbn_digital": "978-1-947172-63-0",
+  "isbn_print": "978-1-947172-64-7",
+  "official_web_url": "https://openstax.org/details/books/chemistry-atoms-first-2e",
+  "online_reader_url": "https://openstax.org/books/chemistry-atoms-first-2e/pages/1-introduction",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/chemistry-atoms-first-2e_-_WEB.pdf",
+  "pdf_filename": "chemistry-atoms-first-2e.pdf",
+  "pdf_bytes": 218252485,
+  "page_count": 1201,
+  "word_count": 409962,
+  "text_paths": [
+    "books/science/chemistry-atoms-first-2e/text.txt"
+  ],
+  "markdown_paths": [
+    "books/science/chemistry-atoms-first-2e/book.md"
+  ],
+  "chapters": [
+    "Chapter 1 Essential Ideas",
+    "Chapter 2 Atoms, Molecules, and Ions",
+    "Chapter 3 Electronic Structure and Periodic Properties of Elements",
+    "Chapter 4 Chemical Bonding and Molecular Geometry",
+    "Chapter 5 Advanced Theories of Bonding",
+    "Chapter 6 Composition of Substances and Solutions",
+    "Chapter 7 Stoichiometry of Chemical Reactions",
+    "Chapter 8 Gases",
+    "Chapter 9 Thermochemistry",
+    "Chapter 10 Liquids and Solids",
+    "Chapter 11 Solutions and Colloids",
+    "Chapter 12 Thermodynamics",
+    "Chapter 13 Fundamental Equilibrium Concepts",
+    "Chapter 14 Acid-Base Equilibria",
+    "Chapter 15 Equilibria of Other Reaction Classes",
+    "Chapter 16 Electrochemistry",
+    "Chapter 17 Kinetics",
+    "Chapter 18 Representative Metals, Metalloids, and Nonmetals",
+    "Chapter 19 Transition Metals and Coordination Chemistry",
+    "Chapter 20 Nuclear Chemistry",
+    "Chapter 21 Organic Chemistry"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contents",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 15
+    },
+    {
+      "level": 1,
+      "title": "About OpenStax",
+      "page": 15
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1 Essential Ideas",
+      "page": 23
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 23
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 23
+    },
+    {
+      "level": 1,
+      "title": "1.1 Chemistry in Context",
+      "page": 23
+    },
+    {
+      "level": 1,
+      "title": "1.2 Phases and Classification of Matter",
+      "page": 27
+    },
+    {
+      "level": 1,
+      "title": "1.3 Physical and Chemical Properties",
+      "page": 36
+    },
+    {
+      "level": 1,
+      "title": "1.4 Measurements",
+      "page": 39
+    },
+    {
+      "level": 1,
+      "title": "1.5 Measurement Uncertainty, Accuracy, and Precision",
+      "page": 45
+    },
+    {
+      "level": 1,
+      "title": "1.6 Mathematical Treatment of Measurement Results",
+      "page": 53
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 60
+    },
+    {
+      "level": 1,
+      "title": "Key Equations",
+      "page": 61
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 61
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 62
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2 Atoms, Molecules, and Ions",
+      "page": 73
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 73
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 73
+    },
+    {
+      "level": 1,
+      "title": "2.1 Early Ideas in Atomic Theory",
+      "page": 74
+    },
+    {
+      "level": 1,
+      "title": "2.2 Evolution of Atomic Theory",
+      "page": 78
+    },
+    {
+      "level": 1,
+      "title": "2.3 Atomic Structure and Symbolism",
+      "page": 82
+    },
+    {
+      "level": 1,
+      "title": "2.4 Chemical Formulas",
+      "page": 91
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 105
+    },
+    {
+      "level": 1,
+      "title": "Key Equations",
+      "page": 105
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 105
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 106
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3 Electronic Structure and Periodic Properties of Elements",
+      "page": 115
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 115
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 115
+    },
+    {
+      "level": 1,
+      "title": "3.1 Electromagnetic Energy",
+      "page": 116
+    },
+    {
+      "level": 1,
+      "title": "3.2 The Bohr Model",
+      "page": 128
+    },
+    {
+      "level": 1,
+      "title": "3.3 Development of Quantum Theory",
+      "page": 132
+    },
+    {
+      "level": 1,
+      "title": "3.4 Electronic Structure of Atoms (Electron Configurations)",
+      "page": 144
+    },
+    {
+      "level": 1,
+      "title": "3.5 Periodic Variations in Element Properties",
+      "page": 153
+    },
+    {
+      "level": 1,
+      "title": "3.6 The Periodic Table",
+      "page": 161
+    },
+    {
+      "level": 1,
+      "title": "3.7 Ionic and Molecular Compounds",
+      "page": 166
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 173
+    },
+    {
+      "level": 1,
+      "title": "Key Equations",
+      "page": 175
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 175
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 177
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4 Chemical Bonding and Molecular Geometry",
+      "page": 185
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 185
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 185
+    },
+    {
+      "level": 1,
+      "title": "4.1 Ionic Bonding",
+      "page": 185
+    },
+    {
+      "level": 1,
+      "title": "4.2 Covalent Bonding",
+      "page": 189
+    },
+    {
+      "level": 1,
+      "title": "4.3 Chemical Nomenclature",
+      "page": 194
+    },
+    {
+      "level": 1,
+      "title": "4.4 Lewis Symbols and Structures",
+      "page": 202
+    },
+    {
+      "level": 1,
+      "title": "4.5 Formal Charges and Resonance",
+      "page": 212
+    },
+    {
+      "level": 1,
+      "title": "4.6 Molecular Structure and Polarity",
+      "page": 216
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 230
+    },
+    {
+      "level": 1,
+      "title": "Key Equations",
+      "page": 231
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 231
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 232
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5 Advanced Theories of Bonding",
+      "page": 245
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 245
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 245
+    },
+    {
+      "level": 1,
+      "title": "5.1 Valence Bond Theory",
+      "page": 246
+    },
+    {
+      "level": 1,
+      "title": "5.2 Hybrid Atomic Orbitals",
+      "page": 250
+    },
+    {
+      "level": 1,
+      "title": "5.3 Multiple Bonds",
+      "page": 260
+    },
+    {
+      "level": 1,
+      "title": "5.4 Molecular Orbital Theory",
+      "page": 263
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 277
+    },
+    {
+      "level": 1,
+      "title": "Key Equations",
+      "page": 277
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 277
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 278
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6 Composition of Substances and Solutions",
+      "page": 283
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 283
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 283
+    },
+    {
+      "level": 1,
+      "title": "6.1 Formula Mass",
+      "page": 283
+    },
+    {
+      "level": 1,
+      "title": "6.2 Determining Empirical and Molecular Formulas",
+      "page": 286
+    },
+    {
+      "level": 1,
+      "title": "6.3 Molarity",
+      "page": 293
+    },
+    {
+      "level": 1,
+      "title": "6.4 Other Units for Solution Concentrations",
+      "page": 300
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 306
+    },
+    {
+      "level": 1,
+      "title": "Key Equations",
+      "page": 306
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 306
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 307
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7 Stoichiometry of Chemical Reactions",
+      "page": 313
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 313
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 313
+    },
+    {
+      "level": 1,
+      "title": "7.1 Writing and Balancing Chemical Equations",
+      "page": 314
+    },
+    {
+      "level": 1,
+      "title": "7.2 Classifying Chemical Reactions",
+      "page": 320
+    },
+    {
+      "level": 1,
+      "title": "7.3 Reaction Stoichiometry",
+      "page": 333
+    },
+    {
+      "level": 1,
+      "title": "7.4 Reaction Yields",
+      "page": 338
+    },
+    {
+      "level": 1,
+      "title": "7.5 Quantitative Chemical Analysis",
+      "page": 343
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 350
+    },
+    {
+      "level": 1,
+      "title": "Key Equations",
+      "page": 351
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 351
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 352
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8 Gases",
+      "page": 363
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 363
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 363
+    },
+    {
+      "level": 1,
+      "title": "8.1 Gas Pressure",
+      "page": 363
+    },
+    {
+      "level": 1,
+      "title": "8.2 Relating Pressure, Volume, Amount, and Temperature: The Ideal Gas Law",
+      "page": 372
+    },
+    {
+      "level": 1,
+      "title": "8.3 Stoichiometry of Gaseous Substances, Mixtures, and Reactions",
+      "page": 384
+    },
+    {
+      "level": 1,
+      "title": "8.4 Effusion and Diffusion of Gases",
+      "page": 396
+    },
+    {
+      "level": 1,
+      "title": "8.5 The Kinetic-Molecular Theory",
+      "page": 400
+    },
+    {
+      "level": 1,
+      "title": "8.6 Non-Ideal Gas Behavior",
+      "page": 405
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 409
+    },
+    {
+      "level": 1,
+      "title": "Key Equations",
+      "page": 409
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 410
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 411
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9 Thermochemistry",
+      "page": 421
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 421
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 421
+    },
+    {
+      "level": 1,
+      "title": "9.1 Energy Basics",
+      "page": 422
+    },
+    {
+      "level": 1,
+      "title": "9.2 Calorimetry",
+      "page": 430
+    },
+    {
+      "level": 1,
+      "title": "9.3 Enthalpy",
+      "page": 441
+    },
+    {
+      "level": 1,
+      "title": "9.4 Strengths of Ionic and Covalent Bonds",
+      "page": 455
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 463
+    },
+    {
+      "level": 1,
+      "title": "Key Equations",
+      "page": 464
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 464
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 465
+    },
+    {
+      "level": 0,
+      "title": "Chapter 10 Liquids and Solids",
+      "page": 475
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 475
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 475
+    },
+    {
+      "level": 1,
+      "title": "10.1 Intermolecular Forces",
+      "page": 476
+    },
+    {
+      "level": 1,
+      "title": "10.2 Properties of Liquids",
+      "page": 487
+    },
+    {
+      "level": 1,
+      "title": "10.3 Phase Transitions",
+      "page": 492
+    },
+    {
+      "level": 1,
+      "title": "10.4 Phase Diagrams",
+      "page": 502
+    },
+    {
+      "level": 1,
+      "title": "10.5 The Solid State of Matter",
+      "page": 509
+    },
+    {
+      "level": 1,
+      "title": "10.6 Lattice Structures in Crystalline Solids",
+      "page": 515
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 531
+    },
+    {
+      "level": 1,
+      "title": "Key Equations",
+      "page": 532
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 532
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 533
+    },
+    {
+      "level": 0,
+      "title": "Chapter 11 Solutions and Colloids",
+      "page": 545
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 545
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 545
+    },
+    {
+      "level": 1,
+      "title": "11.1 The Dissolution Process",
+      "page": 545
+    },
+    {
+      "level": 1,
+      "title": "11.2 Electrolytes",
+      "page": 550
+    },
+    {
+      "level": 1,
+      "title": "11.3 Solubility",
+      "page": 552
+    },
+    {
+      "level": 1,
+      "title": "11.4 Colligative Properties",
+      "page": 561
+    },
+    {
+      "level": 1,
+      "title": "11.5 Colloids",
+      "page": 580
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 589
+    },
+    {
+      "level": 1,
+      "title": "Key Equations",
+      "page": 590
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 590
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 591
+    },
+    {
+      "level": 0,
+      "title": "Chapter 12 Thermodynamics",
+      "page": 597
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 597
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 597
+    },
+    {
+      "level": 1,
+      "title": "12.1 Spontaneity",
+      "page": 597
+    },
+    {
+      "level": 1,
+      "title": "12.2 Entropy",
+      "page": 601
+    },
+    {
+      "level": 1,
+      "title": "12.3 The Second and Third Laws of Thermodynamics",
+      "page": 606
+    },
+    {
+      "level": 1,
+      "title": "12.4 Free Energy",
+      "page": 610
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 616
+    },
+    {
+      "level": 1,
+      "title": "Key Equations",
+      "page": 616
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 616
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 617
+    },
+    {
+      "level": 0,
+      "title": "Chapter 13 Fundamental Equilibrium Concepts",
+      "page": 623
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 623
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 623
+    },
+    {
+      "level": 1,
+      "title": "13.1 Chemical Equilibria",
+      "page": 624
+    },
+    {
+      "level": 1,
+      "title": "13.2 Equilibrium Constants",
+      "page": 627
+    },
+    {
+      "level": 1,
+      "title": "13.3 Shifting Equilibria: Le Châtelier’s Principle",
+      "page": 636
+    },
+    {
+      "level": 1,
+      "title": "13.4 Equilibrium Calculations",
+      "page": 640
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 653
+    },
+    {
+      "level": 1,
+      "title": "Key Equations",
+      "page": 653
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 653
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 653
+    },
+    {
+      "level": 0,
+      "title": "Chapter 14 Acid-Base Equilibria",
+      "page": 665
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 665
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 665
+    },
+    {
+      "level": 1,
+      "title": "14.1 Brønsted-Lowry Acids and Bases",
+      "page": 665
+    },
+    {
+      "level": 1,
+      "title": "14.2 pH and pOH",
+      "page": 669
+    },
+    {
+      "level": 1,
+      "title": "14.3 Relative Strengths of Acids and Bases",
+      "page": 674
+    },
+    {
+      "level": 1,
+      "title": "14.4 Hydrolysis of Salts",
+      "page": 688
+    },
+    {
+      "level": 1,
+      "title": "14.5 Polyprotic Acids",
+      "page": 693
+    },
+    {
+      "level": 1,
+      "title": "14.6 Buffers",
+      "page": 696
+    },
+    {
+      "level": 1,
+      "title": "14.7 Acid-Base Titrations",
+      "page": 702
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 709
+    },
+    {
+      "level": 1,
+      "title": "Key Equations",
+      "page": 709
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 710
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 711
+    },
+    {
+      "level": 0,
+      "title": "Chapter 15 Equilibria of Other Reaction Classes",
+      "page": 719
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 719
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 719
+    },
+    {
+      "level": 1,
+      "title": "15.1 Precipitation and Dissolution",
+      "page": 719
+    },
+    {
+      "level": 1,
+      "title": "15.2 Lewis Acids and Bases",
+      "page": 733
+    },
+    {
+      "level": 1,
+      "title": "15.3 Coupled Equilibria",
+      "page": 737
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 742
+    },
+    {
+      "level": 1,
+      "title": "Key Equations",
+      "page": 742
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 742
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 743
+    },
+    {
+      "level": 0,
+      "title": "Chapter 16 Electrochemistry",
+      "page": 753
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 753
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 753
+    },
+    {
+      "level": 1,
+      "title": "16.1 Review of Redox Chemistry",
+      "page": 753
+    },
+    {
+      "level": 1,
+      "title": "16.2 Galvanic Cells",
+      "page": 757
+    },
+    {
+      "level": 1,
+      "title": "16.3 Electrode and Cell Potentials",
+      "page": 760
+    },
+    {
+      "level": 1,
+      "title": "16.4 Potential, Free Energy, and Equilibrium",
+      "page": 766
+    },
+    {
+      "level": 1,
+      "title": "16.5 Batteries and Fuel Cells",
+      "page": 770
+    },
+    {
+      "level": 1,
+      "title": "16.6 Corrosion",
+      "page": 776
+    },
+    {
+      "level": 1,
+      "title": "16.7 Electrolysis",
+      "page": 779
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 784
+    },
+    {
+      "level": 1,
+      "title": "Key Equations",
+      "page": 785
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 785
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 786
+    },
+    {
+      "level": 0,
+      "title": "Chapter 17 Kinetics",
+      "page": 791
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 791
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 791
+    },
+    {
+      "level": 1,
+      "title": "17.1 Chemical Reaction Rates",
+      "page": 792
+    },
+    {
+      "level": 1,
+      "title": "17.2 Factors Affecting Reaction Rates",
+      "page": 797
+    },
+    {
+      "level": 1,
+      "title": "17.3 Rate Laws",
+      "page": 799
+    },
+    {
+      "level": 1,
+      "title": "17.4 Integrated Rate Laws",
+      "page": 806
+    },
+    {
+      "level": 1,
+      "title": "17.5 Collision Theory",
+      "page": 816
+    },
+    {
+      "level": 1,
+      "title": "17.6 Reaction Mechanisms",
+      "page": 821
+    },
+    {
+      "level": 1,
+      "title": "17.7 Catalysis",
+      "page": 825
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 835
+    },
+    {
+      "level": 1,
+      "title": "Key Equations",
+      "page": 835
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 836
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 837
+    },
+    {
+      "level": 0,
+      "title": "Chapter 18 Representative Metals, Metalloids, and Nonmetals",
+      "page": 851
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 851
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 851
+    },
+    {
+      "level": 1,
+      "title": "18.1 Periodicity",
+      "page": 851
+    },
+    {
+      "level": 1,
+      "title": "18.2 Occurrence and Preparation of the Representative Metals",
+      "page": 860
+    },
+    {
+      "level": 1,
+      "title": "18.3 Structure and General Properties of the Metalloids",
+      "page": 864
+    },
+    {
+      "level": 1,
+      "title": "18.4 Structure and General Properties of the Nonmetals",
+      "page": 871
+    },
+    {
+      "level": 1,
+      "title": "18.5 Occurrence, Preparation, and Compounds of Hydrogen",
+      "page": 879
+    },
+    {
+      "level": 1,
+      "title": "18.6 Occurrence, Preparation, and Properties of Carbonates",
+      "page": 885
+    },
+    {
+      "level": 1,
+      "title": "18.7 Occurrence, Preparation, and Properties of Nitrogen",
+      "page": 887
+    },
+    {
+      "level": 1,
+      "title": "18.8 Occurrence, Preparation, and Properties of Phosphorus",
+      "page": 891
+    },
+    {
+      "level": 1,
+      "title": "18.9 Occurrence, Preparation, and Compounds of Oxygen",
+      "page": 893
+    },
+    {
+      "level": 1,
+      "title": "18.10 Occurrence, Preparation, and Properties of Sulfur",
+      "page": 907
+    },
+    {
+      "level": 1,
+      "title": "18.11 Occurrence, Preparation, and Properties of Halogens",
+      "page": 909
+    },
+    {
+      "level": 1,
+      "title": "18.12 Occurrence, Preparation, and Properties of the Noble Gases",
+      "page": 914
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 916
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 917
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 918
+    },
+    {
+      "level": 0,
+      "title": "Chapter 19 Transition Metals and Coordination Chemistry",
+      "page": 929
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 929
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 929
+    },
+    {
+      "level": 1,
+      "title": "19.1 Occurrence, Preparation, and Properties of Transition Metals and Their Compounds",
+      "page": 929
+    },
+    {
+      "level": 1,
+      "title": "19.2 Coordination Chemistry of Transition Metals",
+      "page": 942
+    },
+    {
+      "level": 1,
+      "title": "19.3 Spectroscopic and Magnetic Properties of Coordination Compounds",
+      "page": 954
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 963
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 964
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 965
+    },
+    {
+      "level": 0,
+      "title": "Chapter 20 Nuclear Chemistry",
+      "page": 971
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 971
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 971
+    },
+    {
+      "level": 1,
+      "title": "20.1 Nuclear Structure and Stability",
+      "page": 971
+    },
+    {
+      "level": 1,
+      "title": "20.2 Nuclear Equations",
+      "page": 978
+    },
+    {
+      "level": 1,
+      "title": "20.3 Radioactive Decay",
+      "page": 981
+    },
+    {
+      "level": 1,
+      "title": "20.4 Transmutation and Nuclear Energy",
+      "page": 991
+    },
+    {
+      "level": 1,
+      "title": "20.5 Uses of Radioisotopes",
+      "page": 1004
+    },
+    {
+      "level": 1,
+      "title": "20.6 Biological Effects of Radiation",
+      "page": 1008
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1016
+    },
+    {
+      "level": 1,
+      "title": "Key Equations",
+      "page": 1017
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 1018
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 1019
+    },
+    {
+      "level": 0,
+      "title": "Chapter 21 Organic Chemistry",
+      "page": 1025
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 1025
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 1025
+    },
+    {
+      "level": 1,
+      "title": "21.1 Hydrocarbons",
+      "page": 1025
+    },
+    {
+      "level": 1,
+      "title": "21.2 Alcohols and Ethers",
+      "page": 1043
+    },
+    {
+      "level": 1,
+      "title": "21.3 Aldehydes, Ketones, Carboxylic Acids, and Esters",
+      "page": 1047
+    },
+    {
+      "level": 1,
+      "title": "21.4 Amines and Amides",
+      "page": 1052
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1061
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 1061
+    },
+    {
+      "level": 1,
+      "title": "Exercises",
+      "page": 1062
+    },
+    {
+      "level": 0,
+      "title": "Appendix A The Periodic Table",
+      "page": 1069
+    },
+    {
+      "level": 0,
+      "title": "Appendix B Essential Mathematics",
+      "page": 1071
+    },
+    {
+      "level": 1,
+      "title": "Exponential Arithmetic",
+      "page": 1071
+    },
+    {
+      "level": 1,
+      "title": "Significant Figures",
+      "page": 1073
+    },
+    {
+      "level": 1,
+      "title": "The Use of Logarithms and Exponential Numbers",
+      "page": 1074
+    },
+    {
+      "level": 1,
+      "title": "The Solution of Quadratic Equations",
+      "page": 1075
+    },
+    {
+      "level": 1,
+      "title": "Two-Dimensional (x-y) Graphing",
+      "page": 1075
+    },
+    {
+      "level": 0,
+      "title": "Appendix C Units and Conversion Factors",
+      "page": 1079
+    },
+    {
+      "level": 0,
+      "title": "Appendix D Fundamental Physical Constants",
+      "page": 1083
+    },
+    {
+      "level": 0,
+      "title": "Appendix E Water Properties",
+      "page": 1085
+    },
+    {
+      "level": 0,
+      "title": "Appendix F Composition of Commercial Acids and Bases",
+      "page": 1091
+    },
+    {
+      "level": 0,
+      "title": "Appendix G Standard Thermodynamic Properties for Selected Substances",
+      "page": 1093
+    },
+    {
+      "level": 0,
+      "title": "Appendix H Ionization Constants of Weak Acids",
+      "page": 1111
+    },
+    {
+      "level": 0,
+      "title": "Appendix I Ionization Constants of Weak Bases",
+      "page": 1115
+    },
+    {
+      "level": 0,
+      "title": "Appendix J Solubility Products",
+      "page": 1117
+    },
+    {
+      "level": 0,
+      "title": "Appendix K Formation Constants for Complex Ions",
+      "page": 1123
+    },
+    {
+      "level": 0,
+      "title": "Appendix L Standard Electrode (Half-Cell) Potentials",
+      "page": 1125
+    },
+    {
+      "level": 0,
+      "title": "Appendix M Half-Lives for Several Radioactive Isotopes",
+      "page": 1131
+    },
+    {
+      "level": 0,
+      "title": "Answer Key",
+      "page": 1133
+    },
+    {
+      "level": 1,
+      "title": "Chapter 1",
+      "page": 1133
+    },
+    {
+      "level": 1,
+      "title": "Chapter 2",
+      "page": 1134
+    },
+    {
+      "level": 1,
+      "title": "Chapter 3",
+      "page": 1136
+    },
+    {
+      "level": 1,
+      "title": "Chapter 4",
+      "page": 1139
+    },
+    {
+      "level": 1,
+      "title": "Chapter 5",
+      "page": 1146
+    },
+    {
+      "level": 1,
+      "title": "Chapter 6",
+      "page": 1149
+    },
+    {
+      "level": 1,
+      "title": "Chapter 7",
+      "page": 1150
+    },
+    {
+      "level": 1,
+      "title": "Chapter 8",
+      "page": 1152
+    },
+    {
+      "level": 1,
+      "title": "Chapter 9",
+      "page": 1154
+    },
+    {
+      "level": 1,
+      "title": "Chapter 10",
+      "page": 1156
+    },
+    {
+      "level": 1,
+      "title": "Chapter 11",
+      "page": 1161
+    },
+    {
+      "level": 1,
+      "title": "Chapter 12",
+      "page": 1163
+    },
+    {
+      "level": 1,
+      "title": "Chapter 13",
+      "page": 1164
+    },
+    {
+      "level": 1,
+      "title": "Chapter 14",
+      "page": 1166
+    },
+    {
+      "level": 1,
+      "title": "Chapter 15",
+      "page": 1169
+    },
+    {
+      "level": 1,
+      "title": "Chapter 16",
+      "page": 1173
+    },
+    {
+      "level": 1,
+      "title": "Chapter 17",
+      "page": 1174
+    },
+    {
+      "level": 1,
+      "title": "Chapter 18",
+      "page": 1177
+    },
+    {
+      "level": 1,
+      "title": "Chapter 19",
+      "page": 1183
+    },
+    {
+      "level": 1,
+      "title": "Chapter 20",
+      "page": 1186
+    },
+    {
+      "level": 1,
+      "title": "Chapter 21",
+      "page": 1187
+    },
+    {
+      "level": 0,
+      "title": "Index",
+      "page": 1195
+    }
+  ],
+  "description": "Chemistry: Atoms First 2e is a peer-reviewed, openly licensed introductory textbook produced through a collaborative publishing partnership between OpenStax and the University of Connecticut and UConn Undergraduate Student Government Association. This text is an atoms-first adaptation of OpenStax Chemistry 2e. The intention of “atoms-first” involves a few basic principles: first, it introduces atomic and molecular structure much earlier than the traditional approach, and it threads these themes through subsequent chapters. This approach may be chosen as a way to delay the introduction of material such as stoichiometry that students traditionally find abstract and difficult, thereby allowing students time to acclimate their study skills to chemistry. Additionally, it gives students a basis for understanding the application of quantitative principles to the chemistry that underlies the entire course. It also aims to center the study of chemistry on the atomic foundation that many will ex",
+  "toc_source": "pdf_outline"
+}

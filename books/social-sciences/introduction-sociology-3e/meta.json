@@ -1,0 +1,1536 @@
+{
+  "title": "Introduction to Sociology 3e",
+  "slug": "introduction-sociology-3e",
+  "openstax_id": 515,
+  "language": "en",
+  "authors": [
+    "Tonja R. Conerly",
+    "Kathleen Holmes",
+    "Asha Lal Tamang",
+    "Jennifer Hensley",
+    "Jennifer L. Trost",
+    "Pamela Alcasey",
+    "Kate McGonigal",
+    "Heather Griffiths",
+    "Nathan Keirns",
+    "Eric Strayer",
+    "Tommy Sadler",
+    "Susan Cody-Rydzewski",
+    "Gail Scaramuzzo",
+    "Sally Vyain",
+    "Jeff Bry",
+    "Faye Jones"
+  ],
+  "subjects": [
+    "Social Sciences"
+  ],
+  "primary_subject": "Social Sciences",
+  "k12_subjects": [
+    {
+      "category": "Social Studies",
+      "name": "Sociology"
+    },
+    {
+      "category": "Social Studies",
+      "name": "Social Studies"
+    },
+    {
+      "category": "Career and Technical Education",
+      "name": "Career & Technical Education"
+    }
+  ],
+  "cte_pathways": [
+    "Career & Technical Education"
+  ],
+  "book_state": "live",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY-NC-SA 4.0",
+  "isbn_digital": "978-1-951693-36-7",
+  "isbn_print": "978-1-711493-98-5",
+  "official_web_url": "https://openstax.org/details/books/introduction-sociology-3e",
+  "online_reader_url": "https://openstax.org/books/introduction-sociology-3e/pages/1-introduction",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/introduction-sociology-3e_-_WEB.pdf",
+  "pdf_filename": "introduction-sociology-3e.pdf",
+  "pdf_bytes": 48299547,
+  "page_count": 664,
+  "word_count": 285759,
+  "text_paths": [
+    "books/social-sciences/introduction-sociology-3e/text.txt"
+  ],
+  "markdown_paths": [
+    "books/social-sciences/introduction-sociology-3e/book.md"
+  ],
+  "chapters": [
+    "Chapter 1 An Introduction to Sociology",
+    "Chapter 2 Sociological Research",
+    "Chapter 3 Culture",
+    "Chapter 4 Society and Social Interaction",
+    "Chapter 5 Socialization",
+    "Chapter 6 Groups and Organization",
+    "Chapter 7 Deviance, Crime, and Social Control",
+    "Chapter 8 Media and Technology",
+    "Chapter 9 Social Stratification in the United States",
+    "Chapter 10 Global Inequality",
+    "Chapter 11 Race and Ethnicity",
+    "Chapter 12 Gender, Sex, and Sexuality",
+    "Chapter 13 Aging and the Elderly",
+    "Chapter 14 Relationships, Marriage, and Family",
+    "Chapter 15 Religion",
+    "Chapter 16 Education",
+    "Chapter 17 Government and Politics",
+    "Chapter 18 Work and the Economy",
+    "Chapter 19 Health and Medicine",
+    "Chapter 20 Population, Urbanization, and the Environment",
+    "Chapter 21 Social Movements and Social Change"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contents",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 13
+    },
+    {
+      "level": 1,
+      "title": "About OpenStax",
+      "page": 13
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1 An Introduction to Sociology",
+      "page": 19
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 19
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 19
+    },
+    {
+      "level": 1,
+      "title": "1.1 What Is Sociology?",
+      "page": 20
+    },
+    {
+      "level": 1,
+      "title": "1.2 The History of Sociology",
+      "page": 22
+    },
+    {
+      "level": 1,
+      "title": "1.3 Theoretical Perspectives in Sociology",
+      "page": 29
+    },
+    {
+      "level": 1,
+      "title": "1.4 Why Study Sociology?",
+      "page": 35
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 38
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 39
+    },
+    {
+      "level": 1,
+      "title": "Section Quiz",
+      "page": 39
+    },
+    {
+      "level": 1,
+      "title": "Short Answer",
+      "page": 41
+    },
+    {
+      "level": 1,
+      "title": "Further Research",
+      "page": 42
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 42
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2 Sociological Research",
+      "page": 47
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 47
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 47
+    },
+    {
+      "level": 1,
+      "title": "2.1 Approaches to Sociological Research",
+      "page": 48
+    },
+    {
+      "level": 1,
+      "title": "2.2 Research Methods",
+      "page": 52
+    },
+    {
+      "level": 1,
+      "title": "2.3 Ethical Concerns",
+      "page": 65
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 68
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 69
+    },
+    {
+      "level": 1,
+      "title": "Section Quiz",
+      "page": 70
+    },
+    {
+      "level": 1,
+      "title": "Short Answer",
+      "page": 72
+    },
+    {
+      "level": 1,
+      "title": "Further Research",
+      "page": 73
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 73
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3 Culture",
+      "page": 77
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 77
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 77
+    },
+    {
+      "level": 1,
+      "title": "3.1 What Is Culture?",
+      "page": 78
+    },
+    {
+      "level": 1,
+      "title": "3.2 Elements of Culture",
+      "page": 85
+    },
+    {
+      "level": 1,
+      "title": "3.3 High, Low, Pop, Sub, Counter-culture and Cultural Change",
+      "page": 92
+    },
+    {
+      "level": 1,
+      "title": "3.4 Theoretical Perspectives on Culture",
+      "page": 96
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 99
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 99
+    },
+    {
+      "level": 1,
+      "title": "Section Quiz",
+      "page": 100
+    },
+    {
+      "level": 1,
+      "title": "Short Answer",
+      "page": 103
+    },
+    {
+      "level": 1,
+      "title": "Further Research",
+      "page": 104
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 104
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4 Society and Social Interaction",
+      "page": 107
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 107
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 107
+    },
+    {
+      "level": 1,
+      "title": "4.1 Types of Societies",
+      "page": 108
+    },
+    {
+      "level": 1,
+      "title": "4.2 Theoretical Perspectives on Society",
+      "page": 113
+    },
+    {
+      "level": 1,
+      "title": "4.3 Social Constructions of Reality",
+      "page": 119
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 124
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 124
+    },
+    {
+      "level": 1,
+      "title": "Section Quiz",
+      "page": 125
+    },
+    {
+      "level": 1,
+      "title": "Short Answer",
+      "page": 127
+    },
+    {
+      "level": 1,
+      "title": "Further Research",
+      "page": 127
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 127
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5 Socialization",
+      "page": 129
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 129
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 129
+    },
+    {
+      "level": 1,
+      "title": "5.1 Theories of Self-Development",
+      "page": 131
+    },
+    {
+      "level": 1,
+      "title": "5.2 Why Socialization Matters",
+      "page": 134
+    },
+    {
+      "level": 1,
+      "title": "5.3 Agents of Socialization",
+      "page": 137
+    },
+    {
+      "level": 1,
+      "title": "5.4 Socialization Across the Life Course",
+      "page": 143
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 148
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 148
+    },
+    {
+      "level": 1,
+      "title": "Section Quiz",
+      "page": 148
+    },
+    {
+      "level": 1,
+      "title": "Short Answer",
+      "page": 150
+    },
+    {
+      "level": 1,
+      "title": "Further Research",
+      "page": 151
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 151
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6 Groups and Organization",
+      "page": 155
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 155
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 155
+    },
+    {
+      "level": 1,
+      "title": "6.1 Types of Groups",
+      "page": 156
+    },
+    {
+      "level": 1,
+      "title": "6.2 Group Size and Structure",
+      "page": 161
+    },
+    {
+      "level": 1,
+      "title": "6.3 Formal Organizations",
+      "page": 167
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 172
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 172
+    },
+    {
+      "level": 1,
+      "title": "Section Quiz",
+      "page": 173
+    },
+    {
+      "level": 1,
+      "title": "Short Answer",
+      "page": 176
+    },
+    {
+      "level": 1,
+      "title": "Further Research",
+      "page": 176
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 177
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7 Deviance, Crime, and Social Control",
+      "page": 181
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 181
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 181
+    },
+    {
+      "level": 1,
+      "title": "7.1 Deviance and Control",
+      "page": 182
+    },
+    {
+      "level": 1,
+      "title": "7.2 Theoretical Perspectives on Deviance and Crime",
+      "page": 186
+    },
+    {
+      "level": 1,
+      "title": "7.3 Crime and the Law",
+      "page": 194
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 201
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 201
+    },
+    {
+      "level": 1,
+      "title": "Section Quiz",
+      "page": 202
+    },
+    {
+      "level": 1,
+      "title": "Short Answer",
+      "page": 204
+    },
+    {
+      "level": 1,
+      "title": "Further Research",
+      "page": 204
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 205
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8 Media and Technology",
+      "page": 209
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 209
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 209
+    },
+    {
+      "level": 1,
+      "title": "8.1 Technology Today",
+      "page": 210
+    },
+    {
+      "level": 1,
+      "title": "8.2 Media and Technology in Society",
+      "page": 215
+    },
+    {
+      "level": 1,
+      "title": "8.3 Global Implications of Media and Technology",
+      "page": 222
+    },
+    {
+      "level": 1,
+      "title": "8.4 Theoretical Perspectives on Media and Technology",
+      "page": 227
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 232
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 232
+    },
+    {
+      "level": 1,
+      "title": "Section Quiz",
+      "page": 233
+    },
+    {
+      "level": 1,
+      "title": "Short Answer",
+      "page": 236
+    },
+    {
+      "level": 1,
+      "title": "Further Research",
+      "page": 237
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 237
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9 Social Stratification in the United States",
+      "page": 243
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 243
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 243
+    },
+    {
+      "level": 1,
+      "title": "9.1 What Is Social Stratification?",
+      "page": 244
+    },
+    {
+      "level": 1,
+      "title": "9.2 Social Stratification and Mobility in the United States",
+      "page": 250
+    },
+    {
+      "level": 1,
+      "title": "9.3 Global Stratification and Inequality",
+      "page": 257
+    },
+    {
+      "level": 1,
+      "title": "9.4 Theoretical Perspectives on Social Stratification",
+      "page": 259
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 263
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 263
+    },
+    {
+      "level": 1,
+      "title": "Section Quiz",
+      "page": 264
+    },
+    {
+      "level": 1,
+      "title": "Short Answer",
+      "page": 266
+    },
+    {
+      "level": 1,
+      "title": "Further Research",
+      "page": 267
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 267
+    },
+    {
+      "level": 0,
+      "title": "Chapter 10 Global Inequality",
+      "page": 271
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 271
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 271
+    },
+    {
+      "level": 1,
+      "title": "10.1 Global Stratification and Classification",
+      "page": 272
+    },
+    {
+      "level": 1,
+      "title": "10.2 Global Wealth and Poverty",
+      "page": 279
+    },
+    {
+      "level": 1,
+      "title": "10.3 Theoretical Perspectives on Global Stratification",
+      "page": 286
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 288
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 288
+    },
+    {
+      "level": 1,
+      "title": "Section Quiz",
+      "page": 289
+    },
+    {
+      "level": 1,
+      "title": "Short Answer",
+      "page": 291
+    },
+    {
+      "level": 1,
+      "title": "Further Research",
+      "page": 292
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 292
+    },
+    {
+      "level": 0,
+      "title": "Chapter 11 Race and Ethnicity",
+      "page": 297
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 297
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 297
+    },
+    {
+      "level": 1,
+      "title": "11.1 Racial, Ethnic, and Minority Groups",
+      "page": 298
+    },
+    {
+      "level": 1,
+      "title": "11.2 Theoretical Perspectives on Race and Ethnicity",
+      "page": 302
+    },
+    {
+      "level": 1,
+      "title": "11.3 Prejudice, Discrimination, and Racism",
+      "page": 304
+    },
+    {
+      "level": 1,
+      "title": "11.4 Intergroup Relationships",
+      "page": 309
+    },
+    {
+      "level": 1,
+      "title": "11.5 Race and Ethnicity in the United States",
+      "page": 313
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 327
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 327
+    },
+    {
+      "level": 1,
+      "title": "Section Quiz",
+      "page": 328
+    },
+    {
+      "level": 1,
+      "title": "Short Answer",
+      "page": 330
+    },
+    {
+      "level": 1,
+      "title": "Further Research",
+      "page": 331
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 332
+    },
+    {
+      "level": 0,
+      "title": "Chapter 12 Gender, Sex, and Sexuality",
+      "page": 337
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 337
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 337
+    },
+    {
+      "level": 1,
+      "title": "12.1 Sex, Gender, Identity, and Expression",
+      "page": 338
+    },
+    {
+      "level": 1,
+      "title": "12.2 Gender and Gender Inequality",
+      "page": 349
+    },
+    {
+      "level": 1,
+      "title": "12.3 Sexuality",
+      "page": 359
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 364
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 364
+    },
+    {
+      "level": 1,
+      "title": "Section Quiz",
+      "page": 365
+    },
+    {
+      "level": 1,
+      "title": "Short Answer",
+      "page": 367
+    },
+    {
+      "level": 1,
+      "title": "Further Research",
+      "page": 368
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 368
+    },
+    {
+      "level": 0,
+      "title": "Chapter 13 Aging and the Elderly",
+      "page": 375
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 375
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 375
+    },
+    {
+      "level": 1,
+      "title": "13.1 Who Are the Elderly? Aging in Society",
+      "page": 376
+    },
+    {
+      "level": 1,
+      "title": "13.2 The Process of Aging",
+      "page": 385
+    },
+    {
+      "level": 1,
+      "title": "13.3 Challenges Facing the Elderly",
+      "page": 393
+    },
+    {
+      "level": 1,
+      "title": "13.4 Theoretical Perspectives on Aging",
+      "page": 398
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 405
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 406
+    },
+    {
+      "level": 1,
+      "title": "Section Quiz",
+      "page": 406
+    },
+    {
+      "level": 1,
+      "title": "Short Answer",
+      "page": 409
+    },
+    {
+      "level": 1,
+      "title": "Further Research",
+      "page": 410
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 410
+    },
+    {
+      "level": 0,
+      "title": "Chapter 14 Relationships, Marriage, and Family",
+      "page": 417
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 417
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 417
+    },
+    {
+      "level": 1,
+      "title": "14.1 What Is Marriage? What Is a Family?",
+      "page": 418
+    },
+    {
+      "level": 1,
+      "title": "14.2 Variations in Family Life",
+      "page": 424
+    },
+    {
+      "level": 1,
+      "title": "14.3 Challenges Families Face",
+      "page": 430
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 438
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 438
+    },
+    {
+      "level": 1,
+      "title": "Section Quiz",
+      "page": 439
+    },
+    {
+      "level": 1,
+      "title": "Short Answer",
+      "page": 441
+    },
+    {
+      "level": 1,
+      "title": "Further Research",
+      "page": 441
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 441
+    },
+    {
+      "level": 0,
+      "title": "Chapter 15 Religion",
+      "page": 449
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 449
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 449
+    },
+    {
+      "level": 1,
+      "title": "15.1 The Sociological Approach to Religion",
+      "page": 450
+    },
+    {
+      "level": 1,
+      "title": "15.2 World Religions",
+      "page": 456
+    },
+    {
+      "level": 1,
+      "title": "15.3 Religion in the United States",
+      "page": 463
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 468
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 468
+    },
+    {
+      "level": 1,
+      "title": "Section Quiz",
+      "page": 469
+    },
+    {
+      "level": 1,
+      "title": "Short Answer",
+      "page": 471
+    },
+    {
+      "level": 1,
+      "title": "Further Research",
+      "page": 471
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 472
+    },
+    {
+      "level": 0,
+      "title": "Chapter 16 Education",
+      "page": 475
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 475
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 475
+    },
+    {
+      "level": 1,
+      "title": "16.1 Education around the World",
+      "page": 477
+    },
+    {
+      "level": 1,
+      "title": "16.2 Theoretical Perspectives on Education",
+      "page": 482
+    },
+    {
+      "level": 1,
+      "title": "16.3 Issues in Education",
+      "page": 489
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 494
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 494
+    },
+    {
+      "level": 1,
+      "title": "Section Quiz",
+      "page": 495
+    },
+    {
+      "level": 1,
+      "title": "Short Answer",
+      "page": 497
+    },
+    {
+      "level": 1,
+      "title": "Further Research",
+      "page": 497
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 498
+    },
+    {
+      "level": 0,
+      "title": "Chapter 17 Government and Politics",
+      "page": 503
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 503
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 503
+    },
+    {
+      "level": 1,
+      "title": "17.1 Power and Authority",
+      "page": 504
+    },
+    {
+      "level": 1,
+      "title": "17.2 Forms of Government",
+      "page": 509
+    },
+    {
+      "level": 1,
+      "title": "17.3 Politics in the United States",
+      "page": 515
+    },
+    {
+      "level": 1,
+      "title": "17.4 Theoretical Perspectives on Government and Power",
+      "page": 517
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 521
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 521
+    },
+    {
+      "level": 1,
+      "title": "Section Quiz",
+      "page": 522
+    },
+    {
+      "level": 1,
+      "title": "Short Answer",
+      "page": 525
+    },
+    {
+      "level": 1,
+      "title": "Further Research",
+      "page": 526
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 526
+    },
+    {
+      "level": 0,
+      "title": "Chapter 18 Work and the Economy",
+      "page": 529
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 529
+    },
+    {
+      "level": 1,
+      "title": "Introduction to Work and the Economy",
+      "page": 529
+    },
+    {
+      "level": 1,
+      "title": "18.1 Economic Systems",
+      "page": 531
+    },
+    {
+      "level": 1,
+      "title": "18.2 Globalization and the Economy",
+      "page": 544
+    },
+    {
+      "level": 1,
+      "title": "18.3 Work in the United States",
+      "page": 547
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 555
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 555
+    },
+    {
+      "level": 1,
+      "title": "Section Quiz",
+      "page": 556
+    },
+    {
+      "level": 1,
+      "title": "Short Answer",
+      "page": 558
+    },
+    {
+      "level": 1,
+      "title": "Further Research",
+      "page": 559
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 559
+    },
+    {
+      "level": 0,
+      "title": "Chapter 19 Health and Medicine",
+      "page": 565
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 565
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 565
+    },
+    {
+      "level": 1,
+      "title": "19.1 The Social Construction of Health",
+      "page": 566
+    },
+    {
+      "level": 1,
+      "title": "19.2 Global Health",
+      "page": 569
+    },
+    {
+      "level": 1,
+      "title": "19.3 Health in the United States",
+      "page": 571
+    },
+    {
+      "level": 1,
+      "title": "19.4 Comparative Health and Medicine",
+      "page": 577
+    },
+    {
+      "level": 1,
+      "title": "19.5 Theoretical Perspectives on Health and Medicine",
+      "page": 581
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 584
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 584
+    },
+    {
+      "level": 1,
+      "title": "Section Quiz",
+      "page": 585
+    },
+    {
+      "level": 1,
+      "title": "Short Answer",
+      "page": 588
+    },
+    {
+      "level": 1,
+      "title": "Further Research",
+      "page": 588
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 589
+    },
+    {
+      "level": 0,
+      "title": "Chapter 20 Population, Urbanization, and the Environment",
+      "page": 595
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 595
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 595
+    },
+    {
+      "level": 1,
+      "title": "20.1 Demography and Population",
+      "page": 597
+    },
+    {
+      "level": 1,
+      "title": "20.2 Urbanization",
+      "page": 605
+    },
+    {
+      "level": 1,
+      "title": "20.3 The Environment and Society",
+      "page": 610
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 620
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 621
+    },
+    {
+      "level": 1,
+      "title": "Section Quiz",
+      "page": 621
+    },
+    {
+      "level": 1,
+      "title": "Short Answer",
+      "page": 624
+    },
+    {
+      "level": 1,
+      "title": "Further Research",
+      "page": 624
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 625
+    },
+    {
+      "level": 0,
+      "title": "Chapter 21 Social Movements and Social Change",
+      "page": 631
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 631
+    },
+    {
+      "level": 1,
+      "title": "Introduction to Social Movements and Social Change",
+      "page": 631
+    },
+    {
+      "level": 1,
+      "title": "21.1 Collective Behavior",
+      "page": 633
+    },
+    {
+      "level": 1,
+      "title": "21.2 Social Movements",
+      "page": 637
+    },
+    {
+      "level": 1,
+      "title": "21.3 Social Change",
+      "page": 645
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 650
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 650
+    },
+    {
+      "level": 1,
+      "title": "Section Quiz",
+      "page": 651
+    },
+    {
+      "level": 1,
+      "title": "Short Answer",
+      "page": 653
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 654
+    },
+    {
+      "level": 0,
+      "title": "Answer Key",
+      "page": 659
+    },
+    {
+      "level": 1,
+      "title": "Chapter 1",
+      "page": 659
+    },
+    {
+      "level": 1,
+      "title": "Chapter 2",
+      "page": 659
+    },
+    {
+      "level": 1,
+      "title": "Chapter 3",
+      "page": 659
+    },
+    {
+      "level": 1,
+      "title": "Chapter 4",
+      "page": 659
+    },
+    {
+      "level": 1,
+      "title": "Chapter 5",
+      "page": 659
+    },
+    {
+      "level": 1,
+      "title": "Chapter 6",
+      "page": 659
+    },
+    {
+      "level": 1,
+      "title": "Chapter 7",
+      "page": 659
+    },
+    {
+      "level": 1,
+      "title": "Chapter 8",
+      "page": 659
+    },
+    {
+      "level": 1,
+      "title": "Chapter 9",
+      "page": 659
+    },
+    {
+      "level": 1,
+      "title": "Chapter 10",
+      "page": 659
+    },
+    {
+      "level": 1,
+      "title": "Chapter 11",
+      "page": 659
+    },
+    {
+      "level": 1,
+      "title": "Chapter 12",
+      "page": 659
+    },
+    {
+      "level": 1,
+      "title": "Chapter 13",
+      "page": 659
+    },
+    {
+      "level": 1,
+      "title": "Chapter 14",
+      "page": 660
+    },
+    {
+      "level": 1,
+      "title": "Chapter 15",
+      "page": 660
+    },
+    {
+      "level": 1,
+      "title": "Chapter 16",
+      "page": 660
+    },
+    {
+      "level": 1,
+      "title": "Chapter 17",
+      "page": 660
+    },
+    {
+      "level": 1,
+      "title": "Chapter 18",
+      "page": 660
+    },
+    {
+      "level": 1,
+      "title": "Chapter 19",
+      "page": 660
+    },
+    {
+      "level": 1,
+      "title": "Chapter 20",
+      "page": 660
+    },
+    {
+      "level": 1,
+      "title": "Chapter 21",
+      "page": 660
+    },
+    {
+      "level": 0,
+      "title": "Index",
+      "page": 661
+    },
+    {
+      "level": 0,
+      "title": "Blank Page",
+      "page": 2
+    }
+  ],
+  "description": "Introduction to Sociology 3e aligns to the topics and objectives of many introductory sociology courses. It is arranged in a manner that provides foundational sociological theories and contexts, then progresses through various aspects of human and societal interactions. The new edition is focused on driving meaningful and memorable learning experiences related to critical thinking about society and culture. The text includes comprehensive coverage of core concepts, discussions and data relevant to a diverse audience, and features that draw learners into the discipline in powerful and personal ways. Overall, Introduction to Sociology 3e aims to center the course and discipline as crucial elements for understanding relationships, society, and civic engagement; the authors seek to lay the foundation for students to apply what they learn throughout their lives and careers.The authors, reviewers, and the entire team worked to build understanding of the causes and impacts of discrimination a",
+  "toc_source": "pdf_outline"
+}

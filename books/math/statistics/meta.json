@@ -1,0 +1,1431 @@
+{
+  "title": "Statistics",
+  "slug": "statistics",
+  "openstax_id": 413,
+  "language": "en",
+  "authors": [
+    "Barbara Illowsky",
+    "Susan Dean",
+    "Daniel Birmajer",
+    "Bryan Blount",
+    "Sheri Boyd",
+    "Matthew Einsohn",
+    "James Helmreich",
+    "Lynette Kenyon",
+    "Sheldon Lee",
+    "Jeff Taub"
+  ],
+  "subjects": [
+    "Math"
+  ],
+  "primary_subject": "Math",
+  "k12_subjects": [
+    {
+      "category": "Math",
+      "name": "Statistics"
+    },
+    {
+      "category": "Math",
+      "name": "Math"
+    }
+  ],
+  "cte_pathways": [],
+  "book_state": "live",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_from_pdf": "CC BY 4.0",
+  "isbn_digital": "978-1-951693-22-0",
+  "isbn_print": "978-1-975076-53-5",
+  "official_web_url": "https://openstax.org/details/books/statistics",
+  "online_reader_url": "https://openstax.org/books/statistics/pages/1-introduction",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/high-school-statistics_-_WEB.pdf",
+  "pdf_filename": "statistics.pdf",
+  "pdf_bytes": 31451137,
+  "page_count": 871,
+  "word_count": 299029,
+  "text_paths": [
+    "books/math/statistics/text.txt"
+  ],
+  "markdown_paths": [
+    "books/math/statistics/book.md"
+  ],
+  "chapters": [
+    "Chapter 1 Sampling and Data",
+    "Chapter 2 Descriptive Statistics",
+    "Chapter 3 Probability Topics",
+    "Chapter 4 Discrete Random Variables",
+    "Chapter 5 Continuous Random Variables",
+    "Chapter 6 The Normal Distribution",
+    "Chapter 7 The Central Limit Theorem",
+    "Chapter 8 Confidence Intervals",
+    "Chapter 9 Hypothesis Testing with One Sample",
+    "Chapter 10 Hypothesis Testing with Two Samples",
+    "Chapter 11 The Chi-Square Distribution",
+    "Chapter 12 Linear Regression and Correlation",
+    "Chapter 13 F Distribution and One-way Anova"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contents",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 13
+    },
+    {
+      "level": 1,
+      "title": "About OpenStax",
+      "page": 13
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1 Sampling and Data",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "1.1 Definitions of Statistics, Probability, and Key Terms",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "1.2 Data, Sampling, and Variation in Data and Sampling",
+      "page": 22
+    },
+    {
+      "level": 1,
+      "title": "1.3 Frequency, Frequency Tables, and Levels of Measurement",
+      "page": 39
+    },
+    {
+      "level": 1,
+      "title": "1.4 Experimental Design and Ethics",
+      "page": 47
+    },
+    {
+      "level": 1,
+      "title": "1.5 Data Collection Experiment",
+      "page": 51
+    },
+    {
+      "level": 1,
+      "title": "1.6 Sampling Experiment",
+      "page": 53
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 56
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 57
+    },
+    {
+      "level": 1,
+      "title": "Practice",
+      "page": 58
+    },
+    {
+      "level": 1,
+      "title": "Homework",
+      "page": 64
+    },
+    {
+      "level": 1,
+      "title": "Bringing It Together: Homework",
+      "page": 71
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 72
+    },
+    {
+      "level": 1,
+      "title": "Solutions",
+      "page": 73
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2 Descriptive Statistics",
+      "page": 79
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 79
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 79
+    },
+    {
+      "level": 1,
+      "title": "2.1 Stem-and-Leaf Graphs (Stemplots), Line Graphs, and Bar Graphs",
+      "page": 80
+    },
+    {
+      "level": 1,
+      "title": "2.2 Histograms, Frequency Polygons, and Time Series Graphs",
+      "page": 89
+    },
+    {
+      "level": 1,
+      "title": "2.3 Measures of the Location of the Data",
+      "page": 99
+    },
+    {
+      "level": 1,
+      "title": "2.4 Box Plots",
+      "page": 107
+    },
+    {
+      "level": 1,
+      "title": "2.5 Measures of the Center of the Data",
+      "page": 112
+    },
+    {
+      "level": 1,
+      "title": "2.6 Skewness and the Mean, Median, and Mode",
+      "page": 117
+    },
+    {
+      "level": 1,
+      "title": "2.7 Measures of the Spread of the Data",
+      "page": 120
+    },
+    {
+      "level": 1,
+      "title": "2.8 Descriptive Statistics",
+      "page": 132
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 134
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 134
+    },
+    {
+      "level": 1,
+      "title": "Formula Review",
+      "page": 135
+    },
+    {
+      "level": 1,
+      "title": "Practice",
+      "page": 136
+    },
+    {
+      "level": 1,
+      "title": "Homework",
+      "page": 150
+    },
+    {
+      "level": 1,
+      "title": "Bringing It Together: Homework",
+      "page": 162
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 168
+    },
+    {
+      "level": 1,
+      "title": "Solutions",
+      "page": 169
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3 Probability Topics",
+      "page": 181
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 181
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 181
+    },
+    {
+      "level": 1,
+      "title": "3.1 Terminology",
+      "page": 182
+    },
+    {
+      "level": 1,
+      "title": "3.2 Independent and Mutually Exclusive Events",
+      "page": 187
+    },
+    {
+      "level": 1,
+      "title": "3.3 Two Basic Rules of Probability",
+      "page": 195
+    },
+    {
+      "level": 1,
+      "title": "3.4 Contingency Tables",
+      "page": 200
+    },
+    {
+      "level": 1,
+      "title": "3.5 Tree and Venn Diagrams",
+      "page": 206
+    },
+    {
+      "level": 1,
+      "title": "3.6 Probability Topics",
+      "page": 217
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 220
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 220
+    },
+    {
+      "level": 1,
+      "title": "Formula Review",
+      "page": 221
+    },
+    {
+      "level": 1,
+      "title": "Practice",
+      "page": 221
+    },
+    {
+      "level": 1,
+      "title": "Bringing It Together: Practice",
+      "page": 225
+    },
+    {
+      "level": 1,
+      "title": "Homework",
+      "page": 226
+    },
+    {
+      "level": 1,
+      "title": "Bringing It Together: Homework",
+      "page": 234
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 237
+    },
+    {
+      "level": 1,
+      "title": "Solutions",
+      "page": 238
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4 Discrete Random Variables",
+      "page": 245
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 245
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 245
+    },
+    {
+      "level": 1,
+      "title": "4.1 Probability Distribution Function (PDF) for a Discrete Random Variable",
+      "page": 246
+    },
+    {
+      "level": 1,
+      "title": "4.2 Mean or Expected Value and Standard Deviation",
+      "page": 249
+    },
+    {
+      "level": 1,
+      "title": "4.3 Binomial Distribution (Optional)",
+      "page": 255
+    },
+    {
+      "level": 1,
+      "title": "4.4 Geometric Distribution (Optional)",
+      "page": 262
+    },
+    {
+      "level": 1,
+      "title": "4.5 Hypergeometric Distribution (Optional)",
+      "page": 266
+    },
+    {
+      "level": 1,
+      "title": "4.6 Poisson Distribution (Optional)",
+      "page": 269
+    },
+    {
+      "level": 1,
+      "title": "4.7 Discrete Distribution (Playing Card Experiment)",
+      "page": 274
+    },
+    {
+      "level": 1,
+      "title": "4.8 Discrete Distribution (Lucky Dice Experiment)",
+      "page": 278
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 282
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 283
+    },
+    {
+      "level": 1,
+      "title": "Formula Review",
+      "page": 284
+    },
+    {
+      "level": 1,
+      "title": "Practice",
+      "page": 285
+    },
+    {
+      "level": 1,
+      "title": "Homework",
+      "page": 291
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 303
+    },
+    {
+      "level": 1,
+      "title": "Solutions",
+      "page": 304
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5 Continuous Random Variables",
+      "page": 313
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 313
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 313
+    },
+    {
+      "level": 1,
+      "title": "5.1 Continuous Probability Functions",
+      "page": 315
+    },
+    {
+      "level": 1,
+      "title": "5.2 The Uniform Distribution",
+      "page": 318
+    },
+    {
+      "level": 1,
+      "title": "5.3 The Exponential Distribution (Optional)",
+      "page": 326
+    },
+    {
+      "level": 1,
+      "title": "5.4 Continuous Distribution",
+      "page": 337
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 340
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 340
+    },
+    {
+      "level": 1,
+      "title": "Formula Review",
+      "page": 341
+    },
+    {
+      "level": 1,
+      "title": "Practice",
+      "page": 342
+    },
+    {
+      "level": 1,
+      "title": "Homework",
+      "page": 349
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 354
+    },
+    {
+      "level": 1,
+      "title": "Solutions",
+      "page": 354
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6 The Normal Distribution",
+      "page": 361
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 361
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 361
+    },
+    {
+      "level": 1,
+      "title": "6.1 The Standard Normal Distribution",
+      "page": 362
+    },
+    {
+      "level": 1,
+      "title": "6.2 Using the Normal Distribution",
+      "page": 367
+    },
+    {
+      "level": 1,
+      "title": "6.3 Normal Distribution—Lap Times",
+      "page": 375
+    },
+    {
+      "level": 1,
+      "title": "6.4 Normal Distribution—Pinkie Length",
+      "page": 377
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 379
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 379
+    },
+    {
+      "level": 1,
+      "title": "Formula Review",
+      "page": 379
+    },
+    {
+      "level": 1,
+      "title": "Practice",
+      "page": 379
+    },
+    {
+      "level": 1,
+      "title": "Homework",
+      "page": 383
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 388
+    },
+    {
+      "level": 1,
+      "title": "Solutions",
+      "page": 389
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7 The Central Limit Theorem",
+      "page": 393
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 393
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 393
+    },
+    {
+      "level": 1,
+      "title": "7.1 The Central Limit Theorem for Sample Means (Averages)",
+      "page": 394
+    },
+    {
+      "level": 1,
+      "title": "7.2 The Central Limit Theorem for Sums (Optional)",
+      "page": 399
+    },
+    {
+      "level": 1,
+      "title": "7.3 Using the Central Limit Theorem",
+      "page": 402
+    },
+    {
+      "level": 1,
+      "title": "7.4 Central Limit Theorem (Pocket Change)",
+      "page": 410
+    },
+    {
+      "level": 1,
+      "title": "7.5 Central Limit Theorem (Cookie Recipes)",
+      "page": 412
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 416
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 416
+    },
+    {
+      "level": 1,
+      "title": "Formula Review",
+      "page": 417
+    },
+    {
+      "level": 1,
+      "title": "Practice",
+      "page": 417
+    },
+    {
+      "level": 1,
+      "title": "Homework",
+      "page": 420
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 429
+    },
+    {
+      "level": 1,
+      "title": "Solutions",
+      "page": 429
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8 Confidence Intervals",
+      "page": 435
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 435
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 435
+    },
+    {
+      "level": 1,
+      "title": "8.1 A Single Population Mean Using the Normal Distribution",
+      "page": 437
+    },
+    {
+      "level": 1,
+      "title": "8.2 A Single Population Mean Using the Student's t-Distribution",
+      "page": 447
+    },
+    {
+      "level": 1,
+      "title": "8.3 A Population Proportion",
+      "page": 451
+    },
+    {
+      "level": 1,
+      "title": "8.4 Confidence Interval (Home Costs)",
+      "page": 457
+    },
+    {
+      "level": 1,
+      "title": "8.5 Confidence Interval (Place of Birth)",
+      "page": 459
+    },
+    {
+      "level": 1,
+      "title": "8.6 Confidence Interval (Women's Heights)",
+      "page": 460
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 463
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 463
+    },
+    {
+      "level": 1,
+      "title": "Formula Review",
+      "page": 464
+    },
+    {
+      "level": 1,
+      "title": "Practice",
+      "page": 465
+    },
+    {
+      "level": 1,
+      "title": "Homework",
+      "page": 471
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 480
+    },
+    {
+      "level": 1,
+      "title": "Solutions",
+      "page": 481
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9 Hypothesis Testing with One Sample",
+      "page": 493
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 493
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 493
+    },
+    {
+      "level": 1,
+      "title": "9.1 Null and Alternative Hypotheses",
+      "page": 494
+    },
+    {
+      "level": 1,
+      "title": "9.2 Outcomes and the Type I and Type II Errors",
+      "page": 496
+    },
+    {
+      "level": 1,
+      "title": "9.3 Distribution Needed for Hypothesis Testing",
+      "page": 498
+    },
+    {
+      "level": 1,
+      "title": "9.4 Rare Events, the Sample, and the Decision and Conclusion",
+      "page": 499
+    },
+    {
+      "level": 1,
+      "title": "9.5 Additional Information and Full Hypothesis Test Examples",
+      "page": 501
+    },
+    {
+      "level": 1,
+      "title": "9.6 Hypothesis Testing of a Single Mean and Single Proportion",
+      "page": 516
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 519
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 519
+    },
+    {
+      "level": 1,
+      "title": "Formula Review",
+      "page": 520
+    },
+    {
+      "level": 1,
+      "title": "Practice",
+      "page": 521
+    },
+    {
+      "level": 1,
+      "title": "Homework",
+      "page": 524
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 534
+    },
+    {
+      "level": 1,
+      "title": "Solutions",
+      "page": 535
+    },
+    {
+      "level": 0,
+      "title": "Chapter 10 Hypothesis Testing with Two Samples",
+      "page": 545
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 545
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 545
+    },
+    {
+      "level": 1,
+      "title": "10.1 Two Population Means with Unknown Standard Deviations",
+      "page": 546
+    },
+    {
+      "level": 1,
+      "title": "10.2 Two Population Means with Known Standard Deviations",
+      "page": 553
+    },
+    {
+      "level": 1,
+      "title": "10.3 Comparing Two Independent Population Proportions",
+      "page": 556
+    },
+    {
+      "level": 1,
+      "title": "10.4 Matched or Paired Samples (Optional)",
+      "page": 561
+    },
+    {
+      "level": 1,
+      "title": "10.5 Hypothesis Testing for Two Means and Two Proportions",
+      "page": 566
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 569
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 569
+    },
+    {
+      "level": 1,
+      "title": "Formula Review",
+      "page": 569
+    },
+    {
+      "level": 1,
+      "title": "Practice",
+      "page": 570
+    },
+    {
+      "level": 1,
+      "title": "Homework",
+      "page": 575
+    },
+    {
+      "level": 1,
+      "title": "Bringing It Together: Homework",
+      "page": 585
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 587
+    },
+    {
+      "level": 1,
+      "title": "Solutions",
+      "page": 588
+    },
+    {
+      "level": 0,
+      "title": "Chapter 11 The Chi-Square Distribution",
+      "page": 597
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 597
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 597
+    },
+    {
+      "level": 1,
+      "title": "11.1 Facts About the Chi-Square Distribution",
+      "page": 598
+    },
+    {
+      "level": 1,
+      "title": "11.2 Goodness-of-Fit Test",
+      "page": 599
+    },
+    {
+      "level": 1,
+      "title": "11.3 Test of Independence",
+      "page": 608
+    },
+    {
+      "level": 1,
+      "title": "11.4 Test for Homogeneity",
+      "page": 612
+    },
+    {
+      "level": 1,
+      "title": "11.5 Comparison of the Chi-Square Tests",
+      "page": 617
+    },
+    {
+      "level": 1,
+      "title": "11.6 Test of a Single Variance",
+      "page": 617
+    },
+    {
+      "level": 1,
+      "title": "11.7 Lab 1: Chi-Square Goodness-of-Fit",
+      "page": 619
+    },
+    {
+      "level": 1,
+      "title": "11.8 Lab 2: Chi-Square Test of Independence",
+      "page": 622
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 624
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 624
+    },
+    {
+      "level": 1,
+      "title": "Formula Review",
+      "page": 624
+    },
+    {
+      "level": 1,
+      "title": "Practice",
+      "page": 625
+    },
+    {
+      "level": 1,
+      "title": "Homework",
+      "page": 631
+    },
+    {
+      "level": 1,
+      "title": "Bringing It Together: Homework",
+      "page": 644
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 644
+    },
+    {
+      "level": 1,
+      "title": "Solutions",
+      "page": 644
+    },
+    {
+      "level": 0,
+      "title": "Chapter 12 Linear Regression and Correlation",
+      "page": 653
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 653
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 653
+    },
+    {
+      "level": 1,
+      "title": "12.1 Linear Equations",
+      "page": 653
+    },
+    {
+      "level": 1,
+      "title": "12.2 The Regression Equation",
+      "page": 656
+    },
+    {
+      "level": 1,
+      "title": "12.3 Testing the Significance of the Correlation Coefficient (Optional)",
+      "page": 665
+    },
+    {
+      "level": 1,
+      "title": "12.4 Prediction (Optional)",
+      "page": 669
+    },
+    {
+      "level": 1,
+      "title": "12.5 Outliers",
+      "page": 670
+    },
+    {
+      "level": 1,
+      "title": "12.6 Regression (Distance from School) (Optional)",
+      "page": 679
+    },
+    {
+      "level": 1,
+      "title": "12.7 Regression (Textbook Cost) (Optional)",
+      "page": 681
+    },
+    {
+      "level": 1,
+      "title": "12.8 Regression (Fuel Efficiency) (Optional)",
+      "page": 682
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 685
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 685
+    },
+    {
+      "level": 1,
+      "title": "Formula Review",
+      "page": 686
+    },
+    {
+      "level": 1,
+      "title": "Practice",
+      "page": 686
+    },
+    {
+      "level": 1,
+      "title": "Homework",
+      "page": 692
+    },
+    {
+      "level": 1,
+      "title": "Bringing It Together: Homework",
+      "page": 701
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 706
+    },
+    {
+      "level": 1,
+      "title": "Solutions",
+      "page": 706
+    },
+    {
+      "level": 0,
+      "title": "Chapter 13 F Distribution and One-way Anova",
+      "page": 715
+    },
+    {
+      "level": 1,
+      "title": "Chapter Objectives",
+      "page": 715
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 715
+    },
+    {
+      "level": 1,
+      "title": "13.1 One-Way ANOVA",
+      "page": 716
+    },
+    {
+      "level": 1,
+      "title": "13.2 The F Distribution and the F Ratio",
+      "page": 716
+    },
+    {
+      "level": 1,
+      "title": "13.3 Facts About the F Distribution",
+      "page": 721
+    },
+    {
+      "level": 1,
+      "title": "13.4 Test of Two Variances",
+      "page": 728
+    },
+    {
+      "level": 1,
+      "title": "13.5 Lab: One-Way ANOVA",
+      "page": 730
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 732
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 732
+    },
+    {
+      "level": 1,
+      "title": "Formula Review",
+      "page": 733
+    },
+    {
+      "level": 1,
+      "title": "Practice",
+      "page": 733
+    },
+    {
+      "level": 1,
+      "title": "Homework",
+      "page": 737
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 749
+    },
+    {
+      "level": 1,
+      "title": "Solutions",
+      "page": 749
+    },
+    {
+      "level": 0,
+      "title": "Appendix A Appendix A Review Exercises (Ch 3–13)",
+      "page": 755
+    },
+    {
+      "level": 1,
+      "title": "Chapter 3",
+      "page": 755
+    },
+    {
+      "level": 1,
+      "title": "Chapter 4",
+      "page": 756
+    },
+    {
+      "level": 1,
+      "title": "Chapter 5",
+      "page": 758
+    },
+    {
+      "level": 1,
+      "title": "Chapter 6",
+      "page": 760
+    },
+    {
+      "level": 1,
+      "title": "Chapter 7",
+      "page": 761
+    },
+    {
+      "level": 1,
+      "title": "Chapter 8",
+      "page": 763
+    },
+    {
+      "level": 1,
+      "title": "Chapter 9",
+      "page": 765
+    },
+    {
+      "level": 1,
+      "title": "Chapter 10",
+      "page": 767
+    },
+    {
+      "level": 1,
+      "title": "Chapter 11",
+      "page": 768
+    },
+    {
+      "level": 1,
+      "title": "Chapter 12",
+      "page": 771
+    },
+    {
+      "level": 1,
+      "title": "Chapter 13",
+      "page": 771
+    },
+    {
+      "level": 1,
+      "title": "Solutions",
+      "page": 773
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 780
+    },
+    {
+      "level": 0,
+      "title": "Appendix B Appendix B Practice Tests (1–4) and Final Exams",
+      "page": 781
+    },
+    {
+      "level": 1,
+      "title": "Practice Test 1",
+      "page": 781
+    },
+    {
+      "level": 1,
+      "title": "Practice Test 1 Solutions",
+      "page": 786
+    },
+    {
+      "level": 1,
+      "title": "Practice Test 2",
+      "page": 791
+    },
+    {
+      "level": 1,
+      "title": "Practice Test 2 Solutions",
+      "page": 796
+    },
+    {
+      "level": 1,
+      "title": "Practice Test 3",
+      "page": 800
+    },
+    {
+      "level": 1,
+      "title": "Practice Test 3 Solutions",
+      "page": 806
+    },
+    {
+      "level": 1,
+      "title": "Practice Test 4",
+      "page": 811
+    },
+    {
+      "level": 1,
+      "title": "Practice Test 4 Solutions",
+      "page": 815
+    },
+    {
+      "level": 1,
+      "title": "Practice Final Exam 1",
+      "page": 818
+    },
+    {
+      "level": 1,
+      "title": "Practice Final Exam 1 Solutions",
+      "page": 824
+    },
+    {
+      "level": 1,
+      "title": "Practice Final Exam 2",
+      "page": 826
+    },
+    {
+      "level": 1,
+      "title": "Practice Final Exam 2 Solutions",
+      "page": 832
+    },
+    {
+      "level": 0,
+      "title": "Appendix C Data Sets",
+      "page": 835
+    },
+    {
+      "level": 1,
+      "title": "Lap Times",
+      "page": 835
+    },
+    {
+      "level": 1,
+      "title": "Stock Prices",
+      "page": 836
+    },
+    {
+      "level": 1,
+      "title": "References",
+      "page": 837
+    },
+    {
+      "level": 0,
+      "title": "Appendix D Group and Partner Projects",
+      "page": 839
+    },
+    {
+      "level": 1,
+      "title": "Univariate Data",
+      "page": 839
+    },
+    {
+      "level": 1,
+      "title": "Continuous Distributions and Central Limit Theorem",
+      "page": 839
+    },
+    {
+      "level": 1,
+      "title": "Hypothesis Testing-Article",
+      "page": 841
+    },
+    {
+      "level": 1,
+      "title": "Bivariate Data, Linear Regression, and Univariate Data",
+      "page": 842
+    },
+    {
+      "level": 0,
+      "title": "Appendix E Solution Sheets",
+      "page": 845
+    },
+    {
+      "level": 1,
+      "title": "Hypothesis Testing With One Sample",
+      "page": 845
+    },
+    {
+      "level": 1,
+      "title": "Hypothesis Testing With Two Samples",
+      "page": 845
+    },
+    {
+      "level": 1,
+      "title": "The Chi-Square Distribution",
+      "page": 846
+    },
+    {
+      "level": 1,
+      "title": "F Distribution and One-Way ANOVA",
+      "page": 847
+    },
+    {
+      "level": 0,
+      "title": "Appendix F Mathematical Phrases, Symbols, and Formulas",
+      "page": 849
+    },
+    {
+      "level": 1,
+      "title": "English Phrases Written Mathematically",
+      "page": 849
+    },
+    {
+      "level": 1,
+      "title": "Formulas",
+      "page": 850
+    },
+    {
+      "level": 1,
+      "title": "Symbols and Their Meanings",
+      "page": 851
+    },
+    {
+      "level": 0,
+      "title": "Appendix G Notes for the TI-83, 83+, 84, 84+ Calculators",
+      "page": 857
+    },
+    {
+      "level": 1,
+      "title": "Quick Tips",
+      "page": 857
+    },
+    {
+      "level": 1,
+      "title": "Manipulating One-Variable Statistics",
+      "page": 857
+    },
+    {
+      "level": 1,
+      "title": "Drawing Histograms",
+      "page": 859
+    },
+    {
+      "level": 1,
+      "title": "Linear Regression",
+      "page": 861
+    },
+    {
+      "level": 1,
+      "title": "TI-83, 83+, 84, 84+ instructions for distributions and tests",
+      "page": 864
+    },
+    {
+      "level": 0,
+      "title": "Appendix H Tables",
+      "page": 867
+    },
+    {
+      "level": 1,
+      "title": "Note",
+      "page": 867
+    },
+    {
+      "level": 0,
+      "title": "Index",
+      "page": 869
+    }
+  ],
+  "description": "This Statistics resource was developed under the guidance and support of experienced high school teachers and subject matter experts. It is presented here in multiple formats: PDF, online, and low-cost print. Statistics offers instruction in grade-level appropriate concepts and skills in a logical, engaging progression that begins with sampling and data and covers topics such as probability, random variables, the normal distribution, and hypothesis testing. This content was developed with students in mind, incorporating statistics labs, worked exercises, and additional opportunities for assessment that incorporate real-world statistical applications. For instructors, resources are available to support the implementation of the Statistics textbook, including a Getting Started Guide, direct instruction presentations, and a solutions manual.",
+  "toc_source": "pdf_outline"
+}

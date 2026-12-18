@@ -1,0 +1,549 @@
+{
+  "title": "Cálculo volumen 3",
+  "slug": "calculo-volumen-3",
+  "openstax_id": 580,
+  "language": "es",
+  "authors": [
+    "Gilbert Strang",
+    "Edwin “Jed” Herman",
+    "Nicoleta Virginia Bila",
+    "Sheri J. Boyd",
+    "David Smith",
+    "Elaine A. Terry",
+    "David Torain",
+    "Kirsten R. Messer",
+    "Alfred K. Mulzet",
+    "William Radulovich",
+    "Erica M. Rutter",
+    "David McCune",
+    "Michelle Merriweather",
+    "Joseph Lakey",
+    "Julie Levandosky",
+    "Valeree Falduto",
+    "Catherine Abbott",
+    "Joyati Debnath"
+  ],
+  "subjects": [
+    "Math"
+  ],
+  "primary_subject": "Spanish",
+  "k12_subjects": [],
+  "cte_pathways": [],
+  "book_state": "live",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY-NC-SA 4.0",
+  "isbn_digital": "978-1-951693-53-4",
+  "isbn_print": "978-1-711494-94-4",
+  "official_web_url": "https://openstax.org/details/books/cálculo-volumen-3",
+  "online_reader_url": "https://openstax.org/books/c%C3%A1lculo-volumen-3/pages/1-introduccion",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/Calculo_volumen_3_-_WEB_lnXeWrT.pdf",
+  "pdf_filename": "calculo-volumen-3.pdf",
+  "pdf_bytes": 66713511,
+  "page_count": 935,
+  "word_count": 211049,
+  "text_paths": [
+    "books/spanish/calculo-volumen-3/text.txt"
+  ],
+  "markdown_paths": [
+    "books/spanish/calculo-volumen-3/book.md"
+  ],
+  "chapters": [
+    "Capítulo 1 Ecuaciones paramétricas y coordenadas polares",
+    "Capítulo 2 Vectores en el espacio",
+    "Capítulo 3 Funciones de valores factoriales",
+    "Capítulo 4 Diferenciación de funciones de varias variables",
+    "Capítulo 5 Integración múltiple",
+    "Capítulo 6 Cálculo vectorial",
+    "Capítulo 7 Ecuaciones diferenciales de segundo orden"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contenido",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Prefacio",
+      "page": 9
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 1 Ecuaciones paramétricas y coordenadas polares",
+      "page": 15
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 16
+    },
+    {
+      "level": 1,
+      "title": "1.1 Ecuaciones paramétricas",
+      "page": 16
+    },
+    {
+      "level": 1,
+      "title": "1.2 Cálculo de curvas paramétricas",
+      "page": 32
+    },
+    {
+      "level": 1,
+      "title": "1.3 Coordenadas polares",
+      "page": 49
+    },
+    {
+      "level": 1,
+      "title": "1.4 Área y longitud de arco en coordenadas polares",
+      "page": 66
+    },
+    {
+      "level": 1,
+      "title": "1.5 Secciones cónicas",
+      "page": 75
+    },
+    {
+      "level": 1,
+      "title": "Revisión del capítulo",
+      "page": 97
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 2 Vectores en el espacio",
+      "page": 103
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 103
+    },
+    {
+      "level": 1,
+      "title": "2.1 Vectores en el plano",
+      "page": 104
+    },
+    {
+      "level": 1,
+      "title": "2.2 Vectores en tres dimensiones",
+      "page": 124
+    },
+    {
+      "level": 1,
+      "title": "2.3 El producto escalar",
+      "page": 147
+    },
+    {
+      "level": 1,
+      "title": "2.4 El producto vectorial",
+      "page": 165
+    },
+    {
+      "level": 1,
+      "title": "2.5 Ecuaciones de líneas y planos en el espacio",
+      "page": 187
+    },
+    {
+      "level": 1,
+      "title": "2.6 Superficies cuádricas",
+      "page": 210
+    },
+    {
+      "level": 1,
+      "title": "2.7 Coordenadas cilíndricas y esféricas",
+      "page": 227
+    },
+    {
+      "level": 1,
+      "title": "Revisión del capítulo",
+      "page": 246
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 3 Funciones de valores factoriales",
+      "page": 255
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 255
+    },
+    {
+      "level": 1,
+      "title": "3.1 Funciones de valores vectoriales y curvas en el espacio",
+      "page": 255
+    },
+    {
+      "level": 1,
+      "title": "3.2 Cálculo de funciones de valor vectorial",
+      "page": 264
+    },
+    {
+      "level": 1,
+      "title": "3.3 Longitud de arco y curvatura",
+      "page": 278
+    },
+    {
+      "level": 1,
+      "title": "3.4 Movimiento en el espacio",
+      "page": 296
+    },
+    {
+      "level": 1,
+      "title": "Revisión del capítulo",
+      "page": 318
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 4 Diferenciación de funciones de varias variables",
+      "page": 323
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 323
+    },
+    {
+      "level": 1,
+      "title": "4.1 Funciones de varias variables",
+      "page": 324
+    },
+    {
+      "level": 1,
+      "title": "4.2 Límites y continuidad",
+      "page": 339
+    },
+    {
+      "level": 1,
+      "title": "4.3 Derivadas parciales",
+      "page": 353
+    },
+    {
+      "level": 1,
+      "title": "4.4 Planos tangentes y aproximaciones lineales",
+      "page": 371
+    },
+    {
+      "level": 1,
+      "title": "4.5 La regla de la cadena",
+      "page": 385
+    },
+    {
+      "level": 1,
+      "title": "4.6 Derivadas direccionales y el gradiente",
+      "page": 398
+    },
+    {
+      "level": 1,
+      "title": "4.7 Problemas con máximos/mínimos",
+      "page": 412
+    },
+    {
+      "level": 1,
+      "title": "4.8 Multiplicadores de Lagrange",
+      "page": 429
+    },
+    {
+      "level": 1,
+      "title": "Revisión del capítulo",
+      "page": 441
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 5 Integración múltiple",
+      "page": 447
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 447
+    },
+    {
+      "level": 1,
+      "title": "5.1 Integrales dobles sobre regiones rectangulares",
+      "page": 448
+    },
+    {
+      "level": 1,
+      "title": "5.2 Integrales dobles sobre regiones generales",
+      "page": 469
+    },
+    {
+      "level": 1,
+      "title": "5.3 Integrales dobles en coordenadas polares",
+      "page": 494
+    },
+    {
+      "level": 1,
+      "title": "5.4 Integrales triples",
+      "page": 515
+    },
+    {
+      "level": 1,
+      "title": "5.5 Integrales triples en coordenadas cilíndricas y esféricas",
+      "page": 533
+    },
+    {
+      "level": 1,
+      "title": "5.6 Cálculo de centros de masa y momentos de inercia",
+      "page": 558
+    },
+    {
+      "level": 1,
+      "title": "5.7 Cambio de variables en integrales múltiples",
+      "page": 576
+    },
+    {
+      "level": 1,
+      "title": "Revisión del capítulo",
+      "page": 597
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 6 Cálculo vectorial",
+      "page": 605
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 605
+    },
+    {
+      "level": 1,
+      "title": "6.1 Campos vectoriales",
+      "page": 606
+    },
+    {
+      "level": 1,
+      "title": "6.2 Integrales de línea",
+      "page": 623
+    },
+    {
+      "level": 1,
+      "title": "6.3 Campos vectoriales conservativos",
+      "page": 648
+    },
+    {
+      "level": 1,
+      "title": "6.4 Teorema de Green",
+      "page": 669
+    },
+    {
+      "level": 1,
+      "title": "6.5 Divergencia y rizo",
+      "page": 696
+    },
+    {
+      "level": 1,
+      "title": "6.6 Integrales de superficie",
+      "page": 711
+    },
+    {
+      "level": 1,
+      "title": "6.7 Teorema de Stokes",
+      "page": 745
+    },
+    {
+      "level": 1,
+      "title": "6.8 El teorema de la divergencia",
+      "page": 762
+    },
+    {
+      "level": 1,
+      "title": "Revisión del capítulo",
+      "page": 781
+    },
+    {
+      "level": 0,
+      "title": "Capítulo 7 Ecuaciones diferenciales de segundo orden",
+      "page": 789
+    },
+    {
+      "level": 1,
+      "title": "Introducción",
+      "page": 789
+    },
+    {
+      "level": 1,
+      "title": "7.1 Ecuaciones lineales de segundo orden",
+      "page": 790
+    },
+    {
+      "level": 1,
+      "title": "7.2 Ecuaciones lineales no homogéneas",
+      "page": 803
+    },
+    {
+      "level": 1,
+      "title": "7.3 Aplicaciones",
+      "page": 815
+    },
+    {
+      "level": 1,
+      "title": "7.4 Soluciones de ecuaciones diferenciales mediante series",
+      "page": 833
+    },
+    {
+      "level": 1,
+      "title": "Revisión del capítulo",
+      "page": 840
+    },
+    {
+      "level": 0,
+      "title": "Apéndice A Tabla de integrales",
+      "page": 845
+    },
+    {
+      "level": 1,
+      "title": "Integrales básicas",
+      "page": 845
+    },
+    {
+      "level": 1,
+      "title": "Integrales trigonométricas",
+      "page": 845
+    },
+    {
+      "level": 1,
+      "title": "Integrales exponenciales y logarítmicas",
+      "page": 846
+    },
+    {
+      "level": 1,
+      "title": "Integrales hiperbólicas",
+      "page": 847
+    },
+    {
+      "level": 1,
+      "title": "Integrales trigonométricas inversas",
+      "page": 847
+    },
+    {
+      "level": 1,
+      "title": "Integrales que implican a2 + u2, a > 0",
+      "page": 848
+    },
+    {
+      "level": 1,
+      "title": "Integrales que implican u2 - a2, a > 0",
+      "page": 848
+    },
+    {
+      "level": 1,
+      "title": "Integrales que implican a2 - u2, a > 0",
+      "page": 849
+    },
+    {
+      "level": 1,
+      "title": "Integrales que implican 2au - u2, a > 0",
+      "page": 849
+    },
+    {
+      "level": 1,
+      "title": "Integrales que implican a + bu, a ≠ 0",
+      "page": 849
+    },
+    {
+      "level": 0,
+      "title": "Apéndice B Tabla de derivadas",
+      "page": 851
+    },
+    {
+      "level": 1,
+      "title": "Fórmulas generales",
+      "page": 851
+    },
+    {
+      "level": 1,
+      "title": "Funciones trigonométricas",
+      "page": 851
+    },
+    {
+      "level": 1,
+      "title": "Funciones trigonométricas inversas",
+      "page": 851
+    },
+    {
+      "level": 1,
+      "title": "Funciones exponenciales y logarítmicas",
+      "page": 851
+    },
+    {
+      "level": 1,
+      "title": "Funciones hiperbólicas",
+      "page": 851
+    },
+    {
+      "level": 1,
+      "title": "Funciones hiperbólicas inversas",
+      "page": 852
+    },
+    {
+      "level": 0,
+      "title": "Apéndice C Repaso de Precálculo",
+      "page": 853
+    },
+    {
+      "level": 1,
+      "title": "Fórmulas de geometría",
+      "page": 853
+    },
+    {
+      "level": 1,
+      "title": "Fórmulas de álgebra",
+      "page": 853
+    },
+    {
+      "level": 1,
+      "title": "Fórmulas de trigonometría",
+      "page": 854
+    },
+    {
+      "level": 0,
+      "title": "Clave de respuestas",
+      "page": 857
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 1",
+      "page": 857
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 2",
+      "page": 870
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 3",
+      "page": 886
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 4",
+      "page": 894
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 5",
+      "page": 906
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 6",
+      "page": 919
+    },
+    {
+      "level": 1,
+      "title": "Capítulo 7",
+      "page": 927
+    },
+    {
+      "level": 0,
+      "title": "Índice",
+      "page": 933
+    }
+  ],
+  "description": "Cálculo está diseñado para el curso típico de cálculo general de dos o tres semestres, e incorpora características innovadoras que refuerzan el aprendizaje. El libro guía a los estudiantes a través de los conceptos básicos del cálculo y los ayuda a comprender cómo se aplican a sus vidas y al mundo que los rodea. Debido a la naturaleza integral del material, ofrecemos el libro en tres volúmenes para mayor flexibilidad y eficiencia. El volumen 3 abarca las ecuaciones paramétricas y las coordenadas polares, los vectores, las funciones de varias variables, la integración múltiple y las ecuaciones diferenciales de segundo orden.Tenga en cuenta que este título se publica bajo una licencia Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional (CC BY-NC-SA 4.0), lo que significa que puede usarlo y adaptarlo libremente, pero no con fines comerciales. Los cambios que realice deberán compartirse con esta licencia.Si se encuentra con una pantalla blanca mientras intenta acceder ",
+  "toc_source": "pdf_outline"
+}

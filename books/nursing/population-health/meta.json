@@ -1,0 +1,2297 @@
+{
+  "title": "Population Health for Nurses",
+  "slug": "population-health",
+  "openstax_id": 772,
+  "language": "en",
+  "authors": [
+    "Jessica Ochs",
+    "Sherry L. Roper",
+    "Susan M. Schwartz",
+    "Emily Berkowitz",
+    "Paul Thomas Clements",
+    "Donna S. Guerra",
+    "Linda A. Havey",
+    "Millie Hepburn",
+    "Jamie Hunsicker",
+    "Michael L. Jones",
+    "L. Michelle McClave",
+    "Heather Moore",
+    "Brenna Morse",
+    "Amy M. Richards",
+    "Angelina Silko",
+    "Susan Solecki"
+  ],
+  "subjects": [
+    "Nursing"
+  ],
+  "primary_subject": "Nursing",
+  "k12_subjects": [
+    {
+      "category": "Career and Technical Education",
+      "name": "Health Science"
+    }
+  ],
+  "cte_pathways": [
+    "Health Science"
+  ],
+  "book_state": "live",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY-NC-SA 4.0",
+  "isbn_digital": "978-1-961584-39-6",
+  "isbn_print": "978-1-711472-81-2",
+  "official_web_url": "https://openstax.org/details/books/population-health",
+  "online_reader_url": "https://openstax.org/books/population-health/pages/1-introduction",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/Population_Health_for_Nurses_-_WEB.pdf",
+  "pdf_filename": "population-health.pdf",
+  "pdf_bytes": 60769717,
+  "page_count": 1213,
+  "word_count": 581988,
+  "text_paths": [
+    "books/nursing/population-health/text.txt"
+  ],
+  "markdown_paths": [
+    "books/nursing/population-health/book.md"
+  ],
+  "chapters": [
+    "Chapter 1 What Is Population Health?",
+    "Chapter 2 Foundations of Public/Community Health",
+    "Chapter 3 Public/Community Health in Practice",
+    "Chapter 4 The Health of the Population",
+    "Chapter 5 Demographic Trends and Societal Changes",
+    "Chapter 6 Structural Racism and Systemic Inequities",
+    "Chapter 7 Policies and Regulatory Conditions Impacting Health Outcomes",
+    "Chapter 8 Social Determinants Affecting Health Outcomes",
+    "Chapter 9 Health Disparities",
+    "Chapter 10 Socio-Ecological Perspectives and Health",
+    "Chapter 11 Evidence-Based Decision-Making",
+    "Chapter 12 Epidemiology for Informing Population/Community Health Decisions",
+    "Chapter 13 Pandemics and Infectious Disease Outbreaks",
+    "Chapter 14 Environmental Health",
+    "Chapter 15 Health Promotion and Disease Prevention Strategies",
+    "Chapter 16 Creating a Healthy Community",
+    "Chapter 17 Assessment, Analysis, and Diagnosis",
+    "Chapter 18 Planning Health Promotion and Disease Prevention Interventions",
+    "Chapter 19 Planning Community Health Education",
+    "Chapter 20 Implementation and Evaluation Considerations",
+    "Chapter 21 Cultural Influences on Health Beliefs and Practices",
+    "Chapter 22 Transcultural Nursing",
+    "Chapter 23 Culturally and Linguistically Responsive Nursing Care",
+    "Chapter 24 Designing Culturally and Linguistically Appropriate Programs",
+    "Chapter 25 Managing the Dynamics of Difference",
+    "Chapter 26 Health Promotion and Maintenance Across the Lifespan",
+    "Chapter 27 Caring for Vulnerable Populations and Communities",
+    "Chapter 28 Caring for Families",
+    "Chapter 29 Caring Across Practice Settings",
+    "Chapter 30 Care Transition and Coordination Across the Community",
+    "Chapter 31 Caring for Populations and Communities in Crisis",
+    "Chapter 32 Principles of Disaster Management",
+    "Chapter 33 Advocating for Population Health",
+    "Chapter 34 Engagement in the Policy Development Process",
+    "Chapter 35 Leading the Way to Improving Population Health"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contents",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "About OpenStax",
+      "page": 17
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1 What Is Population Health?",
+      "page": 25
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 25
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 25
+    },
+    {
+      "level": 1,
+      "title": "1.1 Defining Population Health",
+      "page": 26
+    },
+    {
+      "level": 1,
+      "title": "1.2 Why Population Health Is Important",
+      "page": 34
+    },
+    {
+      "level": 1,
+      "title": "1.3 Population-Based Practice in Nursing",
+      "page": 38
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 44
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 44
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 45
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2 Foundations of Public/Community Health",
+      "page": 47
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 47
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 47
+    },
+    {
+      "level": 1,
+      "title": "2.1 Defining Public Health",
+      "page": 48
+    },
+    {
+      "level": 1,
+      "title": "2.2 Historical Perspectives on Public/Community Health",
+      "page": 53
+    },
+    {
+      "level": 1,
+      "title": "2.3 The Importance of Public/Community Health",
+      "page": 57
+    },
+    {
+      "level": 1,
+      "title": "2.4 The Core Functions and Essential Services of Public Health",
+      "page": 60
+    },
+    {
+      "level": 1,
+      "title": "2.5 Levels of Prevention",
+      "page": 63
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 67
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 67
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 68
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3 Public/Community Health in Practice",
+      "page": 71
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 71
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 71
+    },
+    {
+      "level": 1,
+      "title": "3.1 Defining Public/Community Health Nursing",
+      "page": 72
+    },
+    {
+      "level": 1,
+      "title": "3.2 Public/Community Health Nursing Scope of Practice, Core Competencies, and Function",
+      "page": 78
+    },
+    {
+      "level": 1,
+      "title": "3.3 Public/Community Health Nursing Practice",
+      "page": 85
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 98
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 98
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 98
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4 The Health of the Population",
+      "page": 101
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 101
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 101
+    },
+    {
+      "level": 1,
+      "title": "4.1 Defining Health",
+      "page": 102
+    },
+    {
+      "level": 1,
+      "title": "4.2 Performance Metrics",
+      "page": 104
+    },
+    {
+      "level": 1,
+      "title": "4.3 Health in America",
+      "page": 108
+    },
+    {
+      "level": 1,
+      "title": "4.4 World Health Statistics",
+      "page": 116
+    },
+    {
+      "level": 1,
+      "title": "4.5 Global Public Health Security",
+      "page": 123
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 126
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 126
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 127
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5 Demographic Trends and Societal Changes",
+      "page": 129
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 129
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 129
+    },
+    {
+      "level": 1,
+      "title": "5.1 Demographic Factors",
+      "page": 129
+    },
+    {
+      "level": 1,
+      "title": "5.2 Health Care Consumer Behavior",
+      "page": 136
+    },
+    {
+      "level": 1,
+      "title": "5.3 Virtual Care and Technology",
+      "page": 139
+    },
+    {
+      "level": 1,
+      "title": "5.4 Health Care Workforce",
+      "page": 143
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 146
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 146
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 147
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6 Structural Racism and Systemic Inequities",
+      "page": 149
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 149
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 149
+    },
+    {
+      "level": 1,
+      "title": "6.1 Understanding Different Forms of Racism",
+      "page": 150
+    },
+    {
+      "level": 1,
+      "title": "6.2 The Historical Context of Structural Racism in the United States",
+      "page": 153
+    },
+    {
+      "level": 1,
+      "title": "6.3 Contemporary Structural Racism and Systemic Inequities in the United States",
+      "page": 162
+    },
+    {
+      "level": 1,
+      "title": "6.4 Structural Racism and Systemic Inequities in U.S. Health Care",
+      "page": 167
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 178
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 178
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 179
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7 Policies and Regulatory Conditions Impacting Health Outcomes",
+      "page": 181
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 181
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 181
+    },
+    {
+      "level": 1,
+      "title": "7.1 Factors Affecting Public Health Policy",
+      "page": 182
+    },
+    {
+      "level": 1,
+      "title": "7.2 Balancing Individual Rights and Public Health Interests",
+      "page": 188
+    },
+    {
+      "level": 1,
+      "title": "7.3 Public Health Initiatives, Delivery Mechanisms, and Implications",
+      "page": 193
+    },
+    {
+      "level": 1,
+      "title": "7.4 Policies Affecting Drug Approval, Supply, and Cost",
+      "page": 198
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 202
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 202
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 203
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8 Social Determinants Affecting Health Outcomes",
+      "page": 207
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 207
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 207
+    },
+    {
+      "level": 1,
+      "title": "8.1 Economic Stability",
+      "page": 209
+    },
+    {
+      "level": 1,
+      "title": "8.2 Neighborhood and Built Environment",
+      "page": 214
+    },
+    {
+      "level": 1,
+      "title": "8.3 Educational Environment, Access, and Quality",
+      "page": 222
+    },
+    {
+      "level": 1,
+      "title": "8.4 Social and Community Context",
+      "page": 226
+    },
+    {
+      "level": 1,
+      "title": "8.5 The Cumulative Effect of Inequalities on Health",
+      "page": 230
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 232
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 232
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 233
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9 Health Disparities",
+      "page": 235
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 235
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 235
+    },
+    {
+      "level": 1,
+      "title": "9.1 Health Disparities Defined",
+      "page": 236
+    },
+    {
+      "level": 1,
+      "title": "9.2 Race and Ethnicity Disparities",
+      "page": 242
+    },
+    {
+      "level": 1,
+      "title": "9.3 Gender Disparities",
+      "page": 245
+    },
+    {
+      "level": 1,
+      "title": "9.4 Geographical Disparities",
+      "page": 248
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 252
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 252
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 252
+    },
+    {
+      "level": 0,
+      "title": "Chapter 10 Socio-Ecological Perspectives and Health",
+      "page": 255
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 255
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 255
+    },
+    {
+      "level": 1,
+      "title": "10.1 Factors That Influence Health Practices",
+      "page": 256
+    },
+    {
+      "level": 1,
+      "title": "10.2 Theories and Models of Health Behavior",
+      "page": 262
+    },
+    {
+      "level": 1,
+      "title": "10.3 Core Principles of the Socio-Ecological Model",
+      "page": 268
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 275
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 275
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 275
+    },
+    {
+      "level": 0,
+      "title": "Chapter 11 Evidence-Based Decision-Making",
+      "page": 279
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 279
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 279
+    },
+    {
+      "level": 1,
+      "title": "11.1 What Is Evidence-Based Decision-Making?",
+      "page": 280
+    },
+    {
+      "level": 1,
+      "title": "11.2 Where to Find Evidence-Based Interventions",
+      "page": 288
+    },
+    {
+      "level": 1,
+      "title": "11.3 Evaluating the Quality of the Evidence",
+      "page": 294
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 298
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 298
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 299
+    },
+    {
+      "level": 0,
+      "title": "Chapter 12 Epidemiology for Informing Population/Community Health Decisions",
+      "page": 301
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 301
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 301
+    },
+    {
+      "level": 1,
+      "title": "12.1 Epidemiology Defined",
+      "page": 302
+    },
+    {
+      "level": 1,
+      "title": "12.2 Historical Perspective",
+      "page": 303
+    },
+    {
+      "level": 1,
+      "title": "12.3 Epidemiological Approaches",
+      "page": 305
+    },
+    {
+      "level": 1,
+      "title": "12.4 Types of Study Design",
+      "page": 310
+    },
+    {
+      "level": 1,
+      "title": "12.5 Epidemiologic Measures",
+      "page": 313
+    },
+    {
+      "level": 1,
+      "title": "12.6 Communicating Inferences from Epidemiologic Data",
+      "page": 323
+    },
+    {
+      "level": 1,
+      "title": "12.7 The Role of Epidemiology in Scientific Decision-Making and Policy Development",
+      "page": 325
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 330
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 331
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 332
+    },
+    {
+      "level": 0,
+      "title": "Chapter 13 Pandemics and Infectious Disease Outbreaks",
+      "page": 335
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 335
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 335
+    },
+    {
+      "level": 1,
+      "title": "13.1 Pandemics Throughout History",
+      "page": 336
+    },
+    {
+      "level": 1,
+      "title": "13.2 Types of Infectious Disease Outbreaks",
+      "page": 340
+    },
+    {
+      "level": 1,
+      "title": "13.3 Infectious Disease Prevention and Control",
+      "page": 367
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 373
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 373
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 374
+    },
+    {
+      "level": 0,
+      "title": "Chapter 14 Environmental Health",
+      "page": 377
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 377
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 377
+    },
+    {
+      "level": 1,
+      "title": "14.1 Understanding Environmental Health",
+      "page": 378
+    },
+    {
+      "level": 1,
+      "title": "14.2 Environmental Exposure and Health Outcomes",
+      "page": 384
+    },
+    {
+      "level": 1,
+      "title": "14.3 Environmental Health Assessment",
+      "page": 390
+    },
+    {
+      "level": 1,
+      "title": "14.4 Climate Change and Population Health",
+      "page": 396
+    },
+    {
+      "level": 1,
+      "title": "14.5 Nursing Practice and Responsibilities in Environmental Health",
+      "page": 404
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 408
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 408
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 410
+    },
+    {
+      "level": 0,
+      "title": "Chapter 15 Health Promotion and Disease Prevention Strategies",
+      "page": 413
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 413
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 413
+    },
+    {
+      "level": 1,
+      "title": "15.1 Defining Health Promotion and Disease Prevention",
+      "page": 414
+    },
+    {
+      "level": 1,
+      "title": "15.2 Health Promotion and Disease Prevention Interventions",
+      "page": 418
+    },
+    {
+      "level": 1,
+      "title": "15.3 Theories and Models",
+      "page": 423
+    },
+    {
+      "level": 1,
+      "title": "15.4 Barriers and Opportunities for Health Promotion and Disease Prevention",
+      "page": 427
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 434
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 434
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 435
+    },
+    {
+      "level": 0,
+      "title": "Chapter 16 Creating a Healthy Community",
+      "page": 437
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 437
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 437
+    },
+    {
+      "level": 1,
+      "title": "16.1 The Community as the Client",
+      "page": 438
+    },
+    {
+      "level": 1,
+      "title": "16.2 What Is a Healthy Community?",
+      "page": 445
+    },
+    {
+      "level": 1,
+      "title": "16.3 The Nursing Process as a Framework",
+      "page": 449
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 452
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 452
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 452
+    },
+    {
+      "level": 0,
+      "title": "Chapter 17 Assessment, Analysis, and Diagnosis",
+      "page": 455
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 455
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 455
+    },
+    {
+      "level": 1,
+      "title": "17.1 Assessment Tools and Application to Practice",
+      "page": 456
+    },
+    {
+      "level": 1,
+      "title": "17.2 Assessment of Individual and Community Needs for Health Education",
+      "page": 470
+    },
+    {
+      "level": 1,
+      "title": "17.3 Analyzing Population Health Data and Identifying Patterns",
+      "page": 476
+    },
+    {
+      "level": 1,
+      "title": "17.4 Formulating a Nursing Community Diagnosis and Plan of Care",
+      "page": 477
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 481
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 481
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 482
+    },
+    {
+      "level": 0,
+      "title": "Chapter 18 Planning Health Promotion and Disease Prevention Interventions",
+      "page": 485
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 485
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 485
+    },
+    {
+      "level": 1,
+      "title": "18.1 Theories and Models to Guide Program Planning",
+      "page": 486
+    },
+    {
+      "level": 1,
+      "title": "18.2 Partnerships and Coalitions in Program Planning",
+      "page": 497
+    },
+    {
+      "level": 1,
+      "title": "18.3 Developing Program Goals and Measurable Objectives to Demonstrate Outcomes",
+      "page": 505
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 509
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 509
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 510
+    },
+    {
+      "level": 0,
+      "title": "Chapter 19 Planning Community Health Education",
+      "page": 513
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 513
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 513
+    },
+    {
+      "level": 1,
+      "title": "19.1 Principles of Planning in Health Education Practice",
+      "page": 514
+    },
+    {
+      "level": 1,
+      "title": "19.2 Developing a Health Education Plan",
+      "page": 517
+    },
+    {
+      "level": 1,
+      "title": "19.3 Steps Involved in Planning Health Education Activities",
+      "page": 525
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 530
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 530
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 530
+    },
+    {
+      "level": 0,
+      "title": "Chapter 20 Implementation and Evaluation Considerations",
+      "page": 533
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 533
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 533
+    },
+    {
+      "level": 1,
+      "title": "20.1 Facilitators and Barriers to Program Implementation",
+      "page": 534
+    },
+    {
+      "level": 1,
+      "title": "20.2 Recruitment and Retention of Program Participants",
+      "page": 535
+    },
+    {
+      "level": 1,
+      "title": "20.3 Evaluation Strategies",
+      "page": 540
+    },
+    {
+      "level": 1,
+      "title": "20.4 Communication Strategies",
+      "page": 546
+    },
+    {
+      "level": 1,
+      "title": "20.5 Funding and Sustainability",
+      "page": 551
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 554
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 554
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 555
+    },
+    {
+      "level": 0,
+      "title": "Chapter 21 Cultural Influences on Health Beliefs and Practices",
+      "page": 557
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 557
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 557
+    },
+    {
+      "level": 1,
+      "title": "21.1 Race, Ethnicity, Culture, and Nationality",
+      "page": 558
+    },
+    {
+      "level": 1,
+      "title": "21.2 Cultural Groups and Formation of a Cultural Identity",
+      "page": 561
+    },
+    {
+      "level": 1,
+      "title": "21.3 The Role of Culture in Shaping Health Beliefs and Practices",
+      "page": 563
+    },
+    {
+      "level": 1,
+      "title": "21.4 Overview of Cultural Views and Practices",
+      "page": 567
+    },
+    {
+      "level": 1,
+      "title": "21.5 Culture Matters in Addressing Health Inequalities",
+      "page": 574
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 577
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 577
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 578
+    },
+    {
+      "level": 0,
+      "title": "Chapter 22 Transcultural Nursing",
+      "page": 581
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 581
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 581
+    },
+    {
+      "level": 1,
+      "title": "22.1 What Is Transcultural Nursing?",
+      "page": 582
+    },
+    {
+      "level": 1,
+      "title": "22.2 Cultural Models",
+      "page": 582
+    },
+    {
+      "level": 1,
+      "title": "22.3 Cultural Assessment",
+      "page": 593
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 599
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 599
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 600
+    },
+    {
+      "level": 0,
+      "title": "Chapter 23 Culturally and Linguistically Responsive Nursing Care",
+      "page": 603
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 603
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 603
+    },
+    {
+      "level": 1,
+      "title": "23.1 Culture, Cultural Identity, and Cultural Humility",
+      "page": 604
+    },
+    {
+      "level": 1,
+      "title": "23.2 What Is Culturally Responsive Care?",
+      "page": 605
+    },
+    {
+      "level": 1,
+      "title": "23.3 Factors Affecting Culturally Responsive Care",
+      "page": 609
+    },
+    {
+      "level": 1,
+      "title": "23.4 Becoming a Culturally Responsive Nurse",
+      "page": 611
+    },
+    {
+      "level": 1,
+      "title": "23.5 Linguistically Responsive Care",
+      "page": 616
+    },
+    {
+      "level": 1,
+      "title": "23.6 Providing Culturally and Linguistically Responsive Care",
+      "page": 618
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 621
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 621
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 622
+    },
+    {
+      "level": 0,
+      "title": "Chapter 24 Designing Culturally and Linguistically Appropriate Programs",
+      "page": 625
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 625
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 625
+    },
+    {
+      "level": 1,
+      "title": "24.1 Culturally Responsive Care",
+      "page": 626
+    },
+    {
+      "level": 1,
+      "title": "24.2 Health Care Tools to Identify Organizational Strengths and Areas for Improvement",
+      "page": 634
+    },
+    {
+      "level": 1,
+      "title": "24.3 The Nurse’s Role in Promoting Organizational Cultural and Linguistic Competency",
+      "page": 643
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 649
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 649
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 649
+    },
+    {
+      "level": 0,
+      "title": "Chapter 25 Managing the Dynamics of Difference",
+      "page": 653
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 653
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 653
+    },
+    {
+      "level": 1,
+      "title": "25.1 Strategies to Promote Culturally Responsive Nursing",
+      "page": 654
+    },
+    {
+      "level": 1,
+      "title": "25.2 Root Causes of Stereotypes and Biases",
+      "page": 656
+    },
+    {
+      "level": 1,
+      "title": "25.3 Managing Conflict",
+      "page": 666
+    },
+    {
+      "level": 1,
+      "title": "25.4 Creating an Atmosphere of Trust and Mutual Respect",
+      "page": 675
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 679
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 679
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 680
+    },
+    {
+      "level": 0,
+      "title": "Chapter 26 Health Promotion and Maintenance Across the Lifespan",
+      "page": 683
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 683
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 683
+    },
+    {
+      "level": 1,
+      "title": "26.1 Maternal Health",
+      "page": 684
+    },
+    {
+      "level": 1,
+      "title": "26.2 Newborn, Infant, and Toddler Health",
+      "page": 697
+    },
+    {
+      "level": 1,
+      "title": "26.3 Preschool, School-Age, and Adolescent Health",
+      "page": 704
+    },
+    {
+      "level": 1,
+      "title": "26.4 Adult Health",
+      "page": 716
+    },
+    {
+      "level": 1,
+      "title": "26.5 Older Adult Health",
+      "page": 726
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 736
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 736
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 737
+    },
+    {
+      "level": 0,
+      "title": "Chapter 27 Caring for Vulnerable Populations and Communities",
+      "page": 739
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 739
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 739
+    },
+    {
+      "level": 1,
+      "title": "27.1 People Who Are Experiencing Homelessness",
+      "page": 740
+    },
+    {
+      "level": 1,
+      "title": "27.2 Veterans",
+      "page": 747
+    },
+    {
+      "level": 1,
+      "title": "27.3 The LGBTQIA+ Community",
+      "page": 750
+    },
+    {
+      "level": 1,
+      "title": "27.4 Migrant Workers",
+      "page": 756
+    },
+    {
+      "level": 1,
+      "title": "27.5 People with Disabilities",
+      "page": 761
+    },
+    {
+      "level": 1,
+      "title": "27.6 Impact of Adverse Childhood Experiences",
+      "page": 765
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 769
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 769
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 770
+    },
+    {
+      "level": 0,
+      "title": "Chapter 28 Caring for Families",
+      "page": 773
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 773
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 773
+    },
+    {
+      "level": 1,
+      "title": "28.1 Family as Client",
+      "page": 774
+    },
+    {
+      "level": 1,
+      "title": "28.2 Frameworks of Practice",
+      "page": 778
+    },
+    {
+      "level": 1,
+      "title": "28.3 Family Health Nursing",
+      "page": 781
+    },
+    {
+      "level": 1,
+      "title": "28.4 Conducting a Family Nursing Assessment",
+      "page": 784
+    },
+    {
+      "level": 1,
+      "title": "28.5 Family Violence",
+      "page": 789
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 796
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 796
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 797
+    },
+    {
+      "level": 0,
+      "title": "Chapter 29 Caring Across Practice Settings",
+      "page": 799
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 799
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 799
+    },
+    {
+      "level": 1,
+      "title": "29.1 Occupational Health",
+      "page": 800
+    },
+    {
+      "level": 1,
+      "title": "29.2 School Health",
+      "page": 807
+    },
+    {
+      "level": 1,
+      "title": "29.3 Correctional Nursing",
+      "page": 821
+    },
+    {
+      "level": 1,
+      "title": "29.4 Public Health Nursing and Public Health Departments",
+      "page": 831
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 838
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 838
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 839
+    },
+    {
+      "level": 0,
+      "title": "Chapter 30 Care Transition and Coordination Across the Community",
+      "page": 841
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 841
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 841
+    },
+    {
+      "level": 1,
+      "title": "30.1 The Effects of Care Coordination and Care Transitions on Outcomes",
+      "page": 842
+    },
+    {
+      "level": 1,
+      "title": "30.2 Care Transition Models",
+      "page": 850
+    },
+    {
+      "level": 1,
+      "title": "30.3 Role of the Community Health Nurse",
+      "page": 855
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 867
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 867
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 868
+    },
+    {
+      "level": 0,
+      "title": "Chapter 31 Caring for Populations and Communities in Crisis",
+      "page": 871
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 871
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 871
+    },
+    {
+      "level": 1,
+      "title": "31.1 Trauma-Informed Care",
+      "page": 872
+    },
+    {
+      "level": 1,
+      "title": "31.2 The Mental Health Crisis",
+      "page": 874
+    },
+    {
+      "level": 1,
+      "title": "31.3 The Opioid Epidemic and Substance Use Disorders",
+      "page": 879
+    },
+    {
+      "level": 1,
+      "title": "31.4 Human Trafficking",
+      "page": 885
+    },
+    {
+      "level": 1,
+      "title": "31.5 Refugees",
+      "page": 890
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 895
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 895
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 896
+    },
+    {
+      "level": 0,
+      "title": "Chapter 32 Principles of Disaster Management",
+      "page": 899
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 899
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 899
+    },
+    {
+      "level": 1,
+      "title": "32.1 Types of Disasters",
+      "page": 900
+    },
+    {
+      "level": 1,
+      "title": "32.2 Biological Terrorism",
+      "page": 907
+    },
+    {
+      "level": 1,
+      "title": "32.3 Mass Violence",
+      "page": 914
+    },
+    {
+      "level": 1,
+      "title": "32.4 The Disaster Management Cycle",
+      "page": 920
+    },
+    {
+      "level": 1,
+      "title": "32.5 The Nurse’s Role in Emergency Preparedness and Disaster Response",
+      "page": 926
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 936
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 936
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 937
+    },
+    {
+      "level": 0,
+      "title": "Chapter 33 Advocating for Population Health",
+      "page": 939
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 939
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 939
+    },
+    {
+      "level": 1,
+      "title": "33.1 The Importance of Nurse Advocacy",
+      "page": 940
+    },
+    {
+      "level": 1,
+      "title": "33.2 Advocacy in Population Health",
+      "page": 944
+    },
+    {
+      "level": 1,
+      "title": "33.3 Advocacy and Coalition Building",
+      "page": 952
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 958
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 958
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 958
+    },
+    {
+      "level": 0,
+      "title": "Chapter 34 Engagement in the Policy Development Process",
+      "page": 961
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 961
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 961
+    },
+    {
+      "level": 1,
+      "title": "34.1 Social Planning and Policy Change",
+      "page": 962
+    },
+    {
+      "level": 1,
+      "title": "34.2 Why Are Nurses Key Players in Health Policy?",
+      "page": 966
+    },
+    {
+      "level": 1,
+      "title": "34.3 Policy Development",
+      "page": 969
+    },
+    {
+      "level": 1,
+      "title": "34.4 Advancing Health Care Policies",
+      "page": 974
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 977
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 977
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 978
+    },
+    {
+      "level": 0,
+      "title": "Chapter 35 Leading the Way to Improving Population Health",
+      "page": 981
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 981
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 981
+    },
+    {
+      "level": 1,
+      "title": "35.1 Learning from the Past to Guide the Future",
+      "page": 982
+    },
+    {
+      "level": 1,
+      "title": "35.2 Leading Initiatives to Transform Health Systems to Reduce Health Inequities",
+      "page": 995
+    },
+    {
+      "level": 1,
+      "title": "35.3 Carving a Path Forward",
+      "page": 1006
+    },
+    {
+      "level": 1,
+      "title": "Chapter Summary",
+      "page": 1011
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 1011
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 1011
+    },
+    {
+      "level": 0,
+      "title": "Appendix A Assessment Tools",
+      "page": 1013
+    },
+    {
+      "level": 1,
+      "title": "",
+      "page": 1013
+    },
+    {
+      "level": 0,
+      "title": "Appendix B Community/Public Health Nursing [C/PHN] Competencies",
+      "page": 1017
+    },
+    {
+      "level": 1,
+      "title": "",
+      "page": 1017
+    },
+    {
+      "level": 0,
+      "title": "Appendix C Theories and Models Applicable to Practice",
+      "page": 1021
+    },
+    {
+      "level": 1,
+      "title": "",
+      "page": 1021
+    },
+    {
+      "level": 0,
+      "title": "Appendix D Frequently Used and Misused Substances",
+      "page": 1033
+    },
+    {
+      "level": 1,
+      "title": "",
+      "page": 1033
+    },
+    {
+      "level": 0,
+      "title": "Appendix E Nurse-Designed Models of Care",
+      "page": 1035
+    },
+    {
+      "level": 1,
+      "title": "",
+      "page": 1035
+    },
+    {
+      "level": 0,
+      "title": "Answer Key",
+      "page": 1039
+    },
+    {
+      "level": 1,
+      "title": "Chapter 1",
+      "page": 1039
+    },
+    {
+      "level": 1,
+      "title": "Chapter 2",
+      "page": 1039
+    },
+    {
+      "level": 1,
+      "title": "Chapter 3",
+      "page": 1040
+    },
+    {
+      "level": 1,
+      "title": "Chapter 4",
+      "page": 1041
+    },
+    {
+      "level": 1,
+      "title": "Chapter 5",
+      "page": 1041
+    },
+    {
+      "level": 1,
+      "title": "Chapter 6",
+      "page": 1042
+    },
+    {
+      "level": 1,
+      "title": "Chapter 7",
+      "page": 1043
+    },
+    {
+      "level": 1,
+      "title": "Chapter 8",
+      "page": 1043
+    },
+    {
+      "level": 1,
+      "title": "Chapter 9",
+      "page": 1044
+    },
+    {
+      "level": 1,
+      "title": "Chapter 10",
+      "page": 1044
+    },
+    {
+      "level": 1,
+      "title": "Chapter 11",
+      "page": 1045
+    },
+    {
+      "level": 1,
+      "title": "Chapter 12",
+      "page": 1046
+    },
+    {
+      "level": 1,
+      "title": "Chapter 13",
+      "page": 1047
+    },
+    {
+      "level": 1,
+      "title": "Chapter 14",
+      "page": 1047
+    },
+    {
+      "level": 1,
+      "title": "Chapter 15",
+      "page": 1048
+    },
+    {
+      "level": 1,
+      "title": "Chapter 16",
+      "page": 1049
+    },
+    {
+      "level": 1,
+      "title": "Chapter 17",
+      "page": 1049
+    },
+    {
+      "level": 1,
+      "title": "Chapter 18",
+      "page": 1050
+    },
+    {
+      "level": 1,
+      "title": "Chapter 19",
+      "page": 1051
+    },
+    {
+      "level": 1,
+      "title": "Chapter 20",
+      "page": 1051
+    },
+    {
+      "level": 1,
+      "title": "Chapter 21",
+      "page": 1052
+    },
+    {
+      "level": 1,
+      "title": "Chapter 22",
+      "page": 1052
+    },
+    {
+      "level": 1,
+      "title": "Chapter 23",
+      "page": 1053
+    },
+    {
+      "level": 1,
+      "title": "Chapter 24",
+      "page": 1054
+    },
+    {
+      "level": 1,
+      "title": "Chapter 25",
+      "page": 1054
+    },
+    {
+      "level": 1,
+      "title": "Chapter 26",
+      "page": 1055
+    },
+    {
+      "level": 1,
+      "title": "Chapter 27",
+      "page": 1056
+    },
+    {
+      "level": 1,
+      "title": "Chapter 28",
+      "page": 1056
+    },
+    {
+      "level": 1,
+      "title": "Chapter 29",
+      "page": 1057
+    },
+    {
+      "level": 1,
+      "title": "Chapter 30",
+      "page": 1057
+    },
+    {
+      "level": 1,
+      "title": "Chapter 31",
+      "page": 1058
+    },
+    {
+      "level": 1,
+      "title": "Chapter 32",
+      "page": 1058
+    },
+    {
+      "level": 1,
+      "title": "Chapter 33",
+      "page": 1059
+    },
+    {
+      "level": 1,
+      "title": "Chapter 34",
+      "page": 1060
+    },
+    {
+      "level": 1,
+      "title": "Chapter 35",
+      "page": 1061
+    },
+    {
+      "level": 0,
+      "title": "References",
+      "page": 1063
+    },
+    {
+      "level": 1,
+      "title": "Chapter 1 What Is Population Health?",
+      "page": 1063
+    },
+    {
+      "level": 1,
+      "title": "Chapter 2 Foundations of Public/Community Health",
+      "page": 1067
+    },
+    {
+      "level": 1,
+      "title": "Chapter 3 Public/Community Health in Practice",
+      "page": 1070
+    },
+    {
+      "level": 1,
+      "title": "Chapter 4 The Health of the Population",
+      "page": 1074
+    },
+    {
+      "level": 1,
+      "title": "Chapter 5 Demographic Trends and Societal Changes",
+      "page": 1080
+    },
+    {
+      "level": 1,
+      "title": "Chapter 6 Structural Racism and Systemic Inequities",
+      "page": 1084
+    },
+    {
+      "level": 1,
+      "title": "Chapter 7 Policies and Regulatory Conditions Impacting Health Outcomes",
+      "page": 1093
+    },
+    {
+      "level": 1,
+      "title": "Chapter 8 Social Determinants Affecting Health Outcomes",
+      "page": 1097
+    },
+    {
+      "level": 1,
+      "title": "Chapter 9 Health Disparities",
+      "page": 1102
+    },
+    {
+      "level": 1,
+      "title": "Chapter 10 Socio-Ecological Perspectives and Health",
+      "page": 1105
+    },
+    {
+      "level": 1,
+      "title": "Chapter 11 Evidence-Based Decision-Making",
+      "page": 1110
+    },
+    {
+      "level": 1,
+      "title": "Chapter 12 Epidemiology for Informing Population/Community Health Decisions",
+      "page": 1111
+    },
+    {
+      "level": 1,
+      "title": "Chapter 13 Pandemics and Infectious Disease Outbreaks",
+      "page": 1113
+    },
+    {
+      "level": 1,
+      "title": "Chapter 14 Environmental Health",
+      "page": 1119
+    },
+    {
+      "level": 1,
+      "title": "Chapter 15 Health Promotion and Disease Prevention Strategies",
+      "page": 1124
+    },
+    {
+      "level": 1,
+      "title": "Chapter 16 Creating a Healthy Community",
+      "page": 1127
+    },
+    {
+      "level": 1,
+      "title": "Chapter 17 Assessment, Analysis, and Diagnosis",
+      "page": 1129
+    },
+    {
+      "level": 1,
+      "title": "Chapter 18 Planning Health Promotion and Disease Prevention Interventions",
+      "page": 1130
+    },
+    {
+      "level": 1,
+      "title": "Chapter 19 Planning Community Health Education",
+      "page": 1132
+    },
+    {
+      "level": 1,
+      "title": "Chapter 20 Implementation and Evaluation Considerations",
+      "page": 1133
+    },
+    {
+      "level": 1,
+      "title": "Chapter 21 Cultural Influences on Health Beliefs and Practices",
+      "page": 1134
+    },
+    {
+      "level": 1,
+      "title": "Chapter 22 Transcultural Nursing",
+      "page": 1138
+    },
+    {
+      "level": 1,
+      "title": "Chapter 23 Culturally and Linguistically Responsive Nursing Care",
+      "page": 1139
+    },
+    {
+      "level": 1,
+      "title": "Chapter 24 Designing Culturally and Linguistically Appropriate Programs",
+      "page": 1142
+    },
+    {
+      "level": 1,
+      "title": "Chapter 25 Managing the Dynamics of Difference",
+      "page": 1144
+    },
+    {
+      "level": 1,
+      "title": "Chapter 26 Health Promotion and Maintenance Across the Lifespan",
+      "page": 1148
+    },
+    {
+      "level": 1,
+      "title": "Chapter 27 Caring for Vulnerable Populations and Communities",
+      "page": 1159
+    },
+    {
+      "level": 1,
+      "title": "Chapter 28 Caring for Families",
+      "page": 1165
+    },
+    {
+      "level": 1,
+      "title": "Chapter 29 Caring Across Practice Settings",
+      "page": 1168
+    },
+    {
+      "level": 1,
+      "title": "Chapter 30 Care Transition and Coordination Across the Community",
+      "page": 1174
+    },
+    {
+      "level": 1,
+      "title": "Chapter 31 Caring for Populations and Communities in Crisis",
+      "page": 1176
+    },
+    {
+      "level": 1,
+      "title": "Chapter 32 Principles of Disaster Management",
+      "page": 1182
+    },
+    {
+      "level": 1,
+      "title": "Chapter 33 Advocating for Population Health",
+      "page": 1186
+    },
+    {
+      "level": 1,
+      "title": "Chapter 34 Engagement in the Policy Development Process",
+      "page": 1188
+    },
+    {
+      "level": 1,
+      "title": "Chapter 35 Leading the Way to Improving Population Health",
+      "page": 1191
+    },
+    {
+      "level": 0,
+      "title": "Index",
+      "page": 1195
+    }
+  ],
+  "description": "Population Health for Nurses prepares nurses to develop interventions, policies, and practices that promote health equity and improved health outcomes across the health care delivery continuum. The text emphasizes the social determinants of health and how nurses can plan and implement health promotion and disease prevention interventions. It takes a holistic perspective, connecting human health behavior to the dynamic, ongoing interactions of the person, social factors, and the physical environment in which people are born, live, learn, play, work, and age.OpenStax Population Health for Nurses uses a logical, thematic organization that breaks down content into manageable chunks. It presents the material in 35 chapters, organized into 7 thematic units. The text defines and distinguishes among the interrelated nursing areas of population health, public health, and community health nursing, providing both historical context and up-to-date research to help students make connections across ",
+  "toc_source": "pdf_outline"
+}

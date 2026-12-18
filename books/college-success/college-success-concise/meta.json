@@ -1,0 +1,413 @@
+{
+  "title": "College Success Concise",
+  "slug": "college-success-concise",
+  "openstax_id": 694,
+  "language": "en",
+  "authors": [
+    "Amy Baldwin",
+    "Lisa August",
+    "James Bennett",
+    "Larry Buland",
+    "Jill Kaar",
+    "Sabrina Mathues",
+    "Susan Monroe",
+    "MJ O’Leary",
+    "Ann Pearson",
+    "Joshua Troesh",
+    "Margit Watts"
+  ],
+  "subjects": [
+    "College Success"
+  ],
+  "primary_subject": "College Success",
+  "k12_subjects": [],
+  "cte_pathways": [],
+  "book_state": "live",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY-NC-SA 4.0",
+  "isbn_digital": "978-1-951693-66-4",
+  "isbn_print": null,
+  "official_web_url": "https://openstax.org/details/books/college-success-concise",
+  "online_reader_url": "https://openstax.org/books/college-success-concise/pages/1-introduction",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/college-success-concise_-_WEB.pdf",
+  "pdf_filename": "college-success-concise.pdf",
+  "pdf_bytes": 21239128,
+  "page_count": 235,
+  "word_count": 102716,
+  "text_paths": [
+    "books/college-success/college-success-concise/text.txt"
+  ],
+  "markdown_paths": [
+    "books/college-success/college-success-concise/book.md"
+  ],
+  "chapters": [
+    "Chapter 1 Transitioning to College",
+    "Chapter 2 Managing Your Time and Priorities",
+    "Chapter 3 Reading and Note-Taking",
+    "Chapter 4 Studying, Memory, and Test Taking",
+    "Chapter 5 Building Relationships",
+    "Chapter 6 Maintaining Your Mental Health and Managing Stress",
+    "Chapter 7 Understanding Financial Literacy",
+    "Chapter 8 Planning Your Future"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contents",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 9
+    },
+    {
+      "level": 1,
+      "title": "About OpenStax",
+      "page": 9
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1 Transitioning to College",
+      "page": 13
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 13
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 13
+    },
+    {
+      "level": 1,
+      "title": "1.1 Why College?",
+      "page": 15
+    },
+    {
+      "level": 1,
+      "title": "1.2 The First Year of College Will Be an Experience",
+      "page": 19
+    },
+    {
+      "level": 1,
+      "title": "1.3 College Culture and Expectations",
+      "page": 21
+    },
+    {
+      "level": 1,
+      "title": "1.4 It’s All in the Mindset",
+      "page": 32
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 36
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2 Managing Your Time and Priorities",
+      "page": 37
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 37
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 37
+    },
+    {
+      "level": 1,
+      "title": "2.1 Time Management in College",
+      "page": 38
+    },
+    {
+      "level": 1,
+      "title": "2.2 Procrastination: The Enemy Within",
+      "page": 41
+    },
+    {
+      "level": 1,
+      "title": "2.3 How to Manage Time",
+      "page": 44
+    },
+    {
+      "level": 1,
+      "title": "2.4 Prioritization",
+      "page": 51
+    },
+    {
+      "level": 1,
+      "title": "2.5 Enhanced Strategies for Time and Task Management",
+      "page": 58
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 64
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3 Reading and Note-Taking",
+      "page": 65
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 65
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 65
+    },
+    {
+      "level": 1,
+      "title": "3.1 The Learning Process",
+      "page": 67
+    },
+    {
+      "level": 1,
+      "title": "3.2 The Nature and Types of Reading",
+      "page": 69
+    },
+    {
+      "level": 1,
+      "title": "3.3 Effective Reading Strategies",
+      "page": 72
+    },
+    {
+      "level": 1,
+      "title": "3.4 Helpful Note-Taking Strategies",
+      "page": 81
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 97
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4 Studying, Memory, and Test Taking",
+      "page": 99
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 99
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 99
+    },
+    {
+      "level": 1,
+      "title": "4.1 Deepening Your Learning",
+      "page": 100
+    },
+    {
+      "level": 1,
+      "title": "4.2 Memory",
+      "page": 101
+    },
+    {
+      "level": 1,
+      "title": "4.3 Studying",
+      "page": 107
+    },
+    {
+      "level": 1,
+      "title": "4.4 Test Taking",
+      "page": 116
+    },
+    {
+      "level": 1,
+      "title": "4.5 Developing Metacognition",
+      "page": 124
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 126
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5 Building Relationships",
+      "page": 127
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 127
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 127
+    },
+    {
+      "level": 1,
+      "title": "5.1 The Benefits of Healthy Relationships",
+      "page": 128
+    },
+    {
+      "level": 1,
+      "title": "5.2 Building Relationships in College",
+      "page": 133
+    },
+    {
+      "level": 1,
+      "title": "5.3 Working in Groups",
+      "page": 140
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 148
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6 Maintaining Your Mental Health and Managing Stress",
+      "page": 149
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 149
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 149
+    },
+    {
+      "level": 1,
+      "title": "6.1 Creating Your Best Self",
+      "page": 151
+    },
+    {
+      "level": 1,
+      "title": "6.2 Your Overall Well-Being",
+      "page": 152
+    },
+    {
+      "level": 1,
+      "title": "6.3 The Mind-Body Connection",
+      "page": 155
+    },
+    {
+      "level": 1,
+      "title": "6.4 Mental Health Basics",
+      "page": 157
+    },
+    {
+      "level": 1,
+      "title": "6.5 The Role of Social Media on Mental Health",
+      "page": 166
+    },
+    {
+      "level": 1,
+      "title": "6.6 Physical Health Basics",
+      "page": 171
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 180
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7 Understanding Financial Literacy",
+      "page": 181
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 181
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 181
+    },
+    {
+      "level": 1,
+      "title": "7.1 Personal Financial Planning",
+      "page": 183
+    },
+    {
+      "level": 1,
+      "title": "7.2 Savings, Expenses, and Budgeting",
+      "page": 186
+    },
+    {
+      "level": 1,
+      "title": "7.3 Credit Cards",
+      "page": 192
+    },
+    {
+      "level": 1,
+      "title": "7.4 Paying for College",
+      "page": 194
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 203
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8 Planning Your Future",
+      "page": 205
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 205
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 205
+    },
+    {
+      "level": 1,
+      "title": "8.1 Setting Goals and Staying Motivated",
+      "page": 206
+    },
+    {
+      "level": 1,
+      "title": "8.2 Planning Your Degree Path",
+      "page": 211
+    },
+    {
+      "level": 1,
+      "title": "8.3 Making a Plan",
+      "page": 221
+    },
+    {
+      "level": 1,
+      "title": "8.4 Using the Career Planning Cycle",
+      "page": 226
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 234
+    },
+    {
+      "level": 0,
+      "title": "Index",
+      "page": 235
+    }
+  ],
+  "description": "OpenStax College Success Concise serves First Year Experience, Student Success, and College Transition courses, and can also be used as a supplementary resource in courses across the curriculum. With the input of hundreds of instructors and academic success experts, the authors carefully prioritized the most critical topics to align to briefer courses. The offering covers material such as college culture, time management, mindset, study skills, test preparation, financial literacy, health, and planning for the future. While much of the material is very similar to the original College Success book, this version was holistically edited and updated. Users will see additions such as a new section on group work and greatly expanded coverage of stress management and wellbeing.While College Success Concise is a self-contained work with a logical flow and narrative, our open (CC BY-NC-SA) license and multiple formats allow instructors and students to utilize content from the original College S",
+  "toc_source": "pdf_outline"
+}

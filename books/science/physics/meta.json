@@ -1,0 +1,1391 @@
+{
+  "title": "Physics",
+  "slug": "physics",
+  "openstax_id": 415,
+  "language": "en",
+  "authors": [
+    "Paul Peter Urone",
+    "Roger Hinrichs",
+    "Fatih Gozuacik",
+    "Denise Pattison",
+    "Catherine Tabor"
+  ],
+  "subjects": [
+    "Science"
+  ],
+  "primary_subject": "Science",
+  "k12_subjects": [
+    {
+      "category": "Science",
+      "name": "Physics"
+    },
+    {
+      "category": "Science",
+      "name": "Science"
+    }
+  ],
+  "cte_pathways": [],
+  "book_state": "live",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_from_pdf": "CC BY 4.0",
+  "isbn_digital": "978-1-951693-21-3",
+  "isbn_print": "978-1-975076-51-1",
+  "official_web_url": "https://openstax.org/details/books/physics",
+  "online_reader_url": "https://openstax.org/books/physics/pages/1-introduction",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/Physics_-_WEB.pdf",
+  "pdf_filename": "physics.pdf",
+  "pdf_bytes": 57463331,
+  "page_count": 875,
+  "word_count": 356452,
+  "text_paths": [
+    "books/science/physics/text.txt"
+  ],
+  "markdown_paths": [
+    "books/science/physics/book.md"
+  ],
+  "chapters": [
+    "Chapter 1 What is Physics?",
+    "Chapter 2 Motion in One Dimension",
+    "Chapter 3 Acceleration",
+    "Chapter 4 Forces and Newton’s Laws of Motion",
+    "Chapter 5 Motion in Two Dimensions",
+    "Chapter 6 Circular and Rotational Motion",
+    "Chapter 7 Newton's Law of Gravitation",
+    "Chapter 8 Momentum",
+    "Chapter 9 Work, Energy, and Simple Machines",
+    "Chapter 10 Special Relativity",
+    "Chapter 11 Thermal Energy, Heat, and Work",
+    "Chapter 12 Thermodynamics",
+    "Chapter 13 Waves and Their Properties",
+    "Chapter 14 Sound",
+    "Chapter 15 Light",
+    "Chapter 16 Mirrors and Lenses",
+    "Chapter 17 Diffraction and Interference",
+    "Chapter 18 Static Electricity",
+    "Chapter 19 Electrical Circuits",
+    "Chapter 20 Magnetism",
+    "Chapter 21 The Quantum Nature of Light",
+    "Chapter 22 The Atom",
+    "Chapter 23 Particle Physics"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contents",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 13
+    },
+    {
+      "level": 1,
+      "title": "About OpenStax",
+      "page": 13
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1 What is Physics?",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "1.1 Physics: Definitions and Applications",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "1.2 The Scientific Methods",
+      "page": 25
+    },
+    {
+      "level": 1,
+      "title": "1.3 The Language of Physics: Physical Quantities and Units",
+      "page": 29
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 53
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 54
+    },
+    {
+      "level": 1,
+      "title": "Key Equations",
+      "page": 54
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 55
+    },
+    {
+      "level": 1,
+      "title": "Test Prep",
+      "page": 60
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2 Motion in One Dimension",
+      "page": 67
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 67
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 67
+    },
+    {
+      "level": 1,
+      "title": "2.1 Relative Motion, Distance, and Displacement",
+      "page": 68
+    },
+    {
+      "level": 1,
+      "title": "2.2 Speed and Velocity",
+      "page": 76
+    },
+    {
+      "level": 1,
+      "title": "2.3 Position vs. Time Graphs",
+      "page": 82
+    },
+    {
+      "level": 1,
+      "title": "2.4 Velocity vs. Time Graphs",
+      "page": 88
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 95
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 95
+    },
+    {
+      "level": 1,
+      "title": "Key Equations",
+      "page": 95
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 96
+    },
+    {
+      "level": 1,
+      "title": "Test Prep",
+      "page": 101
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3 Acceleration",
+      "page": 109
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 109
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 109
+    },
+    {
+      "level": 1,
+      "title": "3.1 Acceleration",
+      "page": 109
+    },
+    {
+      "level": 1,
+      "title": "3.2 Representing Acceleration with Equations and Graphs",
+      "page": 116
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 126
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 126
+    },
+    {
+      "level": 1,
+      "title": "Key Equations",
+      "page": 126
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 126
+    },
+    {
+      "level": 1,
+      "title": "Test Prep",
+      "page": 129
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4 Forces and Newton’s Laws of Motion",
+      "page": 133
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 133
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 133
+    },
+    {
+      "level": 1,
+      "title": "4.1 Force",
+      "page": 133
+    },
+    {
+      "level": 1,
+      "title": "4.2 Newton's First Law of Motion: Inertia",
+      "page": 136
+    },
+    {
+      "level": 1,
+      "title": "4.3 Newton's Second Law of Motion",
+      "page": 140
+    },
+    {
+      "level": 1,
+      "title": "4.4 Newton's Third Law of Motion",
+      "page": 146
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 153
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 153
+    },
+    {
+      "level": 1,
+      "title": "Key Equations",
+      "page": 154
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 154
+    },
+    {
+      "level": 1,
+      "title": "Test Prep",
+      "page": 157
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5 Motion in Two Dimensions",
+      "page": 163
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 163
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 163
+    },
+    {
+      "level": 1,
+      "title": "5.1 Vector Addition and Subtraction: Graphical Methods",
+      "page": 163
+    },
+    {
+      "level": 1,
+      "title": "5.2 Vector Addition and Subtraction: Analytical Methods",
+      "page": 173
+    },
+    {
+      "level": 1,
+      "title": "5.3 Projectile Motion",
+      "page": 182
+    },
+    {
+      "level": 1,
+      "title": "5.4 Inclined Planes",
+      "page": 191
+    },
+    {
+      "level": 1,
+      "title": "5.5 Simple Harmonic Motion",
+      "page": 198
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 205
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 205
+    },
+    {
+      "level": 1,
+      "title": "Key Equations",
+      "page": 206
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 207
+    },
+    {
+      "level": 1,
+      "title": "Test Prep",
+      "page": 211
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6 Circular and Rotational Motion",
+      "page": 217
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 217
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 217
+    },
+    {
+      "level": 1,
+      "title": "6.1 Angle of Rotation and Angular Velocity",
+      "page": 217
+    },
+    {
+      "level": 1,
+      "title": "6.2 Uniform Circular Motion",
+      "page": 224
+    },
+    {
+      "level": 1,
+      "title": "6.3 Rotational Motion",
+      "page": 231
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 239
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 239
+    },
+    {
+      "level": 1,
+      "title": "Key Equations",
+      "page": 240
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 240
+    },
+    {
+      "level": 1,
+      "title": "Test Prep",
+      "page": 242
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7 Newton's Law of Gravitation",
+      "page": 247
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 247
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 247
+    },
+    {
+      "level": 1,
+      "title": "7.1 Kepler's Laws of Planetary Motion",
+      "page": 247
+    },
+    {
+      "level": 1,
+      "title": "7.2 Newton's Law of Universal Gravitation and Einstein's Theory of General Relativity",
+      "page": 255
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 264
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 264
+    },
+    {
+      "level": 1,
+      "title": "Key Equations",
+      "page": 264
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 264
+    },
+    {
+      "level": 1,
+      "title": "Test Prep",
+      "page": 267
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8 Momentum",
+      "page": 271
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 271
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 271
+    },
+    {
+      "level": 1,
+      "title": "8.1 Linear Momentum, Force, and Impulse",
+      "page": 271
+    },
+    {
+      "level": 1,
+      "title": "8.2 Conservation of Momentum",
+      "page": 277
+    },
+    {
+      "level": 1,
+      "title": "8.3 Elastic and Inelastic Collisions",
+      "page": 281
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 291
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 291
+    },
+    {
+      "level": 1,
+      "title": "Key Equations",
+      "page": 291
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 292
+    },
+    {
+      "level": 1,
+      "title": "Test Prep",
+      "page": 295
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9 Work, Energy, and Simple Machines",
+      "page": 299
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 299
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 299
+    },
+    {
+      "level": 1,
+      "title": "9.1 Work, Power, and the Work–Energy Theorem",
+      "page": 299
+    },
+    {
+      "level": 1,
+      "title": "9.2 Mechanical Energy and Conservation of Energy",
+      "page": 305
+    },
+    {
+      "level": 1,
+      "title": "9.3 Simple Machines",
+      "page": 310
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 316
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 316
+    },
+    {
+      "level": 1,
+      "title": "Key Equations",
+      "page": 316
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 317
+    },
+    {
+      "level": 1,
+      "title": "Test Prep",
+      "page": 321
+    },
+    {
+      "level": 0,
+      "title": "Chapter 10 Special Relativity",
+      "page": 327
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 327
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 327
+    },
+    {
+      "level": 1,
+      "title": "10.1 Postulates of Special Relativity",
+      "page": 327
+    },
+    {
+      "level": 1,
+      "title": "10.2 Consequences of Special Relativity",
+      "page": 335
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 343
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 343
+    },
+    {
+      "level": 1,
+      "title": "Key Equations",
+      "page": 343
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 344
+    },
+    {
+      "level": 1,
+      "title": "Test Prep",
+      "page": 346
+    },
+    {
+      "level": 0,
+      "title": "Chapter 11 Thermal Energy, Heat, and Work",
+      "page": 351
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 351
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 351
+    },
+    {
+      "level": 1,
+      "title": "11.1 Temperature and Thermal Energy",
+      "page": 351
+    },
+    {
+      "level": 1,
+      "title": "11.2 Heat, Specific Heat, and Heat Transfer",
+      "page": 356
+    },
+    {
+      "level": 1,
+      "title": "11.3 Phase Change and Latent Heat",
+      "page": 364
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 372
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 372
+    },
+    {
+      "level": 1,
+      "title": "Key Equations",
+      "page": 373
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 373
+    },
+    {
+      "level": 1,
+      "title": "Test Prep",
+      "page": 376
+    },
+    {
+      "level": 0,
+      "title": "Chapter 12 Thermodynamics",
+      "page": 381
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 381
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 381
+    },
+    {
+      "level": 1,
+      "title": "12.1 Zeroth Law of Thermodynamics: Thermal Equilibrium",
+      "page": 382
+    },
+    {
+      "level": 1,
+      "title": "12.2 First law of Thermodynamics: Thermal Energy and Work",
+      "page": 384
+    },
+    {
+      "level": 1,
+      "title": "12.3 Second Law of Thermodynamics: Entropy",
+      "page": 392
+    },
+    {
+      "level": 1,
+      "title": "12.4 Applications of Thermodynamics: Heat Engines, Heat Pumps, and Refrigerators",
+      "page": 398
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 405
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 405
+    },
+    {
+      "level": 1,
+      "title": "Key Equations",
+      "page": 406
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 406
+    },
+    {
+      "level": 1,
+      "title": "Test Prep",
+      "page": 410
+    },
+    {
+      "level": 0,
+      "title": "Chapter 13 Waves and Their Properties",
+      "page": 417
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 417
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 417
+    },
+    {
+      "level": 1,
+      "title": "13.1 Types of Waves",
+      "page": 417
+    },
+    {
+      "level": 1,
+      "title": "13.2 Wave Properties: Speed, Amplitude, Frequency, and Period",
+      "page": 421
+    },
+    {
+      "level": 1,
+      "title": "13.3 Wave Interaction: Superposition and Interference",
+      "page": 427
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 434
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 434
+    },
+    {
+      "level": 1,
+      "title": "Key Equations",
+      "page": 435
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 435
+    },
+    {
+      "level": 1,
+      "title": "Test Prep",
+      "page": 438
+    },
+    {
+      "level": 0,
+      "title": "Chapter 14 Sound",
+      "page": 443
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 443
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 443
+    },
+    {
+      "level": 1,
+      "title": "14.1 Speed of Sound, Frequency, and Wavelength",
+      "page": 443
+    },
+    {
+      "level": 1,
+      "title": "14.2 Sound Intensity and Sound Level",
+      "page": 450
+    },
+    {
+      "level": 1,
+      "title": "14.3 Doppler Effect and Sonic Booms",
+      "page": 458
+    },
+    {
+      "level": 1,
+      "title": "14.4 Sound Interference and Resonance",
+      "page": 463
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 471
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 471
+    },
+    {
+      "level": 1,
+      "title": "Key Equations",
+      "page": 472
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 472
+    },
+    {
+      "level": 1,
+      "title": "Test Prep",
+      "page": 477
+    },
+    {
+      "level": 0,
+      "title": "Chapter 15 Light",
+      "page": 485
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 485
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 485
+    },
+    {
+      "level": 1,
+      "title": "15.1 The Electromagnetic Spectrum",
+      "page": 485
+    },
+    {
+      "level": 1,
+      "title": "15.2 The Behavior of Electromagnetic Radiation",
+      "page": 493
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 499
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 499
+    },
+    {
+      "level": 1,
+      "title": "Key Equations",
+      "page": 499
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 499
+    },
+    {
+      "level": 1,
+      "title": "Test Prep",
+      "page": 503
+    },
+    {
+      "level": 0,
+      "title": "Chapter 16 Mirrors and Lenses",
+      "page": 507
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 507
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 507
+    },
+    {
+      "level": 1,
+      "title": "16.1 Reflection",
+      "page": 508
+    },
+    {
+      "level": 1,
+      "title": "16.2 Refraction",
+      "page": 517
+    },
+    {
+      "level": 1,
+      "title": "16.3 Lenses",
+      "page": 529
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 543
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 543
+    },
+    {
+      "level": 1,
+      "title": "Key Equations",
+      "page": 544
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 544
+    },
+    {
+      "level": 1,
+      "title": "Test Prep",
+      "page": 547
+    },
+    {
+      "level": 0,
+      "title": "Chapter 17 Diffraction and Interference",
+      "page": 553
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 553
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 553
+    },
+    {
+      "level": 1,
+      "title": "17.1 Understanding Diffraction and Interference",
+      "page": 553
+    },
+    {
+      "level": 1,
+      "title": "17.2 Applications of Diffraction, Interference, and Coherence",
+      "page": 562
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 572
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 572
+    },
+    {
+      "level": 1,
+      "title": "Key Equations",
+      "page": 572
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 573
+    },
+    {
+      "level": 1,
+      "title": "Test Prep",
+      "page": 575
+    },
+    {
+      "level": 0,
+      "title": "Chapter 18 Static Electricity",
+      "page": 579
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 579
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 579
+    },
+    {
+      "level": 1,
+      "title": "18.1 Electrical Charges, Conservation of Charge, and Transfer of Charge",
+      "page": 580
+    },
+    {
+      "level": 1,
+      "title": "18.2 Coulomb's law",
+      "page": 592
+    },
+    {
+      "level": 1,
+      "title": "18.3 Electric Field",
+      "page": 597
+    },
+    {
+      "level": 1,
+      "title": "18.4 Electric Potential",
+      "page": 603
+    },
+    {
+      "level": 1,
+      "title": "18.5 Capacitors and Dielectrics",
+      "page": 611
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 622
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 622
+    },
+    {
+      "level": 1,
+      "title": "Key Equations",
+      "page": 623
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 623
+    },
+    {
+      "level": 1,
+      "title": "Test Prep",
+      "page": 627
+    },
+    {
+      "level": 0,
+      "title": "Chapter 19 Electrical Circuits",
+      "page": 635
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 635
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 635
+    },
+    {
+      "level": 1,
+      "title": "19.1 Ohm's law",
+      "page": 635
+    },
+    {
+      "level": 1,
+      "title": "19.2 Series Circuits",
+      "page": 644
+    },
+    {
+      "level": 1,
+      "title": "19.3 Parallel Circuits",
+      "page": 653
+    },
+    {
+      "level": 1,
+      "title": "19.4 Electric Power",
+      "page": 664
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 670
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 670
+    },
+    {
+      "level": 1,
+      "title": "Key Equations",
+      "page": 671
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 671
+    },
+    {
+      "level": 1,
+      "title": "Test Prep",
+      "page": 676
+    },
+    {
+      "level": 0,
+      "title": "Chapter 20 Magnetism",
+      "page": 681
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 681
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 681
+    },
+    {
+      "level": 1,
+      "title": "20.1 Magnetic Fields, Field Lines, and Force",
+      "page": 681
+    },
+    {
+      "level": 1,
+      "title": "20.2 Motors, Generators, and Transformers",
+      "page": 696
+    },
+    {
+      "level": 1,
+      "title": "20.3 Electromagnetic Induction",
+      "page": 704
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 713
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 713
+    },
+    {
+      "level": 1,
+      "title": "Key Equations",
+      "page": 714
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 714
+    },
+    {
+      "level": 1,
+      "title": "Test Prep",
+      "page": 717
+    },
+    {
+      "level": 0,
+      "title": "Chapter 21 The Quantum Nature of Light",
+      "page": 723
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 723
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 723
+    },
+    {
+      "level": 1,
+      "title": "21.1 Planck and Quantum Nature of Light",
+      "page": 723
+    },
+    {
+      "level": 1,
+      "title": "21.2 Einstein and the Photoelectric Effect",
+      "page": 729
+    },
+    {
+      "level": 1,
+      "title": "21.3 The Dual Nature of Light",
+      "page": 736
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 743
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 743
+    },
+    {
+      "level": 1,
+      "title": "Key Equations",
+      "page": 744
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 744
+    },
+    {
+      "level": 1,
+      "title": "Test Prep",
+      "page": 748
+    },
+    {
+      "level": 0,
+      "title": "Chapter 22 The Atom",
+      "page": 755
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 755
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 755
+    },
+    {
+      "level": 1,
+      "title": "22.1 The Structure of the Atom",
+      "page": 755
+    },
+    {
+      "level": 1,
+      "title": "22.2 Nuclear Forces and Radioactivity",
+      "page": 769
+    },
+    {
+      "level": 1,
+      "title": "22.3 Half Life and Radiometric Dating",
+      "page": 778
+    },
+    {
+      "level": 1,
+      "title": "22.4 Nuclear Fission and Fusion",
+      "page": 783
+    },
+    {
+      "level": 1,
+      "title": "22.5 Medical Applications of Radioactivity: Diagnostic Imaging and Radiation",
+      "page": 792
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 798
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 799
+    },
+    {
+      "level": 1,
+      "title": "Key Equations",
+      "page": 800
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 800
+    },
+    {
+      "level": 1,
+      "title": "Test Prep",
+      "page": 803
+    },
+    {
+      "level": 0,
+      "title": "Chapter 23 Particle Physics",
+      "page": 807
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 807
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 807
+    },
+    {
+      "level": 1,
+      "title": "23.1 The Four Fundamental Forces",
+      "page": 808
+    },
+    {
+      "level": 1,
+      "title": "23.2 Quarks",
+      "page": 815
+    },
+    {
+      "level": 1,
+      "title": "23.3 The Unification of Forces",
+      "page": 826
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 832
+    },
+    {
+      "level": 1,
+      "title": "Section Summary",
+      "page": 833
+    },
+    {
+      "level": 1,
+      "title": "Chapter Review",
+      "page": 833
+    },
+    {
+      "level": 1,
+      "title": "Test Prep",
+      "page": 837
+    },
+    {
+      "level": 0,
+      "title": "Appendix A Reference Tables",
+      "page": 845
+    },
+    {
+      "level": 0,
+      "title": "Index",
+      "page": 871
+    }
+  ],
+  "description": "This Physics resource was developed under the guidance and support of experienced high school teachers and subject matter experts. It is presented here in multiple formats: PDF, online, and low-cost print. Beginning with an introduction to physics and scientific processes and followed by chapters focused on motion, mechanics, thermodynamics, waves, and light, this book incorporates a variety of tools to engage and inspire students. Hands-on labs, worked examples, and highlights of how physics is applicable everywhere in the natural world are embedded throughout the book, and each chapter incorporates a variety of assessment types such as practice problems, performance tasks, and traditional multiple choice items. Additional instructor resources are included as well, including direct instruction presentations and a solutions manual.",
+  "toc_source": "pdf_outline"
+}

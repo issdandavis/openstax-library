@@ -1,0 +1,1161 @@
+{
+  "title": "Entrepreneurship",
+  "slug": "entrepreneurship",
+  "openstax_id": 314,
+  "language": "en",
+  "authors": [
+    "Michael Laverty",
+    "Chris Littel",
+    "Chandra D. Arthur",
+    "Martin S. Bressler",
+    "Stephen M. Byars",
+    "Bryan Coleman",
+    "Mehran C. Ferdowsian",
+    "Geoffrey Graybeal",
+    "Wm. David Hawkins",
+    "Jennifer Herrera",
+    "Lyzona Marshall",
+    "Angela Mitchell",
+    "William Nantz",
+    "Denisse Olivas",
+    "Karli Peterson",
+    "Mark A. Poepsel",
+    "Kevin Raiford",
+    "Jeffrey J. Sabolish",
+    "Sally Sledge",
+    "Kurt Stanberry"
+  ],
+  "subjects": [
+    "Business"
+  ],
+  "primary_subject": "Business",
+  "k12_subjects": [
+    {
+      "category": "Career and Technical Education",
+      "name": "Business"
+    },
+    {
+      "category": "Career and Technical Education",
+      "name": "Career & Technical Education"
+    }
+  ],
+  "cte_pathways": [
+    "Business",
+    "Career & Technical Education"
+  ],
+  "book_state": "live",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY-NC-SA 4.0",
+  "isbn_digital": "978-1-947172-70-8",
+  "isbn_print": null,
+  "official_web_url": "https://openstax.org/details/books/entrepreneurship",
+  "online_reader_url": "https://openstax.org/books/entrepreneurship/pages/1-introduction",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/Entrepreneurship-WEB.pdf",
+  "pdf_filename": "entrepreneurship.pdf",
+  "pdf_bytes": 129375799,
+  "page_count": 631,
+  "word_count": 296792,
+  "text_paths": [
+    "books/business/entrepreneurship/text.txt"
+  ],
+  "markdown_paths": [
+    "books/business/entrepreneurship/book.md"
+  ],
+  "chapters": [
+    "Chapter 1 The Entrepreneurial Perspective",
+    "Chapter 2 The Entrepreneurial Journey and Pathways",
+    "Chapter 3 The Ethical and Social Responsibilities of Entrepreneurs",
+    "Chapter 4 Creativity, Innovation, and Invention",
+    "Chapter 5 Identifying Entrepreneurial Opportunity",
+    "Chapter 6 Problem Solving and Need Recognition Techniques",
+    "Chapter 7 Telling Your Entrepreneurial Story and Pitching the Idea",
+    "Chapter 8 Entrepreneurial Marketing and Sales",
+    "Chapter 9 Entrepreneurial Finance and Accounting",
+    "Chapter 10 Launch for Growth to Success",
+    "Chapter 11 Business Model and Plan",
+    "Chapter 12 Building Networks and Foundations",
+    "Chapter 13 Business Structure Options: Legal, Tax, and Risk Issues",
+    "Chapter 14 Fundamentals of Resource Planning",
+    "Chapter 15 Next Steps"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contents",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 13
+    },
+    {
+      "level": 1,
+      "title": "About OpenStax",
+      "page": 13
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1 The Entrepreneurial Perspective",
+      "page": 19
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 19
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 19
+    },
+    {
+      "level": 1,
+      "title": "1.1 Entrepreneurship Today",
+      "page": 20
+    },
+    {
+      "level": 1,
+      "title": "1.2 Entrepreneurial Vision and Goals",
+      "page": 30
+    },
+    {
+      "level": 1,
+      "title": "1.3 The Entrepreneurial Mindset",
+      "page": 38
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 43
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 43
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 44
+    },
+    {
+      "level": 1,
+      "title": "Discussion Questions",
+      "page": 45
+    },
+    {
+      "level": 1,
+      "title": "Case Questions",
+      "page": 46
+    },
+    {
+      "level": 1,
+      "title": "Suggested Resources",
+      "page": 46
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2 The Entrepreneurial Journey and Pathways",
+      "page": 49
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 49
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 49
+    },
+    {
+      "level": 1,
+      "title": "2.1 Overview of the Entrepreneurial Journey",
+      "page": 49
+    },
+    {
+      "level": 1,
+      "title": "2.2 The Process of Becoming an Entrepreneur",
+      "page": 63
+    },
+    {
+      "level": 1,
+      "title": "2.3 Entrepreneurial Pathways",
+      "page": 79
+    },
+    {
+      "level": 1,
+      "title": "2.4 Frameworks to Inform Your Entrepreneurial Path",
+      "page": 83
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 93
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 94
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 94
+    },
+    {
+      "level": 1,
+      "title": "Discussion Questions",
+      "page": 95
+    },
+    {
+      "level": 1,
+      "title": "Case Questions",
+      "page": 96
+    },
+    {
+      "level": 1,
+      "title": "Suggested Resources",
+      "page": 96
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3 The Ethical and Social Responsibilities of Entrepreneurs",
+      "page": 99
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 99
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 99
+    },
+    {
+      "level": 1,
+      "title": "3.1 Ethical and Legal Issues in Entrepreneurship",
+      "page": 100
+    },
+    {
+      "level": 1,
+      "title": "3.2 Corporate Social Responsibility and Social Entrepreneurship",
+      "page": 111
+    },
+    {
+      "level": 1,
+      "title": "3.3 Developing a Workplace Culture of Ethical Excellence and Accountability",
+      "page": 122
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 137
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 137
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 138
+    },
+    {
+      "level": 1,
+      "title": "Discussion Questions",
+      "page": 139
+    },
+    {
+      "level": 1,
+      "title": "Case Questions",
+      "page": 140
+    },
+    {
+      "level": 1,
+      "title": "Suggested Resources",
+      "page": 142
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4 Creativity, Innovation, and Invention",
+      "page": 143
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 143
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 143
+    },
+    {
+      "level": 1,
+      "title": "4.1 Tools for Creativity and Innovation",
+      "page": 144
+    },
+    {
+      "level": 1,
+      "title": "4.2 Creativity, Innovation, and Invention: How They Differ",
+      "page": 148
+    },
+    {
+      "level": 1,
+      "title": "4.3 Developing Ideas, Innovations, and Inventions",
+      "page": 159
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 169
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 169
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 170
+    },
+    {
+      "level": 1,
+      "title": "Discussion Questions",
+      "page": 171
+    },
+    {
+      "level": 1,
+      "title": "Case Questions",
+      "page": 172
+    },
+    {
+      "level": 1,
+      "title": "Suggested Resources",
+      "page": 172
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5 Identifying Entrepreneurial Opportunity",
+      "page": 175
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 175
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 175
+    },
+    {
+      "level": 1,
+      "title": "5.1 Entrepreneurial Opportunity",
+      "page": 176
+    },
+    {
+      "level": 1,
+      "title": "5.2 Researching Potential Business Opportunities",
+      "page": 181
+    },
+    {
+      "level": 1,
+      "title": "5.3 Competitive Analysis",
+      "page": 193
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 201
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 201
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 202
+    },
+    {
+      "level": 1,
+      "title": "Discussion Questions",
+      "page": 202
+    },
+    {
+      "level": 1,
+      "title": "Case Questions",
+      "page": 203
+    },
+    {
+      "level": 1,
+      "title": "Suggested Resources",
+      "page": 203
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6 Problem Solving and Need Recognition Techniques",
+      "page": 205
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 205
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 205
+    },
+    {
+      "level": 1,
+      "title": "6.1 Problem Solving to Find Entrepreneurial Solutions",
+      "page": 206
+    },
+    {
+      "level": 1,
+      "title": "6.2 Creative Problem-Solving Process",
+      "page": 216
+    },
+    {
+      "level": 1,
+      "title": "6.3 Design Thinking",
+      "page": 223
+    },
+    {
+      "level": 1,
+      "title": "6.4 Lean Processes",
+      "page": 228
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 233
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 234
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 234
+    },
+    {
+      "level": 1,
+      "title": "Discussion Questions",
+      "page": 235
+    },
+    {
+      "level": 1,
+      "title": "Case Questions",
+      "page": 235
+    },
+    {
+      "level": 1,
+      "title": "Suggested Resources",
+      "page": 236
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7 Telling Your Entrepreneurial Story and Pitching the Idea",
+      "page": 237
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 237
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 237
+    },
+    {
+      "level": 1,
+      "title": "7.1 Clarifying Your Vision, Mission, and Goals",
+      "page": 238
+    },
+    {
+      "level": 1,
+      "title": "7.2 Sharing Your Entrepreneurial Story",
+      "page": 247
+    },
+    {
+      "level": 1,
+      "title": "7.3 Developing Pitches for Various Audiences and Goals",
+      "page": 249
+    },
+    {
+      "level": 1,
+      "title": "7.4 Protecting Your Idea and Polishing the Pitch through Feedback",
+      "page": 258
+    },
+    {
+      "level": 1,
+      "title": "7.5 Reality Check: Contests and Competitions",
+      "page": 262
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 268
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 268
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 270
+    },
+    {
+      "level": 1,
+      "title": "Discussion Questions",
+      "page": 272
+    },
+    {
+      "level": 1,
+      "title": "Case Questions",
+      "page": 273
+    },
+    {
+      "level": 1,
+      "title": "Suggested Resources",
+      "page": 274
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8 Entrepreneurial Marketing and Sales",
+      "page": 277
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 277
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 277
+    },
+    {
+      "level": 1,
+      "title": "8.1 Entrepreneurial Marketing and the Marketing Mix",
+      "page": 278
+    },
+    {
+      "level": 1,
+      "title": "8.2 Market Research, Market Opportunity Recognition, and Target Market",
+      "page": 289
+    },
+    {
+      "level": 1,
+      "title": "8.3 Marketing Techniques and Tools for Entrepreneurs",
+      "page": 300
+    },
+    {
+      "level": 1,
+      "title": "8.4 Entrepreneurial Branding",
+      "page": 307
+    },
+    {
+      "level": 1,
+      "title": "8.5 Marketing Strategy and the Marketing Plan",
+      "page": 312
+    },
+    {
+      "level": 1,
+      "title": "8.6 Sales and Customer Service",
+      "page": 316
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 321
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 323
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 324
+    },
+    {
+      "level": 1,
+      "title": "Discussion Questions",
+      "page": 324
+    },
+    {
+      "level": 1,
+      "title": "Case Questions",
+      "page": 325
+    },
+    {
+      "level": 1,
+      "title": "Suggested Resources",
+      "page": 325
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9 Entrepreneurial Finance and Accounting",
+      "page": 327
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 327
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 327
+    },
+    {
+      "level": 1,
+      "title": "9.1 Overview of Entrepreneurial Finance and Accounting Strategies",
+      "page": 328
+    },
+    {
+      "level": 1,
+      "title": "9.2 Special Funding Strategies",
+      "page": 333
+    },
+    {
+      "level": 1,
+      "title": "9.3 Accounting Basics for Entrepreneurs",
+      "page": 343
+    },
+    {
+      "level": 1,
+      "title": "9.4 Developing Startup Financial Statements and Projections",
+      "page": 346
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 354
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 355
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 356
+    },
+    {
+      "level": 1,
+      "title": "Discussion Questions",
+      "page": 356
+    },
+    {
+      "level": 1,
+      "title": "Case Questions",
+      "page": 357
+    },
+    {
+      "level": 1,
+      "title": "Suggested Resources",
+      "page": 357
+    },
+    {
+      "level": 0,
+      "title": "Chapter 10 Launch for Growth to Success",
+      "page": 359
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 359
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 359
+    },
+    {
+      "level": 1,
+      "title": "10.1 Launching the Imperfect Business: Lean Startup",
+      "page": 360
+    },
+    {
+      "level": 1,
+      "title": "10.2 Why Early Failure Can Lead to Success Later",
+      "page": 370
+    },
+    {
+      "level": 1,
+      "title": "10.3 The Challenging Truth about Business Ownership",
+      "page": 379
+    },
+    {
+      "level": 1,
+      "title": "10.4 Managing, Following, and Adjusting the Initial Plan",
+      "page": 386
+    },
+    {
+      "level": 1,
+      "title": "10.5 Growth: Signs, Pains, and Cautions",
+      "page": 391
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 400
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 400
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 401
+    },
+    {
+      "level": 1,
+      "title": "Discussion Questions",
+      "page": 402
+    },
+    {
+      "level": 1,
+      "title": "Case Questions",
+      "page": 402
+    },
+    {
+      "level": 1,
+      "title": "Suggested Resources",
+      "page": 403
+    },
+    {
+      "level": 0,
+      "title": "Chapter 11 Business Model and Plan",
+      "page": 405
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 405
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 405
+    },
+    {
+      "level": 1,
+      "title": "11.1 Avoiding the “Field of Dreams” Approach",
+      "page": 406
+    },
+    {
+      "level": 1,
+      "title": "11.2 Designing the Business Model",
+      "page": 414
+    },
+    {
+      "level": 1,
+      "title": "11.3 Conducting a Feasibility Analysis",
+      "page": 421
+    },
+    {
+      "level": 1,
+      "title": "11.4 The Business Plan",
+      "page": 425
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 445
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 446
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 446
+    },
+    {
+      "level": 1,
+      "title": "Discussion Questions",
+      "page": 449
+    },
+    {
+      "level": 1,
+      "title": "Case Questions",
+      "page": 449
+    },
+    {
+      "level": 1,
+      "title": "Suggested Resources",
+      "page": 452
+    },
+    {
+      "level": 0,
+      "title": "Chapter 12 Building Networks and Foundations",
+      "page": 453
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 453
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 453
+    },
+    {
+      "level": 1,
+      "title": "12.1 Building and Connecting to Networks",
+      "page": 454
+    },
+    {
+      "level": 1,
+      "title": "12.2 Building the Entrepreneurial Dream Team",
+      "page": 463
+    },
+    {
+      "level": 1,
+      "title": "12.3 Designing a Startup Operational Plan",
+      "page": 474
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 493
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 494
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 495
+    },
+    {
+      "level": 1,
+      "title": "Discussion Questions",
+      "page": 495
+    },
+    {
+      "level": 1,
+      "title": "Case Questions",
+      "page": 496
+    },
+    {
+      "level": 1,
+      "title": "Suggested Resources",
+      "page": 498
+    },
+    {
+      "level": 0,
+      "title": "Chapter 13 Business Structure Options: Legal, Tax, and Risk Issues",
+      "page": 501
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 501
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 501
+    },
+    {
+      "level": 1,
+      "title": "13.1 Business Structures: Overview of Legal and Tax Considerations",
+      "page": 502
+    },
+    {
+      "level": 1,
+      "title": "13.2 Corporations",
+      "page": 506
+    },
+    {
+      "level": 1,
+      "title": "13.3 Partnerships and Joint Ventures",
+      "page": 515
+    },
+    {
+      "level": 1,
+      "title": "13.4 Limited Liability Companies",
+      "page": 518
+    },
+    {
+      "level": 1,
+      "title": "13.5 Sole Proprietorships",
+      "page": 519
+    },
+    {
+      "level": 1,
+      "title": "13.6 Additional Considerations: Capital Acquisition, Business Domicile, and Technology",
+      "page": 522
+    },
+    {
+      "level": 1,
+      "title": "13.7 Mitigating and Managing Risks",
+      "page": 527
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 532
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 532
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 534
+    },
+    {
+      "level": 1,
+      "title": "Discussion Questions",
+      "page": 536
+    },
+    {
+      "level": 1,
+      "title": "Case Questions",
+      "page": 537
+    },
+    {
+      "level": 1,
+      "title": "Suggested Resources",
+      "page": 537
+    },
+    {
+      "level": 0,
+      "title": "Chapter 14 Fundamentals of Resource Planning",
+      "page": 539
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 539
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 539
+    },
+    {
+      "level": 1,
+      "title": "14.1 Types of Resources",
+      "page": 540
+    },
+    {
+      "level": 1,
+      "title": "14.2 Using the PEST Framework to Assess Resource Needs",
+      "page": 559
+    },
+    {
+      "level": 1,
+      "title": "14.3 Managing Resources over the Venture Life Cycle",
+      "page": 566
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 576
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 576
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 577
+    },
+    {
+      "level": 1,
+      "title": "Discussion Questions",
+      "page": 578
+    },
+    {
+      "level": 1,
+      "title": "Case Questions",
+      "page": 578
+    },
+    {
+      "level": 1,
+      "title": "Suggested Resources",
+      "page": 579
+    },
+    {
+      "level": 0,
+      "title": "Chapter 15 Next Steps",
+      "page": 581
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 581
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 581
+    },
+    {
+      "level": 1,
+      "title": "15.1 Launching Your Venture",
+      "page": 582
+    },
+    {
+      "level": 1,
+      "title": "15.2 Making Difficult Business Decisions in Response to Challenges",
+      "page": 589
+    },
+    {
+      "level": 1,
+      "title": "15.3 Seeking Help or Support",
+      "page": 595
+    },
+    {
+      "level": 1,
+      "title": "15.4 Now What? Serving as a Mentor, Consultant, or Champion",
+      "page": 600
+    },
+    {
+      "level": 1,
+      "title": "15.5 Reflections: Documenting the Journey",
+      "page": 602
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 606
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 606
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 607
+    },
+    {
+      "level": 1,
+      "title": "Discussion Questions",
+      "page": 609
+    },
+    {
+      "level": 1,
+      "title": "Case Questions",
+      "page": 609
+    },
+    {
+      "level": 1,
+      "title": "Suggested Resources",
+      "page": 610
+    },
+    {
+      "level": 0,
+      "title": "Appendix A Suggested Resources",
+      "page": 613
+    },
+    {
+      "level": 1,
+      "title": "Entrepreneurial and Small Business Support (General)",
+      "page": 613
+    },
+    {
+      "level": 1,
+      "title": "Entrepreneurial and Small Business Support (Specific Groups)",
+      "page": 613
+    },
+    {
+      "level": 1,
+      "title": "Vision Statement, Mission Statement, and Goal Setting",
+      "page": 613
+    },
+    {
+      "level": 1,
+      "title": "Business Models and Business Plans",
+      "page": 614
+    },
+    {
+      "level": 1,
+      "title": "Funding, Finances, and Accounting",
+      "page": 614
+    },
+    {
+      "level": 1,
+      "title": "Legal Issues in Entrepreneurship",
+      "page": 615
+    },
+    {
+      "level": 1,
+      "title": "Marketing",
+      "page": 616
+    },
+    {
+      "level": 1,
+      "title": "Pitching",
+      "page": 616
+    },
+    {
+      "level": 1,
+      "title": "Operational Resources",
+      "page": 616
+    },
+    {
+      "level": 1,
+      "title": "Research Sources for Demographic and Marketing Data",
+      "page": 616
+    },
+    {
+      "level": 1,
+      "title": "Tools for Creativity and Problem Solving",
+      "page": 617
+    },
+    {
+      "level": 1,
+      "title": "Lean Startup and Pivoting",
+      "page": 617
+    },
+    {
+      "level": 1,
+      "title": "Networking and Trade Organizations",
+      "page": 617
+    },
+    {
+      "level": 0,
+      "title": "Index",
+      "page": 619
+    }
+  ],
+  "description": "This textbook is intended for use in introductory Entrepreneurship classes at the undergraduate level. Due to the wide range of audiences and course approaches, the book is designed to be as flexible as possible. Theoretical and practical aspects are presented in a balanced manner, and specific components such as the business plan are provided in multiple formats. Entrepreneurship aims to drive students toward active participation in entrepreneurial roles, and exposes them to a wide range of companies and scenarios.",
+  "toc_source": "pdf_outline"
+}

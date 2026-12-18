@@ -1,0 +1,857 @@
+{
+  "title": "Foundations of Information Systems",
+  "slug": "foundations-information-systems",
+  "openstax_id": 870,
+  "language": "en",
+  "authors": [
+    "Dr. Mahesh S. Raisinghani",
+    "Amal Alhosban",
+    "Dax Bradley",
+    "Wade Chumney",
+    "Nicole Dhanraj",
+    "Sherita Freeman",
+    "James Gibbs",
+    "Sean Petty",
+    "Ayushi Tandon",
+    "Karen Srba",
+    "Michael MacLeod"
+  ],
+  "subjects": [
+    "Computer Science"
+  ],
+  "primary_subject": "Computer Science",
+  "k12_subjects": [],
+  "cte_pathways": [],
+  "book_state": "live",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY-NC-SA 4.0",
+  "isbn_digital": "978-1-961584-63-1",
+  "isbn_print": "978-1-711472-95-9",
+  "official_web_url": "https://openstax.org/details/books/foundations-information-systems",
+  "online_reader_url": "https://openstax.org/books/foundations-information-systems/pages/1-introduction",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/Foundations_of_Information_Systems_-_WEB_oNlbGYl.pdf",
+  "pdf_filename": "foundations-information-systems.pdf",
+  "pdf_bytes": 25619781,
+  "page_count": 497,
+  "word_count": 228402,
+  "text_paths": [
+    "books/computer-science/foundations-information-systems/text.txt"
+  ],
+  "markdown_paths": [
+    "books/computer-science/foundations-information-systems/book.md"
+  ],
+  "chapters": [
+    "Chapter 1 Fundamentals of Information Systems",
+    "Chapter 2 Data Management and Information Systems Business Strategies",
+    "Chapter 3 Database Management Systems",
+    "Chapter 4 Systems Analysis, Design, and Development",
+    "Chapter 5 Information Systems Security Risk Management",
+    "Chapter 6 Enterprise Security, Data Privacy, and Risk Management",
+    "Chapter 7 Cloud Computing and Managing the Cloud Infrastructure",
+    "Chapter 8 Data Analytics and Modeling",
+    "Chapter 9 Information Systems Project Management",
+    "Chapter 10 Emerging Technologies and Frontiers of Information Systems",
+    "Chapter 11 Global Information Systems",
+    "Chapter 12 Ethics, Sustainability, and Social Issues in Information Systems"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contents",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 11
+    },
+    {
+      "level": 1,
+      "title": "About OpenStax",
+      "page": 11
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1 Fundamentals of Information Systems",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "1.1 Introduction to Information Systems",
+      "page": 18
+    },
+    {
+      "level": 1,
+      "title": "1.2 Frameworks of Knowledge and Industry Standards",
+      "page": 29
+    },
+    {
+      "level": 1,
+      "title": "1.3 Connections between Information Systems and Information Technology",
+      "page": 36
+    },
+    {
+      "level": 1,
+      "title": "1.4 The Global Importance of Information Systems",
+      "page": 40
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 43
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 45
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 46
+    },
+    {
+      "level": 1,
+      "title": "Check Your Understanding Questions",
+      "page": 49
+    },
+    {
+      "level": 1,
+      "title": "Application Questions",
+      "page": 49
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2 Data Management and Information Systems Business Strategies",
+      "page": 51
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 51
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 51
+    },
+    {
+      "level": 1,
+      "title": "2.1 Practices and Frameworks for Data Management",
+      "page": 51
+    },
+    {
+      "level": 1,
+      "title": "2.2 Strategies to Improve the Value of Information Technology Within Organizations",
+      "page": 61
+    },
+    {
+      "level": 1,
+      "title": "2.3 Digital Business Models",
+      "page": 68
+    },
+    {
+      "level": 1,
+      "title": "2.4 Business Process Management",
+      "page": 72
+    },
+    {
+      "level": 1,
+      "title": "2.5 Digital Innovation Creation, Distribution, and Commercialization",
+      "page": 79
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 83
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 84
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 86
+    },
+    {
+      "level": 1,
+      "title": "Check Your Understanding Questions",
+      "page": 87
+    },
+    {
+      "level": 1,
+      "title": "Application Questions",
+      "page": 88
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3 Database Management Systems",
+      "page": 91
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 91
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 91
+    },
+    {
+      "level": 1,
+      "title": "3.1 Data Types, Database Management Systems, and Tools for Managing Data",
+      "page": 91
+    },
+    {
+      "level": 1,
+      "title": "3.2 Practical Applications of Database Design and Management",
+      "page": 109
+    },
+    {
+      "level": 1,
+      "title": "3.3 Mobile Database Development and Cloud Database Management Systems",
+      "page": 115
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 120
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 121
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 122
+    },
+    {
+      "level": 1,
+      "title": "Check Your Understanding Questions",
+      "page": 123
+    },
+    {
+      "level": 1,
+      "title": "Application Questions",
+      "page": 124
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4 Systems Analysis, Design, and Development",
+      "page": 125
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 125
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 125
+    },
+    {
+      "level": 1,
+      "title": "4.1 Systems Analysis and Design for Application Development",
+      "page": 125
+    },
+    {
+      "level": 1,
+      "title": "4.2 Defining the Business Problem and User Requirements",
+      "page": 138
+    },
+    {
+      "level": 1,
+      "title": "4.3 Technical Design Methodologies and Practical Applications",
+      "page": 144
+    },
+    {
+      "level": 1,
+      "title": "4.4 Designing for Mobile Devices and Other Design Considerations",
+      "page": 150
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 157
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 159
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 160
+    },
+    {
+      "level": 1,
+      "title": "Check Your Understanding Questions",
+      "page": 163
+    },
+    {
+      "level": 1,
+      "title": "Application Questions",
+      "page": 163
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5 Information Systems Security Risk Management",
+      "page": 165
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 165
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 165
+    },
+    {
+      "level": 1,
+      "title": "5.1 The Importance of Network Security",
+      "page": 165
+    },
+    {
+      "level": 1,
+      "title": "5.2 Security Technologies and Solutions",
+      "page": 178
+    },
+    {
+      "level": 1,
+      "title": "5.3 Information Security and Risk Management Strategies",
+      "page": 192
+    },
+    {
+      "level": 1,
+      "title": "5.4 Career Focus: Key Certifications",
+      "page": 202
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 210
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 213
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 214
+    },
+    {
+      "level": 1,
+      "title": "Check Your Understanding Questions",
+      "page": 217
+    },
+    {
+      "level": 1,
+      "title": "Application Questions",
+      "page": 217
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6 Enterprise Security, Data Privacy, and Risk Management",
+      "page": 219
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 219
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 219
+    },
+    {
+      "level": 1,
+      "title": "6.1 Key Concepts in Data Privacy and Data Security",
+      "page": 219
+    },
+    {
+      "level": 1,
+      "title": "6.2 Vulnerabilities and Threats in Web Applications and IoT Technology",
+      "page": 228
+    },
+    {
+      "level": 1,
+      "title": "6.3 Data Security and Privacy from a Global Perspective",
+      "page": 237
+    },
+    {
+      "level": 1,
+      "title": "6.4 Managing Enterprise Risk and Compliance",
+      "page": 244
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 255
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 256
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 257
+    },
+    {
+      "level": 1,
+      "title": "Check Your Understanding Questions",
+      "page": 260
+    },
+    {
+      "level": 1,
+      "title": "Application Questions",
+      "page": 260
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7 Cloud Computing and Managing the Cloud Infrastructure",
+      "page": 263
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 263
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 263
+    },
+    {
+      "level": 1,
+      "title": "7.1 Fundamentals of Cloud Computing",
+      "page": 264
+    },
+    {
+      "level": 1,
+      "title": "7.2 Cloud Computing Services, Pricing, and Deployment Models",
+      "page": 270
+    },
+    {
+      "level": 1,
+      "title": "7.3 Cloud Computing Technologies",
+      "page": 277
+    },
+    {
+      "level": 1,
+      "title": "7.4 Cloud-Based Industry Applications",
+      "page": 282
+    },
+    {
+      "level": 1,
+      "title": "7.5 Scientific, Industrial, and Social Implications of Cloud Computing",
+      "page": 286
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 290
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 291
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 292
+    },
+    {
+      "level": 1,
+      "title": "Check Your Understanding Questions",
+      "page": 295
+    },
+    {
+      "level": 1,
+      "title": "Application Questions",
+      "page": 296
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8 Data Analytics and Modeling",
+      "page": 297
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 297
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 297
+    },
+    {
+      "level": 1,
+      "title": "8.1 The Business Analytics Process",
+      "page": 298
+    },
+    {
+      "level": 1,
+      "title": "8.2 Foundations of Business Intelligence and Analytics",
+      "page": 306
+    },
+    {
+      "level": 1,
+      "title": "8.3 Analytics to Improve Decision-Making",
+      "page": 319
+    },
+    {
+      "level": 1,
+      "title": "8.4 Web Analytics",
+      "page": 324
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 333
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 334
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 335
+    },
+    {
+      "level": 1,
+      "title": "Check Your Understanding Questions",
+      "page": 337
+    },
+    {
+      "level": 1,
+      "title": "Application Questions",
+      "page": 337
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9 Information Systems Project Management",
+      "page": 339
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 339
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 339
+    },
+    {
+      "level": 1,
+      "title": "9.1 Foundations of Information Systems Project Management",
+      "page": 340
+    },
+    {
+      "level": 1,
+      "title": "9.2 Setting Up and Managing Projects for Success",
+      "page": 354
+    },
+    {
+      "level": 1,
+      "title": "9.3 Career Focus: Opportunities in Information Systems Project Management",
+      "page": 369
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 378
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 379
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 380
+    },
+    {
+      "level": 1,
+      "title": "Check Your Understanding Questions",
+      "page": 381
+    },
+    {
+      "level": 1,
+      "title": "Application Questions",
+      "page": 381
+    },
+    {
+      "level": 0,
+      "title": "Chapter 10 Emerging Technologies and Frontiers of Information Systems",
+      "page": 383
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 383
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 383
+    },
+    {
+      "level": 1,
+      "title": "10.1 Defining Emerging Technologies",
+      "page": 383
+    },
+    {
+      "level": 1,
+      "title": "10.2 The Evolving Frontiers of Information Systems",
+      "page": 390
+    },
+    {
+      "level": 1,
+      "title": "10.3 Societal and Global Importance of Emerging Technologies in Information Systems",
+      "page": 395
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 405
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 405
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 406
+    },
+    {
+      "level": 1,
+      "title": "Check Your Understanding Questions",
+      "page": 408
+    },
+    {
+      "level": 1,
+      "title": "Application Questions",
+      "page": 408
+    },
+    {
+      "level": 0,
+      "title": "Chapter 11 Global Information Systems",
+      "page": 409
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 409
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 409
+    },
+    {
+      "level": 1,
+      "title": "11.1 The Importance of Global Information Systems",
+      "page": 409
+    },
+    {
+      "level": 1,
+      "title": "11.2 Global Information Systems Business Models, Logistics, and Risk Management",
+      "page": 423
+    },
+    {
+      "level": 1,
+      "title": "11.3 Culture in Information Systems and Global Information Systems Teams",
+      "page": 429
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 438
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 438
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 440
+    },
+    {
+      "level": 1,
+      "title": "Check Your Understanding Questions",
+      "page": 441
+    },
+    {
+      "level": 1,
+      "title": "Application Questions",
+      "page": 442
+    },
+    {
+      "level": 0,
+      "title": "Chapter 12 Ethics, Sustainability, and Social Issues in Information Systems",
+      "page": 445
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 445
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 445
+    },
+    {
+      "level": 1,
+      "title": "12.1 Ethics, Sustainability, and Use of Information Systems",
+      "page": 446
+    },
+    {
+      "level": 1,
+      "title": "12.2 Intellectual Property",
+      "page": 460
+    },
+    {
+      "level": 1,
+      "title": "12.3 Ethics of Artificial Intelligence Development and Machine Learning",
+      "page": 470
+    },
+    {
+      "level": 1,
+      "title": "12.4 Ethics in Health Informatics",
+      "page": 475
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 480
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 481
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 482
+    },
+    {
+      "level": 1,
+      "title": "Check Your Understanding Questions",
+      "page": 484
+    },
+    {
+      "level": 1,
+      "title": "Application Questions",
+      "page": 485
+    },
+    {
+      "level": 0,
+      "title": "Answer Key",
+      "page": 487
+    },
+    {
+      "level": 1,
+      "title": "Chapter 1",
+      "page": 487
+    },
+    {
+      "level": 1,
+      "title": "Chapter 2",
+      "page": 487
+    },
+    {
+      "level": 1,
+      "title": "Chapter 3",
+      "page": 487
+    },
+    {
+      "level": 1,
+      "title": "Chapter 4",
+      "page": 487
+    },
+    {
+      "level": 1,
+      "title": "Chapter 5",
+      "page": 487
+    },
+    {
+      "level": 1,
+      "title": "Chapter 6",
+      "page": 488
+    },
+    {
+      "level": 1,
+      "title": "Chapter 7",
+      "page": 488
+    },
+    {
+      "level": 1,
+      "title": "Chapter 8",
+      "page": 488
+    },
+    {
+      "level": 1,
+      "title": "Chapter 9",
+      "page": 489
+    },
+    {
+      "level": 1,
+      "title": "Chapter 10",
+      "page": 489
+    },
+    {
+      "level": 1,
+      "title": "Chapter 11",
+      "page": 489
+    },
+    {
+      "level": 1,
+      "title": "Chapter 12",
+      "page": 489
+    },
+    {
+      "level": 0,
+      "title": "Index",
+      "page": 491
+    }
+  ],
+  "description": "Foundations of Information Systems aligns to the topics and objectives of most introductory information systems courses in computer science and information technology, as well as in other subject areas such as health and business information systems. The offering helps students understand foundational concepts including hardware, software, database management systems, and data networks. The instruction is based on the ACM/IEEE/AIS curriculum standards for information systems (IS2020) that allow institutions to use the content for the purposes of accreditation for ABET, AACSB, and ACBSP. The material focuses on developing and applying knowledge regarding the collection, processing, storage, distribution, and value of information. Students will also learn about the various interactions between information systems professionals and others in organizations, so that they understand how to collaborate with management, colleagues, customers, and suppliers.Foundations of Information Systems is",
+  "toc_source": "pdf_outline"
+}

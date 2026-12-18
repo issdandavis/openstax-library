@@ -1,0 +1,1351 @@
+{
+  "title": "Astronomy",
+  "slug": "astronomy",
+  "openstax_id": 81,
+  "language": "en",
+  "authors": [
+    "Andrew Fraknoi",
+    "David Morrison",
+    "Sidney C. Wolff",
+    "John Beck",
+    "Susan D. Benecchi",
+    "John Bochanski",
+    "Howard Bond",
+    "Jennifer Carson",
+    "Bryan Dunne",
+    "Martin Elvis",
+    "Debra Fischer",
+    "Heidi Hammel",
+    "Tori Hoehler",
+    "Douglas Ingram",
+    "Steven Kawaler",
+    "Lloyd Knox",
+    "Todd Young",
+    "Mark Krumholz",
+    "James Lowenthal",
+    "Siobahn Morgan",
+    "Daniel Perley",
+    "Claire Raftery",
+    "Deborah Scherrer",
+    "Phillip Scherrer",
+    "Sanjoy Som",
+    "Wes Tobin",
+    "William H. Waller"
+  ],
+  "subjects": [
+    "Science"
+  ],
+  "primary_subject": "Science",
+  "k12_subjects": [],
+  "cte_pathways": [],
+  "book_state": "retired",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_from_pdf": "CC BY 4.0",
+  "isbn_digital": "978-1-947172-24-1",
+  "isbn_print": "978-1-938168-28-4",
+  "official_web_url": "https://openstax.org/details/books/astronomy",
+  "online_reader_url": "https://openstax.org/books/astronomy/pages/1-introduction",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/Astronomy-OP_zItt6LJ.pdf",
+  "pdf_filename": "astronomy.pdf",
+  "pdf_bytes": 161162805,
+  "page_count": 1206,
+  "word_count": 510739,
+  "text_paths": [
+    "books/science/astronomy/text.txt"
+  ],
+  "markdown_paths": [
+    "books/science/astronomy/book.md"
+  ],
+  "chapters": [
+    "Chapter 1. Science and the Universe: A Brief Tour",
+    "Chapter 2. Observing the Sky: The Birth of Astronomy",
+    "Chapter 3. Orbits and Gravity",
+    "Chapter 4. Earth, Moon, and Sky",
+    "Chapter 5. Radiation and Spectra",
+    "Chapter 6. Astronomical Instruments",
+    "Chapter 7. Other Worlds: An Introduction to the Solar System",
+    "Chapter 8. Earth as a Planet",
+    "Chapter 9. Cratered Worlds",
+    "Chapter 10. Earthlike Planets: Venus and Mars",
+    "Chapter 11. The Giant Planets",
+    "Chapter 12. Rings, Moons, and Pluto",
+    "Chapter 13. Comets and Asteroids: Debris of the Solar System",
+    "Chapter 14. Cosmic Samples and the Origin of the Solar System",
+    "Chapter 15. The Sun: A Garden-Variety Star",
+    "Chapter 16. The Sun: A Nuclear Powerhouse",
+    "Chapter 17. Analyzing Starlight",
+    "Chapter 18. The Stars: A Celestial Census",
+    "Chapter 19. Celestial Distances",
+    "Chapter 20. Between the Stars: Gas and Dust in Space",
+    "Chapter 21. The Birth of Stars and the Discovery of Planets outside the Solar System",
+    "Chapter 22. Stars from Adolescence to Old Age",
+    "Chapter 23. The Death of Stars",
+    "Chapter 24. Black Holes and Curved Spacetime",
+    "Chapter 25. The Milky Way Galaxy",
+    "Chapter 26. Galaxies",
+    "Chapter 27. Active Galaxies, Quasars, and Supermassive Black Holes",
+    "Chapter 28. The Evolution and Distribution of Galaxies",
+    "Chapter 29. The Big Bang",
+    "Chapter 30. Life in the Universe"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 13
+    },
+    {
+      "level": 1,
+      "title": "1. About OpenStax",
+      "page": 13
+    },
+    {
+      "level": 1,
+      "title": "2. About OpenStax resources",
+      "page": 13
+    },
+    {
+      "level": 1,
+      "title": "3. About Astronomy",
+      "page": 13
+    },
+    {
+      "level": 1,
+      "title": "4. Additional resources",
+      "page": 19
+    },
+    {
+      "level": 1,
+      "title": "5. About the authors",
+      "page": 20
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1. Science and the Universe: A Brief Tour",
+      "page": 23
+    },
+    {
+      "level": 1,
+      "title": "1.1. The Nature of Astronomy*",
+      "page": 25
+    },
+    {
+      "level": 1,
+      "title": "1.2. The Nature of Science*",
+      "page": 25
+    },
+    {
+      "level": 1,
+      "title": "1.3. The Laws of Nature*",
+      "page": 27
+    },
+    {
+      "level": 1,
+      "title": "1.4. Numbers in Astronomy*",
+      "page": 27
+    },
+    {
+      "level": 1,
+      "title": "1.5. Consequences of Light Travel Time*",
+      "page": 29
+    },
+    {
+      "level": 1,
+      "title": "1.6. A Tour of the Universe*",
+      "page": 30
+    },
+    {
+      "level": 1,
+      "title": "1.7. The Universe on the Large Scale*",
+      "page": 35
+    },
+    {
+      "level": 1,
+      "title": "1.8. The Universe of the Very Small*",
+      "page": 39
+    },
+    {
+      "level": 1,
+      "title": "1.9. A Conclusion and a Beginning*",
+      "page": 40
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2. Observing the Sky: The Birth of Astronomy",
+      "page": 43
+    },
+    {
+      "level": 1,
+      "title": "2.1. The Sky Above*",
+      "page": 44
+    },
+    {
+      "level": 1,
+      "title": "2.2. Ancient Astronomy*",
+      "page": 54
+    },
+    {
+      "level": 1,
+      "title": "2.3. Astrology and Astronomy*",
+      "page": 61
+    },
+    {
+      "level": 1,
+      "title": "2.4. The Birth of Modern Astronomy*",
+      "page": 66
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 74
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3. Orbits and Gravity",
+      "page": 81
+    },
+    {
+      "level": 1,
+      "title": "3.1. The Laws of Planetary Motion*",
+      "page": 82
+    },
+    {
+      "level": 1,
+      "title": "3.2. Newton’s Great Synthesis*",
+      "page": 88
+    },
+    {
+      "level": 1,
+      "title": "3.3. Newton’s Universal Law of Gravitation*",
+      "page": 93
+    },
+    {
+      "level": 1,
+      "title": "3.4. Orbits in the Solar System*",
+      "page": 97
+    },
+    {
+      "level": 1,
+      "title": "3.5. Motions of Satellites and Spacecraft*",
+      "page": 100
+    },
+    {
+      "level": 1,
+      "title": "3.6. Gravity with More Than Two Bodies*",
+      "page": 103
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 108
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4. Earth, Moon, and Sky",
+      "page": 115
+    },
+    {
+      "level": 1,
+      "title": "4.1. Earth and Sky*",
+      "page": 116
+    },
+    {
+      "level": 1,
+      "title": "4.2. The Seasons*",
+      "page": 119
+    },
+    {
+      "level": 1,
+      "title": "4.3. Keeping Time*",
+      "page": 126
+    },
+    {
+      "level": 1,
+      "title": "4.4. The Calendar*",
+      "page": 129
+    },
+    {
+      "level": 1,
+      "title": "4.5. Phases and Motions of the Moon*",
+      "page": 132
+    },
+    {
+      "level": 1,
+      "title": "4.6. Ocean Tides and the Moon*",
+      "page": 137
+    },
+    {
+      "level": 1,
+      "title": "4.7. Eclipses of the Sun and Moon*",
+      "page": 141
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 148
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5. Radiation and Spectra",
+      "page": 157
+    },
+    {
+      "level": 1,
+      "title": "5.1. The Behavior of Light*",
+      "page": 158
+    },
+    {
+      "level": 1,
+      "title": "5.2. The Electromagnetic Spectrum*",
+      "page": 165
+    },
+    {
+      "level": 1,
+      "title": "5.3. Spectroscopy in Astronomy*",
+      "page": 173
+    },
+    {
+      "level": 1,
+      "title": "5.4. The Structure of the Atom*",
+      "page": 178
+    },
+    {
+      "level": 1,
+      "title": "5.5. Formation of Spectral Lines*",
+      "page": 184
+    },
+    {
+      "level": 1,
+      "title": "5.6. The Doppler Effect*",
+      "page": 188
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 193
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6. Astronomical Instruments",
+      "page": 201
+    },
+    {
+      "level": 1,
+      "title": "6.1. Telescopes*",
+      "page": 202
+    },
+    {
+      "level": 1,
+      "title": "6.2. Telescopes Today*",
+      "page": 208
+    },
+    {
+      "level": 1,
+      "title": "6.3. Visible-Light Detectors and Instruments*",
+      "page": 218
+    },
+    {
+      "level": 1,
+      "title": "6.4. Radio Telescopes*",
+      "page": 222
+    },
+    {
+      "level": 1,
+      "title": "6.5. Observations outside Earth’s Atmosphere*",
+      "page": 229
+    },
+    {
+      "level": 1,
+      "title": "6.6. The Future of Large Telescopes*",
+      "page": 234
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 237
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7. Other Worlds: An Introduction to the Solar System",
+      "page": 245
+    },
+    {
+      "level": 1,
+      "title": "7.1. Overview of Our Planetary System*",
+      "page": 246
+    },
+    {
+      "level": 1,
+      "title": "7.2. Composition and Structure of Planets*",
+      "page": 258
+    },
+    {
+      "level": 1,
+      "title": "7.3. Dating Planetary Surfaces*",
+      "page": 263
+    },
+    {
+      "level": 1,
+      "title": "7.4. Origin of the Solar System*",
+      "page": 266
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 270
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8. Earth as a Planet",
+      "page": 277
+    },
+    {
+      "level": 1,
+      "title": "8.1. The Global Perspective*",
+      "page": 278
+    },
+    {
+      "level": 1,
+      "title": "8.2. Earth’s Crust*",
+      "page": 282
+    },
+    {
+      "level": 1,
+      "title": "8.3. Earth’s Atmosphere*",
+      "page": 290
+    },
+    {
+      "level": 1,
+      "title": "8.4. Life, Chemical Evolution, and Climate Change*",
+      "page": 295
+    },
+    {
+      "level": 1,
+      "title": "8.5. Cosmic Influences on the Evolution of Earth*",
+      "page": 300
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 307
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9. Cratered Worlds",
+      "page": 315
+    },
+    {
+      "level": 1,
+      "title": "9.1. General Properties of the Moon*",
+      "page": 315
+    },
+    {
+      "level": 1,
+      "title": "9.2. The Lunar Surface*",
+      "page": 322
+    },
+    {
+      "level": 1,
+      "title": "9.3. Impact Craters*",
+      "page": 327
+    },
+    {
+      "level": 1,
+      "title": "9.4. The Origin of the Moon*",
+      "page": 332
+    },
+    {
+      "level": 1,
+      "title": "9.5. Mercury*",
+      "page": 333
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 341
+    },
+    {
+      "level": 0,
+      "title": "Chapter 10. Earthlike Planets: Venus and Mars",
+      "page": 347
+    },
+    {
+      "level": 1,
+      "title": "10.1. The Nearest Planets: An Overview*",
+      "page": 347
+    },
+    {
+      "level": 1,
+      "title": "10.2. The Geology of Venus*",
+      "page": 354
+    },
+    {
+      "level": 1,
+      "title": "10.3. The Massive Atmosphere of Venus*",
+      "page": 359
+    },
+    {
+      "level": 1,
+      "title": "10.4. The Geology of Mars*",
+      "page": 362
+    },
+    {
+      "level": 1,
+      "title": "10.5. Water and Life on Mars*",
+      "page": 371
+    },
+    {
+      "level": 1,
+      "title": "10.6. Divergent Planetary Evolution*",
+      "page": 383
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 385
+    },
+    {
+      "level": 0,
+      "title": "Chapter 11. The Giant Planets",
+      "page": 393
+    },
+    {
+      "level": 1,
+      "title": "11.1. Exploring the Outer Planets*",
+      "page": 393
+    },
+    {
+      "level": 1,
+      "title": "11.2. The Giant Planets*",
+      "page": 399
+    },
+    {
+      "level": 1,
+      "title": "11.3. Atmospheres of the Giant Planets*",
+      "page": 405
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 416
+    },
+    {
+      "level": 0,
+      "title": "Chapter 12. Rings, Moons, and Pluto",
+      "page": 421
+    },
+    {
+      "level": 1,
+      "title": "12.1. Ring and Moon Systems Introduced*",
+      "page": 422
+    },
+    {
+      "level": 1,
+      "title": "12.2. The Galilean Moons of Jupiter*",
+      "page": 423
+    },
+    {
+      "level": 1,
+      "title": "12.3. Titan and Triton*",
+      "page": 432
+    },
+    {
+      "level": 1,
+      "title": "12.4. Pluto and Charon*",
+      "page": 437
+    },
+    {
+      "level": 1,
+      "title": "12.5. Planetary Rings*",
+      "page": 444
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 456
+    },
+    {
+      "level": 0,
+      "title": "Chapter 13. Comets and Asteroids: Debris of the Solar System",
+      "page": 463
+    },
+    {
+      "level": 1,
+      "title": "13.1. Asteroids*",
+      "page": 464
+    },
+    {
+      "level": 1,
+      "title": "13.2. Asteroids and Planetary Defense*",
+      "page": 475
+    },
+    {
+      "level": 1,
+      "title": "13.3. The “Long-Haired” Comets*",
+      "page": 478
+    },
+    {
+      "level": 1,
+      "title": "13.4. The Origin and Fate of Comets and Related Objects*",
+      "page": 488
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 497
+    },
+    {
+      "level": 0,
+      "title": "Chapter 14. Cosmic Samples and the Origin of the Solar System",
+      "page": 505
+    },
+    {
+      "level": 1,
+      "title": "14.1. Meteors*",
+      "page": 506
+    },
+    {
+      "level": 1,
+      "title": "14.2. Meteorites: Stones from Heaven*",
+      "page": 511
+    },
+    {
+      "level": 1,
+      "title": "14.3. Formation of the Solar System*",
+      "page": 516
+    },
+    {
+      "level": 1,
+      "title": "14.4. Comparison with Other Planetary Systems*",
+      "page": 522
+    },
+    {
+      "level": 1,
+      "title": "14.5. Planetary Evolution*",
+      "page": 527
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 532
+    },
+    {
+      "level": 0,
+      "title": "Chapter 15. The Sun: A Garden-Variety Star",
+      "page": 539
+    },
+    {
+      "level": 1,
+      "title": "15.1. The Structure and Composition of the Sun*",
+      "page": 540
+    },
+    {
+      "level": 1,
+      "title": "15.2. The Solar Cycle*",
+      "page": 551
+    },
+    {
+      "level": 1,
+      "title": "15.3. Solar Activity above the Photosphere*",
+      "page": 556
+    },
+    {
+      "level": 1,
+      "title": "15.4. Space Weather*",
+      "page": 560
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 567
+    },
+    {
+      "level": 0,
+      "title": "Chapter 16. The Sun: A Nuclear Powerhouse",
+      "page": 575
+    },
+    {
+      "level": 1,
+      "title": "16.1. Sources of Sunshine: Thermal and Gravitational Energy*",
+      "page": 575
+    },
+    {
+      "level": 1,
+      "title": "16.2. Mass, Energy, and the Theory of Relativity*",
+      "page": 578
+    },
+    {
+      "level": 1,
+      "title": "16.3. The Solar Interior: Theory*",
+      "page": 588
+    },
+    {
+      "level": 1,
+      "title": "16.4. The Solar Interior: Observations*",
+      "page": 594
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 600
+    },
+    {
+      "level": 0,
+      "title": "Chapter 17. Analyzing Starlight",
+      "page": 607
+    },
+    {
+      "level": 1,
+      "title": "17.1. The Brightness of Stars*",
+      "page": 607
+    },
+    {
+      "level": 1,
+      "title": "17.2. Colors of Stars*",
+      "page": 611
+    },
+    {
+      "level": 1,
+      "title": "17.3. The Spectra of Stars (and Brown Dwarfs)*",
+      "page": 614
+    },
+    {
+      "level": 1,
+      "title": "17.4. Using Spectra to Measure Stellar Radius, Composition, and Motion*",
+      "page": 621
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 630
+    },
+    {
+      "level": 0,
+      "title": "Chapter 18. The Stars: A Celestial Census",
+      "page": 637
+    },
+    {
+      "level": 1,
+      "title": "18.1. A Stellar Census*",
+      "page": 637
+    },
+    {
+      "level": 1,
+      "title": "18.2. Measuring Stellar Masses*",
+      "page": 641
+    },
+    {
+      "level": 1,
+      "title": "18.3. Diameters of Stars*",
+      "page": 648
+    },
+    {
+      "level": 1,
+      "title": "18.4. The H–R Diagram*",
+      "page": 653
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 663
+    },
+    {
+      "level": 0,
+      "title": "Chapter 19. Celestial Distances",
+      "page": 671
+    },
+    {
+      "level": 1,
+      "title": "19.1. Fundamental Units of Distance*",
+      "page": 671
+    },
+    {
+      "level": 1,
+      "title": "19.2. Surveying the Stars*",
+      "page": 675
+    },
+    {
+      "level": 1,
+      "title": "19.3. Variable Stars: One Key to Cosmic Distances*",
+      "page": 684
+    },
+    {
+      "level": 1,
+      "title": "19.4. The H–R Diagram and Cosmic Distances*",
+      "page": 691
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 695
+    },
+    {
+      "level": 0,
+      "title": "Chapter 20. Between the Stars: Gas and Dust in Space",
+      "page": 703
+    },
+    {
+      "level": 1,
+      "title": "20.1. The Interstellar Medium*",
+      "page": 704
+    },
+    {
+      "level": 1,
+      "title": "20.2. Interstellar Gas*",
+      "page": 708
+    },
+    {
+      "level": 1,
+      "title": "20.3. Cosmic Dust*",
+      "page": 716
+    },
+    {
+      "level": 1,
+      "title": "20.4. Cosmic Rays*",
+      "page": 723
+    },
+    {
+      "level": 1,
+      "title": "20.5. The Life Cycle of Cosmic Material*",
+      "page": 726
+    },
+    {
+      "level": 1,
+      "title": "20.6. Interstellar Matter around the Sun*",
+      "page": 728
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 731
+    },
+    {
+      "level": 0,
+      "title": "Chapter 21. The Birth of Stars and the Discovery of Planets outside the Solar System",
+      "page": 739
+    },
+    {
+      "level": 1,
+      "title": "21.1. Star Formation*",
+      "page": 740
+    },
+    {
+      "level": 1,
+      "title": "21.2. The H–R Diagram and the Study of Stellar Evolution*",
+      "page": 749
+    },
+    {
+      "level": 1,
+      "title": "21.3. Evidence That Planets Form around Other Stars*",
+      "page": 752
+    },
+    {
+      "level": 1,
+      "title": "21.4. Planets beyond the Solar System: Search and Discovery*",
+      "page": 756
+    },
+    {
+      "level": 1,
+      "title": "21.5. Exoplanets Everywhere: What We Are Learning*",
+      "page": 765
+    },
+    {
+      "level": 1,
+      "title": "21.6. New Perspectives on Planet Formation*",
+      "page": 771
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 775
+    },
+    {
+      "level": 0,
+      "title": "Chapter 22. Stars from Adolescence to Old Age",
+      "page": 783
+    },
+    {
+      "level": 1,
+      "title": "22.1. Evolution from the Main Sequence to Red Giants*",
+      "page": 784
+    },
+    {
+      "level": 1,
+      "title": "22.2. Star Clusters*",
+      "page": 790
+    },
+    {
+      "level": 1,
+      "title": "22.3. Checking Out the Theory*",
+      "page": 794
+    },
+    {
+      "level": 1,
+      "title": "22.4. Further Evolution of Stars*",
+      "page": 801
+    },
+    {
+      "level": 1,
+      "title": "22.5. The Evolution of More Massive Stars*",
+      "page": 810
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 814
+    },
+    {
+      "level": 0,
+      "title": "Chapter 23. The Death of Stars",
+      "page": 821
+    },
+    {
+      "level": 1,
+      "title": "23.1. The Death of Low-Mass Stars*",
+      "page": 822
+    },
+    {
+      "level": 1,
+      "title": "23.2. Evolution of Massive Stars: An Explosive Finish*",
+      "page": 827
+    },
+    {
+      "level": 1,
+      "title": "23.3. Supernova Observations*",
+      "page": 834
+    },
+    {
+      "level": 1,
+      "title": "23.4. Pulsars and the Discovery of Neutron Stars*",
+      "page": 842
+    },
+    {
+      "level": 1,
+      "title": "23.5. The Evolution of Binary Star Systems*",
+      "page": 848
+    },
+    {
+      "level": 1,
+      "title": "23.6. The Mystery of the Gamma-Ray Bursts*",
+      "page": 851
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 860
+    },
+    {
+      "level": 0,
+      "title": "Chapter 24. Black Holes and Curved Spacetime",
+      "page": 869
+    },
+    {
+      "level": 1,
+      "title": "24.1. Introducing General Relativity*",
+      "page": 869
+    },
+    {
+      "level": 1,
+      "title": "24.2. Spacetime and Gravity*",
+      "page": 875
+    },
+    {
+      "level": 1,
+      "title": "24.3. Tests of General Relativity*",
+      "page": 878
+    },
+    {
+      "level": 1,
+      "title": "24.4. Time in General Relativity*",
+      "page": 881
+    },
+    {
+      "level": 1,
+      "title": "24.5. Black Holes*",
+      "page": 883
+    },
+    {
+      "level": 1,
+      "title": "24.6. Evidence for Black Holes*",
+      "page": 891
+    },
+    {
+      "level": 1,
+      "title": "24.7. Gravitational Wave Astronomy*",
+      "page": 894
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 900
+    },
+    {
+      "level": 0,
+      "title": "Chapter 25. The Milky Way Galaxy",
+      "page": 907
+    },
+    {
+      "level": 1,
+      "title": "25.1. The Architecture of the Galaxy*",
+      "page": 908
+    },
+    {
+      "level": 1,
+      "title": "25.2. Spiral Structure*",
+      "page": 917
+    },
+    {
+      "level": 1,
+      "title": "25.3. The Mass of the Galaxy*",
+      "page": 921
+    },
+    {
+      "level": 1,
+      "title": "25.4. The Center of the Galaxy*",
+      "page": 923
+    },
+    {
+      "level": 1,
+      "title": "25.5. Stellar Populations in the Galaxy*",
+      "page": 930
+    },
+    {
+      "level": 1,
+      "title": "25.6. The Formation of the Galaxy*",
+      "page": 933
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 939
+    },
+    {
+      "level": 0,
+      "title": "Chapter 26. Galaxies",
+      "page": 947
+    },
+    {
+      "level": 1,
+      "title": "26.1. The Discovery of Galaxies*",
+      "page": 948
+    },
+    {
+      "level": 1,
+      "title": "26.2. Types of Galaxies*",
+      "page": 951
+    },
+    {
+      "level": 1,
+      "title": "26.3. Properties of Galaxies*",
+      "page": 957
+    },
+    {
+      "level": 1,
+      "title": "26.4. The Extragalactic Distance Scale*",
+      "page": 960
+    },
+    {
+      "level": 1,
+      "title": "26.5. The Expanding Universe*",
+      "page": 963
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 971
+    },
+    {
+      "level": 0,
+      "title": "Chapter 27. Active Galaxies, Quasars, and Supermassive Black Holes",
+      "page": 977
+    },
+    {
+      "level": 1,
+      "title": "27.1. Quasars*",
+      "page": 977
+    },
+    {
+      "level": 1,
+      "title": "27.2. Supermassive Black Holes: What Quasars Really Are*",
+      "page": 985
+    },
+    {
+      "level": 1,
+      "title": "27.3. Quasars as Probes of Evolution in the Universe*",
+      "page": 993
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 1000
+    },
+    {
+      "level": 0,
+      "title": "Chapter 28. The Evolution and Distribution of Galaxies",
+      "page": 1007
+    },
+    {
+      "level": 1,
+      "title": "28.1. Observations of Distant Galaxies*",
+      "page": 1008
+    },
+    {
+      "level": 1,
+      "title": "28.2. Galaxy Mergers and Active Galactic Nuclei*",
+      "page": 1015
+    },
+    {
+      "level": 1,
+      "title": "28.3. The Distribution of Galaxies in Space*",
+      "page": 1022
+    },
+    {
+      "level": 1,
+      "title": "28.4. The Challenge of Dark Matter*",
+      "page": 1036
+    },
+    {
+      "level": 1,
+      "title": "28.5. The Formation and Evolution of Galaxies and Structure in the Universe*",
+      "page": 1043
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 1050
+    },
+    {
+      "level": 0,
+      "title": "Chapter 29. The Big Bang",
+      "page": 1059
+    },
+    {
+      "level": 1,
+      "title": "29.1. The Age of the Universe*",
+      "page": 1060
+    },
+    {
+      "level": 1,
+      "title": "29.2. A Model of the Universe*",
+      "page": 1067
+    },
+    {
+      "level": 1,
+      "title": "29.3. The Beginning of the Universe*",
+      "page": 1076
+    },
+    {
+      "level": 1,
+      "title": "29.4. The Cosmic Microwave Background*",
+      "page": 1082
+    },
+    {
+      "level": 1,
+      "title": "29.5. What Is the Universe Really Made Of?*",
+      "page": 1090
+    },
+    {
+      "level": 1,
+      "title": "29.6. The Inflationary Universe*",
+      "page": 1096
+    },
+    {
+      "level": 1,
+      "title": "29.7. The Anthropic Principle*",
+      "page": 1101
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 1104
+    },
+    {
+      "level": 0,
+      "title": "Chapter 30. Life in the Universe",
+      "page": 1113
+    },
+    {
+      "level": 1,
+      "title": "30.1. The Cosmic Context for Life*",
+      "page": 1114
+    },
+    {
+      "level": 1,
+      "title": "30.2. Astrobiology*",
+      "page": 1117
+    },
+    {
+      "level": 1,
+      "title": "30.3. Searching for Life beyond Earth*",
+      "page": 1126
+    },
+    {
+      "level": 1,
+      "title": "30.4. The Search for Extraterrestrial Intelligence*",
+      "page": 1135
+    },
+    {
+      "level": 1,
+      "title": "Glossary",
+      "page": 1146
+    },
+    {
+      "level": 0,
+      "title": "Appendix A. How to Study for an Introductory Astronomy Class*",
+      "page": 1153
+    },
+    {
+      "level": 0,
+      "title": "Appendix B. Astronomy Websites, Images, and Apps*",
+      "page": 1155
+    },
+    {
+      "level": 1,
+      "title": "B.1. Websites for Exploring Astronomy in General",
+      "page": 1155
+    },
+    {
+      "level": 1,
+      "title": "B.2. Selected Websites for Viewing and Downloading Astronomical Images",
+      "page": 1158
+    },
+    {
+      "level": 1,
+      "title": "B.3. Astronomy Apps for Smartphones and Tablets",
+      "page": 1159
+    },
+    {
+      "level": 0,
+      "title": "Appendix C. Scientific Notation*",
+      "page": 1161
+    },
+    {
+      "level": 1,
+      "title": "C.1. Writing Large Numbers",
+      "page": 1161
+    },
+    {
+      "level": 1,
+      "title": "C.2. Writing Small Numbers",
+      "page": 1161
+    },
+    {
+      "level": 1,
+      "title": "C.3. Multiplication and Division",
+      "page": 1162
+    },
+    {
+      "level": 1,
+      "title": "C.4. Exercises",
+      "page": 1162
+    },
+    {
+      "level": 1,
+      "title": "C.5. Answers",
+      "page": 1163
+    },
+    {
+      "level": 0,
+      "title": "Appendix D. Units Used in Science*",
+      "page": 1165
+    },
+    {
+      "level": 1,
+      "title": "D.1. Length",
+      "page": 1165
+    },
+    {
+      "level": 1,
+      "title": "D.2. Mass",
+      "page": 1165
+    },
+    {
+      "level": 1,
+      "title": "D.3. Temperature",
+      "page": 1166
+    },
+    {
+      "level": 0,
+      "title": "Appendix E. Some Useful Constants for Astronomy*",
+      "page": 1167
+    },
+    {
+      "level": 0,
+      "title": "Appendix F. Physical and Orbital Data for the Planets*",
+      "page": 1169
+    },
+    {
+      "level": 0,
+      "title": "Appendix G. Selected Moons of the Planets*",
+      "page": 1171
+    },
+    {
+      "level": 0,
+      "title": "Appendix H. Future Total Eclipses*",
+      "page": 1175
+    },
+    {
+      "level": 1,
+      "title": "H.1. Future Total Solar Eclipses",
+      "page": 1175
+    },
+    {
+      "level": 1,
+      "title": "H.2. Future Total Lunar Eclipses",
+      "page": 1176
+    },
+    {
+      "level": 1,
+      "title": "H.3. Additional Resources",
+      "page": 1176
+    },
+    {
+      "level": 0,
+      "title": "Appendix I. The Nearest Stars, Brown Dwarfs, and White Dwarfs*",
+      "page": 1179
+    },
+    {
+      "level": 0,
+      "title": "Appendix J. The Brightest Twenty Stars*",
+      "page": 1183
+    },
+    {
+      "level": 0,
+      "title": "Appendix K. The Chemical Elements*",
+      "page": 1185
+    },
+    {
+      "level": 0,
+      "title": "Appendix L. The Constellations*",
+      "page": 1191
+    },
+    {
+      "level": 0,
+      "title": "Appendix M. Star Chart and Sky Event Resources*",
+      "page": 1197
+    },
+    {
+      "level": 1,
+      "title": "M.1. Star Charts",
+      "page": 1197
+    },
+    {
+      "level": 1,
+      "title": "M.2. Calendars of Night Sky Events",
+      "page": 1197
+    },
+    {
+      "level": 1,
+      "title": "Index",
+      "page": 1199
+    },
+    {
+      "level": 0,
+      "title": "Blank Page",
+      "page": null
+    }
+  ],
+  "description": "Astronomy is designed to meet the scope and sequence requirements of one- or two-semester introductory astronomy courses. The book begins with relevant scientific fundamentals and progresses through an exploration of the solar system, stars, galaxies, and cosmology. The Astronomy textbook builds student understanding through the use of relevant analogies, clear and non-technical explanations, and rich illustrations. Mathematics is included in a flexible manner to meet the needs of individual instructors.",
+  "toc_source": "pdf_outline"
+}

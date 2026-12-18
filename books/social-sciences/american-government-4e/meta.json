@@ -1,0 +1,1394 @@
+{
+  "title": "American Government 4e",
+  "slug": "american-government-4e",
+  "openstax_id": 931,
+  "language": "en",
+  "authors": [
+    "Glen Krutz",
+    "Sylvie Waskiewicz, PhD",
+    "Prosper Bernard, Jr.",
+    "Jennifer Danley-Scott",
+    "Ann Kordas",
+    "Christopher Lawrence",
+    "Tonya Neaves",
+    "Adam Newmark",
+    "Brooks D. Simpson",
+    "Joel Webb",
+    "Abram Trosky",
+    "Shawn Williams",
+    "Rhonda Wrzenski"
+  ],
+  "subjects": [
+    "Social Sciences"
+  ],
+  "primary_subject": "Social Sciences",
+  "k12_subjects": [
+    {
+      "category": "Social Studies",
+      "name": "American Government"
+    },
+    {
+      "category": "Social Studies",
+      "name": "Social Studies"
+    },
+    {
+      "category": "Career and Technical Education",
+      "name": "Career & Technical Education"
+    }
+  ],
+  "cte_pathways": [
+    "Career & Technical Education"
+  ],
+  "book_state": "live",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY-NC-SA 4.0",
+  "isbn_digital": "978-1-961584-79-2",
+  "isbn_print": "979-8-385190-66-9",
+  "official_web_url": "https://openstax.org/details/books/american-government-4e",
+  "online_reader_url": "https://openstax.org/books/american-government-4e/pages/1-introduction",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/American_Government_4e_-_WEB_eM2Tuqh.pdf",
+  "pdf_filename": "american-government-4e.pdf",
+  "pdf_bytes": 155034953,
+  "page_count": 737,
+  "word_count": 362732,
+  "text_paths": [
+    "books/social-sciences/american-government-4e/text.txt"
+  ],
+  "markdown_paths": [
+    "books/social-sciences/american-government-4e/book.md"
+  ],
+  "chapters": [
+    "Chapter 1 American Government and Civic Engagement",
+    "Chapter 2 The Constitution and Its Origins",
+    "Chapter 3 American Federalism",
+    "Chapter 4 Civil Liberties",
+    "Chapter 5 Civil Rights",
+    "Chapter 6 The Politics of Public Opinion",
+    "Chapter 7 Voting and Elections",
+    "Chapter 8 The Media",
+    "Chapter 9 Political Parties",
+    "Chapter 10 Interest Groups and Lobbying",
+    "Chapter 11 Congress",
+    "Chapter 12 The Presidency",
+    "Chapter 13 The Courts",
+    "Chapter 14 State and Local Government",
+    "Chapter 15 The Bureaucracy",
+    "Chapter 16 Domestic Policy",
+    "Chapter 17 Foreign Policy"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contents",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 13
+    },
+    {
+      "level": 1,
+      "title": "About OpenStax",
+      "page": 13
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1 American Government and Civic Engagement",
+      "page": 19
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 19
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 19
+    },
+    {
+      "level": 1,
+      "title": "1.1 What is Government?",
+      "page": 20
+    },
+    {
+      "level": 1,
+      "title": "1.2 Who Governs? Elitism, Pluralism, and Tradeoffs",
+      "page": 26
+    },
+    {
+      "level": 1,
+      "title": "1.3 Engagement in a Democracy",
+      "page": 30
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 39
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 39
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 40
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 41
+    },
+    {
+      "level": 1,
+      "title": "Suggestions for Further Study",
+      "page": 41
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2 The Constitution and Its Origins",
+      "page": 43
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 43
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 43
+    },
+    {
+      "level": 1,
+      "title": "2.1 The Pre-Revolutionary Period and the Roots of the American Political Tradition",
+      "page": 44
+    },
+    {
+      "level": 1,
+      "title": "2.2 The Articles of Confederation",
+      "page": 49
+    },
+    {
+      "level": 1,
+      "title": "2.3 The Development of the Constitution",
+      "page": 52
+    },
+    {
+      "level": 1,
+      "title": "2.4 The Ratification of the Constitution",
+      "page": 59
+    },
+    {
+      "level": 1,
+      "title": "2.5 Constitutional Change",
+      "page": 65
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 71
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 71
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 73
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 74
+    },
+    {
+      "level": 1,
+      "title": "Suggestions for Further Study",
+      "page": 74
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3 American Federalism",
+      "page": 77
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 77
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 77
+    },
+    {
+      "level": 1,
+      "title": "3.1 The Division of Powers",
+      "page": 78
+    },
+    {
+      "level": 1,
+      "title": "3.2 The Evolution of American Federalism",
+      "page": 87
+    },
+    {
+      "level": 1,
+      "title": "3.3 Intergovernmental Relationships",
+      "page": 94
+    },
+    {
+      "level": 1,
+      "title": "3.4 Competitive Federalism Today",
+      "page": 99
+    },
+    {
+      "level": 1,
+      "title": "3.5 Advantages and Disadvantages of Federalism",
+      "page": 103
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 107
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 107
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 108
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 110
+    },
+    {
+      "level": 1,
+      "title": "Suggestions for Further Study",
+      "page": 110
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4 Civil Liberties",
+      "page": 113
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 113
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 113
+    },
+    {
+      "level": 1,
+      "title": "4.1 What Are Civil Liberties?",
+      "page": 114
+    },
+    {
+      "level": 1,
+      "title": "4.2 Securing Basic Freedoms",
+      "page": 120
+    },
+    {
+      "level": 1,
+      "title": "4.3 The Rights of Suspects",
+      "page": 135
+    },
+    {
+      "level": 1,
+      "title": "4.4 Interpreting the Bill of Rights",
+      "page": 142
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 150
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 151
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 151
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 153
+    },
+    {
+      "level": 1,
+      "title": "Suggestions for Further Study",
+      "page": 154
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5 Civil Rights",
+      "page": 155
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 155
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 155
+    },
+    {
+      "level": 1,
+      "title": "5.1 What Are Civil Rights and How Do We Identify Them?",
+      "page": 156
+    },
+    {
+      "level": 1,
+      "title": "5.2 The African American Struggle for Equality",
+      "page": 160
+    },
+    {
+      "level": 1,
+      "title": "5.3 The Fight for Women’s Rights",
+      "page": 170
+    },
+    {
+      "level": 1,
+      "title": "5.4 Civil Rights for Indigenous Groups: Native Americans, Alaskans, and Hawaiians",
+      "page": 176
+    },
+    {
+      "level": 1,
+      "title": "5.5 Equal Protection for Other Groups",
+      "page": 181
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 192
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 193
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 194
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 196
+    },
+    {
+      "level": 1,
+      "title": "Suggestions for Further Study",
+      "page": 196
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6 The Politics of Public Opinion",
+      "page": 199
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 199
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 199
+    },
+    {
+      "level": 1,
+      "title": "6.1 The Nature of Public Opinion",
+      "page": 200
+    },
+    {
+      "level": 1,
+      "title": "6.2 How Is Public Opinion Measured?",
+      "page": 208
+    },
+    {
+      "level": 1,
+      "title": "6.3 What Does the Public Think?",
+      "page": 216
+    },
+    {
+      "level": 1,
+      "title": "6.4 The Effects of Public Opinion",
+      "page": 225
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 232
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 232
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 233
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 235
+    },
+    {
+      "level": 1,
+      "title": "Suggestions for Further Study",
+      "page": 235
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7 Voting and Elections",
+      "page": 237
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 237
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 237
+    },
+    {
+      "level": 1,
+      "title": "7.1 Voter Registration",
+      "page": 238
+    },
+    {
+      "level": 1,
+      "title": "7.2 Voter Turnout",
+      "page": 242
+    },
+    {
+      "level": 1,
+      "title": "7.3 Elections",
+      "page": 250
+    },
+    {
+      "level": 1,
+      "title": "7.4 Campaigns and Voting",
+      "page": 261
+    },
+    {
+      "level": 1,
+      "title": "7.5 Direct Democracy",
+      "page": 268
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 273
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 273
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 275
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 277
+    },
+    {
+      "level": 1,
+      "title": "Suggestions for Further Study",
+      "page": 277
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8 The Media",
+      "page": 279
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 279
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 279
+    },
+    {
+      "level": 1,
+      "title": "8.1 What Is the Media?",
+      "page": 280
+    },
+    {
+      "level": 1,
+      "title": "8.2 The Evolution of the Media",
+      "page": 287
+    },
+    {
+      "level": 1,
+      "title": "8.3 Regulating the Media",
+      "page": 295
+    },
+    {
+      "level": 1,
+      "title": "8.4 The Impact of the Media",
+      "page": 304
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 312
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 312
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 313
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 315
+    },
+    {
+      "level": 1,
+      "title": "Suggestions for Further Study",
+      "page": 316
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9 Political Parties",
+      "page": 317
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 317
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 317
+    },
+    {
+      "level": 1,
+      "title": "9.1 What Are Parties and How Did They Form?",
+      "page": 318
+    },
+    {
+      "level": 1,
+      "title": "9.2 The Two-Party System",
+      "page": 324
+    },
+    {
+      "level": 1,
+      "title": "9.3 The Shape of Modern Political Parties",
+      "page": 331
+    },
+    {
+      "level": 1,
+      "title": "9.4 Divided Government and Partisan Polarization",
+      "page": 339
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 349
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 349
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 350
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 351
+    },
+    {
+      "level": 1,
+      "title": "Suggestions for Further Study",
+      "page": 351
+    },
+    {
+      "level": 0,
+      "title": "Chapter 10 Interest Groups and Lobbying",
+      "page": 353
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 353
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 353
+    },
+    {
+      "level": 1,
+      "title": "10.1 Interest Groups Defined",
+      "page": 354
+    },
+    {
+      "level": 1,
+      "title": "10.2 Collective Action and Interest Group Formation",
+      "page": 359
+    },
+    {
+      "level": 1,
+      "title": "10.3 Interest Groups as Political Participation",
+      "page": 364
+    },
+    {
+      "level": 1,
+      "title": "10.4 Pathways of Interest Group Influence",
+      "page": 373
+    },
+    {
+      "level": 1,
+      "title": "10.5 Free Speech and the Regulation of Interest Groups",
+      "page": 376
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 381
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 382
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 383
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 384
+    },
+    {
+      "level": 1,
+      "title": "Suggestions for Further Study",
+      "page": 385
+    },
+    {
+      "level": 0,
+      "title": "Chapter 11 Congress",
+      "page": 387
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 387
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 387
+    },
+    {
+      "level": 1,
+      "title": "11.1 The Institutional Design of Congress",
+      "page": 388
+    },
+    {
+      "level": 1,
+      "title": "11.2 Congressional Elections",
+      "page": 397
+    },
+    {
+      "level": 1,
+      "title": "11.3 Congressional Representation",
+      "page": 403
+    },
+    {
+      "level": 1,
+      "title": "11.4 House and Senate Organizations",
+      "page": 411
+    },
+    {
+      "level": 1,
+      "title": "11.5 The Legislative Process",
+      "page": 416
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 421
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 422
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 423
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 425
+    },
+    {
+      "level": 1,
+      "title": "Suggestions for Further Study",
+      "page": 425
+    },
+    {
+      "level": 0,
+      "title": "Chapter 12 The Presidency",
+      "page": 427
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 427
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 427
+    },
+    {
+      "level": 1,
+      "title": "12.1 The Design and Evolution of the Presidency",
+      "page": 428
+    },
+    {
+      "level": 1,
+      "title": "12.2 The Presidential Election Process",
+      "page": 435
+    },
+    {
+      "level": 1,
+      "title": "12.3 Organizing to Govern",
+      "page": 439
+    },
+    {
+      "level": 1,
+      "title": "12.4 The Public Presidency",
+      "page": 446
+    },
+    {
+      "level": 1,
+      "title": "12.5 Presidential Governance: Direct Presidential Action",
+      "page": 451
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 459
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 459
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 460
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 462
+    },
+    {
+      "level": 1,
+      "title": "Suggestions for Further Study",
+      "page": 462
+    },
+    {
+      "level": 0,
+      "title": "Chapter 13 The Courts",
+      "page": 463
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 463
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 463
+    },
+    {
+      "level": 1,
+      "title": "13.1 Guardians of the Constitution and Individual Rights",
+      "page": 464
+    },
+    {
+      "level": 1,
+      "title": "13.2 The Dual Court System",
+      "page": 470
+    },
+    {
+      "level": 1,
+      "title": "13.3 The Federal Court System",
+      "page": 475
+    },
+    {
+      "level": 1,
+      "title": "13.4 The Supreme Court",
+      "page": 480
+    },
+    {
+      "level": 1,
+      "title": "13.5 Judicial Decision-Making and Implementation by the Supreme Court",
+      "page": 485
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 490
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 491
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 492
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 494
+    },
+    {
+      "level": 1,
+      "title": "Suggestions for Further Study",
+      "page": 494
+    },
+    {
+      "level": 0,
+      "title": "Chapter 14 State and Local Government",
+      "page": 497
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 497
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 497
+    },
+    {
+      "level": 1,
+      "title": "14.1 State Power and Delegation",
+      "page": 498
+    },
+    {
+      "level": 1,
+      "title": "14.2 State Political Culture",
+      "page": 505
+    },
+    {
+      "level": 1,
+      "title": "14.3 Governors and State Legislatures",
+      "page": 510
+    },
+    {
+      "level": 1,
+      "title": "14.4 State Legislative Term Limits",
+      "page": 521
+    },
+    {
+      "level": 1,
+      "title": "14.5 County and City Government",
+      "page": 524
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 527
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 527
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 528
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 530
+    },
+    {
+      "level": 1,
+      "title": "Suggestions for Further Study",
+      "page": 531
+    },
+    {
+      "level": 0,
+      "title": "Chapter 15 The Bureaucracy",
+      "page": 533
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 533
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 533
+    },
+    {
+      "level": 1,
+      "title": "15.1 Bureaucracy and the Evolution of Public Administration",
+      "page": 534
+    },
+    {
+      "level": 1,
+      "title": "15.2 Toward a Merit-Based Civil Service",
+      "page": 540
+    },
+    {
+      "level": 1,
+      "title": "15.3 Understanding Bureaucracies and their Types",
+      "page": 544
+    },
+    {
+      "level": 1,
+      "title": "15.4 Controlling the Bureaucracy",
+      "page": 551
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 560
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 560
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 561
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 562
+    },
+    {
+      "level": 1,
+      "title": "Suggestions for Further Study",
+      "page": 562
+    },
+    {
+      "level": 0,
+      "title": "Chapter 16 Domestic Policy",
+      "page": 565
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 565
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 565
+    },
+    {
+      "level": 1,
+      "title": "16.1 What Is Public Policy?",
+      "page": 566
+    },
+    {
+      "level": 1,
+      "title": "16.2 Categorizing Public Policy",
+      "page": 569
+    },
+    {
+      "level": 1,
+      "title": "16.3 Policy Arenas",
+      "page": 575
+    },
+    {
+      "level": 1,
+      "title": "16.4 Policymakers",
+      "page": 579
+    },
+    {
+      "level": 1,
+      "title": "16.5 Budgeting and Tax Policy",
+      "page": 584
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 592
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 592
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 594
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 595
+    },
+    {
+      "level": 1,
+      "title": "Suggestions for Further Study",
+      "page": 595
+    },
+    {
+      "level": 0,
+      "title": "Chapter 17 Foreign Policy",
+      "page": 597
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 597
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 597
+    },
+    {
+      "level": 1,
+      "title": "17.1 Defining Foreign Policy",
+      "page": 598
+    },
+    {
+      "level": 1,
+      "title": "17.2 Foreign Policy Instruments",
+      "page": 606
+    },
+    {
+      "level": 1,
+      "title": "17.3 Institutional Relations in Foreign Policy",
+      "page": 612
+    },
+    {
+      "level": 1,
+      "title": "17.4 Approaches to Foreign Policy",
+      "page": 618
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 624
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 624
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 625
+    },
+    {
+      "level": 1,
+      "title": "Critical Thinking Questions",
+      "page": 627
+    },
+    {
+      "level": 1,
+      "title": "Suggestions for Further Study",
+      "page": 627
+    },
+    {
+      "level": 0,
+      "title": "Appendix A Declaration of Independence",
+      "page": 629
+    },
+    {
+      "level": 0,
+      "title": "Appendix B The Constitution of the United States",
+      "page": 635
+    },
+    {
+      "level": 1,
+      "title": "Constitutional Amendments",
+      "page": 643
+    },
+    {
+      "level": 0,
+      "title": "Appendix C Federalist Papers #10 and #51",
+      "page": 651
+    },
+    {
+      "level": 1,
+      "title": "Federalist Paper #10: The Union as a Safeguard Against Domestic Faction and Insurrection",
+      "page": 651
+    },
+    {
+      "level": 1,
+      "title": "Federalist Paper #51: The Structure of the Government Must Furnish the Proper Checks and Balances Between the Different Departments",
+      "page": 655
+    },
+    {
+      "level": 0,
+      "title": "Appendix D Electoral College Map",
+      "page": 659
+    },
+    {
+      "level": 0,
+      "title": "Appendix E Selected Supreme Court Cases",
+      "page": 661
+    },
+    {
+      "level": 1,
+      "title": "Selected Supreme Court Cases (by date)",
+      "page": 665
+    },
+    {
+      "level": 0,
+      "title": "Answer Key",
+      "page": 667
+    },
+    {
+      "level": 1,
+      "title": "Chapter 1",
+      "page": 667
+    },
+    {
+      "level": 1,
+      "title": "Chapter 2",
+      "page": 667
+    },
+    {
+      "level": 1,
+      "title": "Chapter 3",
+      "page": 667
+    },
+    {
+      "level": 1,
+      "title": "Chapter 4",
+      "page": 667
+    },
+    {
+      "level": 1,
+      "title": "Chapter 5",
+      "page": 668
+    },
+    {
+      "level": 1,
+      "title": "Chapter 6",
+      "page": 668
+    },
+    {
+      "level": 1,
+      "title": "Chapter 7",
+      "page": 668
+    },
+    {
+      "level": 1,
+      "title": "Chapter 8",
+      "page": 668
+    },
+    {
+      "level": 1,
+      "title": "Chapter 9",
+      "page": 668
+    },
+    {
+      "level": 1,
+      "title": "Chapter 10",
+      "page": 669
+    },
+    {
+      "level": 1,
+      "title": "Chapter 11",
+      "page": 669
+    },
+    {
+      "level": 1,
+      "title": "Chapter 12",
+      "page": 669
+    },
+    {
+      "level": 1,
+      "title": "Chapter 13",
+      "page": 669
+    },
+    {
+      "level": 1,
+      "title": "Chapter 14",
+      "page": 670
+    },
+    {
+      "level": 1,
+      "title": "Chapter 15",
+      "page": 670
+    },
+    {
+      "level": 1,
+      "title": "Chapter 16",
+      "page": 670
+    },
+    {
+      "level": 1,
+      "title": "Chapter 17",
+      "page": 670
+    },
+    {
+      "level": 0,
+      "title": "References",
+      "page": 671
+    },
+    {
+      "level": 1,
+      "title": "American Government and Civic Engagement",
+      "page": 671
+    },
+    {
+      "level": 1,
+      "title": "The Constitution and Its Origins",
+      "page": 673
+    },
+    {
+      "level": 1,
+      "title": "American Federalism",
+      "page": 673
+    },
+    {
+      "level": 1,
+      "title": "Civil Liberties",
+      "page": 677
+    },
+    {
+      "level": 1,
+      "title": "Civil Rights",
+      "page": 679
+    },
+    {
+      "level": 1,
+      "title": "The Politics of Public Opinion",
+      "page": 687
+    },
+    {
+      "level": 1,
+      "title": "Voting and Elections",
+      "page": 692
+    },
+    {
+      "level": 1,
+      "title": "The Media",
+      "page": 698
+    },
+    {
+      "level": 1,
+      "title": "Political Parties",
+      "page": 704
+    },
+    {
+      "level": 1,
+      "title": "Interest Groups and Lobbying",
+      "page": 707
+    },
+    {
+      "level": 1,
+      "title": "Congress",
+      "page": 711
+    },
+    {
+      "level": 1,
+      "title": "The Presidency",
+      "page": 713
+    },
+    {
+      "level": 1,
+      "title": "The Courts",
+      "page": 715
+    },
+    {
+      "level": 1,
+      "title": "State and Local Government",
+      "page": 718
+    },
+    {
+      "level": 1,
+      "title": "The Bureaucracy",
+      "page": 722
+    },
+    {
+      "level": 1,
+      "title": "Domestic Policy",
+      "page": 724
+    },
+    {
+      "level": 1,
+      "title": "Foreign Policy",
+      "page": 725
+    },
+    {
+      "level": 0,
+      "title": "Index",
+      "page": 727
+    }
+  ],
+  "description": "American Government 4e aligns with the topics and objectives of many government courses. The authors have worked to develop meaningful and memorable explanations, narratives, and examples regarding the actions, workings, and outputs of government. The offering focuses on the real-world impact of government, and presents the importance and benefits of civic engagement by students.This book follows a logical progression from the fundamental principles of institutional design at the founding, to avenues of political participation, to thorough coverage of political structures. American Government 4e is designed to continually build upon what students have already learned and emphasizes connections between topics as well as between theory and applications. The goal of each section is to enable students not just to recognize concepts, but to work with them in ways that will be useful in later courses, future careers, and as engaged citizens.In order to help students understand the ways that ",
+  "toc_source": "pdf_outline"
+}

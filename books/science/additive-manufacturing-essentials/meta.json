@@ -1,0 +1,507 @@
+{
+  "title": "Additive Manufacturing Essentials",
+  "slug": "additive-manufacturing-essentials",
+  "openstax_id": 873,
+  "language": "en",
+  "authors": [
+    "John E. Barnes",
+    "Timothy E. Simpson, Ph.D.",
+    "Kirk Rogers, Ph.D.",
+    "Laura Ely",
+    "Kevin Slattery, D.Sc.",
+    "Jennifer Coyne",
+    "Chelsea Cummings",
+    "Michael Hickner, Ph.D.",
+    "David Dietrich"
+  ],
+  "subjects": [
+    "Science",
+    "Business"
+  ],
+  "primary_subject": "Science",
+  "k12_subjects": [],
+  "cte_pathways": [],
+  "book_state": "live",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY-NC-SA 4.0",
+  "isbn_digital": "978-1-961584-65-5",
+  "isbn_print": "978-1-975076-55-9",
+  "official_web_url": "https://openstax.org/details/books/additive-manufacturing-essentials",
+  "online_reader_url": "https://openstax.org/books/additive-manufacturing-essentials/pages/1-introduction",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/Additive_Manufacturing_Essentials_-_WEB.pdf",
+  "pdf_filename": "additive-manufacturing-essentials.pdf",
+  "pdf_bytes": 20640015,
+  "page_count": 179,
+  "word_count": 87103,
+  "text_paths": [
+    "books/science/additive-manufacturing-essentials/text.txt"
+  ],
+  "markdown_paths": [
+    "books/science/additive-manufacturing-essentials/book.md"
+  ],
+  "chapters": [
+    "Chapter 1 Fundamentals of Additive Manufacturing",
+    "Chapter 2 Core AM Technologies and Supporting Processes",
+    "Chapter 3 AM Materials",
+    "Chapter 4 Design for Additive Manufacturing",
+    "Chapter 5 Certification",
+    "Chapter 6 Additive Manufacturing Qualification",
+    "Chapter 7 The Additive Manufacturing Digital Thread",
+    "Chapter 8 The Business of Additive Manufacturing"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contents",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 9
+    },
+    {
+      "level": 1,
+      "title": "About OpenStax",
+      "page": 9
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1 Fundamentals of Additive Manufacturing",
+      "page": 11
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 11
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 11
+    },
+    {
+      "level": 1,
+      "title": "1.1 The Components and Processes of of Additive Manufacturing",
+      "page": 12
+    },
+    {
+      "level": 1,
+      "title": "1.2 Additive Manufacturing Processes",
+      "page": 14
+    },
+    {
+      "level": 1,
+      "title": "1.3 The TBGA AM Maturity Model",
+      "page": 15
+    },
+    {
+      "level": 1,
+      "title": "1.4 Reasons for Using AM",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 20
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 20
+    },
+    {
+      "level": 1,
+      "title": "Discussion Questions",
+      "page": 23
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 23
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2 Core AM Technologies and Supporting Processes",
+      "page": 25
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 25
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 25
+    },
+    {
+      "level": 1,
+      "title": "2.1 Processes and Process Organization",
+      "page": 25
+    },
+    {
+      "level": 1,
+      "title": "2.2 Vat-based Processes",
+      "page": 29
+    },
+    {
+      "level": 1,
+      "title": "2.3 Powder Bed Processes",
+      "page": 31
+    },
+    {
+      "level": 1,
+      "title": "2.4 Liquid-Addition Processes",
+      "page": 35
+    },
+    {
+      "level": 1,
+      "title": "2.5 Molten Material-Addition Processes",
+      "page": 37
+    },
+    {
+      "level": 1,
+      "title": "2.6 Solid Material-Addition Processes",
+      "page": 41
+    },
+    {
+      "level": 1,
+      "title": "2.7 Supporting Processes",
+      "page": 43
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 46
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 46
+    },
+    {
+      "level": 1,
+      "title": "Discussion Questions",
+      "page": 46
+    },
+    {
+      "level": 1,
+      "title": "Case Questions",
+      "page": 47
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 47
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3 AM Materials",
+      "page": 49
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 49
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 49
+    },
+    {
+      "level": 1,
+      "title": "3.1 Polymer Materials",
+      "page": 49
+    },
+    {
+      "level": 1,
+      "title": "3.2 Metallic Materials",
+      "page": 58
+    },
+    {
+      "level": 1,
+      "title": "3.3 Metallic Materials Characteristics",
+      "page": 63
+    },
+    {
+      "level": 1,
+      "title": "3.4 Ceramics and Other Materials",
+      "page": 71
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 73
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 73
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 74
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4 Design for Additive Manufacturing",
+      "page": 75
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 75
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 75
+    },
+    {
+      "level": 1,
+      "title": "4.1 Design Approach",
+      "page": 76
+    },
+    {
+      "level": 1,
+      "title": "4.2 Design Optimization: Implementation while Considering Build Constraints",
+      "page": 90
+    },
+    {
+      "level": 1,
+      "title": "4.3 AM Industry Design Challenges & Strategic Solutions",
+      "page": 95
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 99
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 99
+    },
+    {
+      "level": 1,
+      "title": "Discussion Questions",
+      "page": 100
+    },
+    {
+      "level": 1,
+      "title": "Case Questions",
+      "page": 100
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 100
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5 Certification",
+      "page": 101
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 101
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 101
+    },
+    {
+      "level": 1,
+      "title": "5.1 Certification",
+      "page": 102
+    },
+    {
+      "level": 1,
+      "title": "5.2 Nondestructive Testing (NDT)",
+      "page": 106
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 113
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 113
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 113
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6 Additive Manufacturing Qualification",
+      "page": 115
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 115
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 115
+    },
+    {
+      "level": 1,
+      "title": "6.1 Qualification",
+      "page": 115
+    },
+    {
+      "level": 1,
+      "title": "6.2 Production Acceptance Testing",
+      "page": 125
+    },
+    {
+      "level": 1,
+      "title": "6.3 Fixed Designs and Processes, Change Management, and the Future of Certification and Qualification",
+      "page": 126
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 129
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 129
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 130
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7 The Additive Manufacturing Digital Thread",
+      "page": 131
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 131
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 131
+    },
+    {
+      "level": 1,
+      "title": "7.1 Digital Trends Throughout Manufacturing",
+      "page": 132
+    },
+    {
+      "level": 1,
+      "title": "7.2 The Digital Thread in Design for Additive Manufacturing",
+      "page": 135
+    },
+    {
+      "level": 1,
+      "title": "7.3 Processing a file for 3D printing",
+      "page": 138
+    },
+    {
+      "level": 1,
+      "title": "7.4 Simulation",
+      "page": 142
+    },
+    {
+      "level": 1,
+      "title": "7.5 The Digital Thread in AM Quality Assurance, Post-Processing, and Standards Alignment",
+      "page": 146
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 151
+    },
+    {
+      "level": 1,
+      "title": "Review Questions",
+      "page": 151
+    },
+    {
+      "level": 1,
+      "title": "Discussion Questions",
+      "page": 151
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 151
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8 The Business of Additive Manufacturing",
+      "page": 153
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 153
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 153
+    },
+    {
+      "level": 1,
+      "title": "8.1 Managing AM in Your Business",
+      "page": 154
+    },
+    {
+      "level": 1,
+      "title": "8.2 Pre-Production to Production: Factors to Consider in a Business Case",
+      "page": 156
+    },
+    {
+      "level": 1,
+      "title": "8.3 The Business Case: Definitions and Considerations",
+      "page": 159
+    },
+    {
+      "level": 1,
+      "title": "8.4 AM Economics",
+      "page": 165
+    },
+    {
+      "level": 1,
+      "title": "8.5 Sustainability Impacts of AM",
+      "page": 173
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 176
+    },
+    {
+      "level": 1,
+      "title": "Key Terms",
+      "page": 176
+    },
+    {
+      "level": 0,
+      "title": "Index",
+      "page": 177
+    }
+  ],
+  "description": "Additive Manufacturing Essentials is an introduction to the core principles, technologies, and methods in the field of additive manufacturing. Rooted in industry practice and innovation, the material presents examples and approaches from an array of companies, equipment producers, and software developers. The book is designed to support readers from an array of fields and areas of study, including engineering, science, management, operations, entrepreneurship, and education. With a focus on understanding and selecting the best AM methods for diverse processes and organizations, Additive Manufacturing Essentials provides a working knowledge of the concepts and key applications of this critically important domain.",
+  "toc_source": "pdf_outline"
+}

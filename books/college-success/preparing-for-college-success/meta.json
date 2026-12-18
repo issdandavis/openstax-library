@@ -1,0 +1,525 @@
+{
+  "title": "Preparing for College Success",
+  "slug": "preparing-for-college-success",
+  "openstax_id": 720,
+  "language": "en",
+  "authors": [
+    "Amy Baldwin",
+    "Lisa August",
+    "James Bennett",
+    "Larry Buland",
+    "Jill Kaar",
+    "Sabrina Mathues",
+    "Susan Monroe",
+    "MJ O’Leary",
+    "Ann Pearson",
+    "Joshua Troesh",
+    "Margit Misangyi Watts",
+    "Julia Byrd"
+  ],
+  "subjects": [
+    "College Success"
+  ],
+  "primary_subject": "College Success",
+  "k12_subjects": [
+    {
+      "category": "College Readiness",
+      "name": "College Success"
+    }
+  ],
+  "cte_pathways": [],
+  "book_state": "live",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "license_from_pdf": "CC BY-NC-SA 4.0",
+  "isbn_digital": "978-1-961584-11-2",
+  "isbn_print": null,
+  "official_web_url": "https://openstax.org/details/books/preparing-for-college-success",
+  "online_reader_url": "https://openstax.org/books/preparing-for-college-success/pages/1-1-what-are-the-benefits-of-college",
+  "pdf_source_url": "https://assets.openstax.org/oscms-prodcms/media/documents/preparing-for-college-success_-_WEB.pdf",
+  "pdf_filename": "preparing-for-college-success.pdf",
+  "pdf_bytes": 22002698,
+  "page_count": 291,
+  "word_count": 128294,
+  "text_paths": [
+    "books/college-success/preparing-for-college-success/text.txt"
+  ],
+  "markdown_paths": [
+    "books/college-success/preparing-for-college-success/book.md"
+  ],
+  "chapters": [
+    "Chapter 1 Getting into College",
+    "Chapter 2 Transitioning to College",
+    "Chapter 3 Managing Your Time and Priorities",
+    "Chapter 4 Reading and Note-Taking",
+    "Chapter 5 Studying, Memory, and Test Taking",
+    "Chapter 6 Building Relationships",
+    "Chapter 7 Maintaining Your Mental Health and Managing Stress",
+    "Chapter 8 Understanding Financial Literacy",
+    "Chapter 9 Planning Your Future"
+  ],
+  "toc": [
+    {
+      "level": 0,
+      "title": "Contents",
+      "page": 7
+    },
+    {
+      "level": 0,
+      "title": "Preface",
+      "page": 11
+    },
+    {
+      "level": 1,
+      "title": "About OpenStax",
+      "page": 11
+    },
+    {
+      "level": 0,
+      "title": "Chapter 1 Getting into College",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 17
+    },
+    {
+      "level": 1,
+      "title": "1.1 What Are the Benefits of College?",
+      "page": 19
+    },
+    {
+      "level": 1,
+      "title": "1.2 Your Academic Journey and Personal Story",
+      "page": 23
+    },
+    {
+      "level": 1,
+      "title": "1.3 Finding the Right \"Fit\"",
+      "page": 27
+    },
+    {
+      "level": 1,
+      "title": "1.4 Applying for College and Making Your Decision",
+      "page": 34
+    },
+    {
+      "level": 1,
+      "title": "Family & Friends Matter",
+      "page": 40
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 40
+    },
+    {
+      "level": 0,
+      "title": "Chapter 2 Transitioning to College",
+      "page": 43
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 43
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 43
+    },
+    {
+      "level": 1,
+      "title": "2.1 Why College?",
+      "page": 45
+    },
+    {
+      "level": 1,
+      "title": "2.2 The First Year of College Will Be an Experience",
+      "page": 50
+    },
+    {
+      "level": 1,
+      "title": "2.3 College Culture and Expectations",
+      "page": 52
+    },
+    {
+      "level": 1,
+      "title": "2.4 It’s All in the Mindset",
+      "page": 63
+    },
+    {
+      "level": 1,
+      "title": "Family & Friends Matter",
+      "page": 68
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 68
+    },
+    {
+      "level": 1,
+      "title": "Checking In: Your College Readiness Checklist",
+      "page": 69
+    },
+    {
+      "level": 0,
+      "title": "Chapter 3 Managing Your Time and Priorities",
+      "page": 73
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 73
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 73
+    },
+    {
+      "level": 1,
+      "title": "3.1 Time Management in College",
+      "page": 75
+    },
+    {
+      "level": 1,
+      "title": "3.2 Procrastination: The Enemy Within",
+      "page": 78
+    },
+    {
+      "level": 1,
+      "title": "3.3 How to Manage Time",
+      "page": 81
+    },
+    {
+      "level": 1,
+      "title": "3.4 Prioritization",
+      "page": 88
+    },
+    {
+      "level": 1,
+      "title": "3.5 Enhanced Strategies for Time and Task Management",
+      "page": 95
+    },
+    {
+      "level": 1,
+      "title": "Family & Friends Matter",
+      "page": 101
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 101
+    },
+    {
+      "level": 0,
+      "title": "Chapter 4 Reading and Note-Taking",
+      "page": 103
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 103
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 103
+    },
+    {
+      "level": 1,
+      "title": "4.1 The Learning Process",
+      "page": 105
+    },
+    {
+      "level": 1,
+      "title": "4.2 The Nature and Types of Reading",
+      "page": 107
+    },
+    {
+      "level": 1,
+      "title": "4.3 Effective Reading Strategies",
+      "page": 110
+    },
+    {
+      "level": 1,
+      "title": "4.4 Helpful Note-Taking Strategies",
+      "page": 120
+    },
+    {
+      "level": 1,
+      "title": "Family & Friends Matter",
+      "page": 136
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 137
+    },
+    {
+      "level": 1,
+      "title": "Checking In: Your College Readiness Checklist",
+      "page": 137
+    },
+    {
+      "level": 0,
+      "title": "Chapter 5 Studying, Memory, and Test Taking",
+      "page": 141
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 141
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 141
+    },
+    {
+      "level": 1,
+      "title": "5.1 Deepening Your Learning",
+      "page": 143
+    },
+    {
+      "level": 1,
+      "title": "5.2 Memory",
+      "page": 144
+    },
+    {
+      "level": 1,
+      "title": "5.3 Studying",
+      "page": 150
+    },
+    {
+      "level": 1,
+      "title": "5.4 Test Taking",
+      "page": 160
+    },
+    {
+      "level": 1,
+      "title": "5.5 Developing Metacognition",
+      "page": 167
+    },
+    {
+      "level": 1,
+      "title": "Family & Friends Matter",
+      "page": 169
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 169
+    },
+    {
+      "level": 0,
+      "title": "Chapter 6 Building Relationships",
+      "page": 171
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 171
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 171
+    },
+    {
+      "level": 1,
+      "title": "6.1 The Benefits of Healthy Relationships",
+      "page": 173
+    },
+    {
+      "level": 1,
+      "title": "6.2 Building Relationships in College",
+      "page": 178
+    },
+    {
+      "level": 1,
+      "title": "6.3 Working in Groups",
+      "page": 185
+    },
+    {
+      "level": 1,
+      "title": "Family & Friends Matter",
+      "page": 193
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 193
+    },
+    {
+      "level": 1,
+      "title": "Checking In: Your College Readiness Checklist",
+      "page": 194
+    },
+    {
+      "level": 0,
+      "title": "Chapter 7 Maintaining Your Mental Health and Managing Stress",
+      "page": 197
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 197
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 197
+    },
+    {
+      "level": 1,
+      "title": "7.1 Creating Your Best Self",
+      "page": 199
+    },
+    {
+      "level": 1,
+      "title": "7.2 Your Overall Well-Being",
+      "page": 201
+    },
+    {
+      "level": 1,
+      "title": "7.3 The Mind-Body Connection",
+      "page": 203
+    },
+    {
+      "level": 1,
+      "title": "7.4 Mental Health Basics",
+      "page": 206
+    },
+    {
+      "level": 1,
+      "title": "7.5 The Role of Social Media on Mental Health",
+      "page": 215
+    },
+    {
+      "level": 1,
+      "title": "7.6 Physical Health Basics",
+      "page": 220
+    },
+    {
+      "level": 1,
+      "title": "Family & Friends Matter",
+      "page": 229
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 229
+    },
+    {
+      "level": 0,
+      "title": "Chapter 8 Understanding Financial Literacy",
+      "page": 231
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 231
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 231
+    },
+    {
+      "level": 1,
+      "title": "8.1 Personal Financial Planning",
+      "page": 233
+    },
+    {
+      "level": 1,
+      "title": "8.2 Savings, Expenses, and Budgeting",
+      "page": 237
+    },
+    {
+      "level": 1,
+      "title": "8.3 Credit Cards",
+      "page": 243
+    },
+    {
+      "level": 1,
+      "title": "8.4 Paying for College",
+      "page": 246
+    },
+    {
+      "level": 1,
+      "title": "Family & Friends Matter",
+      "page": 255
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 256
+    },
+    {
+      "level": 1,
+      "title": "Checking In: Your College Readiness Checklist",
+      "page": 256
+    },
+    {
+      "level": 0,
+      "title": "Chapter 9 Planning Your Future",
+      "page": 259
+    },
+    {
+      "level": 1,
+      "title": "Chapter Outline",
+      "page": 259
+    },
+    {
+      "level": 1,
+      "title": "Introduction",
+      "page": 259
+    },
+    {
+      "level": 1,
+      "title": "9.1 Setting Goals and Staying Motivated",
+      "page": 261
+    },
+    {
+      "level": 1,
+      "title": "9.2 Planning Your Degree Path",
+      "page": 266
+    },
+    {
+      "level": 1,
+      "title": "9.3 Making a Plan",
+      "page": 276
+    },
+    {
+      "level": 1,
+      "title": "9.4 Using the Career Planning Cycle",
+      "page": 281
+    },
+    {
+      "level": 1,
+      "title": "Family & Friends Matter",
+      "page": 289
+    },
+    {
+      "level": 1,
+      "title": "Summary",
+      "page": 289
+    },
+    {
+      "level": 0,
+      "title": "Index",
+      "page": 291
+    }
+  ],
+  "description": "OpenStax’s Preparing for College Success is a comprehensive resource that provides secondary students critical information to prepare for their “to and through” college journey. The book addresses the evolving challenges and opportunities of today’s diverse students. College match, preparing for transition, time management and study skills, building relationships, financial literacy, and career planning are all reflected throughout the material. Preparing for College Success also includes an array of student-centered features including scenarios and advice from current college students that can support robust classroom conversation or individual learning.Based on OpenStax’s open (CC-BY) license and its wide array of formats, educators may remix and reuse these elements according to their approach. OpenStax textbooks are always free online and as a PDF.Robust instructor ancillaries will include lecture slides, an instructor resource manual, a test bank, and other resources.",
+  "toc_source": "pdf_outline"
+}
